@@ -23,6 +23,8 @@ This repository only holds milliondollarfunnels.us. Sections 5 to 8 of the plan 
 
 ## Scheduled from 30 Nov 2026 (pages edited 23 Nov, 7-day rule)
 
+Update 29 Nov: the metadata audit on 26 Nov (C17) touched every page source file, so the body changes below start on 3 Dec at the earliest.
+
 | Page | Work |
 |---|---|
 | /services | "Pricing at a glance" table using the published packages ($1,497, $2,497, $4,997) and what each includes |

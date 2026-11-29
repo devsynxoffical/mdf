@@ -731,4 +731,5 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
 - **Target keywords** (unchanged from last run): lead generation funnel 70 at 38.3; done for you sales funnel 10 at 29; vsl funnel 9 at 47.3; sales funnel agency 1 at 38.
 - **Top other queries:** home improvement lead generation 41 at 66.1; lead gen funnel 27 at 39.7; funnel lead generation 19 at 33.8.
 - **City queries:** only "home improvement lead generation southern california". No action.
-- **Changes:** none (7-day rule). The first scheduled rows start tomorrow, 30 Nov (lib/services.ts pages).
+- **Changes:** none (7-day rule).
+- **Schedule correction:** every page source file (services, serviceLandings, industries, blog, homepage) last changed on 26 Nov in the metadata audit (C17). The earliest date for the scheduled body changes is therefore 3 Dec, not 30 Nov or 1 Dec.
