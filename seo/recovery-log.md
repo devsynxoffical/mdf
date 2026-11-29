@@ -733,3 +733,24 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
 - **City queries:** only "home improvement lead generation southern california". No action.
 - **Changes:** none (7-day rule).
 - **Schedule correction:** every page source file (services, serviceLandings, industries, blog, homepage) last changed on 26 Nov in the metadata audit (C17). The earliest date for the scheduled body changes is therefore 3 Dec, not 30 Nov or 1 Dec.
+
+### Results — 12:40 run, 2026-11-29 (GSC data through 2026-11-27, refreshed)
+- **Site:**
+  - Hostinger (LiteSpeed, no x-vercel), lead.php returns 422 on an invalid lead.
+  - 301, 410, /thank-you and /cases/ecommerce checks pass.
+  - Audit: 47 pages, no duplicate titles or descriptions, 0 bad links.
+- **Indexed:** 41 / 47, unchanged. Not indexed: /services, /services/vsl-funnels, /services/application-funnels (Discovered again), /blog, /faq, /cases/ecommerce.
+- **Impressions:** 1,215 / 28d (931 last run; baseline 160), 6 clicks; 1,082 / 7d (798). 7d: non-brand 877, brand 1.
+- **Target keywords:**
+  - lead generation funnel: 90 at 38.5 (70 at 38.3);
+  - done for you sales funnel: 11 at 30.5;
+  - vsl funnel: 11 at 45.7;
+  - sales funnel agency: 3 at 34.3 on /sales-funnel-agency.
+- **Other queries:**
+  - sales funnel examples: 18 at 30.1 (new; the 25 Nov guide is working);
+  - lead gen funnel: 35 at 39.1;
+  - lead generation sales funnel: 22 at 31.8;
+  - funnel lead generation: 22 at 33.5;
+  - home improvement lead generation: 41 at 66.1.
+- **City queries:** only "home improvement lead generation southern california". No action.
+- **Changes:** none (7-day rule; body changes start 3 Dec).
