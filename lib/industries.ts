@@ -185,8 +185,8 @@ export const INDUSTRIES: Industry[] = [
     metaTitle: "Funnels for Mortgage Brokers and Loan Officers",
     metaDescription:
       "Mortgage funnels for brokers and loan officers: Meta Ads, a qualifying funnel and instant follow-up. One funnel: 10,172 leads in a month at $8.06 each.",
-    eyebrow: "Mortgage lead generation",
-    h1: "Mortgage Lead Generation: Exclusive Leads at Your Own Cost per Lead",
+    eyebrow: "Funnels for mortgage brokers",
+    h1: "Funnels for Mortgage Brokers: Exclusive Leads at Your Own Cost per Lead",
     intro:
       "Stop renting pay-per-lead lists. We build your own mortgage lead machine with Meta Ads, a compliant funnel and automated follow-up, so refinance, purchase and investor leads come to you and only you.",
     stats: [
@@ -306,8 +306,8 @@ export const INDUSTRIES: Industry[] = [
     metaTitle: "Funnels for Solar Companies: Homeowner Lead Funnels",
     metaDescription:
       "Solar funnels for installers: Meta Ads, a homeowner qualifying funnel and fast follow-up in your own accounts. Real receipt: 300 leads at $14.71 each.",
-    eyebrow: "Solar lead generation",
-    h1: "Solar Lead Generation That Keeps Your Cost per Lead Under Control",
+    eyebrow: "Funnels for solar companies",
+    h1: "Funnels for Solar Companies That Keep Cost per Lead Under Control",
     intro:
       "Exclusive homeowner solar leads from your own ad account, a funnel that filters out renters and tire-kickers, and follow-up that books consultations fast.",
     stats: [

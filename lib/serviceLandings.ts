@@ -12,8 +12,8 @@ export const SERVICE_LANDINGS: Landing[] = [
     metaTitle: "Meta Ads for Funnels: Traffic Built for Your Funnel",
     metaDescription:
       "Meta ads that send traffic into your funnel, judged on cost per lead and booked call. Receipts: 10,172 mortgage leads at $8.06, 1,018 sign-ups at $4.50.",
-    eyebrow: "Facebook & Meta Ads management",
-    h1: "Facebook Ads Management That Is Measured in Leads, Not Likes",
+    eyebrow: "Meta ads for funnels",
+    h1: "Meta Ads for Funnels: Traffic Measured in Leads, Not Likes",
     intro:
       "We plan, build and run your Meta Ads (Facebook and Instagram) for lead generation, connected to a funnel and follow-up, so you can see cost per lead and cost per booked call in your own ad account.",
     stats: [

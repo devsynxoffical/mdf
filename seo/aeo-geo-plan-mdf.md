@@ -56,3 +56,17 @@ Update 29 Nov: the metadata audit on 26 Nov (C17) touched every page source file
 - **Directory profiles:** Clutch, GoodFirms and the GoHighLevel partner directory, using the brand sentence above.
 - **Disavow upload** (`docs/disavow.txt`).
 - **GEO prompts:** check the 6 prompts monthly in ChatGPT, Gemini, Perplexity and Google AI Mode, and record whether the brand is named and which page is cited.
+
+## Done on 29 Nov 2026 (owner lifted the 7-day rule, C19)
+
+- **Answer blocks on 18 landing pages:** an H2 question, a 40 to 60 word short answer, "Key facts" (who it is for, price, setup time, tools, a dated published result, service area) and "Updated: November 2026", plus WebPage schema with speakable selectors.
+  - Pages: HVAC, chiropractic, home improvement, pressure washing, mortgage, solar, DFY, missed call, landing page, coaches, application, client acquisition, Meta ads, VSL, webinar, low ticket, GoHighLevel and AI follow-up.
+  - This covers the scheduled rows for HVAC, DFY, chiropractic, missed call, home improvement and mortgage (answer, steps and key facts), and "Updated" under the H1.
+- **/services:** "Pricing at a glance" table with the published packages. Done.
+- **/blog/funnel-builder-vs-agency:** software vs freelancer vs agency table and a "What is the best funnel builder?" answer. Done.
+- **Lane fixes, H1 and eyebrow:**
+  - "GoHighLevel Funnel Setup", "AI Follow-Up Inside Your Funnel", "Meta Ads for Funnels", "Funnels for Mortgage Brokers", "Funnels for Solar Companies".
+  - /blog/what-is-a-vsl now uses the VSL funnel angle and links to milliondollarmedia.us/what-is-a-vsl/.
+  - Done.
+- **/lead-generation vs the lead generation funnel guide:** the hub now points to the guide for the definition. Done.
+- **Still open:** the "Markets we serve" lists (need the owner's real client states), the chiropractic 10-ideas list (covered by the /blog/chiropractic-marketing-ideas guide), and the homepage answer block.

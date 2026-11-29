@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ContentShell, { Callout, ContentFaq, FeatureGrid, HeroActions, LinkCards, SectionHeading } from "@/components/content/ContentShell";
 import RichText, { slugId } from "@/components/content/RichText";
+import AeoSection from "@/components/seo/AeoSection";
+import { AEO } from "@/lib/aeo";
 import JsonLd from "@/components/seo/JsonLd";
 import UFFooter from "@/components/uf/UFFooter";
 import { SERVICE_PAGES, getServiceBySlug } from "@/lib/services";
@@ -41,6 +43,7 @@ export default function ServicePage({ params }: Props) {
     { name: s.name, href: path },
   ];
   const toc = [
+    ...(AEO[path] ? [{ id: "answer", label: "Short answer" }] : []),
     ...s.sections.map((sec) => ({ id: slugId(sec.heading), label: sec.heading })),
     ...(s.comparison ? [{ id: slugId(s.comparison.heading), label: s.comparison.heading }] : []),
     { id: "faq", label: "FAQ" },
@@ -74,6 +77,8 @@ export default function ServicePage({ params }: Props) {
         toc={toc}
         actions={<HeroActions secondaryHref="/work-proof" secondaryLabel="See verified results" />}
       >
+        <AeoSection path={path} variant="prose" />
+
         {s.sections.map((sec) => {
           const id = slugId(sec.heading);
           const body = sec.body.map((p) => (

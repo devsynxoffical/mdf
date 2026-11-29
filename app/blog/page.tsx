@@ -30,6 +30,8 @@ const TOPICS: { label: string; links: [string, string][] }[] = [
     label: "Lead generation",
     links: [
       ["/blog/what-is-a-lead-generation-funnel", "lead generation funnel"],
+      ["/blog/how-to-create-a-lead-generation-funnel", "how to create a lead generation funnel"],
+      ["/blog/cost-per-lead-by-industry", "cost per lead by industry"],
       ["/blog/chiropractic-marketing-ideas", "chiropractic marketing ideas"],
       ["/blog/hvac-marketing-ideas", "HVAC marketing ideas"],
     ],
