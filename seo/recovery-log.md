@@ -718,3 +718,17 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
   - lead generation sales funnel: 16 at 31.1.
 - **City queries:** only "home improvement lead generation southern california". No action.
 - **Changes:** none (7-day rule). The scheduled rows start on 30 Nov and 1 Dec.
+
+### Results — 00:40 run, 2026-11-29 (GSC data through 2026-11-27)
+- **Site:**
+  - Hostinger (LiteSpeed, no x-vercel), lead.php returns 422 on an invalid lead.
+  - 301, 410, /thank-you and /cases/ecommerce checks pass.
+  - Audit: 47 pages, no duplicate titles or descriptions, 0 bad links.
+- **Indexed:** 41 / 47, unchanged.
+  - Not indexed: /services, /services/vsl-funnels (Discovered again), /services/application-funnels (now unknown), /blog, /faq, /cases/ecommerce.
+  - /blog/what-is-a-lead-generation-funnel is still indexed.
+- **Impressions:** 931 / 28d (962 last run, as the window rolled forward), 6 clicks; 798 / 7d. 7d: non-brand 677, brand 1.
+- **Target keywords** (unchanged from last run): lead generation funnel 70 at 38.3; done for you sales funnel 10 at 29; vsl funnel 9 at 47.3; sales funnel agency 1 at 38.
+- **Top other queries:** home improvement lead generation 41 at 66.1; lead gen funnel 27 at 39.7; funnel lead generation 19 at 33.8.
+- **City queries:** only "home improvement lead generation southern california". No action.
+- **Changes:** none (7-day rule). The first scheduled rows start tomorrow, 30 Nov (lib/services.ts pages).
