@@ -67,6 +67,7 @@ export default function ServicesPage() {
     { id: "featured", label: "Featured services" },
     { id: "industries", label: "By industry" },
     { id: "everything", label: "All 30 services" },
+    { id: "pricing", label: "Pricing at a glance" },
     { id: "process", label: "How an install works" },
     { id: "case-result", label: "Case result" },
     { id: "faq", label: "FAQ" },
@@ -118,6 +119,45 @@ export default function ServicesPage() {
               </div>
             </div>
           ))}
+        </section>
+
+        <section>
+          <SectionHeading id="pricing">Pricing at a glance: how much does a sales funnel cost?</SectionHeading>
+          <p>
+            Our published funnel packages. Ad spend and software are paid directly to the platforms, so the accounts stay yours. Lead
+            generation and ad management are scoped after a short call, because they depend on your market and budget.
+          </p>
+          <div className="content-table">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Package</th>
+                  <th scope="col">Price</th>
+                  <th scope="col">What is included</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Design Only</th>
+                  <td>$1,497</td>
+                  <td>Offer positioning, funnel strategy and structure, conversion design, custom graphics, mobile layouts</td>
+                </tr>
+                <tr>
+                  <th scope="row">Design + Copy Build</th>
+                  <td>$2,497</td>
+                  <td>Everything above, plus sales page, checkout, upsell, VSL and booking page copy, and a show-up script</td>
+                </tr>
+                <tr>
+                  <th scope="row">Full AC Funnel Suite</th>
+                  <td>$4,997</td>
+                  <td>Everything above, plus full tech setup and integrations, membership area, follow-up emails and 30 days of support</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            More detail in our guide: <Link href="/blog/how-much-does-a-sales-funnel-cost" className="rt-link">how much does a sales funnel cost</Link>.
+          </p>
         </section>
 
         <section>

@@ -32,16 +32,21 @@ export type BlogPost = {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "what-is-a-vsl",
-    title: "What Is a VSL? The Video Sales Letter, Explained",
+    title: "VSL Funnel: How a Video Sales Letter Funnel Works",
     metaTitle: "VSL Funnel: How a Video Sales Letter Funnel Works",
     metaDescription:
       "A VSL funnel puts a video sales letter at the center of the path from ad to booked call or sale. See the steps, page structure and metrics that matter.",
-    primaryKeyword: "what is a vsl",
+    primaryKeyword: "vsl funnel",
     published: "2026-11-16",
+    updated: "2026-11-29",
     readMinutes: 8,
     summary:
       "A VSL, or video sales letter, is a sales video that does the job of a written sales page: it grabs attention, explains the problem, presents a solution and makes an offer with a clear call to action. It is usually placed on its own page at the centre of a sales funnel.",
     blocks: [
+      {
+        type: "p",
+        text: "This guide covers the VSL funnel: the pages, steps and metrics around a video sales letter. For a deeper look at the video itself, its script and examples, see [what is a VSL](https://milliondollarmedia.us/what-is-a-vsl/) by our sister brand Million Dollar Media.",
+      },
       { type: "h2", text: "VSL meaning" },
       {
         type: "p",
@@ -471,6 +476,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "A funnel builder is software for building sales funnels yourself; a funnel agency builds them for you. Compare cost, time, skills and results.",
     primaryKeyword: "funnel builder",
     published: "2026-11-23",
+    updated: "2026-11-29",
     readMinutes: 7,
     summary:
       "A funnel builder is software, such as GoHighLevel, ClickFunnels or Systeme.io, that lets you create landing pages, checkouts and follow-up yourself. A funnel agency (or freelance funnel builder) uses that software to plan, write, build and launch the funnel for you. Choose software if you have the time and skills to write, design and connect everything; choose an agency if your time is better spent selling and you need it working fast.",
@@ -505,15 +511,20 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "Funnel builder software vs. a funnel agency" },
       {
         type: "table",
-        columns: ["", "Funnel builder software (DIY)", "Funnel agency (done for you)"],
+        columns: ["", "Funnel builder software (DIY)", "Freelance funnel builder", "Funnel agency (done for you)"],
         rows: [
-          ["Who does the work", "You or your team", "The agency"],
-          ["Main cost", "Monthly software subscription plus your time", "A project fee or retainer, plus the software"],
-          ["Skills needed", "Copywriting, design, automation, tracking and ads", "Knowing your offer and your customer"],
-          ["Time to launch", "Depends on your experience and available hours", "Set by the agency's scope and timeline"],
-          ["Integrations", "You connect checkout, calendar, CRM and messaging", "Connected and tested for you"],
-          ["Best for", "Simple offers, tight budgets, people who enjoy building", "Busy owners, high-ticket offers, paid traffic at scale"],
+          ["Who does the work", "You or your team", "One person, to your brief", "A team: strategy, copy, design, build, follow-up"],
+          ["Main cost", "Monthly software subscription plus your time", "A project fee, plus the software", "A project fee or retainer, plus the software"],
+          ["Skills you need", "Copywriting, design, automation, tracking and ads", "Writing a clear brief and often the copy", "Knowing your offer and your customer"],
+          ["Integrations", "You connect checkout, calendar, CRM and messaging", "Sometimes included", "Connected and tested for you"],
+          ["Testing after launch", "Up to you", "Rarely included", "Every step tracked, weakest step improved first"],
+          ["Best for", "Simple offers, tight budgets, people who enjoy building", "A single page or a fixed, clear brief", "Busy owners, high-ticket offers, paid traffic at scale"],
         ],
+      },
+      { type: "h2", text: "What is the best funnel builder?" },
+      {
+        type: "p",
+        text: "There is no single best funnel builder. GoHighLevel suits businesses that want funnels, CRM, SMS and booking in one account; ClickFunnels is built around sales funnels and checkouts; Systeme.io is a lower-cost all-in-one. Pick the one your team can maintain, then decide whether you build in it yourself or hire someone. Our [sales funnel agency](/sales-funnel-agency) page shows published prices if you want it built for you.",
       },
       { type: "h2", text: "When DIY funnel builder software is the right choice" },
       {
@@ -1161,6 +1172,186 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cta: { label: "See HVAC lead generation", href: "/lead-generation/hvac" },
+  },
+  {
+    slug: "cost-per-lead-by-industry",
+    title: "Cost Per Lead by Industry: Real Meta Ads Numbers From 15 Campaigns",
+    metaTitle: "Cost Per Lead by Industry: 15 Real Meta Ads Campaigns",
+    metaDescription:
+      "Real cost per lead from 15 Meta Ads campaigns in our client accounts: webinars from $4.34, mortgage from $8.06, home services $11.27, solar $14.71.",
+    primaryKeyword: "cost per lead by industry",
+    published: "2026-11-29",
+    readMinutes: 7,
+    summary:
+      "Across 15 Meta Ads campaigns in our client accounts, cost per lead ranged from $4.34 for paid webinar registrations to $26.93 for personal injury leads, with a median around $13.50. Webinars and mortgage were cheapest; legal leads were the most expensive. These are real receipts, not industry averages.",
+    blocks: [
+      { type: "h2", text: "Cost per lead by industry: the table" },
+      {
+        type: "p",
+        text: "Every row below comes from a dated ad-account screenshot published on our [work proof page](/work-proof). Cost per lead is ad spend divided by leads, as shown in the account.",
+      },
+      {
+        type: "table",
+        columns: ["Industry or campaign", "Cost per lead", "Leads", "Ad spend"],
+        rows: [
+          ["Paid webinar ($5 ticket)", "$4.34", "800", "$3,472"],
+          ["Webinar funnel", "$4.57", "835", "$3,812"],
+          ["Wedding photography", "$4.79", "580", "$2,776"],
+          ["Webinar scaling", "$5.27", "680", "$3,584"],
+          ["Mortgage (US, enterprise)", "$8.06", "10,172", "$81.9K"],
+          ["Home services (Florida)", "$11.27", "211", "$2,377"],
+          ["Lead gen campaign (form leads)", "$12.57", "201", "$2,527"],
+          ["Pressure washing", "$13.37", "167", "$2,232"],
+          ["Mortgage (pay-per-lead agency)", "$13.63", "266", "$1,785"],
+          ["Mortgage (Australia)", "$14.58", "154", "$2,245"],
+          ["Wealth management (phone-verified)", "$14.67", "1,308", "$19,190"],
+          ["Solar homeowners", "$14.71", "300", "about $4.4K"],
+          ["Personal injury", "$18.69", "203", "$3,793"],
+          ["Finance and wealth", "$18.92", "233", "$4.4K"],
+          ["Personal injury (Texas)", "$26.93", "530", "about $14.3K"],
+        ],
+      },
+      { type: "h2", text: "What drives the difference in cost per lead?" },
+      {
+        type: "ol",
+        items: [
+          "Commitment asked: a free webinar registration is cheaper than a phone-verified financial lead.",
+          "Competition: legal and finance advertisers bid for the same people, which raises costs.",
+          "Offer: a clear, specific offer lowers cost per lead in every industry.",
+          "Form length: more qualifying questions raise cost per lead but improve lead quality.",
+          "Audience size: national offers usually cost less per lead than a small local service area.",
+        ],
+      },
+      { type: "h2", text: "Is a cheap lead a good lead?" },
+      {
+        type: "p",
+        text: "Not always. A $4 webinar registration and a $27 legal inquiry are different things. Judge every campaign on cost per booked appointment and cost per sale, not cost per lead alone. For example, a chiropractic clinic paid $38.96 per prepaid consult, far more than a typical lead, yet the consults returned $6,153 on $1,714 of ad spend ([chiropractic marketing](/lead-generation/chiropractic)).",
+      },
+      { type: "h2", text: "How to lower your cost per lead" },
+      {
+        type: "ol",
+        items: [
+          "Test several ad angles and keep the cheapest that still brings qualified leads.",
+          "Send ads to a focused [landing page](/services/landing-page-design) with one offer, not a homepage.",
+          "Use a short form first, then qualify with follow-up questions.",
+          "Pass real lead quality back to Meta with the conversions API.",
+          "Reply to every lead within minutes so more leads turn into appointments, which lowers cost per appointment.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Want these numbers for your business? See our [lead generation funnels](/lead-generation) by industry, or how a [lead generation funnel](/blog/what-is-a-lead-generation-funnel) works.",
+      },
+    ],
+    faq: [
+      {
+        q: "What is a good cost per lead on Facebook ads?",
+        a: "It depends on the industry. In our client accounts, cost per lead ranged from $4.34 for webinar registrations to $26.93 for personal injury leads, with a median around $13.50.",
+      },
+      {
+        q: "Which industry has the cheapest leads?",
+        a: "In our published receipts, webinar registrations were cheapest at $4.34 to $5.27 per lead, followed by mortgage at $8.06 per lead for a large account.",
+      },
+      {
+        q: "Which industry has the most expensive leads?",
+        a: "Legal leads were the most expensive in our receipts, at $18.69 to $26.93 per personal injury lead, because many firms compete for the same people.",
+      },
+      {
+        q: "How do you calculate cost per lead?",
+        a: "Divide your total ad spend by the number of leads. For example, $2,232 of ad spend that produced 167 leads is $13.37 per lead.",
+      },
+      {
+        q: "Are these numbers industry averages?",
+        a: "No. They are real campaigns from our client accounts, each with a dated screenshot on our work proof page. Your results depend on your offer, market and budget.",
+      },
+    ],
+    cta: { label: "See lead generation funnels by industry", href: "/lead-generation" },
+  },
+  {
+    slug: "how-to-create-a-lead-generation-funnel",
+    title: "How to Create a Lead Generation Funnel in 7 Steps",
+    metaTitle: "How to Create a Lead Generation Funnel in 7 Steps",
+    metaDescription:
+      "How to create a lead generation funnel step by step: pick the offer, build the page, write the form, set up instant follow-up and track every step.",
+    primaryKeyword: "how to create a lead generation funnel",
+    published: "2026-11-29",
+    readMinutes: 7,
+    summary:
+      "To create a lead generation funnel, choose one audience and one offer, build a landing page that explains it in one screen, add a short form, send an instant text and email to every new lead, let them book a call, then drive traffic and fix the step where most people drop off.",
+    blocks: [
+      { type: "h2", text: "The 7 steps to create a lead generation funnel" },
+      {
+        type: "ol",
+        items: [
+          "Pick one audience and one offer, such as a free estimate, a consultation or a prepaid first visit.",
+          "Write an ad that makes one clear promise to that audience.",
+          "Build a landing page that keeps the promise on the first screen, with proof and one call to action.",
+          "Add a short form that asks only what your team needs to follow up.",
+          "Send an instant text and email to every new lead, with a booking link.",
+          "Add reminders before booked calls and a follow-up for no-shows.",
+          "Track cost per lead, booked call and sale, and fix the weakest step first.",
+        ],
+      },
+      { type: "h2", text: "Step 1: choose one audience and one offer" },
+      {
+        type: "p",
+        text: "The offer decides whether the funnel works. It should be specific and easy to say yes to: a free inspection, a quote, a consultation or a small paid first step. A chiropractic clinic that offered a low-cost prepaid first visit instead of a free exam sold 44 prepaid consults in six days ([see the receipt](/lead-generation/chiropractic)).",
+      },
+      { type: "h2", text: "Steps 2 and 3: the ad and the landing page" },
+      {
+        type: "p",
+        text: "The ad and the page must say the same thing. Send paid traffic to a page with one offer and one action, not to your homepage. The page needs a clear headline, a few lines on the benefit, proof where people hesitate and one button. Our [landing page design](/services/landing-page-design) work includes a registration page that converted 27.01% of 5,610 visitors.",
+      },
+      { type: "h2", text: "Step 4: the form" },
+      {
+        type: "p",
+        text: "Short forms bring more leads; longer forms bring better leads. Start short, such as name, email, phone and one qualifying question, then ask more in the follow-up. For home services, asking for the job type and a photo saves your team a call.",
+      },
+      { type: "h2", text: "Steps 5 and 6: instant follow-up and reminders" },
+      {
+        type: "p",
+        text: "Leads go cold within minutes. Send a text and email the moment a form comes in, include a booking link, and turn on [missed call text back](/services/missed-call-text-back) for callers. Reminders before every booked call cut no-shows. Our [speed to lead](/blog/speed-to-lead) guide explains why the first minutes matter.",
+      },
+      { type: "h2", text: "Step 7: track and improve" },
+      {
+        type: "table",
+        columns: ["Step", "Metric", "If it is weak"],
+        rows: [
+          ["Ad", "Click-through rate and cost per click", "Test new angles and creative"],
+          ["Landing page", "Opt-in rate", "Sharpen the headline and the offer"],
+          ["Form", "Cost per lead", "Shorten the form or test the offer"],
+          ["Follow-up", "Booked call rate", "Reply faster, add a booking link"],
+          ["Sales", "Close rate", "Qualify better before the call"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Built this way, one mortgage funnel brought 10,172 leads in a month at $8.06 each. See real [cost per lead by industry](/blog/cost-per-lead-by-industry), the [lead generation funnel](/blog/what-is-a-lead-generation-funnel) basics, or have one built for your industry on our [lead generation](/lead-generation) page.",
+      },
+    ],
+    faq: [
+      {
+        q: "How do I create a lead generation funnel?",
+        a: "Choose one audience and one offer, build a focused landing page with a short form, send an instant text and email to every lead, let them book a call, then drive traffic and fix the weakest step.",
+      },
+      {
+        q: "What do I need to build a lead generation funnel?",
+        a: "An offer, an ad account, a landing page builder, a form, a CRM that can send texts and emails, a booking calendar and tracking on every step.",
+      },
+      {
+        q: "How long does it take to build a lead generation funnel?",
+        a: "A focused funnel usually launches in about two to four weeks, depending on the offer, the number of pages and how much follow-up is connected.",
+      },
+      {
+        q: "What is the most important part of a lead generation funnel?",
+        a: "The offer and the speed of follow-up. A clear offer gets the lead, and a reply within minutes turns the lead into a booked call.",
+      },
+      {
+        q: "Can I build a lead generation funnel in GoHighLevel?",
+        a: "Yes. GoHighLevel includes funnels, forms, a CRM, SMS and email workflows, calendars and missed call text back, so the whole funnel can run in one account.",
+      },
+    ],
+    cta: { label: "Get a lead generation funnel built", href: "/lead-generation" },
   },
 ];
 

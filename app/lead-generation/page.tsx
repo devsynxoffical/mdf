@@ -180,7 +180,7 @@ export default function LeadGenerationHub() {
           </div>
         </Band>
 
-        <Band id="how" tone="b" eyebrow="How it works" title="What a lead generation funnel is" intro="A lead generation funnel is the path that turns a stranger into a lead: an ad or search result, a [landing page](/services/landing-page-design) with one offer, a short form, a thank-you step and automated follow-up. Each step is measured and improved.">
+        <Band id="how" tone="b" eyebrow="How it works" title="What a lead generation funnel is" intro="A lead generation funnel is the path that turns a stranger into a lead: an ad or search result, a [landing page](/services/landing-page-design) with one offer, a short form, a thank-you step and automated follow-up. Each step is measured and improved. For the full definition, stages and examples, read our guide: [what is a lead generation funnel](/blog/what-is-a-lead-generation-funnel).">
           <ProcessTabs steps={STEPS} />
         </Band>
 

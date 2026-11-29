@@ -754,3 +754,24 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
   - home improvement lead generation: 41 at 66.1.
 - **City queries:** only "home improvement lead generation southern california". No action.
 - **Changes:** none (7-day rule; body changes start 3 Dec).
+
+### C19: 2026-11-29 · Owner request: lift the 7-day rule; daily blog plan and indexing; enhance landing pages; SEO, AEO and GEO
+- **AEO:** answer blocks on 18 landing pages (lib/aeo.ts, components/seo/AeoSection.tsx).
+  - Each has a question H2, a 40 to 60 word short answer, Key facts with dated published proof, and "Updated: November 2026".
+  - Each adds WebPage schema with dateModified and speakable selectors. On service pages the answer is also in the table of contents.
+- **GEO:**
+  - New /llms-full.txt (about 3,600 words), generated at build from the answer blocks, the cost-per-lead benchmarks and the guide summaries, so it always matches the pages.
+  - llms.txt links to it and lists the 2 new guides.
+- **New guides, day 1 of the daily plan:**
+  - /blog/cost-per-lead-by-industry: 15 real CPL receipts in one table, which AI answers can cite (about 950 words).
+  - /blog/how-to-create-a-lead-generation-funnel: 7 steps, a tracking table, 5 FAQs (about 1,060 words).
+- **Landing pages:**
+  - /services: pricing table.
+  - Funnel builder guide: 3-way comparison and a best funnel builder answer.
+  - H1 and eyebrow lane fixes on GoHighLevel, AI follow-up, Meta ads, mortgage and solar.
+  - VSL guide: funnel angle and a link to the sister education page.
+  - /lead-generation: points to the guide for the definition.
+- **Plan:** seo/daily-blog-plan.md with the daily publish and indexing routine, a 30-day calendar (lane-checked keywords, money page and proof per post) and the manual indexing order.
+- **Validation:**
+  - 52 pages: one H1, titles of 60 characters or fewer, descriptions under 155, no duplicates.
+  - FAQPage matches the visible text, no em dashes, no mobile overflow on the changed pages.

@@ -9,6 +9,7 @@ import ReceiptGallery from "@/components/leads/ReceiptGallery";
 import { Band, CompareTable, ProblemCards, Showcase, StickyLeadBar } from "@/components/leads/IndustryBlocks";
 import { ContentFaq, LinkCards } from "@/components/content/ContentShell";
 import RichText from "@/components/content/RichText";
+import AeoSection from "@/components/seo/AeoSection";
 import type { Landing } from "@/lib/industries";
 import { pageCard } from "@/lib/pageCards";
 import { SITE_URL, absoluteUrl, breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
@@ -95,6 +96,8 @@ export default function RichLanding({
             <LeadForm source={path} industry={d.name} heading={formHeading} />
           </div>
         </header>
+
+        <AeoSection path={path} />
 
         {d.receipts && d.receipts.length > 0 && (
           <Band id="proof" eyebrow="Verified receipts" title={`Real results from client accounts`} intro={d.receiptsIntro}>

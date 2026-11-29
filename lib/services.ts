@@ -123,7 +123,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     metaDescription:
       "GoHighLevel funnel setup done for you: pages, forms, pipelines, workflows, A2P registration and follow-up built inside your HighLevel account.",
     eyebrow: "( Service ) · GoHighLevel",
-    h1: "GoHighLevel Agency: We Build and Run Your HighLevel Account",
+    h1: "GoHighLevel Funnel Setup: Funnels, Pipelines and Workflows Built for You",
     stats: [
       { value: "<60s", label: "AI first response" },
       { value: "3–4 wks", label: "Typical time to launch" },
@@ -198,7 +198,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     metaDescription:
       "AI follow-up built into your funnel: new leads get a text or call within a minute, answer your qualifying questions and book a call on your calendar.",
     eyebrow: "( Service ) · AI Appointment Setting",
-    h1: "AI Appointment Setter That Books Qualified Calls While You Sleep",
+    h1: "AI Follow-Up Inside Your Funnel That Books Qualified Calls",
     stats: [
       { value: "<60s", label: "First response, 24/7" },
       { value: "~7×", label: "More leads qualified within 1 hour (HBR)" },
