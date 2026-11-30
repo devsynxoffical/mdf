@@ -831,3 +831,12 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
   - "vsl funnel" ranks with /blog/what-is-a-vsl instead of /services/vsl-funnels: from 6 Dec, retarget the guide to "video sales letter funnel" and link "VSL funnel" to the service page near the top.
   - "lead generation funnels" (plural) lands on the guide instead of /lead-generation: from 6 Dec, add a top link to the hub with that anchor.
   - Upgrading existing pages to the full standard: from 3 to 6 Dec.
+- **Live verification (30 Nov):**
+  - all 6 new pages return 200 with the new title, one H1, BlogPosting, FAQPage and BreadcrumbList, and "Last updated";
+  - all 56 sitemap URLs return 200 and are indexable, with 0 em or en dashes across the live pages;
+  - /post 301s, /blog/tag and /projects 410s, and /thank-you noindex all confirmed; /llms-full.txt returns 200 (25,706 words).
+- **Submitted:** IndexNow (api.indexnow.org and Bing) for all 56 sitemap URLs plus both llms files; sitemap resubmitted to Google.
+- **Found, needs the owner (hosting settings):**
+  - Hostinger answers GPTBot with 429. A request claiming to be Bingbot from a non-Microsoft IP gets 403, which is likely spoof protection.
+  - http://www takes 2 hops (Hostinger's Force HTTPS runs before .htaccess).
+- **Not changed:** homepage TBT 240 to 410 ms (lab) is driven by style and layout on a very long page. The fix (content-visibility on below-the-fold sections) risks the scroll animations, so it is held for a separate, tested change. LCP 2.2 to 2.4 s and CLS 0.03 already pass.
