@@ -161,7 +161,7 @@ export const FAQ_VISUALS = [
     src: "/images/showreel/shot_15_calendar_booked.webp",
     alt: "Strategy call, executive appointments booked",
     label: "The strategy call",
-    caption: "15–20 min · clear next step",
+    caption: "15 to 20 min · clear next step",
   },
 ];
 

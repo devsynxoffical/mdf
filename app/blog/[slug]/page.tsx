@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import ContentShell, { ContentFaq, LinkCards } from "@/components/content/ContentShell";
+import ContentShell, { ContentFaq, HeroActions, LinkCards } from "@/components/content/ContentShell";
 import LeadSection from "@/components/leads/LeadSection";
 import PreferredSourceButton from "@/components/seo/PreferredSource";
 import RichText, { plainText, slugId } from "@/components/content/RichText";
@@ -130,19 +130,21 @@ export default function BlogPostPage({ params }: Props) {
         title={p.title}
         crumbs={crumbs}
         toc={toc}
+        actions={<HeroActions secondaryHref={p.cta.href} secondaryLabel={p.cta.label} />}
         meta={
           <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>By the {SEO.name} team</span>
             <span aria-hidden>·</span>
-            <time dateTime={p.published}>{date}</time>
-            {p.updated && p.updated !== p.published && (
-              <>
-                <span aria-hidden>·</span>
-                <span>
-                  Updated <time dateTime={p.updated}>{new Date(p.updated + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time>
-                </span>
-              </>
-            )}
+            <span>
+              Published <time dateTime={p.published}>{date}</time>
+            </span>
+            <span aria-hidden>·</span>
+            <span>
+              Last updated{" "}
+              <time dateTime={p.updated ?? p.published}>
+                {new Date((p.updated ?? p.published) + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
+              </time>
+            </span>
             <span aria-hidden>·</span>
             <span>{p.readMinutes} min read</span>
           </span>

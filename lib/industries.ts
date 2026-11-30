@@ -73,7 +73,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "$111.2K won",
         label: "Florida roofing company · CRM",
         detail: "26 won jobs from 142 opportunities, $511.2K total pipeline value.",
-        period: "Jan 12 – Feb 11, 2026",
+        period: "Jan 12 to Feb 11, 2026",
         tag: "CRM",
       },
       {
@@ -82,7 +82,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "$77.1K won",
         label: "Texas roofing company · CRM",
         detail: "19 won jobs from 164 opportunities, $582.6K total pipeline value.",
-        period: "Jan 10 – Feb 10, 2026",
+        period: "Jan 10 to Feb 10, 2026",
         tag: "CRM",
       },
       {
@@ -91,7 +91,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "$11.27 per lead",
         label: "Florida home services · Meta Ads",
         detail: "211 website leads on $2,377.62 spend across roofing, gutters and solar ads.",
-        period: "May 9 – May 15, 2026",
+        period: "May 9 to May 15, 2026",
       },
     ],
     problems: [
@@ -203,7 +203,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "10,172 leads",
         label: "Mortgage lead generation · Meta Ads",
         detail: "$81,984 spend across 8 campaigns at an $8.06 average cost per lead.",
-        period: "Apr 1 – Apr 30, 2026",
+        period: "Apr 1 to Apr 30, 2026",
         tag: "Scale",
       },
       {
@@ -324,7 +324,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "300 leads · $14.71",
         label: "Solar company · Meta Ads",
         detail: "300 form leads on $4,412.03 spend across 4 ad sets, at an average CPM of $50.57.",
-        period: "Apr 10 – Apr 20, 2026",
+        period: "Apr 10 to Apr 20, 2026",
       },
       {
         id: "solar-home",
@@ -332,7 +332,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "$11.27 per lead",
         label: "Florida home services incl. solar",
         detail: "211 website leads on $2,377.62 spend across roofing, gutters and solar ads.",
-        period: "May 9 – May 15, 2026",
+        period: "May 9 to May 15, 2026",
       },
     ],
     problems: [
@@ -434,7 +434,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "530 leads",
         label: "Texas personal injury law firm · Meta Ads",
         detail: "530 form leads on $14,270.43 spend at a $26.93 average cost per lead.",
-        period: "Jun 1 – Jun 7, 2026",
+        period: "Jun 1 to Jun 7, 2026",
       },
       {
         id: "pi-mva",
@@ -442,7 +442,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "203 leads · $18.69",
         label: "Motor vehicle accident (MVA) leads",
         detail: "203 leads on $3,793.86 spend across 5 campaigns.",
-        period: "Jul 1 – Jul 21, 2026",
+        period: "Jul 1 to Jul 21, 2026",
       },
     ],
     problems: [
@@ -550,7 +550,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "44 prepaid consults",
         label: "US chiropractic clinic · Meta Ads",
         detail: "$6,153.29 in purchases on $1,714.17 spend across 7 campaigns, 3.59 ROAS, $38.96 per purchase.",
-        period: "Jun 28 – Jul 3, 2026",
+        period: "Jun 28 to Jul 3, 2026",
       },
     ],
     caseResult: {
@@ -625,7 +625,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "167 leads · $13.37",
         label: "Pressure washing company · Meta Ads",
         detail: "$2,232.11 spend across 5 ad sets, 1,348 link clicks and 993 landing-page views.",
-        period: "Jul 1 – Jul 31, 2026",
+        period: "Jul 1 to Jul 31, 2026",
       },
     ],
     caseResult: {
@@ -701,7 +701,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "$11.27 per lead",
         label: "Florida home services · Meta Ads",
         detail: "211 website leads on $2,377.62 spend across roofing, gutters and solar ads.",
-        period: "May 9 – May 15, 2026",
+        period: "May 9 to May 15, 2026",
       },
       {
         id: "hvac-pw",
@@ -709,7 +709,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "167 leads · $13.37",
         label: "Pressure washing company · Meta Ads",
         detail: "$2,232.11 spend across 5 ad sets in one month.",
-        period: "Jul 1 – Jul 31, 2026",
+        period: "Jul 1 to Jul 31, 2026",
       },
     ],
     caseResult: {
@@ -805,7 +805,7 @@ export const INDUSTRIES: Industry[] = [
         figure: "211 leads · $11.27",
         label: "Florida home services · Meta Ads",
         detail: "$2,377.62 spend across roofing, gutters and solar ads.",
-        period: "May 9 – May 15, 2026",
+        period: "May 9 to May 15, 2026",
       },
     ],
     problems: [

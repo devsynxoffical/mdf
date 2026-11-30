@@ -4,6 +4,7 @@ import { useCallback, useState } from "react";
 import { WORK_PROOF, type WorkProofItem } from "@/lib/workproof";
 import ReceiptLightbox from "@/components/uf/ReceiptLightbox";
 import { playTick } from "@/components/audio/SoundToggle";
+import { dims } from "@/lib/imgDims";
 
 /**
  * Real campaign receipts & pipeline ROI, shown inside the Lead Generation card:
@@ -46,7 +47,7 @@ export default function LeadReceiptsStrip() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={item.src}
+                  src={item.src} {...dims(item.src)}
                   alt={loop === 0 ? `${item.niche}, ${item.metric} ${item.metricLabel}` : ""}
                   loading="lazy"
                   decoding="async"

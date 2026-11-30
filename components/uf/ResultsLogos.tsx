@@ -1,4 +1,5 @@
 "use client";
+import { dims } from "@/lib/imgDims";
 
 const CLIENT_LOGOS_A = [
   "/logos/cropped/logo-01.png",
@@ -206,7 +207,7 @@ function LogoRow({
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={`${src}?v=5`}
+                  src={`${src}?v=5`} {...dims(`${src}?v=5`)}
                   alt={`Client logo ${offset + i}`}
                   className={`h-full w-auto max-w-[7.5rem] object-contain sm:max-w-[11rem] ${filter}`}
                   loading="eager"

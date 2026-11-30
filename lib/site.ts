@@ -36,7 +36,7 @@ export const SITE_FAQ = [
   },
   {
     q: "What does a strategy call cover?",
-    a: "A 15–20 minute session: we review your offer, current funnel/stack, where revenue is leaking, and whether Million Dollar Funnel™ is the right fit. Clear next step, only if we’re aligned.",
+    a: "A 15 to 20 minute session: we review your offer, current funnel/stack, where revenue is leaking, and whether Million Dollar Funnel™ is the right fit. Clear next step, only if we’re aligned.",
   },
   {
     q: "Is this performance-backed / risk-free?",

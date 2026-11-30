@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type CSSProperties } from "react";
+import { dims } from "@/lib/imgDims";
 
 /**
  * Fixed-ratio window that auto-pans a full-length funnel screenshot
@@ -77,7 +78,7 @@ export default function FunnelScrollBlock({
       {/* 6. Scrolling Book Page Image */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={src}
+        src={src} {...dims(src)}
         alt={label}
         draggable={false}
         loading={priority ? "eager" : "lazy"}

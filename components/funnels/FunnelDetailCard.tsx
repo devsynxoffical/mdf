@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Reveal from "@/components/uf/Reveal";
 import { playTick } from "@/components/audio/SoundToggle";
 import type { FunnelDesign } from "@/lib/funnels";
+import { dims } from "@/lib/imgDims";
 
 export default function FunnelDetailCard({
   funnel,
@@ -66,7 +67,7 @@ export default function FunnelDetailCard({
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={funnel.image}
+              src={funnel.image} {...dims(funnel.image)}
               alt={funnel.name}
               loading="lazy"
               draggable={false}
@@ -219,7 +220,7 @@ export default function FunnelDetailCard({
             <div className="flex-1 overflow-y-auto bg-black p-4 sm:p-8">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={funnel.image}
+                src={funnel.image} {...dims(funnel.image)}
                 alt={funnel.name}
                 className="mx-auto w-full max-w-[880px] rounded-xl shadow-2xl border border-white/10"
               />

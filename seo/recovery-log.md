@@ -799,3 +799,35 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
   - 8 ways, a shared vs own-system table, 5 FAQs, and the published $11.27 receipt.
   - Links to /lead-generation/home-improvement (anchor "home improvement lead generation"), how to create a lead generation funnel, missed call text back, and cost per lead by industry.
   - Title 48 characters, description 143; FAQ schema matches; no mobile overflow.
+
+### C20: 2026-11-30 · Full SEO, AEO and GEO run (DEVSYNX task: technical fixes, page standard, new pages, llms files)
+- **7-day rule:** every existing page source was edited on 26 or 29 Nov, so no existing page content was rewritten. Only bug-level template fixes were applied to them: en dashes, image dimensions, and the blog template's "Last updated" line and above-the-fold CTA.
+- **Technical:**
+  - **En dashes:** 177 visible en dashes on 42 pages, all replaced in 22 source files. Number and date ranges now read "15 to 20" and "Apr 1 to May 4"; prose dashes became commas.
+  - **Image dimensions:** width and height added to 42 img tags in 19 components, from the intrinsic file sizes (lib/imageSizes.json, 617 images). Display size is unchanged: with every image loaded, page heights are identical before and after on all 7 affected pages. Before images load, pages now reserve the space, which prevents layout shift.
+  - **Blog template:** every guide now shows "Published" and "Last updated" (also in BlogPosting dateModified) and a call to action above the fold.
+- **New pages (6), each to the page standard:**
+  - each has a keyword-first title under 60 characters, an H1 with the keyword, a description under 155, and a 52 to 55 word direct answer;
+  - each has numbered steps, tables, dated published proof and 5 FAQs of 40 to 80 words with matching schema;
+  - each has BlogPosting and BreadcrumbList schema and at least 5 contextual internal links in.
+  - Pages:
+    - /blog/how-long-does-it-take-to-build-a-sales-funnel
+    - /blog/how-to-choose-a-sales-funnel-agency
+    - /blog/vsl-funnel-vs-webinar-funnel
+    - /blog/lead-generation-funnel-examples
+    - /blog/what-is-a-tripwire-offer
+    - /blog/exclusive-vs-shared-leads
+- **Internal links:**
+  - "Related guides" lists on the new pages lift /about (0 → 3), /faq (0 → 3), /blog (0 → 6), /blog/hvac-marketing-ideas (2 → 4) and /blog/chiropractic-marketing-ideas (2 → 4).
+  - The /blog hub topic list includes all new pages.
+- **GEO:**
+  - /llms-full.txt now carries clean full text of 38 pages (about 25,700 words): all service, industry and guide pages with steps, results and FAQs, plus quotable statistic sentences with dates and sources.
+  - llms.txt lists the 6 new guides.
+- **Validation (local build):**
+  - 59 pages: no title over 60 characters or description over 155, no duplicates, one H1 each, self canonicals.
+  - JSON-LD parses on all pages, and BlogPosting carries all its required fields.
+  - FAQ schema matches the visible text; no em or en dashes in the pages or llms files; 0 broken internal links; no overflow at 375 px and 1440 px on the new and changed pages.
+- **Deferred by the 7-day rule:**
+  - "vsl funnel" ranks with /blog/what-is-a-vsl instead of /services/vsl-funnels: from 6 Dec, retarget the guide to "video sales letter funnel" and link "VSL funnel" to the service page near the top.
+  - "lead generation funnels" (plural) lands on the guide instead of /lead-generation: from 6 Dec, add a top link to the hub with that anchor.
+  - Upgrading existing pages to the full standard: from 3 to 6 Dec.

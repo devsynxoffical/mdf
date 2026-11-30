@@ -19,7 +19,7 @@ const BUILD = [
 ];
 
 const ENGAGEMENT = [
-  ["Strategy call", "15–20 minutes on your offer, current funnel and follow-up. We say plainly if we are not the right fit."],
+  ["Strategy call", "15 to 20 minutes on your offer, current funnel and follow-up. We say plainly if we are not the right fit."],
   ["Map the system", "Offer, funnel steps, qualification questions, follow-up and tracking, agreed before anything is built."],
   ["Build", "Pages, automations, CRM pipeline and ads, built in your accounts so you own every asset."],
   ["Launch", "Live on real traffic with tracking on every step."],

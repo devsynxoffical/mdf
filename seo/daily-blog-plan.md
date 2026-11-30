@@ -33,27 +33,27 @@ The 12:40 UTC run measures Search Console data and enhances one or two landing p
 | 1 | 29 Nov | how-to-create-a-lead-generation-funnel | how to create a lead generation funnel | /lead-generation | 10,172 mortgage leads; 44 prepaid consults | Done |
 | 2 | 30 Nov | how-to-get-home-improvement-leads | home improvement leads | /lead-generation/home-improvement | 211 leads at $11.27 | Done |
 | 3 | 1 Dec | missed-call-text-back-for-small-business | missed call text back service for small business | /services/missed-call-text-back | $1.52M follow-up case | Planned |
-| 4 | 2 Dec | lead-generation-funnel-examples | lead generation funnel examples | /blog/what-is-a-lead-generation-funnel | mortgage, home services, solar, pressure washing receipts | Planned |
+| 4 | 2 Dec | lead-generation-funnel-examples | lead generation funnel examples | /blog/what-is-a-lead-generation-funnel | mortgage, home services, solar, pressure washing receipts | Done (30 Nov) |
 | 5 | 3 Dec | how-to-get-hvac-leads | how to get hvac leads | /lead-generation/hvac | closest: 211 home-service leads (state that no HVAC receipt is published) | Planned |
 | 6 | 4 Dec | how-to-get-more-chiropractic-patients | how to get more chiropractic patients | /lead-generation/chiropractic | 44 prepaid consults | Planned |
 | 7 | 5 Dec | pressure-washing-marketing-ideas | pressure washing marketing | /lead-generation/pressure-washing | 167 leads at $13.37 | Planned |
 | 8 | 6 Dec | how-to-create-a-webinar-funnel | webinar funnel | /services/webinar-funnels | 1,515 registrations at 27.01%; 1,018 at $4.50 | Planned |
-| 9 | 7 Dec | what-is-a-tripwire-offer | tripwire offer | /services/low-ticket-funnels | 13,630 sales | Planned |
+| 9 | 7 Dec | what-is-a-tripwire-offer | tripwire offer | /services/low-ticket-funnels | 13,630 sales | Done (30 Nov) |
 | 10 | 8 Dec | landing-page-vs-sales-funnel | landing page vs sales funnel | /services/landing-page-design | 27.01% opt-in page | Planned |
 | 11 | 9 Dec | gohighlevel-funnel-setup | gohighlevel funnel | /services/gohighlevel-agency | none needed (process guide) | Planned |
 | 12 | 10 Dec | how-to-reduce-no-shows | reduce appointment no-shows | /services/missed-call-text-back | prepaid consult case | Planned |
 | 13 | 11 Dec | lead-qualification-questions | lead qualification questions | /services/application-funnels | $1.52M VSL and qualification case | Planned |
 | 14 | 12 Dec | high-ticket-sales-funnel | high ticket sales funnel | /services/application-funnels | $1.52M case | Planned |
-| 15 | 13 Dec | vsl-funnel-vs-webinar-funnel | vsl funnel vs webinar funnel | /services/vsl-funnels | $1.52M; webinar receipts | Planned |
+| 15 | 13 Dec | vsl-funnel-vs-webinar-funnel | vsl funnel vs webinar funnel | /services/vsl-funnels | $1.52M; webinar receipts | Done (30 Nov) |
 | 16 | 14 Dec | sales-funnel-conversion-rates | sales funnel conversion rate | /sales-funnel-agency | 27.01% opt-in; CPL table | Planned |
-| 17 | 15 Dec | exclusive-vs-shared-leads | exclusive vs shared leads | /lead-generation | own-account receipts | Planned |
+| 17 | 15 Dec | exclusive-vs-shared-leads | exclusive vs shared leads | /lead-generation | own-account receipts | Done (30 Nov) |
 | 18 | 16 Dec | home-service-lead-generation-funnel | home service lead generation | /lead-generation/home-improvement | 211 leads | Planned |
 | 19 | 17 Dec | mortgage-sales-funnel | mortgage sales funnel | /lead-generation/mortgage | 10,172 leads | Planned |
 | 20 | 18 Dec | solar-sales-funnel | solar sales funnel | /lead-generation/solar | 300 leads at $14.71 | Planned |
 | 21 | 19 Dec | sales-funnel-for-small-business | sales funnel for small business | /sales-funnel-agency | packages from $1,497 | Planned |
 | 22 | 20 Dec | email-follow-up-sequence-for-leads | lead follow-up email sequence | /services/client-acquisition-system | $1.52M follow-up case | Planned |
 | 23 | 21 Dec | sms-follow-up-for-leads | sms follow up for leads | /services/missed-call-text-back | A2P guide link | Planned |
-| 24 | 22 Dec | how-long-does-it-take-to-build-a-sales-funnel | how long to build a sales funnel | /services/done-for-you-sales-funnels | 2 to 4 weeks (published) | Planned |
+| 24 | 22 Dec | how-long-does-it-take-to-build-a-sales-funnel | how long to build a sales funnel | /services/done-for-you-sales-funnels | 2 to 4 weeks (published) | Done (30 Nov) |
 | 25 | 23 Dec | appointment-booking-funnel | appointment booking funnel | /services/application-funnels | prepaid consult case | Planned |
 | 26 | 24 Dec | coaching-sales-funnel-examples | coaching sales funnel | /services/sales-funnels-for-coaches | 13,630 sales | Planned |
 | 27 | 25 Dec | facebook-ads-lead-form-vs-landing-page | lead form vs landing page | /services/meta-ads-management | CPL table | Planned |
@@ -62,6 +62,8 @@ The 12:40 UTC run measures Search Console data and enhances one or two landing p
 | 30 | 28 Dec | sales-funnel-checklist | sales funnel checklist | /sales-funnel-agency | packages and process | Planned |
 
 **Out of lane** (never write these on this site): roofing, legal and MVA, Meta ads agency, video ads and UGC, VSL education ("what is a vsl"), SEO services, AI appointment setter, GoHighLevel agency, and buying mortgage or solar leads.
+
+| extra | 30 Nov | how-to-choose-a-sales-funnel-agency | how to choose a sales funnel agency | /sales-funnel-agency | published results and packages | Done (30 Nov) |
 
 ## Indexing plan
 

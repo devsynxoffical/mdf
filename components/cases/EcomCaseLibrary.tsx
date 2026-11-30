@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { CASES, type CaseItem } from "@/lib/data/cases";
+import { dims } from "@/lib/imgDims";
 
 /** Chip label on the case hub -> filter on this page (?niche= or ?q=). */
 export const ECOM_CHIPS: { label: string; query: string }[] = [
@@ -142,7 +143,7 @@ export default function EcomCaseLibrary() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="blur"
-                src={`/img/cs2/${c.id}.webp`}
+                src={`/img/cs2/${c.id}.webp`} {...dims(`/img/cs2/${c.id}.webp`)}
                 alt=""
                 aria-hidden="true"
                 loading="lazy"
@@ -150,7 +151,7 @@ export default function EcomCaseLibrary() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="mn"
-                src={`/img/cs2/${c.id}.webp`}
+                src={`/img/cs2/${c.id}.webp`} {...dims(`/img/cs2/${c.id}.webp`)}
                 alt={`${c.nic} proof`}
                 loading="lazy"
               />
@@ -245,7 +246,7 @@ export default function EcomCaseLibrary() {
                 ) : (
                   /* eslint-disable-next-line @next/next/no-img-element */
                   <img
-                    src={`/img/cs2/${activeModalCase.id}.webp`}
+                    src={`/img/cs2/${activeModalCase.id}.webp`} {...dims(`/img/cs2/${activeModalCase.id}.webp`)}
                     alt={`${activeModalCase.nic} breakdown`}
                   />
                 )}

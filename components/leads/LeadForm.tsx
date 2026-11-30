@@ -4,7 +4,7 @@ import { useState, type FormEvent } from "react";
 import { SITE } from "@/lib/site";
 import { track } from "@/lib/track";
 
-const BUDGETS = ["Under $2k / month", "$2k – $5k / month", "$5k – $15k / month", "$15k+ / month", "Not running ads yet"];
+const BUDGETS = ["Under $2k / month", "$2k to $5k / month", "$5k to $15k / month", "$15k+ / month", "Not running ads yet"];
 
 /**
  * Short lead form used across SEO pages. Sends to /api/lead (CRM webhook);

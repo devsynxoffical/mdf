@@ -41,7 +41,7 @@ export default function CplBenchmarks() {
         <ul className="mt-4 max-w-[68ch] list-disc space-y-2 pl-6 font-sans text-[15.5px] leading-[1.7] text-slate-300">
           {webinar && (
             <li>
-              <strong className="text-white">Webinar registrations</strong> were the cheapest leads: {usd(webinar.min)}–
+              <strong className="text-white">Webinar registrations</strong> were the cheapest leads: {usd(webinar.min)} to 
               {usd(webinar.max)} across {webinar.count} receipts. A free or low-cost registration is a small ask.
             </li>
           )}
@@ -54,7 +54,7 @@ export default function CplBenchmarks() {
           {legal && (
             <li>
               <strong className="text-white">Personal-injury legal leads</strong> were the most expensive:{" "}
-              {usd(legal.min)}–{usd(legal.max)} ({legal.count} receipts), reflecting how competitive and valuable each case
+              {usd(legal.min)} to {usd(legal.max)} ({legal.count} receipts), reflecting how competitive and valuable each case
               is.
             </li>
           )}

@@ -23,6 +23,10 @@ const TOPICS: { label: string; links: [string, string][] }[] = [
       ["/blog/sales-funnel-vs-marketing-funnel", "sales funnel vs marketing funnel"],
       ["/blog/funnel-builder-vs-agency", "funnel builder vs agency"],
       ["/blog/how-much-does-a-sales-funnel-cost", "how much a sales funnel costs"],
+      ["/blog/how-long-does-it-take-to-build-a-sales-funnel", "how long it takes to build a sales funnel"],
+      ["/blog/how-to-choose-a-sales-funnel-agency", "how to choose a sales funnel agency"],
+      ["/blog/vsl-funnel-vs-webinar-funnel", "VSL funnel vs webinar funnel"],
+      ["/blog/what-is-a-tripwire-offer", "what a tripwire offer is"],
       ["/blog/what-is-a-vsl", "VSL funnels"],
     ],
   },
@@ -33,6 +37,8 @@ const TOPICS: { label: string; links: [string, string][] }[] = [
       ["/blog/how-to-create-a-lead-generation-funnel", "how to create a lead generation funnel"],
       ["/blog/cost-per-lead-by-industry", "cost per lead by industry"],
       ["/blog/how-to-get-home-improvement-leads", "how to get home improvement leads"],
+      ["/blog/lead-generation-funnel-examples", "lead generation funnel examples"],
+      ["/blog/exclusive-vs-shared-leads", "exclusive vs shared leads"],
       ["/blog/chiropractic-marketing-ideas", "chiropractic marketing ideas"],
       ["/blog/hvac-marketing-ideas", "HVAC marketing ideas"],
     ],
@@ -120,7 +126,7 @@ export default function BlogIndex() {
 
         <ContentCta
           heading="Rather have it built for you?"
-          body="We build and run the funnels, follow-up and CRM these guides describe. Book a 15–20 minute strategy call."
+          body="We build and run the funnels, follow-up and CRM these guides describe. Book a 15 to 20 minute strategy call."
         />
       </ContentShell>
       <UFFooter />

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ROUTES } from "@/lib/routes";
 import LeadReceiptsStrip from "@/components/cases/LeadReceiptsStrip";
 import { ECOM_CHIPS } from "@/components/cases/EcomCaseLibrary";
+import { dims } from "@/lib/imgDims";
 
 const LEAD_CHIPS: [string, string][] = [
   ["Roofing", "/lead-generation/roofing"],
@@ -65,21 +66,21 @@ export default function MDFCaseStudiesHub({ standalone = false }: { standalone?:
           <div className="mdf-fan">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/img/cs2/DPI2h3TARq_.webp"
+              src="/img/cs2/DPI2h3TARq_.webp" {...dims("/img/cs2/DPI2h3TARq_.webp")}
               alt="eCommerce proof"
               loading="lazy"
               style={{ "--r": "-8deg", "--x": "-30%", objectPosition: "88% 50%" } as React.CSSProperties}
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/img/cs2/C-FI5E4SYBZ.webp"
+              src="/img/cs2/C-FI5E4SYBZ.webp" {...dims("/img/cs2/C-FI5E4SYBZ.webp")}
               alt="eCommerce proof"
               loading="lazy"
               style={{ "--r": "0deg", "--x": "0%", objectPosition: "50% 92%" } as React.CSSProperties}
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/img/cs2/C-FI5E4SYBZ.webp"
+              src="/img/cs2/C-FI5E4SYBZ.webp" {...dims("/img/cs2/C-FI5E4SYBZ.webp")}
               alt="eCommerce proof"
               loading="lazy"
               style={{ "--r": "8deg", "--x": "30%", objectPosition: "50% 36%" } as React.CSSProperties}
