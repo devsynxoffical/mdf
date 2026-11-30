@@ -8,301 +8,1652 @@ Updated: November 2026
 ## Key facts
 
 - Funnel packages (published): Design Only $1,497; Design + Copy Build $2,497; Full AC Funnel Suite $4,997. Ad spend and software are paid separately.
-- Most funnels launch in about two to four weeks.
+- Most funnels launch in about two to four weeks; full installs are live on real traffic in three to four weeks.
 - Tools: GoHighLevel, ClickFunnels and Meta Ads, built in the client's own accounts.
 - Service area: United States, plus the UK, Canada and Australia.
-- Results: one funnel sold 13,630 times ($847,307 revenue, 3.32 ROAS); $1,520,000 for one offer in 19 months; 10,172 mortgage leads at $8.06 (April 2026); 44 prepaid chiropractic consults in six days (Jun 28 to Jul 3, 2026); 211 home-service leads at $11.27 (May 2026).
+- One coaching funnel sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend (Million Dollar Funnel case study).
+- One offer reached $1,520,000 in 19 months with a VSL funnel and automated follow-up (Million Dollar Funnel case study).
+- A mortgage funnel brought 10,172 leads in April 2026 at $8.06 per lead (client ad account receipt).
+- A US chiropractic clinic sold 44 prepaid consults worth $6,153 on $1,714 of ad spend from Jun 28 to Jul 3, 2026 (client ad account receipt).
+- A Florida home-services company got 211 leads at $11.27 each from May 9 to 15, 2026 (client ad account receipt).
 
-## Services and answers
+## Cost per lead benchmarks (14 published receipts)
 
-### What is HVAC lead generation and how does it work?
-https://milliondollarfunnels.us/lead-generation/hvac
+Across 14 Meta Ads receipts published on https://milliondollarfunnels.us/work-proof, cost per lead ranged from $4.34 to $26.93, with a median of $13.50.
+- Paid Webinar: $4.34 per lead (800 paid reg · $4.34 CPL).
+- Webinar Funnel: $4.57 per lead (835 leads · $4.57 CPL).
+- Wedding Photography: $4.79 per lead (580 leads · $4.79 CPL).
+- Webinar Scaling: $5.27 per lead (680 leads · $5.27 CPL).
+- Mortgage · Enterprise: $8.06 per lead (10,172 leads · $8.06 CPL).
+- Lead Gen Campaign: $12.57 per lead ($12.57 CPL · 201 leads).
+- Pressure Washing: $13.37 per lead (167 leads · $13.37 CPL).
+- Mortgage PPL: $13.63 per lead ($13.63 CPL · 266 leads).
+- Mortgage · Australia: $14.58 per lead (154 leads · $14.58 CPL).
+- Wealth Management: $14.67 per lead (1,308 OTP leads · $14.67 CPL).
+- Solar Acquisition: $14.71 per lead (300 leads · $14.71 CPL).
+- Personal Injury: $18.69 per lead (203 PI leads · $18.69 CPL).
+- Finance & Wealth: $18.92 per lead ($18.92 CPL · 233 leads).
+- Legal · Texas PI: $26.93 per lead (530 PI leads · $26.93 CPL).
 
-HVAC lead generation is the process of attracting homeowners who need heating or cooling work and turning them into booked estimates. We run Facebook ads in your own account, send them to a short qualifying funnel that asks system age and timeline, and text every new lead within seconds so replacements and installs get booked first.
+## Services
 
-- Who it is for: HVAC companies that want replacement and install jobs, not only repairs
-- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
-- Tools: Meta Ads, a qualifying landing page, GoHighLevel CRM, missed call text back
-- Closest published result: 211 home-service leads in 7 days at $11.27 each (Florida, May 9 to 15, 2026). No HVAC-only result is published yet
-- Service area: United States, plus the UK, Canada and Australia
-
-### What is the best chiropractic marketing for new patients?
-https://milliondollarfunnels.us/lead-generation/chiropractic
-
-The chiropractic marketing that brings the steadiest new patients is a simple prepaid first-visit offer, local Facebook and Instagram ads aimed at back pain, neck pain and sciatica, a pay-and-book page and reminder texts before every visit. Prepaying filters out no-shows, and the ad spend is often covered by the consult revenue.
-
-- Who it is for: Chiropractic practices that want more new patients who actually show up
-- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
-- Tools: Meta Ads, a pay-and-book page, SMS and email reminders, GoHighLevel CRM
-- Published result: 44 prepaid consults and $6,153 in revenue on $1,714 of ad spend in six days (US clinic, Jun 28 to Jul 3, 2026)
-- Service area: United States, plus the UK, Canada and Australia
-
-### How does home improvement lead generation work?
-https://milliondollarfunnels.us/lead-generation/home-improvement
-
-Home improvement lead generation uses project-specific ads, such as kitchen, bath or exterior work, to reach homeowners in your area. A short quote funnel collects the job details and photos, and an instant text books the estimate. Every lead is exclusive because the campaigns run in your own ad account.
-
-- Who it is for: Remodelers and exterior, kitchen, bath and home-service contractors
-- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
-- Tools: Meta Ads, a photo quote funnel, instant SMS follow-up, GoHighLevel CRM
-- Published result: 211 website leads in 7 days at $11.27 each on $2,377.62 of ad spend (Florida home services, May 9 to 15, 2026)
-- Service area: United States, plus the UK, Canada and Australia
-
-### How do pressure washing companies get more leads?
-https://milliondollarfunnels.us/lead-generation/pressure-washing
-
-Pressure washing companies get the most affordable leads from local Facebook ads with a seasonal offer, a quick quote form that asks for the surface and photos, and a text back within minutes. Running the ads in your own account keeps every lead exclusive, so you are not competing with other washers for the same homeowner.
-
-- Who it is for: Residential and commercial pressure washing and soft washing companies
-- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
-- Tools: Meta Ads, a quote funnel with photos, instant SMS follow-up, GoHighLevel CRM
-- Published result: 167 leads at $13.37 each on $2,232.11 of ad spend (Jul 1 to 31, 2026)
-- Service area: United States, plus the UK, Canada and Australia
-
-### What is a mortgage lead generation funnel?
-https://milliondollarfunnels.us/lead-generation/mortgage
-
-A mortgage lead generation funnel is a short path that turns loan shoppers into booked calls: a Meta ad with a clear refinance or purchase offer, a few qualifying questions, and instant follow-up by text and email. Because it runs in the broker's own accounts, every lead is exclusive and never resold.
-
-- Who it is for: Mortgage brokers and loan officers who want their own lead system
-- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
-- Tools: Meta Ads, a qualifying funnel, SMS and email follow-up, GoHighLevel CRM
-- Published result: 10,172 mortgage leads at $8.06 each in one month (Apr 1 to 30, 2026)
-- Service area: United States, plus the UK, Canada and Australia
-
-### How do solar companies get homeowner leads?
-https://milliondollarfunnels.us/lead-generation/solar
-
-Solar companies get homeowner leads by running local ads that ask a few qualifying questions, such as homeownership, roof and monthly bill, then texting and calling every lead within minutes. A funnel in the company's own accounts keeps the leads exclusive and shows the true cost per appointment.
-
-- Who it is for: Solar installers and sales teams that want exclusive homeowner leads
-- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
-- Tools: Meta Ads, a homeowner qualifying funnel, instant follow-up, GoHighLevel CRM
-- Published result: 300 homeowner leads at $14.71 each (Apr 10 to 20, 2026)
-- Service area: United States, plus the UK, Canada and Australia
-
-### What is a done-for-you sales funnel?
-https://milliondollarfunnels.us/services/done-for-you-sales-funnels
-
-A done-for-you sales funnel is a funnel that a funnel builder team plans, writes, designs, builds and launches for you, with checkout or booking, CRM and email and SMS follow-up already connected. You get a working system instead of software you have to figure out, and every step is tracked so it can be improved.
-
-- Who it is for: Coaches, consultants and service businesses with a proven offer
-- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
-- Setup time: Most funnels launch in about two to four weeks
-- Tools: GoHighLevel or ClickFunnels, in your own accounts
-- Published result: One funnel sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend
-
-### What is missed call text back?
-https://milliondollarfunnels.us/services/missed-call-text-back
-
-Missed call text back is an automation that sends a text within seconds to anyone whose call you miss, so the conversation continues by text instead of ending at voicemail. Replies go to your team inbox or an AI assistant, which can answer questions and book the appointment.
-
-- Who it is for: Service businesses that miss calls while on jobs, in sessions or after hours
-- How fast: The text goes out within seconds of the missed call, 24/7
-- Tools: GoHighLevel phone system, two-way SMS inbox, optional AI replies, calendar booking
-- Requirement: A2P 10DLC registration for US business texting, handled during setup
-- Service area: United States, plus the UK, Canada and Australia
-
-### What makes a landing page design convert?
-https://milliondollarfunnels.us/services/landing-page-design
-
-A landing page converts when the headline matches the ad that brought the visitor, the page asks for one clear action, it loads fast on mobile, and proof sits exactly where people hesitate. Tracking on every step shows what to test next, starting with the headline, the offer and the form.
-
-- Who it is for: Businesses sending paid traffic to a single offer
-- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
-- Setup time: Most funnels launch in about two to four weeks
-- Tools: GoHighLevel, ClickFunnels or your platform, with forms, calendar and CRM connected
-- Published result: 1,515 registrations from 5,610 unique visitors, a 27.01% opt-in rate (Apr 1 to May 4, 2026)
-
-### What is the best sales funnel for coaches?
-https://milliondollarfunnels.us/services/sales-funnels-for-coaches
-
-The best sales funnel for most coaches starts with a low-ticket offer or a webinar that builds trust and buyers, then moves qualified people to an application and a booked call for the main program. Email and SMS reminders keep show-up rates high, and a CRM shows which ads produce clients.
-
-- Who it is for: Coaches and consultants selling programs or high-ticket offers
-- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
-- Setup time: Most funnels launch in about two to four weeks
-- Tools: GoHighLevel or ClickFunnels, Meta Ads, email and SMS follow-up
-- Published result: A coaching low-ticket funnel sold 13,630 times, with $847,307 in revenue at a 3.32 ROAS
-
-### What is an application funnel?
-https://milliondollarfunnels.us/services/application-funnels
-
-An application funnel is a sales funnel where prospects watch a VSL or read a sales page and then fill in a short application before they can book a call. The answers are scored, qualified applicants book straight away, and the rest get a resource or a lower-priced offer, so closers spend time only on good fits.
-
-- Who it is for: High-ticket offers sold on a sales call
-- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
-- Setup time: Most funnels launch in about two to four weeks
-- Tools: VSL or sales page, multi-step application, scoring, calendar booking, CRM
-- Published result: A VSL funnel with qualification and automated follow-up took one offer to $1,520,000 in 19 months
-
-### What is a client acquisition system?
-https://milliondollarfunnels.us/services/client-acquisition-system
-
-A client acquisition system is the connected set of ads, funnel, follow-up and CRM that turns strangers into booked calls and clients on a predictable schedule, instead of relying on referrals. Each part is tracked, so you can see which campaign produced which client and scale what works.
-
-- Who it is for: Service businesses, coaches and agencies that already sell something people want
-- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
-- Setup time: Most funnels launch in about two to four weeks
-- Tools: Meta Ads, a VSL, application or lead funnel, SMS and email follow-up, GoHighLevel CRM
-- Published result: One offer reached $1,520,000 in 19 months with this system
-
-### How do Meta ads work with a sales funnel?
+### Meta Ads for Funnels: Traffic Measured in Leads, Not Likes
 https://milliondollarfunnels.us/services/meta-ads-management
 
-Meta ads bring the traffic and the funnel turns it into leads and calls. The ads and the funnel should be built together: the ad makes one promise, the landing page keeps it, and the pixel and conversions API tell Meta which leads were real, so the campaigns learn to find more of them.
+We plan, build and run your Meta Ads (Facebook and Instagram) for lead generation, connected to a funnel and follow-up, so you can see cost per lead and cost per booked call in your own ad account.
 
+Short answer (How do Meta ads work with a sales funnel?): Meta ads bring the traffic and the funnel turns it into leads and calls. The ads and the funnel should be built together: the ad makes one promise, the landing page keeps it, and the pixel and conversions API tell Meta which leads were real, so the campaigns learn to find more of them.
 - Who it is for: Businesses that want ads built for their funnel and judged on cost per lead and booked call
 - Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
 - Tools: Meta Ads, pixel and conversions API, landing page or lead form, CRM
 - Published results: 10,172 mortgage leads at $8.06 (Apr 2026); 1,018 webinar sign-ups at $4.50 (May 2026)
 - Service area: United States, plus the UK, Canada and Australia
 
-### What is a VSL funnel?
+How it works:
+1. Offer & audience: We define the offer, the audience and the one action we want, then write angles that speak to a real problem your buyers have.
+2. Creative & copy: Video and image ads with several hooks per angle, so the account can find what works quickly.
+3. Funnel & tracking: A focused landing page or instant form, with the pixel and conversions API set up so Meta optimises for real leads.
+4. Optimise & scale: Weekly decisions based on cost per lead and per booked call. Budget moves to winners and losers are switched off.
+
+FAQ:
+Q: How much should I spend on Facebook ads for leads?
+A: Enough to get meaningful data each week. Many of the accounts above started with a few thousand dollars a month and scaled once cost per lead was proven. We will suggest a starting budget for your market.
+Q: Do I keep ownership of the ad account?
+A: Yes. We work inside your Business Manager and ad account, so the data, audiences and pixel history stay with you.
+Q: What does a lead cost on Meta Ads?
+A: Across our published receipts that show it, cost per lead ranges from about $4 to $27, with a median of $13.50. It depends heavily on industry, offer and market.
+Q: Do you also run Google Ads?
+A: Our core is Meta Ads plus funnels and follow-up. If Google Search makes sense for your offer, we will tell you on the strategy call.
+
+### A Client Acquisition System That Runs Without You Chasing Leads
+https://milliondollarfunnels.us/services/client-acquisition-system
+
+Ads bring the right people in, the funnel qualifies them, follow-up books them and the CRM shows what every dollar produced. We build the whole system and hand you the keys.
+
+Short answer (What is a client acquisition system?): A client acquisition system is the connected set of ads, funnel, follow-up and CRM that turns strangers into booked calls and clients on a predictable schedule, instead of relying on referrals. Each part is tracked, so you can see which campaign produced which client and scale what works.
+- Who it is for: Service businesses, coaches and agencies that already sell something people want
+- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
+- Setup time: Most funnels launch in about two to four weeks
+- Tools: Meta Ads, a VSL, application or lead funnel, SMS and email follow-up, GoHighLevel CRM
+- Published result: One offer reached $1,520,000 in 19 months with this system
+
+How it works:
+1. Offer & positioning: We sharpen who you serve, the result you promise and why you, because a weak offer makes every other part more expensive.
+2. Traffic: Meta Ads (and organic content if you have it) aimed at your ideal client, with the conversion event set to qualified leads.
+3. Funnel & booking: A VSL, webinar, application or lead-form funnel, chosen for your offer, that ends in a booked call or a sale.
+4. Follow-up & CRM: Instant SMS and email, reminders, no-show recovery and a pipeline that shows revenue by source.
+
+FAQ:
+Q: What is a client acquisition system?
+A: It is the connected set of traffic, funnel, follow-up and CRM that turns strangers into booked calls and clients predictably, instead of relying on referrals.
+Q: Who is this for?
+A: Service businesses, coaches, consultants and agencies that already sell something people want and need a reliable way to get more qualified conversations.
+Q: How long does it take to build?
+A: It depends on how much already exists. Offer, funnel, follow-up and tracking are built and tested before ads scale.
+Q: Do I need to be technical?
+A: No. We build and connect everything, usually in GoHighLevel, and show your team how to work the pipeline.
+
+### Done-For-You Sales Funnels From a Funnel Builder Team That Sells
+https://milliondollarfunnels.us/services/done-for-you-sales-funnels
+
+Done-for-you sales funnels, built by a funnel builder team: we write, design and build the funnel, connect checkout or booking, wire it to your CRM and follow-up, and launch it with tracking, so you are not stuck stitching tools together.
+
+Short answer (What is a done-for-you sales funnel?): A done-for-you sales funnel is a funnel that a funnel builder team plans, writes, designs, builds and launches for you, with checkout or booking, CRM and email and SMS follow-up already connected. You get a working system instead of software you have to figure out, and every step is tracked so it can be improved.
+- Who it is for: Coaches, consultants and service businesses with a proven offer
+- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
+- Setup time: Most funnels launch in about two to four weeks
+- Tools: GoHighLevel or ClickFunnels, in your own accounts
+- Published result: One funnel sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend
+
+How it works:
+1. Offer and audience: We clarify who the funnel is for and why they should act now.
+2. Copy and pages: Landing page, VSL funnel or application funnel, order or booking page.
+3. Automation: Email, SMS and missed call text back so no lead goes cold.
+4. Launch and test: We run traffic, track every step and improve the weakest step first.
+
+Result: This funnel combined a clear offer, a short video, a simple order page and automated follow-up. It shows what happens when every step is built to move the buyer forward, not just to look good.
+
+FAQ:
+Q: What is a funnel builder?
+A: A funnel builder is software, or a specialist, that creates the steps a visitor takes from first click to purchase or booked call: landing page, offer, follow-up and checkout or calendar.
+Q: What does a done-for-you sales funnel include?
+A: Strategy, copy, page design, VSL or application pages, booking or checkout, email and SMS follow-up, tracking and ongoing testing.
+Q: How long does it take to build a sales funnel?
+A: A focused funnel can launch in about two to four weeks, depending on the offer, the number of pages and the automation needed.
+Q: What is the best funnel builder software?
+A: GoHighLevel, ClickFunnels and similar tools are popular. The best one is the one your team can maintain, with good forms, automation and tracking.
+Q: How do I build a sales funnel for my business?
+A: Define one offer for one audience, create a page that sells it, add a simple next step, follow up automatically and send traffic. Then improve the step where most people drop off.
+Q: How much does a done-for-you sales funnel cost?
+A: Our published funnel packages are $1,497 for Design Only (strategy and design), $2,497 for Design + Copy Build (launch-ready pages and copy) and $4,997 for the Full AC Funnel Suite (full build, integrations, follow-up emails and 30 days of post-launch support). Ad spend and software are paid separately. A focused funnel usually launches in about two to four weeks.
+Q: Is a done-for-you funnel worth it?
+A: It is worth it if your offer is proven and you want faster results than building it yourself. The return comes from more leads and sales, not from the pages alone.
+
+### Missed Call Text Back: Turn Every Missed Call Into a Conversation
+https://milliondollarfunnels.us/services/missed-call-text-back
+
+With missed call text back, a caller you cannot answer gets a text within seconds, can reply or book a time, and your team gets an alert. We set it up with your number, your wording and your calendar.
+
+Short answer (What is missed call text back?): Missed call text back is an automation that sends a text within seconds to anyone whose call you miss, so the conversation continues by text instead of ending at voicemail. Replies go to your team inbox or an AI assistant, which can answer questions and book the appointment.
+- Who it is for: Service businesses that miss calls while on jobs, in sessions or after hours
+- How fast: The text goes out within seconds of the missed call, 24/7
+- Tools: GoHighLevel phone system, two-way SMS inbox, optional AI replies, calendar booking
+- Requirement: A2P 10DLC registration for US business texting, handled during setup
+- Service area: United States, plus the UK, Canada and Australia
+
+How it works:
+1. Number & registration: Connect your business number to the system.
+2. Text-back message: Write a friendly text that answers right away.
+3. Conversation & booking: Route replies to your team or an AI assistant.
+4. Alerts & reporting: Track every recovered lead, for example the emergency calls behind HVAC lead generation.
+
+Result: Missed call text back is one part of the automated follow-up we build into every system. In our documented $1.52M case, leads were leaking because follow-up was manual; we replaced it with automated email and SMS follow-up and lead qualification behind a VSL funnel, and the offer reached $1,520,000 in 19 months.
+
+FAQ:
+Q: What is missed call text back?
+A: It is an automation that sends a text message to anyone whose call you miss, so you can continue the conversation by text instead of losing the lead.
+Q: How does missed call text back work?
+A: Your phone system detects an unanswered call and sends a preset text within seconds. Replies go to your team inbox or an AI assistant.
+Q: Is missed call text back legal?
+A: Replying to someone who just called you is generally treated as a response to their inquiry. Keep messages relevant, identify your business and offer a way to opt out.
+Q: Can I set up missed call text back in GoHighLevel?
+A: Yes. GoHighLevel has a built-in missed call text back workflow, and we can set it up and connect it to your follow-up and booking.
+Q: What is the best missed call text back software?
+A: GoHighLevel, CRM phone systems and many VoIP tools offer it. The best option is the one that connects to your CRM and booking calendar.
+Q: How much does missed call text back cost?
+A: It is often included in CRM or phone system plans, with small per-message fees. Setup and automation are the main investment.
+
+### Landing Page Design Agency: Pages That Turn Paid Clicks Into Leads
+https://milliondollarfunnels.us/services/landing-page-design
+
+As a landing page design agency, we write, design and build focused landing pages for one offer and one action, connected to your CRM and tracking, so the traffic you pay for actually converts.
+
+Short answer (What makes a landing page design convert?): A landing page converts when the headline matches the ad that brought the visitor, the page asks for one clear action, it loads fast on mobile, and proof sits exactly where people hesitate. Tracking on every step shows what to test next, starting with the headline, the offer and the form.
+- Who it is for: Businesses sending paid traffic to a single offer
+- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
+- Setup time: Most funnels launch in about two to four weeks
+- Tools: GoHighLevel, ClickFunnels or your platform, with forms, calendar and CRM connected
+- Published result: 1,515 registrations from 5,610 unique visitors, a 27.01% opt-in rate (Apr 1 to May 4, 2026)
+
+How it works:
+1. Offer & message match: The headline matches the ad that brought the visitor, and the page asks for one clear action.
+2. Copy & design: Conversion copy and a clean, fast, mobile-first design in your brand.
+3. Build & connect: Built in GoHighLevel, ClickFunnels or your platform, with forms, calendars and CRM connected.
+4. Track & test: Pixel, conversions API and analytics from day one, then tests on headline, offer and form.
+
+Result: One webinar registration page in our client receipts turned 5,610 unique visitors into 1,515 registrations, a 27.01% opt-in rate, over about five weeks. Same software anyone can buy; the difference was the offer, the copy and the testing.
+
+FAQ:
+Q: How many landing pages do I need?
+A: Usually one per offer and traffic source, so the page matches the ad that brought the visitor. A single business often starts with one main page and adds variations once the first one converts.
+Q: What does a landing page design agency do?
+A: It plans, writes, designs and builds pages for a single offer and action, usually for paid traffic, and connects them to forms, calendars, CRM and tracking.
+Q: Which platforms do you build landing pages on?
+A: Usually GoHighLevel, and also ClickFunnels or your existing platform.
+Q: Do you write the copy?
+A: Yes. Copy, design, build, integrations and tracking are all included.
+Q: How is this different from a sales funnel?
+A: A landing page is one step. A funnel connects several steps, such as landing page, application, booking and follow-up. We build both.
+
+### Sales Funnels for Coaches That Fill Your Calendar With Qualified Calls
+https://milliondollarfunnels.us/services/sales-funnels-for-coaches
+
+Webinar, VSL, low-ticket and application funnels for coaches and consultants, with ads, follow-up and booking built in, so you spend your time coaching instead of chasing leads.
+
+Short answer (What is the best sales funnel for coaches?): The best sales funnel for most coaches starts with a low-ticket offer or a webinar that builds trust and buyers, then moves qualified people to an application and a booked call for the main program. Email and SMS reminders keep show-up rates high, and a CRM shows which ads produce clients.
+- Who it is for: Coaches and consultants selling programs or high-ticket offers
+- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
+- Setup time: Most funnels launch in about two to four weeks
+- Tools: GoHighLevel or ClickFunnels, Meta Ads, email and SMS follow-up
+- Published result: A coaching low-ticket funnel sold 13,630 times, with $847,307 in revenue at a 3.32 ROAS
+
+How it works:
+1. Offer ladder: We map your front-end offer, core program and the step between them, so every buyer has a next step.
+2. Funnel build: The pages, checkout, application and booking, written and designed for your audience.
+3. Traffic: Meta Ads and your organic content sending the right people into the funnel.
+4. Follow-up: Email and SMS reminders, replay sequences and no-show recovery, all tracked in a CRM pipeline.
+
+FAQ:
+Q: What is the best sales funnel for coaches?
+A: It depends on your price point and audience. Webinars and VSLs suit higher-ticket programs; low-ticket funnels work well for building a buyer list first. We recommend one after a short call.
+Q: Do you build funnels for consultants too?
+A: Yes. The same funnels work for consultants, course creators and other expert-led businesses.
+Q: Can you work with my course platform?
+A: Usually yes. We build in GoHighLevel by default and connect Kajabi, Teachable, Thinkific or Stripe where needed.
+Q: Do you have coaching results?
+A: Yes. Our coaching case study shows 13,630 low-ticket sales and $847,307 in revenue at a 3.32 ROAS.
+
+### Application Funnels That Qualify Prospects Before They Reach Your Calendar
+https://milliondollarfunnels.us/services/application-funnels
+
+A sales page or VSL, an application with the questions your closers need, automatic scoring and booking for qualified applicants. Unqualified ones get a different next step, not a call.
+
+Short answer (What is an application funnel?): An application funnel is a sales funnel where prospects watch a VSL or read a sales page and then fill in a short application before they can book a call. The answers are scored, qualified applicants book straight away, and the rest get a resource or a lower-priced offer, so closers spend time only on good fits.
+- Who it is for: High-ticket offers sold on a sales call
+- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
+- Setup time: Most funnels launch in about two to four weeks
+- Tools: VSL or sales page, multi-step application, scoring, calendar booking, CRM
+- Published result: A VSL funnel with qualification and automated follow-up took one offer to $1,520,000 in 19 months
+
+How it works:
+1. Qualification criteria: We agree what makes a good fit: budget, timeline, situation and commitment.
+2. Sales page or VSL: The page that explains the offer and pre-qualifies before the application.
+3. Application & routing: A multi-step application. Qualified applicants book straight away; others get a resource or a lower-tier offer.
+4. Follow-up & show-up: Confirmation, reminders and no-show recovery, with every application logged in the CRM.
+
+FAQ:
+Q: What is an application funnel?
+A: A funnel that asks prospects to apply before they can book a sales call, so your team only speaks with people who fit the offer.
+Q: Does an application lower the number of calls?
+A: Usually it lowers the number of bad-fit calls. The goal is more closed deals per hour of sales time, not more calls.
+Q: What questions should an application ask?
+A: Questions about the situation, goal, timeline and budget that your closers would otherwise ask on the call. We set them with your team.
+Q: Can unqualified applicants still buy something?
+A: Yes. They can be routed to a lower-priced offer, a free resource or a nurture sequence.
+
+### Done-For-You VSL Funnels That Turn Watch Time Into Booked Calls
 https://milliondollarfunnels.us/services/vsl-funnels
 
-A VSL funnel is a short sequence of pages built around one video sales letter. The video explains the problem, the method and the offer, and the next step, an application, a booked call or a checkout, is built to catch the people the video convinced. Follow-up by email and SMS brings back the rest.
+A VSL funnel puts one video sales letter at the centre of the journey: the video educates and pre-sells, and every step after it (the application, the calendar or the checkout) is built to catch the people the video convinced. We build the whole path, not just the page.
 
+Short answer (What is a VSL funnel?): A VSL funnel is a short sequence of pages built around one video sales letter. The video explains the problem, the method and the offer, and the next step, an application, a booked call or a checkout, is built to catch the people the video convinced. Follow-up by email and SMS brings back the rest.
 - Who it is for: Coaches, consultants and service businesses with an offer that needs explaining
 - Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
 - Setup time: Most installs are live on real traffic in three to four weeks
 - Tools: VSL page, application or checkout, CRM and email and SMS follow-up
 - Published result: A VSL funnel took one offer to $1,520,000 in 19 months
 
-### What is a webinar funnel?
-https://milliondollarfunnels.us/services/webinar-funnels
+What a VSL funnel is:
+A VSL (video sales letter) funnel is a short sequence of pages built around a single sales video. Traffic from ads, email or content lands on the video page; the video explains the problem, the method and the offer; and a clear call to action sends interested viewers to the next step.
+For a high-ticket offer that next step is usually an application or a booked call. For a lower-priced product it is a checkout with an order bump and an upsell: a low-ticket funnel. Either way, the funnel only works when the video, the page copy, the next step and the follow-up all say the same thing. New to the format? Start with our guide: what is a VSL?
 
-A webinar funnel is a registration page, reminder emails and texts, the live or replay webinar, and a sales or booking step at the end. It works because attendees spend time with you before the offer. The two numbers that matter most are the registration rate and the show-up rate.
+What we build in a VSL funnel install:
+Every install covers the full path from first click to booked call or purchase:
+- Offer and angle mapping before anything is designed, so the video sells one outcome to one audience
+- VSL script structure: hook, problem, mechanism, proof, offer and call to action
+- A mobile-first video page with the call to action timed to the pitch
+- Application form or calendar booking for high-ticket offers, or checkout with order bump and upsell for low-ticket offers
+- CRM pipeline, tags and stages so every viewer who opts in is tracked
+- Email, SMS and reminder sequences for people who watched but did not act, and for booked calls
+- Pixel, UTM and conversion tracking so you can see where viewers drop off
 
-- Who it is for: Coaches, agencies and B2B offers that sell through education
-- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
-- Setup time: Most installs are live on real traffic in three to four weeks
-- Tools: Registration page, email and SMS reminders, replay, booking or checkout, CRM
-- Published results: 1,515 registrations at a 27.01% opt-in rate (Apr to May 2026); 1,018 sign-ups at $4.50 (May 2026)
+Who a VSL funnel is right for:
+VSL funnels work best when the buyer needs to understand something before they will buy: a coaching programme, a consulting engagement, a done-for-you service or a product with a new mechanism. If your best sales calls all start with you explaining the same thing, a VSL can do that explaining before the call. If your audience prefers a scheduled event, a webinar funnel does the same job live.
+They are a poor fit when the offer is already understood and price-driven, where a short landing page usually converts better and costs less to produce.
 
-### What is a low ticket funnel?
-https://milliondollarfunnels.us/services/low-ticket-funnels
+How we measure a VSL funnel:
+We track the funnel step by step instead of judging it on one number: how many visitors press play, where viewers drop off in the video, how many reach the call to action, how many complete the application or checkout, and how many booked calls show up. Fixing the weakest step is almost always cheaper than buying more traffic.
 
-A low ticket funnel sells an inexpensive first offer, often called a tripwire, to cold traffic, then adds an order bump and an upsell at checkout. The revenue helps pay for the ads, and every buyer becomes a warm lead for your main offer. It works best when the first offer solves one small, urgent problem.
+Results from our own installs:
+One of our documented installs scaled an offer to $1,520,000 in 19 months using a VSL-led funnel and an automated backend. Read the full $1.52M case study for the funnel structure, or see the verified ad and CRM receipts.
 
-- Who it is for: Coaches, info products and offers with a higher-priced program behind them
-- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
-- Setup time: Most installs are live on real traffic in three to four weeks
-- Tools: Sales page, checkout with order bump, upsell, email follow-up
-- Published result: A coaching low ticket funnel sold 13,630 times, with $847,307 in revenue at a 3.32 ROAS
+FAQ:
+Q: What is a VSL funnel?
+A: A VSL funnel is a short sequence of pages built around one video sales letter: the video page, then an application, a booking calendar or a checkout, with email and SMS follow-up for people who watch but do not act yet.
+Q: How long should a VSL be?
+A: As long as it takes to make the case for the offer and no longer. Short videos of a few minutes suit simple or low-priced offers; high-ticket offers often need longer videos because the viewer has more questions to answer before applying. We decide length from the offer, then use drop-off data to tighten it.
+Q: Do you write the VSL script?
+A: We map the offer and build the script structure with you, then shape the page and follow-up around it. You or your team record the video, because buyers respond to the person they will be working with.
+Q: Which platform do you build VSL funnels on?
+A: We build on the platform that fits your stack, most often GoHighLevel or ClickFunnels, and connect it to your CRM, calendar and payment processor.
+Q: How long does a VSL funnel take to launch?
+A: Most installs are live on real traffic in three to four weeks, depending on how clear the offer is and how quickly the video is recorded.
 
-### What does a GoHighLevel funnel setup include?
+### GoHighLevel Funnel Setup: Funnels, Pipelines and Workflows Built for You
 https://milliondollarfunnels.us/services/gohighlevel-agency
 
-A GoHighLevel funnel setup includes the pages and forms, the pipeline stages, the workflows that send texts and emails, calendar booking, missed call text back and A2P 10DLC registration, all inside your own HighLevel account. Everything is connected and tested before traffic goes live, so no lead falls between tools.
+GoHighLevel can replace half a dozen tools, funnels, CRM, calendars, SMS, email and automations, but only if it is set up properly. We build the account around how you actually sell, connect every step, and keep it running so you never have to learn the software.
 
+Short answer (What does a GoHighLevel funnel setup include?): A GoHighLevel funnel setup includes the pages and forms, the pipeline stages, the workflows that send texts and emails, calendar booking, missed call text back and A2P 10DLC registration, all inside your own HighLevel account. Everything is connected and tested before traffic goes live, so no lead falls between tools.
 - Who it is for: Businesses that use or want to use GoHighLevel for funnels and follow-up
 - Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
 - Setup time: Most installs are live on real traffic in three to four weeks
 - Includes: Funnels, forms, pipelines, workflows, calendars, A2P 10DLC registration
 - Service area: United States, plus the UK, Canada and Australia
 
-### How does AI follow-up inside a funnel work?
+What our GoHighLevel experts set up:
+A typical HighLevel install covers:
+- Funnels and landing pages: VSL, application, low-ticket and lead-magnet funnels
+- Pipelines and stages that match your real sales process, with automatic stage changes
+- Calendars, booking widgets, confirmation and reminder sequences
+- Workflows for new leads, nurture, no-shows, reactivation and missed calls
+- SMS and email sequences, including A2P 10DLC brand and campaign registration so texts are delivered
+- AI follow-up and qualification that answers new leads in under a minute
+- Tracking: pixels, UTMs and source attribution in the CRM
+
+Why HighLevel accounts usually underperform:
+Most of the HighLevel accounts we audit have the same problems: a funnel that is not connected to the pipeline, workflows that fire twice or not at all, unregistered SMS numbers whose messages are filtered by carriers (see our A2P 10DLC registration guide), and no reliable way to see which ad produced which booked call. None of these are software problems; they are setup problems.
+We start every engagement by mapping the offer and the prospect journey in plain words, then build HighLevel to match it, so the software follows the sales process instead of the other way round.
+
+Done-for-you, not a course:
+You do not need to learn HighLevel. We build, launch and manage the account; you review the strategy and messaging and focus on delivery and sales calls. When something needs to change, we change it.
+
+Who we work with:
+Coaches, consultants, agencies and high-ticket service businesses that sell through conversations. If revenue depends on booking qualified calls and following up quickly, HighLevel is usually the right home for the system, and we build it there, often with an AI appointment setter answering new leads in under a minute.
+
+FAQ:
+Q: Can you fix an existing GoHighLevel account instead of starting over?
+A: Yes. We audit what is there, keep what converts, rebuild the steps that leak and connect tracking so you can see what is working.
+Q: Do you handle A2P 10DLC registration in HighLevel?
+A: Yes. Unregistered numbers get their texts filtered or blocked by US carriers, so brand and campaign registration is part of every install that uses SMS.
+Q: Do you also run the ads?
+A: We can. We prefer managing both sides so the ads, the funnel and the follow-up are built for each other.
+Q: How long does a HighLevel build take?
+A: Most installs are live on real traffic in three to four weeks. SMS go-live can depend on how quickly carriers approve the A2P campaign.
+
+### AI Follow-Up Inside Your Funnel That Books Qualified Calls
 https://milliondollarfunnels.us/services/ai-appointment-setter
 
-AI follow-up inside a funnel contacts every new lead by text or call within about a minute, asks your qualifying questions, answers common questions and books the call on your calendar. Your team gets the qualified conversations and the CRM records every step, so slow replies stop costing you leads.
+Leads go cold in minutes, not days. Our AI appointment setter contacts every new lead by SMS or phone within a minute, asks your qualifying questions, handles the common questions and books the ones who fit straight onto your calendar, with a human handoff when it matters.
 
+Short answer (How does AI follow-up inside a funnel work?): AI follow-up inside a funnel contacts every new lead by text or call within about a minute, asks your qualifying questions, answers common questions and books the call on your calendar. Your team gets the qualified conversations and the CRM records every step, so slow replies stop costing you leads.
 - Who it is for: Businesses with more leads than their team can answer quickly
 - How fast: New leads are contacted within about a minute, day and night
 - Tools: AI SMS and voice follow-up, calendar booking, GoHighLevel CRM
 - Requirement: A2P 10DLC registration for US texting, handled during setup
 - Service area: United States, plus the UK, Canada and Australia
 
-## Cost per lead benchmarks (14 published receipts)
+What the AI appointment setter does:
+Once a lead opts in from an ad, a funnel or a form, the setter:
+- Responds by SMS or phone call within a minute, day or night
+- Asks the qualifying questions your sales team would ask: budget, timeline, fit
+- Answers common questions about the offer using information you approve
+- Books qualified leads on your calendar and sends confirmations and reminders
+- Routes unqualified leads to nurture instead of your calendar
+- Hands the conversation to a person when the lead asks for one or something unusual comes up
+- Logs every conversation and outcome in the CRM
 
-Range $4.34 to $26.93, median $13.50. Source: https://milliondollarfunnels.us/work-proof
+Why response time matters:
+Research published in Harvard Business Review found that companies that contacted online leads within an hour were nearly seven times as likely to qualify them as companies that waited longer, and that many companies took far longer than an hour to respond. Most teams cannot answer every lead in minutes, especially at night and weekends. An AI setter can. More in our guide to speed to lead.
 
-- Paid Webinar: $4.34 per lead (800 paid reg · $4.34 CPL)
-- Webinar Funnel: $4.57 per lead (835 leads · $4.57 CPL)
-- Wedding Photography: $4.79 per lead (580 leads · $4.79 CPL)
-- Webinar Scaling: $5.27 per lead (680 leads · $5.27 CPL)
-- Mortgage · Enterprise: $8.06 per lead (10,172 leads · $8.06 CPL)
-- Lead Gen Campaign: $12.57 per lead ($12.57 CPL · 201 leads)
-- Pressure Washing: $13.37 per lead (167 leads · $13.37 CPL)
-- Mortgage PPL: $13.63 per lead ($13.63 CPL · 266 leads)
-- Mortgage · Australia: $14.58 per lead (154 leads · $14.58 CPL)
-- Wealth Management: $14.67 per lead (1,308 OTP leads · $14.67 CPL)
-- Solar Acquisition: $14.71 per lead (300 leads · $14.71 CPL)
-- Personal Injury: $18.69 per lead (203 PI leads · $18.69 CPL)
-- Finance & Wealth: $18.92 per lead ($18.92 CPL · 233 leads)
-- Legal · Texas PI: $26.93 per lead (530 PI leads · $26.93 CPL)
+Built on your offer, your rules and your calendar:
+The setter only says what you approve. We write its qualification questions, answers and booking rules from your offer and your best sales calls, set the hours and limits it works within, and connect it to your CRM and calendar, usually a GoHighLevel account. SMS is sent from registered A2P 10DLC numbers so messages are delivered.
+
+Who it is for:
+Coaches, consultants, agencies and service businesses that generate leads faster than their team can call them back, or that lose bookings because leads come in outside office hours.
+
+FAQ:
+Q: Does the AI replace my sales team?
+A: No. It handles the first response, qualification and booking so your closers spend their time on qualified calls. It hands off to a person whenever a lead asks for one.
+Q: Will leads know they are talking to AI?
+A: We recommend being transparent. The setter can introduce itself as an assistant, and many leads simply care that they got a fast, useful answer.
+Q: Can it call leads as well as text them?
+A: Yes. It can engage by SMS, by voice call, or both, depending on what your leads respond to and what your compliance requirements allow.
+Q: What does it connect to?
+A: Your CRM, calendar and lead sources, most often GoHighLevel, so every conversation and booking is recorded against the lead.
+
+### Webinar Funnels That Fill the Room and Book the Calls
+https://milliondollarfunnels.us/services/webinar-funnels
+
+A webinar funnel turns cold traffic into registrants, registrants into live attendees, and attendees into applications or sales. We build every step, the ads, the registration page, the reminders, the replay and the booking flow, so the webinar is not just watched but acted on.
+
+Short answer (What is a webinar funnel?): A webinar funnel is a registration page, reminder emails and texts, the live or replay webinar, and a sales or booking step at the end. It works because attendees spend time with you before the offer. The two numbers that matter most are the registration rate and the show-up rate.
+- Who it is for: Coaches, agencies and B2B offers that sell through education
+- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
+- Setup time: Most installs are live on real traffic in three to four weeks
+- Tools: Registration page, email and SMS reminders, replay, booking or checkout, CRM
+- Published results: 1,515 registrations at a 27.01% opt-in rate (Apr to May 2026); 1,018 sign-ups at $4.50 (May 2026)
+
+What a webinar funnel is:
+A webinar funnel is a sequence built around a live, scheduled or on-demand presentation. Ads or emails send people to a registration page; a confirmation and reminder sequence gets them to show up; the webinar teaches and makes an offer; and a follow-up sequence with the replay converts the people who did not act live.
+Because the registration is a small ask, webinar funnels usually generate leads more cheaply than a direct call booking, but the real result depends on show-up rate and on what happens after the webinar.
+
+What our webinar receipts show:
+These figures come from client ad accounts shown on our Work Proof page, where you can open every screenshot. See how they compare with other niches in our cost-per-lead benchmarks.
+- 800 paid registrants ($5 ticket) at $4.34 per registration
+- 835 webinar leads at $4.57 per lead
+- 680 webinar registrations at $5.27 per lead in under three weeks
+- 1,018 registrations at about $4.50 per registrant across 21 ad sets
+- 1,515 registrations at a 27% opt-in rate on a ClickFunnels registration page
+
+What we build:
+A webinar funnel install includes:
+- Offer and webinar angle: the one promise the presentation is built to deliver
+- Registration page and thank-you page designed for opt-in rate
+- Meta and Google ad campaigns and tracking for registrations
+- Email and SMS confirmation and reminder sequences to lift show-up rate
+- Replay page and post-webinar follow-up for people who did not buy or book live
+- Application or calendar booking for high-ticket offers, or checkout for direct sales
+- CRM pipeline so every registrant, attendee and buyer is tracked
+
+Who a webinar funnel suits:
+Coaches, consultants, course creators, agencies and B2B companies with an offer that is easier to sell after teaching something. It is especially effective when buyers need a new way of thinking before they will consider a premium offer. Where a scheduled event is a barrier, an on-demand VSL funnel often works better, compare the two below.
+
+FAQ:
+Q: How much does a webinar registration cost on Meta Ads?
+A: It depends on the offer, audience and market. On the webinar receipts we publish, cost per registration ranged from $4.34 to $5.27, with one campaign averaging about $4.50 across 21 ad sets.
+Q: Should my webinar be live or automated?
+A: Live webinars usually convert better and suit launches; automated or on-demand webinars scale more easily. Many clients run live first, then automate the version that converts.
+Q: How do you improve webinar show-up rates?
+A: With a clear confirmation page, calendar invites, and email and SMS reminders before the start time, plus a replay sequence for people who miss it.
+Q: Which platform do you build webinar funnels on?
+A: Usually GoHighLevel or ClickFunnels for the pages and follow-up, connected to your webinar software, CRM and calendar.
+
+### Low-Ticket Funnels That Pay for Your Ads and Feed High-Ticket Sales
+https://milliondollarfunnels.us/services/low-ticket-funnels
+
+A low-ticket funnel sells an inexpensive front-end offer to cold traffic, then raises the order value with bumps and upsells. Done well, it covers the cost of advertising and builds a list of buyers who are far more likely to take your high-ticket offer.
+
+Short answer (What is a low ticket funnel?): A low ticket funnel sells an inexpensive first offer, often called a tripwire, to cold traffic, then adds an order bump and an upsell at checkout. The revenue helps pay for the ads, and every buyer becomes a warm lead for your main offer. It works best when the first offer solves one small, urgent problem.
+- Who it is for: Coaches, info products and offers with a higher-priced program behind them
+- Price: Funnel builds from $1,497 to $4,997 (published packages); ad spend and software are paid separately
+- Setup time: Most installs are live on real traffic in three to four weeks
+- Tools: Sales page, checkout with order bump, upsell, email follow-up
+- Published result: A coaching low ticket funnel sold 13,630 times, with $847,307 in revenue at a 3.32 ROAS
+
+What a low-ticket funnel is:
+A low-ticket funnel (also called a tripwire funnel) starts with a low-priced product, a mini-course, template, challenge or workshop, sold on a simple sales page. At checkout the buyer is offered an order bump; after purchase, one or more upsells or downsells. Then a follow-up sequence introduces the core or high-ticket offer.
+The goal is not profit on the first sale. It is to turn strangers into buyers as cheaply as possible, because a buyer is much easier to sell to again than a lead. In sales funnel stages terms, the low-ticket offer sits between the top and the bottom of the funnel.
+
+Results from our low-ticket installs:
+For one coaching client stuck chasing high-ticket sales, we rebuilt the backend and tracking around a low-ticket front end: 13,630 low-ticket sales, $847,307 in revenue and 3.32 ROAS, read the coaching low-ticket case study. Another install closed 1,650 low-ticket buyers in 20 days for $77,460 in revenue, shown on our Work Proof page.
+
+What we build:
+A low-ticket funnel install includes:
+- Front-end offer design: price point, promise and how it leads to the core offer
+- Sales page and checkout with an order bump
+- One-click upsell and downsell pages
+- Ad campaigns and purchase tracking with pixel and conversions API
+- Delivery, onboarding and ascension sequences by email and SMS
+- Reporting on cost per purchase, average order value and ROAS
+
+When a low-ticket funnel makes sense:
+When cold traffic is too expensive to send straight to a sales call, when high-ticket sales are inconsistent, or when you want ad spend to pay for itself before scaling. It is less useful for offers that can only be sold through a conversation, where an application or VSL funnel is usually the better front end.
+
+FAQ:
+Q: What is a low-ticket offer?
+A: An inexpensive product, often a mini-course, template, challenge or workshop, sold to cold traffic to turn strangers into buyers before introducing a bigger offer.
+Q: What is a self-liquidating offer?
+A: A front-end offer, with its order bumps and upsells, priced so that its revenue covers the advertising cost of acquiring the buyer, letting you acquire customers for roughly free.
+Q: Do I need a low-ticket offer before high-ticket?
+A: Not always. It helps most when high-ticket sales are inconsistent or cold traffic is expensive. If your offer can only be sold through a conversation, an application funnel may suit better.
+Q: What makes a low-ticket funnel profitable?
+A: Average order value. Order bumps and upsells usually decide whether the front end breaks even, so we design and track them from day one.
+
+## Lead generation funnels by industry
+
+### Funnels for Mortgage Brokers: Exclusive Leads at Your Own Cost per Lead
+https://milliondollarfunnels.us/lead-generation/mortgage
+
+Stop renting pay-per-lead lists. We build your own mortgage lead machine with Meta Ads, a compliant funnel and automated follow-up, so refinance, purchase and investor leads come to you and only you.
+
+Short answer (What is a mortgage lead generation funnel?): A mortgage lead generation funnel is a short path that turns loan shoppers into booked calls: a Meta ad with a clear refinance or purchase offer, a few qualifying questions, and instant follow-up by text and email. Because it runs in the broker's own accounts, every lead is exclusive and never resold.
+- Who it is for: Mortgage brokers and loan officers who want their own lead system
+- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
+- Tools: Meta Ads, a qualifying funnel, SMS and email follow-up, GoHighLevel CRM
+- Published result: 10,172 mortgage leads at $8.06 each in one month (Apr 1 to 30, 2026)
+- Service area: United States, plus the UK, Canada and Australia
+
+How it works:
+1. Loan-type campaigns: Separate campaigns for refinance, first-home buyers and investors, each with its own angle and qualifying questions.
+2. Qualifying funnel: A short application-style funnel that captures loan purpose, timeline and contact details before a lead reaches your team.
+3. Automated follow-up: Instant SMS and email plus a reminder sequence, so borrowers book a call while they are still shopping.
+4. Pipeline & reporting: Every lead tracked from form to booked consult to application in your CRM, with cost per lead per campaign.
+
+FAQ:
+Q: How much do mortgage leads cost on Meta Ads?
+A: In the receipts above, mortgage leads cost $8.06 on average across $81,984 of spend in April 2026, and $15.26 in a smaller campaign for a pay-per-lead agency client. Your cost depends on market, loan type and offer.
+Q: Are these leads exclusive?
+A: Yes. Campaigns run in your ad account and leads land in your CRM. We do not resell leads.
+Q: Do you work with brokers outside the US?
+A: Yes. We run campaigns in the US, UK, Canada and Australia, with ads written for each market.
+Q: Is the advertising compliant?
+A: We write ads to Meta's special ad category rules for credit and housing, and you approve every ad and claim before it runs. You remain responsible for your licensing disclosures.
+Q: Can this plug into my existing CRM or LOS?
+A: Usually yes. We build in GoHighLevel by default and can forward leads to most CRMs with a webhook or integration.
+
+### Funnels for Solar Companies That Keep Cost per Lead Under Control
+https://milliondollarfunnels.us/lead-generation/solar
+
+Exclusive homeowner solar leads from your own ad account, a funnel that filters out renters and tire-kickers, and follow-up that books consultations fast.
+
+Short answer (How do solar companies get homeowner leads?): Solar companies get homeowner leads by running local ads that ask a few qualifying questions, such as homeownership, roof and monthly bill, then texting and calling every lead within minutes. A funnel in the company's own accounts keeps the leads exclusive and shows the true cost per appointment.
+- Who it is for: Solar installers and sales teams that want exclusive homeowner leads
+- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
+- Tools: Meta Ads, a homeowner qualifying funnel, instant follow-up, GoHighLevel CRM
+- Published result: 300 homeowner leads at $14.71 each (Apr 10 to 20, 2026)
+- Service area: United States, plus the UK, Canada and Australia
+
+How it works:
+1. Angle & creative: We test savings, incentive and independence angles with creative built for your region, then scale what lowers cost per lead.
+2. Qualifying funnel: Homeowner status, average power bill, roof and timeline questions before the lead hits your calendar.
+3. Fast follow-up: Instant text and email, missed-call text back and a booking link so consultations land on the calendar automatically.
+4. Pipeline & reporting: Track lead to consult to signed contract, with cost per lead and per consult for every campaign.
+
+FAQ:
+Q: What is a good cost per solar lead on Meta Ads?
+A: It varies by state, offer and season. In the receipt above, a solar company paid $14.71 per lead across 300 leads in April 2026. We report your real number from your own ad account.
+Q: Are the solar leads exclusive?
+A: Yes. Ads run in your account, leads go to your CRM, and they are never shared or resold.
+Q: How do you filter out renters and low bills?
+A: The funnel asks qualifying questions such as homeowner status and average monthly bill, and routes non-qualified leads away from your calendar.
+Q: Can you book appointments for my closers?
+A: Yes. Follow-up and booking are automated, and we can add an AI appointment setter that replies and books by text.
+
+### Chiropractic Marketing That Fills Your Schedule With New Patients
+https://milliondollarfunnels.us/lead-generation/chiropractic
+
+Chiropractic marketing built around a new-patient offer people pay for up front, Meta Ads that reach people in your area, and reminders that get them through the door. Prepaid consults show up far more reliably than free ones.
+
+Short answer (What is the best chiropractic marketing for new patients?): The chiropractic marketing that brings the steadiest new patients is a simple prepaid first-visit offer, local Facebook and Instagram ads aimed at back pain, neck pain and sciatica, a pay-and-book page and reminder texts before every visit. Prepaying filters out no-shows, and the ad spend is often covered by the consult revenue.
+- Who it is for: Chiropractic practices that want more new patients who actually show up
+- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
+- Tools: Meta Ads, a pay-and-book page, SMS and email reminders, GoHighLevel CRM
+- Published result: 44 prepaid consults and $6,153 in revenue on $1,714 of ad spend in six days (US clinic, Jun 28 to Jul 3, 2026)
+- Service area: United States, plus the UK, Canada and Australia
+
+How it works:
+1. Offer: New-patient exam or consult offer that fits your practice.
+2. Ads: Local Facebook and Instagram ads to people with relevant pain points.
+3. Funnel: Landing page, prepaid booking and automated reminders.
+4. Reporting: Cost per booked and attended consult.
+
+Result: The funnel used a clear new-patient offer, a short video from the doctor, a prepaid booking step and reminders before each visit. Prepaying filtered out no-shows and brought in patients who were ready to start care.
+
+FAQ:
+Q: How do I get more chiropractic patients?
+A: Use a clear new-patient offer, run local ads to people with back or neck pain, keep your Google Business Profile and reviews strong, and follow up with every inquiry quickly.
+Q: What is the best marketing for chiropractors?
+A: A combination of a strong Google Business Profile, reviews, local SEO and paid social ads with a prepaid or low-cost first-visit offer usually brings the steadiest new-patient flow.
+Q: Do Facebook ads work for chiropractors?
+A: Yes. Local Facebook and Instagram ads can reach people with back or neck pain in your area, especially with a simple offer and fast booking.
+Q: How do chiropractors reduce no-shows?
+A: Prepaid bookings, reminder texts and emails and a short personal message from the office all reduce no-shows.
+Q: What are good chiropractic marketing ideas?
+A: A prepaid or low-cost new-patient offer, local Facebook and Instagram ads about back pain, neck pain and sciatica, a short video from the doctor, a strong Google Business Profile with fresh reviews, reminder texts before every first visit, and fast replies to every inquiry. The prepaid offer is what brought one US practice 44 prepaid consults in six days.
+Q: What should I look for in a chiropractic marketing company?
+A: Real results from practices, reporting on attended consults rather than leads, follow-up support and clear pricing.
+
+### Pressure Washing Leads That Book Quotes, Not Tire-Kickers
+https://milliondollarfunnels.us/lead-generation/pressure-washing
+
+Residential and commercial pressure washing leads from your own ad account, a quick quote funnel with photos and job details, and texts that get the quote booked while the customer is still interested.
+
+Short answer (How do pressure washing companies get more leads?): Pressure washing companies get the most affordable leads from local Facebook ads with a seasonal offer, a quick quote form that asks for the surface and photos, and a text back within minutes. Running the ads in your own account keeps every lead exclusive, so you are not competing with other washers for the same homeowner.
+- Who it is for: Residential and commercial pressure washing and soft washing companies
+- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
+- Tools: Meta Ads, a quote funnel with photos, instant SMS follow-up, GoHighLevel CRM
+- Published result: 167 leads at $13.37 each on $2,232.11 of ad spend (Jul 1 to 31, 2026)
+- Service area: United States, plus the UK, Canada and Australia
+
+How it works:
+1. Seasonal offers: Offers for driveways, house washes, roofs and commercial work, timed to the season in your area.
+2. Quote funnel: A short form that collects surface type, size, photos and address before the lead reaches you.
+3. Instant follow-up: Instant text with a booking link, plus missed-call text back for phone leads.
+4. Pipeline: Every lead tracked from quote to booked job, with cost per lead and per job.
+
+Result: Five Meta Ads ad sets sent homeowners and businesses to a quote funnel with job details up front. In July 2026 that produced 167 leads on $2,232.11 of ad spend, in the client's own ad account.
+
+FAQ:
+Q: What makes a good pressure washing ad offer?
+A: A specific, seasonal service with a clear price anchor or bundle, such as a driveway and house wash, shown with your own before-and-after photos. Vague offers attract price shoppers.
+Q: How much do pressure washing leads cost on Facebook?
+A: In the receipt above, leads cost $13.37 on average across 167 leads in July 2026. Costs vary by market and season.
+Q: Are the leads exclusive?
+A: Yes. Ads run in your account and leads go to your CRM only.
+Q: Do you do commercial pressure washing leads too?
+A: Yes. Commercial campaigns use different targeting and offers from residential ones.
+Q: What happens in the off-season?
+A: We shift to services and areas with demand, or pause and keep nurturing past customers for repeat work.
+
+### HVAC Lead Generation for Replacement and Install Jobs
+https://milliondollarfunnels.us/lead-generation/hvac
+
+HVAC lead generation with exclusive heating and cooling leads from your own ad account, a funnel that separates high-value replacements from small repairs, and follow-up that books the estimate before a competitor calls back.
+
+Short answer (What is HVAC lead generation and how does it work?): HVAC lead generation is the process of attracting homeowners who need heating or cooling work and turning them into booked estimates. We run Facebook ads in your own account, send them to a short qualifying funnel that asks system age and timeline, and text every new lead within seconds so replacements and installs get booked first.
+- Who it is for: HVAC companies that want replacement and install jobs, not only repairs
+- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
+- Tools: Meta Ads, a qualifying landing page, GoHighLevel CRM, missed call text back
+- Closest published result: 211 home-service leads in 7 days at $11.27 each (Florida, May 9 to 15, 2026). No HVAC-only result is published yet
+- Service area: United States, plus the UK, Canada and Australia
+
+How it works:
+1. Offer: System replacement, tune-up or financing offers for your area.
+2. Funnel: Landing page with a short qualifying form and booking calendar.
+3. Follow-up: Instant text, call reminders and missed call text back.
+4. Reporting: Cost per lead, booked appointment and installed system.
+
+Result: We have not published an HVAC case yet, so here is the closest one: a Florida home-services company running the same system of exterior-project Meta Ads, a short qualifying funnel and instant follow-up got 211 website leads in one week on $2,377.62 of ad spend.
+
+FAQ:
+Q: How do HVAC companies get leads?
+A: Through Google Business Profile, SEO, Google Ads, Facebook ads, referrals, home service marketplaces and their own lead generation funnels. The most profitable companies combine paid ads with fast follow-up.
+Q: How do I get more HVAC leads?
+A: Run a clear seasonal or replacement offer, send traffic to a landing page with a short form, answer every lead within minutes and ask every happy customer for a review.
+Q: What are the best HVAC lead generation companies?
+A: Look for exclusive leads, campaigns you own, real reporting on booked jobs and follow-up support. Avoid services that resell the same lead to many contractors.
+Q: Are HVAC leads from Facebook any good?
+A: Yes, when the funnel qualifies them on system age, homeownership and timeline. Facebook works especially well for replacement and tune-up offers.
+Q: How much do HVAC leads cost?
+A: Costs depend on the market, season and offer. Shared leads are cheaper per lead but close less often. Track cost per installed system to compare sources.
+Q: What is HVAC lead generation?
+A: It is the process of attracting homeowners who need heating or cooling work and turning them into booked appointments, using ads, landing pages and follow-up.
+
+### Home Improvement Lead Generation That Books Estimates, Not Tire-Kickers
+https://milliondollarfunnels.us/lead-generation/home-improvement
+
+Exclusive homeowner leads for remodeling, exterior and home-service companies: ads in your own account, a quote funnel that collects the job details, and follow-up that books the estimate fast.
+
+Short answer (How does home improvement lead generation work?): Home improvement lead generation uses project-specific ads, such as kitchen, bath or exterior work, to reach homeowners in your area. A short quote funnel collects the job details and photos, and an instant text books the estimate. Every lead is exclusive because the campaigns run in your own ad account.
+- Who it is for: Remodelers and exterior, kitchen, bath and home-service contractors
+- Price: Ad spend is paid directly to Meta in your own account; setup is scoped after a short call
+- Tools: Meta Ads, a photo quote funnel, instant SMS follow-up, GoHighLevel CRM
+- Published result: 211 website leads in 7 days at $11.27 each on $2,377.62 of ad spend (Florida home services, May 9 to 15, 2026)
+- Service area: United States, plus the UK, Canada and Australia
+
+How it works:
+1. One campaign per project type: Separate campaigns for the projects you want to sell, for example kitchens, bathrooms, siding or decks, each with its own before-and-after creative and offer.
+2. Photo quote funnel: Homeowners choose the project, upload photos, give rough size, budget range, timeline and financing interest, so you can price or decline before driving out.
+3. Nurture through the decision: Instant text and email, then a sequence over the following weeks with project examples and reviews, so you stay in the conversation while they compare estimates.
+4. Pipeline by project value: Every lead tracked from quote request to estimate to signed contract, with project value, so you can see which campaigns bring the profitable work.
+
+FAQ:
+Q: What does a home improvement lead cost?
+A: In the receipt above, a Florida home-services company paid $11.27 per website lead over one week. Remodeling leads usually cost more than small exterior jobs because the projects are larger; we report your real number from your own ad account.
+Q: Do you work with remodelers and kitchen and bath companies?
+A: Yes. Campaigns are built per project type, so a kitchen and bath company and a siding contractor get different offers, creative and qualifying questions. Roofing is handled by our sister brand RoofingSystems.co.
+Q: Can you filter out small jobs and low budgets?
+A: Yes. The quote funnel asks project type, size and budget range, and routes leads below your minimum to a different follow-up instead of your estimator's calendar.
+Q: Can homeowners ask about financing?
+A: The funnel can ask whether they want financing, so your team knows before the visit and can bring the right options.
 
 ## Guides
 
 ### How to Get Home Improvement Leads: 8 Ways That Book Estimates
 https://milliondollarfunnels.us/blog/how-to-get-home-improvement-leads
+Published 2026-11-30
 
-The most reliable way to get home improvement leads is to run project-specific ads in your own ad account, send them to a short quote form that asks for the job type and photos, and text every lead within minutes. A Florida home-services company using this system got 211 leads in 7 days at $11.27 each.
+Short answer: The most reliable way to get home improvement leads is to run project-specific ads in your own ad account, send them to a short quote form that asks for the job type and photos, and text every lead within minutes. A Florida home-services company using this system got 211 leads in 7 days at $11.27 each.
+
+8 ways to get home improvement leads:
+1. Run project-specific Facebook and Instagram ads, one campaign per job type.
+2. Send ads to a quote funnel, not your homepage.
+3. Ask for the job type, the timeline and photos in the form.
+4. Text and email every lead within minutes, with a link to book the estimate.
+5. Turn on missed call text back so no caller is lost.
+6. Keep your Google Business Profile complete and collect reviews after every job.
+7. Show before and after photos from real projects in ads and on the page.
+8. Track cost per booked estimate and per signed job, not only cost per lead.
+Shared leads vs your own lead system:
+ | Shared lead services | Your own lead system
+Who gets the lead | Often several contractors | Only you
+Speed to the homeowner | A race with other companies | You reply first
+Cost per lead | Fixed price per lead | Depends on your ads; $11.27 in our Florida receipt
+Data and ad history | Kept by the vendor | Stays in your accounts
+Best for | Filling gaps quickly | Steady, scalable estimates
+What ads work for home improvement leads?:
+Ads that name one project and one area work best: a kitchen remodel, a bathroom, a deck, gutters or exterior painting. Use photos of your own finished work, a short caption with the benefit and a clear next step such as a free estimate. Separate campaigns per project let you see which jobs bring the cheapest booked estimates.
+Why a quote funnel beats your homepage:
+A homepage has ten links and no single action. A quote funnel asks a few questions, collects photos and books the estimate, so your team knows the job before the first call. This is the core of our home improvement lead generation system, and the steps are in our guide on how to create a lead generation funnel.
+How fast should you call a home improvement lead?:
+Within minutes. Homeowners often ask several contractors for quotes, and the first to respond usually gets the visit. Send an automatic text the moment the form comes in, then call. Missed call text back covers calls your team cannot answer while on a job.
+How much do home improvement leads cost?:
+In our published receipt, a Florida home-services company paid $11.27 per lead: 211 website leads on $2,377.62 of ad spend between May 9 and 15, 2026. Your cost depends on the project, the area and the offer. Compare it with other industries in our cost per lead by industry table.
+
+FAQ:
+Q: How do I get home improvement leads?
+A: Run project-specific ads in your own ad account, send them to a short quote form that asks for the job type and photos, and text every lead within minutes with a link to book the estimate.
+Q: How much do home improvement leads cost?
+A: In our published receipt, a Florida home-services company paid $11.27 per lead for 211 leads in 7 days. Costs vary by project, area and offer.
+Q: Are exclusive home improvement leads better than shared leads?
+A: Usually, yes. Exclusive leads go only to you, so you are not racing other contractors on price, and the data and ad history stay in your accounts.
+Q: What is the best way to follow up with home improvement leads?
+A: Send an automatic text and email within minutes with a booking link, call soon after, and use missed call text back for calls you cannot answer.
+Q: Do Facebook ads work for home improvement contractors?
+A: Yes, when the ads show one project with real photos and send people to a short quote form. Separate campaigns per project show which jobs bring the cheapest estimates.
+
+### How Long Does It Take to Build a Sales Funnel? A Realistic Timeline
+https://milliondollarfunnels.us/blog/how-long-does-it-take-to-build-a-sales-funnel
+Published 2026-11-30
+
+Short answer: A focused sales funnel usually takes about two to four weeks to build and launch when a team handles it. The time goes into the offer, the copy, the design, the build and the follow-up. The biggest delay is rarely the pages: it is an unclear offer or slow feedback and approvals.
+
+Sales funnel timeline at a glance:
+Stage | What happens | What slows it down
+Offer and plan | Who it is for, the promise, the steps and the tracking plan | An offer that is not settled yet
+Copy | Headlines, page copy, VSL script, emails and texts | Slow feedback on drafts
+Design | Mobile-first page design in your brand | Missing logos, photos or proof
+Build and connect | Pages, checkout or calendar, CRM, follow-up | Missing logins to tools
+Test and launch | Every form, payment and message tested, then traffic | A2P 10DLC texting approval
+In our published scope, most focused funnels launch in about two to four weeks, and a full install with traffic and follow-up is usually live on real traffic in three to four weeks.
+Who this timeline applies to:
+This timeline fits a business with a proven offer that needs one funnel: a VSL, webinar, application, low ticket or lead generation funnel. A brand-new offer with no sales yet usually needs more time on positioning before any page is built. A single landing page is faster than a full funnel with checkout, upsells and booking.
+How a sales funnel gets built, step by step:
+1. Agree the offer, the audience and the one action the funnel must cause.
+2. Map the steps from first click to sale or booked call, and the tracking for each step.
+3. Write the copy for every page, email and text.
+4. Design the pages for mobile first, with proof where buyers hesitate.
+5. Build the pages and connect checkout or calendar, CRM and follow-up.
+6. Test every path, then launch on real traffic and fix the weakest step first.
+What is the fastest way to launch a funnel?:
+Decide the offer before the build starts, send your logos, photos and proof on day one, and give the team access to your tools. If you text leads in the US, start A2P 10DLC registration early, because carrier approval can take longer than the build itself.
+How much does it cost to build a sales funnel?:
+Our published packages are $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite. The full breakdown is in our guide on how much a sales funnel costs.
+DIY vs done-for-you: which is faster?:
+Building it yourself can be fast for a simple page, but slower for a full funnel, because you write, design, connect and test everything alone. A done-for-you sales funnel team works on copy, design and build in parallel. Compare both options in funnel builder vs funnel agency.
+What happens after launch?:
+Launch is the start of the work, not the end. The first weeks show which step leaks: the ad, the page, the form or the follow-up. One coaching funnel we built went on to sell 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend, because each step kept improving (case study). For a checklist of choosing who builds it, read how to choose a sales funnel agency.
+Related guides:
+- VSL funnel vs webinar funnel
+- What is a tripwire offer?
+- Lead generation funnel examples
+- How to choose a sales funnel agency
+- Exclusive vs shared leads
+- About Million Dollar Funnel
+- Sales funnel FAQ
+- All funnel and lead generation guides
+
+FAQ:
+Q: How long does it take to build a sales funnel?
+A: A focused sales funnel usually takes about two to four weeks to build and launch when a team handles it. A single landing page is faster, while a full funnel with checkout, upsells, booking, CRM and follow-up takes longer, especially if the offer is not settled yet.
+Q: What slows down a sales funnel build?
+A: The most common delays are an unclear offer, slow feedback on copy, missing logos, photos or proof, missing logins to your tools, and waiting for A2P 10DLC texting approval. Settling the offer and sending assets on day one removes most of these delays.
+Q: Can a sales funnel be built in one week?
+A: A single landing page with a form can sometimes be built in a week if the offer, copy and assets are ready. A complete funnel with copy written from scratch, checkout or booking, CRM, follow-up and testing usually needs two to four weeks to be done properly.
+Q: How long does it take for a sales funnel to work?
+A: Most funnels need a few weeks of real traffic before the numbers are reliable. During that time you watch each step, from the ad to the sale, and fix the step where most people drop off. Results depend on the offer, the market and the traffic you send.
+Q: Is it faster to build a funnel myself or hire a team?
+A: Building it yourself can be quick for a simple page if you already know the software. For a full funnel, a team is usually faster because copy, design and build happen at the same time, and integrations and tracking are connected and tested for you.
+
+### How to Choose a Sales Funnel Agency: 8 Questions to Ask
+https://milliondollarfunnels.us/blog/how-to-choose-a-sales-funnel-agency
+Published 2026-11-30
+
+Short answer: To choose a sales funnel agency, ask for real results from client accounts with dates, confirm the funnel will be built in your own accounts, check that copy, integrations and tracking are included, see published prices, and ask what happens after launch. A good agency improves the funnel after it goes live.
+
+8 questions to ask a sales funnel agency:
+1. Can I see real results from client accounts, with dates?
+2. Will the funnel, ad account and CRM be built in my accounts?
+3. Who writes the copy, and is it written for my offer?
+4. What is connected at launch: checkout or calendar, CRM, email and SMS?
+5. How is every step tracked, and who reviews the numbers?
+6. What does it cost, and what is not included?
+7. How long until launch, and what do you need from me?
+8. What happens after launch?
+What good and weak answers look like:
+Question | Good answer | Warning sign
+Results | Dated screenshots and case studies | Only testimonials, no numbers
+Ownership | Built in your own accounts | The agency keeps the funnel and data
+Copy | Written for your offer and buyer | A template with your logo
+Integrations | Checkout, CRM and follow-up connected and tested | You connect them yourself
+Tracking | Every step measured, weakest step fixed first | No reporting after launch
+Pricing | Clear packages or a fixed scope | Price only after a long sales process
+Who should hire a sales funnel agency?:
+An agency makes sense when your offer already sells, your time is better spent selling than building pages, and you want the funnel working within weeks. If your offer is still unproven, or you enjoy building and have the time, funnel builder software may be the better first step.
+How a good agency works with you:
+1. A short call to understand the offer, the buyer and current results.
+2. A clear scope: funnel type, pages, integrations, timeline and price.
+3. Copy and design drafts you review before the build.
+4. Build, connect and test in your accounts.
+5. Launch on real traffic and a regular review of the numbers.
+How much does a sales funnel agency cost?:
+Prices vary widely between agencies. Ours are published: $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite, with ad spend and software paid separately. See how much a sales funnel costs for what each includes, and how long it takes to build a sales funnel for the timeline.
+What proof should an agency show?:
+Ask for results tied to a date and a real account. For example, our published results include a coaching funnel that sold 13,630 times at a 3.32 return on ad spend, an offer that reached $1,520,000 in 19 months, and 10,172 mortgage leads in one month at $8.06 each. Every receipt is on our work proof page. See the full process on our sales funnel agency page.
+Related guides:
+- How long does it take to build a sales funnel?
+- VSL funnel vs webinar funnel
+- Exclusive vs shared leads
+- Lead generation funnel examples
+- What is a tripwire offer?
+- About Million Dollar Funnel
+- Sales funnel FAQ
+- All funnel and lead generation guides
+
+FAQ:
+Q: How do I choose a sales funnel agency?
+A: Ask for real results from client accounts with dates, confirm the funnel is built in your own accounts, check that copy, integrations and tracking are included, compare clear prices, and ask what happens after launch. An agency that cannot answer these clearly is a risk.
+Q: What should a sales funnel agency include?
+A: A full-service agency should include strategy, copy, design, the build, checkout or booking, CRM and email and SMS follow-up, and tracking on every step. Ask whether testing and improvements after launch are included, because that is where most of the results come from.
+Q: Should I own my sales funnel?
+A: Yes. The pages, automations, ad account and CRM data should be in your own accounts, so the funnel keeps working if you stop working with the agency. Ask this before you sign, because some agencies build in their own accounts and keep the data.
+Q: What are red flags when hiring a funnel agency?
+A: Watch for testimonials with no numbers, results without dates, funnels built in the agency's own accounts, templates with your logo instead of copy written for your offer, no tracking after launch, and prices that only appear after a long sales process.
+Q: Is a funnel agency better than a freelancer?
+A: A freelancer can be a good fit for a single page or a clear brief. An agency is usually better for a full funnel, because strategy, copy, design, integrations, follow-up and testing are handled by one team instead of being split between several people.
+
+### VSL Funnel vs Webinar Funnel: Which Sells Your Offer Better?
+https://milliondollarfunnels.us/blog/vsl-funnel-vs-webinar-funnel
+Published 2026-11-30
+
+Short answer: A VSL funnel sells with a recorded video people watch any time, so it works around the clock with no show-up problem. A webinar funnel sells through a scheduled or replayed event, which builds more trust but depends on show-up rates. Choose a VSL for simpler offers and a webinar when buyers need more teaching.
+
+VSL funnel vs webinar funnel at a glance:
+ | VSL funnel | Webinar funnel
+How it sells | One recorded video sales letter | A live or replayed teaching session
+When people watch | Any time, right after the click | At a set time, or a replay
+Main risk | Viewers leave before the offer | Registrants do not show up
+Key numbers | Watch time, click to the next step | Registration rate, show-up rate
+Best for | Clear offers, cold traffic at scale | Offers that need teaching and trust
+Next step | Application, call or checkout | Call, application or checkout after the event
+How does a VSL funnel work?:
+1. An ad sends people to a page with one video sales letter.
+2. The video explains the problem, the method and the offer.
+3. Interested viewers apply, book a call or buy.
+4. Email and text follow-up brings back people who did not act.
+One offer we worked on reached $1,520,000 in 19 months with a VSL funnel, qualification and automated follow-up (case study). See our VSL funnel service for how we build them.
+How does a webinar funnel work?:
+1. An ad sends people to a registration page.
+2. Reminder emails and texts bring registrants to the event.
+3. The webinar teaches, builds trust and makes the offer.
+4. A replay and follow-up catch people who missed it.
+Registration pages can convert well: one ClickFunnels page in our receipts reached a 27.01% opt-in rate, 1,515 registrations from 5,610 unique visitors (Apr 1 to May 4, 2026). See our webinar funnel service.
+Which one should you choose?:
+- Choose a VSL funnel if your offer can be explained in one video and you want to scale cold traffic without scheduling events.
+- Choose a webinar funnel if buyers need teaching and trust before they act, or your offer is new to the market.
+- Use both when it fits: a webinar to learn which message sells, then a VSL built from the best parts.
+What does each one cost to build?:
+Both use the same building blocks: pages, copy, checkout or booking and follow-up. Our published funnel packages run from $1,497 to $4,997. See how much a sales funnel costs and how long it takes to build a sales funnel.
+Related guides:
+- What is a tripwire offer?
+- How to choose a sales funnel agency
+- Sales funnel examples
+- How long does it take to build a sales funnel?
+- All funnel and lead generation guides
+
+FAQ:
+Q: What is the difference between a VSL funnel and a webinar funnel?
+A: A VSL funnel sells with one recorded video that people can watch any time, then sends them to apply, book or buy. A webinar funnel sells through a scheduled or replayed teaching session, which builds more trust but needs reminders to get registrants to show up.
+Q: Which converts better, a VSL or a webinar?
+A: Neither wins every time. A VSL often works better for clear offers and cold traffic because there is no show-up step. A webinar often works better when buyers need teaching and trust first. Test with your own offer and judge by cost per sale, not by opt-ins alone.
+Q: How long should a VSL be compared with a webinar?
+A: A VSL is usually shorter, long enough to explain the problem, the method and the offer. A webinar is longer because it teaches before it sells. The right length is the shortest one that answers the buyer's main questions and objections.
+Q: Can I turn a webinar into a VSL?
+A: Yes. Many businesses run a webinar first to learn which message, stories and objections matter most, then build a VSL from the parts that sold. The VSL can then run around the clock without scheduling live events, and the webinar can stay as a deeper option for warm leads.
+Q: Do VSL and webinar funnels need follow-up?
+A: Yes. Most people do not buy on the first visit. Email and text follow-up, reminders before calls and events, and a replay or second chance to watch bring back many of the people who were interested but did not act right away, which lowers your cost per sale.
+
+### Lead Generation Funnel Examples: 5 Real Funnels With Results
+https://milliondollarfunnels.us/blog/lead-generation-funnel-examples
+Published 2026-11-30
+
+Short answer: Good lead generation funnel examples share one pattern: a clear offer in the ad, a short page or form that asks only what is needed, and a text or email within minutes. Below are five real funnels from our client accounts, from 10,172 mortgage leads at $8.06 to 44 prepaid chiropractic consults in six days.
+
+5 lead generation funnel examples at a glance:
+Industry | Offer and steps | Published result | Period
+Mortgage | Loan offer, qualifying funnel, instant follow-up | 10,172 leads at $8.06 | Apr 2026
+Home services | Project ads, quote form with photos, text back | 211 leads at $11.27 | May 9 to 15, 2026
+Solar | Homeowner questions, fast follow-up | 300 leads at $14.71 | Apr 10 to 20, 2026
+Pressure washing | Seasonal offer, quote form, text back | 167 leads at $13.37 | Jul 2026
+Chiropractic | Prepaid first visit, pay-and-book page, reminders | 44 prepaid consults | Jun 28 to Jul 3, 2026
+1. Mortgage lead generation funnel:
+Eight Meta Ads campaigns sent loan shoppers to a short qualifying funnel, and every lead got a text and email within seconds. In one month it produced 10,172 leads at $8.06 each in the client's own ad account. See funnels for mortgage brokers.
+2. Home services quote funnel:
+Project-specific ads sent homeowners to a quote form that asked for the job and photos, then a text booked the estimate. A Florida home-services company got 211 leads in 7 days at $11.27 each. More in how to get home improvement leads.
+3. Solar homeowner funnel:
+Local ads asked a few qualifying questions about the home and the bill, and fast follow-up booked the consultation. The campaign brought 300 homeowner leads at $14.71 each. See funnels for solar companies.
+4. Pressure washing quote funnel:
+A seasonal offer and a quick quote form with photos brought 167 residential and commercial leads at $13.37 each in 30 days. See pressure washing leads.
+5. Chiropractic prepaid consult funnel:
+Instead of a free exam, the clinic sold a low-cost prepaid first visit through a pay-and-book page with reminders: 44 prepaid consults and $6,153 in revenue on $1,714 of ad spend in six days. See chiropractic marketing.
+What do these lead generation funnels have in common?:
+1. One specific offer per funnel.
+2. A short page or form that asks only what the team needs.
+3. A text and email to every lead within minutes.
+4. Campaigns in the client's own ad account, so every lead is exclusive.
+5. Tracking on every step, from cost per lead to booked appointment.
+To build one, follow how to create a lead generation funnel, compare cost per lead by industry, or see our lead generation funnels by industry.
+Related guides:
+- Exclusive vs shared leads
+- HVAC marketing ideas
+- Chiropractic marketing ideas
+- How to choose a sales funnel agency
+- All funnel and lead generation guides
+
+FAQ:
+Q: What is an example of a lead generation funnel?
+A: A common example is a Meta ad with a clear offer, a short form that asks a few qualifying questions, and an instant text and email to every lead. One mortgage funnel built this way brought 10,172 leads in one month at $8.06 each.
+Q: What makes a lead generation funnel work?
+A: A specific offer, a short page or form, follow-up within minutes, and tracking on every step. Funnels that run in the business's own ad account also keep every lead exclusive, so the business is not competing with others for the same person.
+Q: Which industries use lead generation funnels?
+A: Mortgage, home services, solar, pressure washing, chiropractic, coaching and many B2B services use them. The structure stays the same: an offer, a short page or form and fast follow-up. What changes is the offer, the qualifying questions and the follow-up script for each industry and buyer.
+Q: How much does a lead from a funnel cost?
+A: It depends on the industry, the offer and the area. In our published examples, cost per lead ranged from $8.06 for mortgage to $14.71 for solar. Judge every funnel on cost per booked appointment and per sale, not cost per lead alone.
+Q: Is a lead form better than a landing page?
+A: A lead form inside the ad can be cheaper per lead, while a landing page usually brings better-informed leads because people read the offer first. Many businesses test both and keep the one with the lowest cost per booked appointment.
+
+### What Is a Tripwire Offer? How Low Ticket Offers Fund Your Ads
+https://milliondollarfunnels.us/blog/what-is-a-tripwire-offer
+Published 2026-11-30
+
+Short answer: A tripwire offer is a low-priced first purchase, such as a short course, template or paid workshop, that turns a cold visitor into a buyer. The revenue helps pay for the ads, and every buyer becomes a warm lead for your main offer. It sits at the front of a low ticket funnel.
+
+How does a tripwire offer work?:
+1. An ad promotes one small, specific result at a low price.
+2. A short sales page explains the offer.
+3. Checkout adds an order bump, a small extra at a low price.
+4. An upsell offers the next step right after purchase.
+5. Follow-up moves buyers toward your main offer or a call.
+Tripwire offer examples from our client accounts:
+Offer | Published result | Source
+Coaching low ticket funnel | 13,630 sales, $847,307 revenue, 3.32 ROAS | Coaching case study
+Paid webinar with a $5 ticket | 800 paid registrants at $4.34 each on $3,472 ad spend | Work proof receipt
+The coaching client had been pitching a high-ticket program to cold audiences. A low ticket front end turned cold traffic into buyers first (case study). The paid webinar asked people to pay $5 to register, which filtered for intent (work proof).
+Who is a tripwire offer for?:
+It fits coaches, course creators and service businesses with a bigger offer behind it, and enough traffic to make small sales add up. It is a poor fit when there is no main offer to move buyers toward, because the low price alone rarely pays the bills.
+Tripwire offer vs free lead magnet:
+ | Tripwire offer | Free lead magnet
+Price | Low, paid at checkout | Free
+Who you get | Buyers | Subscribers
+Cost per lead | Higher | Lower
+Helps pay for ads | Yes | No
+Best for | Offers with a main program behind them | Building a list quickly
+How do you build a tripwire funnel?:
+You need a sales page, a checkout with an order bump, one upsell and email follow-up. Our low ticket funnel service builds all of it. See how long it takes to build a sales funnel and sales funnel examples for other funnel types.
+Related guides:
+- VSL funnel vs webinar funnel
+- How to choose a sales funnel agency
+- How much does a sales funnel cost?
+- Sales funnel vs marketing funnel
+- Sales funnel FAQ
+- All funnel and lead generation guides
+
+FAQ:
+Q: What is a tripwire offer?
+A: A tripwire offer is a low-priced first purchase, such as a short course, a template or a paid workshop, that turns a cold visitor into a buyer. It sits at the front of a low ticket funnel, helps pay for the ads and creates warm leads for your main offer.
+Q: How much should a tripwire offer cost?
+A: Low enough that people buy without much thought, and high enough to filter for real intent. In one of our client accounts, a $5 paid webinar ticket brought 800 paid registrants at $4.34 each. The right price depends on your audience and your main offer.
+Q: Is a tripwire the same as a low ticket offer?
+A: Mostly, yes. Both describe an inexpensive first purchase. Tripwire usually refers to the first offer someone sees, while low ticket funnel describes the whole path around it: the sales page, the checkout, the order bump, the upsell and the email follow-up that moves buyers toward the main offer.
+Q: Do tripwire offers still work?
+A: They work when the offer solves one small, urgent problem and there is a main program behind it. One coaching low ticket funnel we built sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend, because buyers kept moving to the next offer.
+Q: What is an order bump?
+A: An order bump is a small extra offered on the checkout page with one click, such as a checklist or a bonus training. It raises the average order value without adding a step, which helps the funnel pay for more of its ad spend.
+
+### Exclusive vs Shared Leads: Which Is Worth the Money?
+https://milliondollarfunnels.us/blog/exclusive-vs-shared-leads
+Published 2026-11-30
+
+Short answer: Shared leads are sold to several businesses at once, so you race competitors on speed and price. Exclusive leads go to you alone, which usually means better close rates. The most exclusive option is your own lead system: ads in your account, your funnel and your follow-up, so the leads and data stay yours.
+
+Exclusive vs shared leads at a glance:
+ | Shared leads | Exclusive leads | Your own lead system
+Who gets the lead | Several businesses | Only you | Only you
+Price | Lower per lead | Higher per lead | Your ad spend; cost per lead varies
+Competition | A race on speed and price | None for that lead | None for that lead
+Data and ad history | Kept by the vendor | Usually kept by the vendor | Stays in your accounts
+Control over volume | Limited | Limited | You scale the ads
+Who are shared leads for?:
+Shared leads can fill gaps in the calendar quickly and suit teams that can call every lead within minutes and win on speed. They are a weak fit when your price is higher than competitors', because the homeowner hears several quotes at once.
+How do you build your own exclusive lead system?:
+1. Pick one offer for one service and one area.
+2. Run ads in your own ad account.
+3. Send them to a short funnel that asks only what your team needs.
+4. Text and email every lead within minutes.
+5. Track cost per booked appointment and per sale.
+What does an exclusive lead cost?:
+With your own system, cost per lead depends on your ads, offer and area. In our published receipts, a Florida home-services company paid $11.27 per lead (May 2026), a pressure washing company $13.37 (Jul 2026) and a mortgage account $8.06 (Apr 2026). Compare more in cost per lead by industry.
+Which is worth the money?:
+Judge both on cost per signed job, not cost per lead. A cheap shared lead that three companies call is often more expensive per sale than an exclusive lead you reach first. See real funnels in lead generation funnel examples, learn how to get home improvement leads, or see our lead generation funnels by industry.
+Related guides:
+- Lead generation funnel examples
+- HVAC marketing ideas
+- Chiropractic marketing ideas
+- How to choose a sales funnel agency
+- About Million Dollar Funnel
+- All funnel and lead generation guides
+
+FAQ:
+Q: What is the difference between exclusive and shared leads?
+A: A shared lead is sold to several businesses at the same time, so each one races to call first and often competes on price. An exclusive lead goes to one business only. With your own lead system, the ads, the funnel and the data are also in your accounts.
+Q: Are exclusive leads worth the higher price?
+A: Often, yes, because you are not competing with other companies for the same person. The fair test is cost per signed job: a cheaper shared lead can cost more per sale if you rarely win it. Track both sources for a few weeks before deciding.
+Q: Why are shared leads cheaper?
+A: The vendor sells the same lead to several businesses, so each one pays only part of the cost of getting it. The trade-off is competition: the homeowner or buyer hears from several companies within minutes and often chooses on price or speed.
+Q: How do I get exclusive leads?
+A: Buy from a vendor that sells each lead once, or build your own system with ads in your own account, a short funnel and fast follow-up. Your own system costs more to set up but keeps every lead, the data and the ad history with your business.
+Q: How fast should I call a shared lead?
+A: Within minutes. With shared leads, the first company to reach the person often wins the appointment. An automatic text the moment the lead arrives, followed by a call and a booking link, gives you the best chance before competitors reach them. Missed call text back covers calls you cannot answer.
 
 ### Cost Per Lead by Industry: Real Meta Ads Numbers From 15 Campaigns
 https://milliondollarfunnels.us/blog/cost-per-lead-by-industry
+Published 2026-11-29
 
-Across 15 Meta Ads campaigns in our client accounts, cost per lead ranged from $4.34 for paid webinar registrations to $26.93 for personal injury leads, with a median around $13.50. Webinars and mortgage were cheapest; legal leads were the most expensive. These are real receipts, not industry averages.
+Short answer: Across 15 Meta Ads campaigns in our client accounts, cost per lead ranged from $4.34 for paid webinar registrations to $26.93 for personal injury leads, with a median around $13.50. Webinars and mortgage were cheapest; legal leads were the most expensive. These are real receipts, not industry averages.
+
+Cost per lead by industry: the table:
+Every row below comes from a dated ad-account screenshot published on our work proof page. Cost per lead is ad spend divided by leads, as shown in the account.
+Industry or campaign | Cost per lead | Leads | Ad spend
+Paid webinar ($5 ticket) | $4.34 | 800 | $3,472
+Webinar funnel | $4.57 | 835 | $3,812
+Wedding photography | $4.79 | 580 | $2,776
+Webinar scaling | $5.27 | 680 | $3,584
+Mortgage (US, enterprise) | $8.06 | 10,172 | $81.9K
+Home services (Florida) | $11.27 | 211 | $2,377
+Lead gen campaign (form leads) | $12.57 | 201 | $2,527
+Pressure washing | $13.37 | 167 | $2,232
+Mortgage (pay-per-lead agency) | $13.63 | 266 | $1,785
+Mortgage (Australia) | $14.58 | 154 | $2,245
+Wealth management (phone-verified) | $14.67 | 1,308 | $19,190
+Solar homeowners | $14.71 | 300 | about $4.4K
+Personal injury | $18.69 | 203 | $3,793
+Finance and wealth | $18.92 | 233 | $4.4K
+Personal injury (Texas) | $26.93 | 530 | about $14.3K
+What drives the difference in cost per lead?:
+1. Commitment asked: a free webinar registration is cheaper than a phone-verified financial lead.
+2. Competition: legal and finance advertisers bid for the same people, which raises costs.
+3. Offer: a clear, specific offer lowers cost per lead in every industry.
+4. Form length: more qualifying questions raise cost per lead but improve lead quality.
+5. Audience size: national offers usually cost less per lead than a small local service area.
+Is a cheap lead a good lead?:
+Not always. A $4 webinar registration and a $27 legal inquiry are different things. Judge every campaign on cost per booked appointment and cost per sale, not cost per lead alone. For example, a chiropractic clinic paid $38.96 per prepaid consult, far more than a typical lead, yet the consults returned $6,153 on $1,714 of ad spend (chiropractic marketing).
+How to lower your cost per lead:
+1. Test several ad angles and keep the cheapest that still brings qualified leads.
+2. Send ads to a focused landing page with one offer, not a homepage.
+3. Use a short form first, then qualify with follow-up questions.
+4. Pass real lead quality back to Meta with the conversions API.
+5. Reply to every lead within minutes so more leads turn into appointments, which lowers cost per appointment.
+Want these numbers for your business? See our lead generation funnels by industry, or how a lead generation funnel works.
+
+FAQ:
+Q: What is a good cost per lead on Facebook ads?
+A: It depends on the industry. In our client accounts, cost per lead ranged from $4.34 for webinar registrations to $26.93 for personal injury leads, with a median around $13.50.
+Q: Which industry has the cheapest leads?
+A: In our published receipts, webinar registrations were cheapest at $4.34 to $5.27 per lead, followed by mortgage at $8.06 per lead for a large account.
+Q: Which industry has the most expensive leads?
+A: Legal leads were the most expensive in our receipts, at $18.69 to $26.93 per personal injury lead, because many firms compete for the same people.
+Q: How do you calculate cost per lead?
+A: Divide your total ad spend by the number of leads. For example, $2,232 of ad spend that produced 167 leads is $13.37 per lead.
+Q: Are these numbers industry averages?
+A: No. They are real campaigns from our client accounts, each with a dated screenshot on our work proof page. Your results depend on your offer, market and budget.
 
 ### How to Create a Lead Generation Funnel in 7 Steps
 https://milliondollarfunnels.us/blog/how-to-create-a-lead-generation-funnel
+Published 2026-11-29
 
-To create a lead generation funnel, choose one audience and one offer, build a landing page that explains it in one screen, add a short form, send an instant text and email to every new lead, let them book a call, then drive traffic and fix the step where most people drop off.
+Short answer: To create a lead generation funnel, choose one audience and one offer, build a landing page that explains it in one screen, add a short form, send an instant text and email to every new lead, let them book a call, then drive traffic and fix the step where most people drop off.
+
+The 7 steps to create a lead generation funnel:
+1. Pick one audience and one offer, such as a free estimate, a consultation or a prepaid first visit.
+2. Write an ad that makes one clear promise to that audience.
+3. Build a landing page that keeps the promise on the first screen, with proof and one call to action.
+4. Add a short form that asks only what your team needs to follow up.
+5. Send an instant text and email to every new lead, with a booking link.
+6. Add reminders before booked calls and a follow-up for no-shows.
+7. Track cost per lead, booked call and sale, and fix the weakest step first.
+Step 1: choose one audience and one offer:
+The offer decides whether the funnel works. It should be specific and easy to say yes to: a free inspection, a quote, a consultation or a small paid first step. A chiropractic clinic that offered a low-cost prepaid first visit instead of a free exam sold 44 prepaid consults in six days (see the receipt).
+Steps 2 and 3: the ad and the landing page:
+The ad and the page must say the same thing. Send paid traffic to a page with one offer and one action, not to your homepage. The page needs a clear headline, a few lines on the benefit, proof where people hesitate and one button. Our landing page design work includes a registration page that converted 27.01% of 5,610 visitors.
+Step 4: the form:
+Short forms bring more leads; longer forms bring better leads. Start short, such as name, email, phone and one qualifying question, then ask more in the follow-up. For home services, asking for the job type and a photo saves your team a call.
+Steps 5 and 6: instant follow-up and reminders:
+Leads go cold within minutes. Send a text and email the moment a form comes in, include a booking link, and turn on missed call text back for callers. Reminders before every booked call cut no-shows. Our speed to lead guide explains why the first minutes matter.
+Step 7: track and improve:
+Step | Metric | If it is weak
+Ad | Click-through rate and cost per click | Test new angles and creative
+Landing page | Opt-in rate | Sharpen the headline and the offer
+Form | Cost per lead | Shorten the form or test the offer
+Follow-up | Booked call rate | Reply faster, add a booking link
+Sales | Close rate | Qualify better before the call
+Built this way, one mortgage funnel brought 10,172 leads in a month at $8.06 each. See real cost per lead by industry, the lead generation funnel basics, or have one built for your industry on our lead generation page.
+
+FAQ:
+Q: How do I create a lead generation funnel?
+A: Choose one audience and one offer, build a focused landing page with a short form, send an instant text and email to every lead, let them book a call, then drive traffic and fix the weakest step.
+Q: What do I need to build a lead generation funnel?
+A: An offer, an ad account, a landing page builder, a form, a CRM that can send texts and emails, a booking calendar and tracking on every step.
+Q: How long does it take to build a lead generation funnel?
+A: A focused funnel usually launches in about two to four weeks, depending on the offer, the number of pages and how much follow-up is connected.
+Q: What is the most important part of a lead generation funnel?
+A: The offer and the speed of follow-up. A clear offer gets the lead, and a reply within minutes turns the lead into a booked call.
+Q: Can I build a lead generation funnel in GoHighLevel?
+A: Yes. GoHighLevel includes funnels, forms, a CRM, SMS and email workflows, calendars and missed call text back, so the whole funnel can run in one account.
 
 ### How Much Does a Sales Funnel Cost? Prices and What You Get
 https://milliondollarfunnels.us/blog/how-much-does-a-sales-funnel-cost
+Published 2026-11-26
 
-A done-for-you sales funnel from our team costs $1,497 for design only, $2,497 for design plus copy and $4,997 for the full build with integrations, follow-up emails and 30 days of support. Ad spend and software are paid separately. The price depends mostly on the number of pages, who writes the copy and how much automation is connected.
+Short answer: A done-for-you sales funnel from our team costs $1,497 for design only, $2,497 for design plus copy and $4,997 for the full build with integrations, follow-up emails and 30 days of support. Ad spend and software are paid separately. The price depends mostly on the number of pages, who writes the copy and how much automation is connected.
+
+Sales funnel prices at a glance:
+Package | Price | Best for
+Design Only | $1,497 | You have copy and a builder, you need strategy and design
+Design + Copy Build | $2,497 | You need launch-ready pages and copy written for your offer
+Full AC Funnel Suite | $4,997 | You want the whole funnel built, connected and supported after launch
+These are the published prices on our sales funnel agency page. Ad spend and software subscriptions are paid directly to the platforms, so you keep ownership of the accounts.
+What is included at each price:
+- Design Only: market research and offer positioning, funnel strategy and structure, conversion design, custom graphics and mobile layouts.
+- Design + Copy Build: everything above, plus the sales page and long-form copy, checkout and order bump copy, upsell and VSL copy, booking page and a thank-you page with a show-up script.
+- Full AC Funnel Suite: everything above, plus full tech setup and integrations, membership area setup, follow-up email sequences and 30 days of post-launch support.
+What changes the cost of a sales funnel:
+1. Number of pages: a single landing page costs less than a funnel with checkout, upsells and booking.
+2. Copy: writing a sales page and VSL script for your offer is a large part of the work.
+3. Integrations: checkout, calendar, CRM, email and SMS all need connecting and testing.
+4. Follow-up: email and text sequences, reminders and missed call text back add setup time.
+5. Traffic: running the ads that feed the funnel is usually priced separately, because it depends on your market and budget.
+Costs to plan besides the build:
+- Funnel builder or CRM software, such as GoHighLevel or ClickFunnels, paid monthly to the provider.
+- Ad spend, paid to Meta or Google.
+- Text messaging fees and A2P 10DLC registration if you text leads in the US.
+- Your team's time to answer leads and run sales calls.
+Is a sales funnel worth the cost?:
+It is worth it when the offer is proven and the funnel is measured. One done-for-you sales funnel we built sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend (case study). Results depend on the offer, the market and the traffic, so judge any funnel on cost per lead, per booked call and per sale.
+Not sure whether to build it yourself? Compare the options in funnel builder vs funnel agency, or see sales funnel examples.
+
+FAQ:
+Q: How much does a sales funnel cost?
+A: Our published packages are $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite. Ad spend and software are paid separately.
+Q: How much does it cost to build a sales funnel yourself?
+A: Building it yourself costs the software subscription plus your time to plan, write, design, connect and test every step. The time is usually the larger cost.
+Q: Why do sales funnel prices vary so much?
+A: Prices depend on the number of pages, whether copy is included, how many tools are connected, how much follow-up is built and whether ads are managed.
+Q: How long does it take to build a sales funnel?
+A: A focused funnel usually launches in about two to four weeks, depending on the offer, the number of pages and the automation needed.
+Q: Are ad spend and software included in the price?
+A: No. Ad spend and software subscriptions are paid directly to the platforms, so the accounts and data stay in your name.
 
 ### HVAC Marketing Ideas: 10 Ways to Get More Calls and Installs
 https://milliondollarfunnels.us/blog/hvac-marketing-ideas
+Published 2026-11-26
 
-The HVAC marketing ideas that work best combine a clear seasonal or replacement offer, local Facebook and Google visibility, financing for big installs, strong reviews and instant follow-up so no call is lost. Plan campaigns before the first heat wave or cold snap, not during it.
+Short answer: The HVAC marketing ideas that work best combine a clear seasonal or replacement offer, local Facebook and Google visibility, financing for big installs, strong reviews and instant follow-up so no call is lost. Plan campaigns before the first heat wave or cold snap, not during it.
+
+10 HVAC marketing ideas:
+1. Run seasonal tune-up offers before summer and winter.
+2. Promote replacement offers for systems older than 12 years.
+3. Lead with financing for high-ticket installs.
+4. Run local Facebook ads with a short qualifying form.
+5. Keep your Google Business Profile complete, with photos and fresh reviews.
+6. Ask every happy customer for a review on the day of the job.
+7. Share before and after videos from real installs.
+8. Turn on missed call text back so no emergency call is lost.
+9. Answer every web lead within minutes with an automatic text.
+10. Track cost per booked estimate and per installed system, not just cost per lead.
+1 and 2. Seasonal and replacement offers:
+Demand jumps in the first heat wave and the first cold snap. Campaigns, landing pages and follow-up should be live before then, so you are not paying peak prices while still setting up. Replacement offers aimed at older systems bring higher-value jobs than small repairs.
+3. Financing for big installs:
+A new system is a large purchase. Showing a monthly payment option in the ad and on the page removes the first objection and brings in homeowners who would otherwise wait.
+4. Local Facebook ads with a qualifying form:
+Facebook ads reach homeowners in your service area before they search. A short form that asks system age, the problem and the timeline separates replacements from small repairs. Our home-service funnels built this way brought 211 leads in 7 days at $11.27 each for a Florida home-services company. We have not published an HVAC-only result yet. See HVAC lead generation.
+5 and 6. Google Business Profile and reviews:
+Many homeowners call the first well-reviewed company on Google Maps. Keep your hours, service area, photos and services complete, and ask for a review right after a job goes well, with a direct link.
+7. Before and after videos:
+Short videos of real installs show the quality of your work better than stock photos. Use them in ads, on your landing page and on your Google profile.
+8 and 9. Missed call text back and instant replies:
+Emergency callers rarely leave a voicemail; they call the next company. Missed call text back sends a text within seconds, and an automatic reply to every web form keeps the lead warm until your team calls. Our speed to lead guide explains why the first minutes matter.
+10. Measure booked estimates and installs:
+Cheap leads that never book cost more than expensive leads that do. Track cost per booked estimate and per installed system for each campaign, and move budget to what produces installs.
+Idea | Main benefit | When to start
+Seasonal tune-up offers | Fills the schedule before peak | Four to six weeks before the season
+Replacement offers | Higher-value jobs | Year round
+Financing message | More homeowners say yes to big installs | Year round
+Facebook ads with a form | Reaches homeowners before they search | Before the season
+Google profile and reviews | More calls from Maps | Now, ongoing
+Missed call text back | No lost emergency calls | Now
+
+FAQ:
+Q: What is the best marketing for HVAC companies?
+A: A strong Google Business Profile with reviews, local Facebook or Google ads with a seasonal or replacement offer, and instant follow-up on every call and form usually bring the most booked jobs.
+Q: How do HVAC companies get more leads in the off season?
+A: Promote maintenance plans, replacement offers for older systems and financing for installs, and follow up with past customers before the next season starts.
+Q: Do Facebook ads work for HVAC companies?
+A: Yes, when the ad has a clear offer and the form qualifies system age, homeownership and timeline. Facebook works well for replacement and tune-up offers.
+Q: How can HVAC companies stop losing calls?
+A: Use missed call text back so every unanswered call gets a text within seconds, and answer web leads automatically with a text and booking link.
+Q: When should HVAC companies start seasonal marketing?
+A: Before demand peaks. Campaigns, pages and follow-up should be live before the first heat wave or cold snap in your area.
 
 ### Sales Funnel Examples: 8 Funnels and What They Achieved
 https://milliondollarfunnels.us/blog/sales-funnel-examples
+Published 2026-11-25
 
-A sales funnel is the set of steps that moves a buyer from first click to purchase or booked call. The best examples are simple: one offer, one page with one action, and fast follow-up. Below are eight funnel types we have built for clients, how each one works and the results published on this site.
+Short answer: A sales funnel is the set of steps that moves a buyer from first click to purchase or booked call. The best examples are simple: one offer, one page with one action, and fast follow-up. Below are eight funnel types we have built for clients, how each one works and the results published on this site.
+
+Sales funnel examples at a glance:
+Funnel type | Steps | Published result
+Low ticket funnel | Ad, sales page, checkout, upsell, follow-up | 13,630 sales, $847,307 revenue, 3.32 ROAS
+VSL funnel | Ad, video sales letter, qualification, booked call | $1,520,000 for one offer in 19 months
+Lead generation funnel | Ad, short qualifying form, instant follow-up | 10,172 mortgage leads in one month at $8.06
+Webinar funnel | Registration page, reminders, live or replay, offer | 1,515 registrations at a 27.01% opt-in rate
+Prepaid consult funnel | Local ad, pay-and-book page, reminders | 44 prepaid chiropractic consults in six days
+Quote funnel | Ad, job details and photos, booking text | 211 home-service leads in 7 days at $11.27
+Long-form education funnel | Long sales page, quiz, checkout, upsell | Live example on our funnels page
+Consult-first funnel | Proof page, application, private consult booking | Live example on our funnels page
+1. Low ticket funnel: 13,630 sales:
+A coaching client was pitching a high-ticket program to cold audiences and it was not working. We built a low ticket front end: an ad, a short sales page, a checkout with an order bump, an upsell and automated follow-up. The funnel sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend. Read the coaching case study or see our low ticket funnels.
+2. VSL funnel: $1.52M for one offer:
+A video sales letter explains the problem, the solution and the offer, then sends qualified viewers to book a call. For one high-ticket offer, a VSL funnel with qualification and automated email and SMS follow-up reached $1,520,000 in 19 months. See the $1.52M case study and our VSL funnels.
+3. Lead generation funnel: 10,172 leads in a month:
+Eight Meta Ads campaigns sent loan shoppers to a short qualifying funnel, and every lead got a text and email within seconds. In one month that produced 10,172 mortgage leads at $8.06 each. The full breakdown is on the mortgage lead generation page, and the general model is explained in what is a lead generation funnel.
+4. Webinar funnel: 27.01% opt-in rate:
+A webinar registration page in ClickFunnels had 5,610 unique visitors and 1,515 registrations, a 27.01% opt-in rate. A separate agency webinar funnel brought 1,018 sign-ups at $4.50 each on Meta Ads. Both receipts are on the work proof page. See our webinar funnels.
+5. Prepaid consult funnel: 44 consults in six days:
+Instead of a free exam, a US chiropractic clinic offered a low-cost prepaid first visit, promoted with local Meta Ads and booked through a pay-and-book page with reminders. In six days it sold 44 prepaid consults worth $6,153 on $1,714 of ad spend. See chiropractic marketing.
+6. Quote funnel: 211 leads in 7 days:
+Home-service buyers want a price, so the funnel asks for the job details and photos, then texts back to book the estimate. A Florida home-services company got 211 website leads in one week at $11.27 each, and a pressure washing company got 167 leads in a month at $13.37. See home improvement lead generation and pressure washing leads.
+7. Long-form education funnel:
+For Love My Invention, a long-form page explains the path from idea to drawings to patents, then a quiz qualifies inventors before checkout and an upsell. Long-form works when buyers need education before they trust the offer. You can scroll through it on our funnels page.
+8. Consult-first funnel:
+For ROWAN Executive Protection, the funnel leads with credibility and proof, then a short application and a private consult booking. Pricing is discussed in the consult, after the proof, because high-value buyers want a conversation first. It is also on our funnels page.
+What the best sales funnel examples have in common:
+1. One offer for one audience, explained on the first screen.
+2. One action per page: buy, book or apply.
+3. Proof placed where the buyer hesitates.
+4. Follow-up within seconds by text and email.
+5. Tracking on every step, so the weakest step gets fixed first.
+If you want one of these built for your offer, see our sales funnel agency page for prices and process.
+
+FAQ:
+Q: What is an example of a sales funnel?
+A: A low ticket funnel is a common example: an ad leads to a short sales page, then a checkout with an order bump, an upsell and automated email follow-up. One we built sold 13,630 times.
+Q: What are the main types of sales funnels?
+A: Low ticket, VSL, webinar, application, lead generation, quote and consult funnels. The right type depends on your price point and how much trust the buyer needs before acting.
+Q: Which sales funnel is best for service businesses?
+A: Local service businesses usually do best with a lead generation or quote funnel and instant follow-up. High-ticket services usually need a VSL or application funnel that ends in a booked call.
+Q: How many steps should a sales funnel have?
+A: As few as the buyer needs. Most working funnels have three to five steps: the ad, the page, the action, the confirmation and the follow-up.
+Q: How much does it cost to build a sales funnel?
+A: Our published funnel packages are $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite. Ad spend and software are paid separately.
 
 ### Chiropractic Marketing Ideas: 10 Ways to Get New Patients
 https://milliondollarfunnels.us/blog/chiropractic-marketing-ideas
+Published 2026-11-25
 
-The chiropractic marketing ideas that work best combine a clear new-patient offer, local ads aimed at real pain points, a strong Google Business Profile and fast follow-up. A prepaid first visit is the strongest single idea we have tested: one US clinic sold 44 prepaid consults in six days with it.
+Short answer: The chiropractic marketing ideas that work best combine a clear new-patient offer, local ads aimed at real pain points, a strong Google Business Profile and fast follow-up. A prepaid first visit is the strongest single idea we have tested: one US clinic sold 44 prepaid consults in six days with it.
+
+10 chiropractic marketing ideas:
+1. Offer a prepaid or low-cost first visit instead of a free exam.
+2. Run local Facebook and Instagram ads about back pain, neck pain and sciatica.
+3. Keep your Google Business Profile complete, with photos and fresh reviews.
+4. Ask every happy patient for a review at the right moment.
+5. Use a short video from the doctor in your ads and on the booking page.
+6. Send reminder texts and emails before every first visit.
+7. Reply to every new inquiry within minutes, and text back missed calls.
+8. Build a simple booking page with one offer and one action.
+9. Track cost per booked and attended consult, not just cost per lead.
+10. Follow up with people who booked but did not attend.
+1. A prepaid first visit instead of a free exam:
+Free exams fill the calendar with people who never arrive. A small prepaid offer filters for intent and pays for the ads. One US clinic used a low-cost prepaid first visit, local Meta Ads and a pay-and-book page with reminders, and sold 44 prepaid consults worth $6,153 on $1,714 of ad spend in six days. The receipt is on our chiropractic marketing page.
+2. Local Facebook and Instagram ads:
+Facebook and Instagram let you reach adults in your service radius and speak to specific problems. Ads about one condition, such as sciatica or neck pain from desk work, usually outperform general wellness messages. Keep the claims modest: Meta does not allow ads that imply a person has a medical condition.
+3 and 4. Google Business Profile and reviews:
+Many new patients search on Google Maps first. A complete profile with your hours, services, photos and recent reviews helps you show up and helps people choose you. Ask for a review after a visit where the patient tells you they feel better, and make it easy with a direct link.
+5. A short video from the doctor:
+People choose a chiropractor they trust. A one-minute video where the doctor explains who they help and what the first visit includes can be used in ads and on the booking page.
+6 and 7. Reminders and fast replies:
+Booked patients forget. Confirmation and reminder texts reduce no-shows. Speed matters before the booking too: an inquiry that waits hours often books somewhere else. Missed call text back sends a text within seconds when the front desk cannot answer, and our speed to lead guide explains why response time matters.
+8. A simple booking page:
+Send ad traffic to a page with one offer and one action, not to your homepage. Show what the first visit includes, the price, where you are and a calendar. Our landing page design service builds these pages for paid traffic.
+9 and 10. Measure attended consults and follow up:
+Cost per lead can look good while the schedule stays empty. Track cost per booked consult and per attended consult, then follow up with every no-show by text the same day. These two habits usually decide whether marketing pays for itself.
+Idea | Main benefit | Effort
+Prepaid first visit | Fewer no-shows, ads pay for themselves | Low
+Local Facebook ads | New patients in your radius | Medium
+Google Business Profile and reviews | More calls from Maps searches | Low
+Doctor video | Trust before the first visit | Low
+Reminders and fast replies | More booked patients show up | Low once automated
+Simple booking page | Higher conversion from ads | Medium
+Tracking attended consults | Know which ads bring patients | Low
+
+FAQ:
+Q: What is the best marketing for chiropractors?
+A: A strong Google Business Profile with reviews, plus local Facebook and Instagram ads with a prepaid or low-cost first-visit offer and fast follow-up, usually brings the steadiest flow of new patients.
+Q: How can a chiropractor get more patients fast?
+A: Run a local ad with a clear prepaid first-visit offer, send it to a simple booking page and answer every inquiry within minutes. One clinic sold 44 prepaid consults in six days this way.
+Q: Do Facebook ads work for chiropractors?
+A: Yes, when the offer is specific and the follow-up is fast. Keep ad claims modest, because Meta does not allow ads that imply a person has a medical condition.
+Q: Should a chiropractor offer a free first visit?
+A: We usually recommend a small paid offer instead. People who pay up front are more likely to attend, and the revenue helps cover the ad spend.
+Q: How do chiropractors reduce no-shows?
+A: Prepaid bookings, confirmation and reminder texts, and a same-day follow-up for anyone who misses the appointment.
 
 ### Sales Funnel vs. Marketing Funnel: What Is the Difference?
 https://milliondollarfunnels.us/blog/sales-funnel-vs-marketing-funnel
+Published 2026-11-24
 
-A marketing funnel attracts strangers and turns them into leads, using ads, content and a lead magnet or offer. A sales funnel takes those leads and turns them into paying customers, using a sales page, a call or a checkout, and follow-up. The marketing funnel ends where the sales funnel starts: when someone becomes a lead.
+Short answer: A marketing funnel attracts strangers and turns them into leads, using ads, content and a lead magnet or offer. A sales funnel takes those leads and turns them into paying customers, using a sales page, a call or a checkout, and follow-up. The marketing funnel ends where the sales funnel starts: when someone becomes a lead.
+
+What is the difference between a sales funnel and a marketing funnel?:
+The difference is the job each one does. A marketing funnel creates demand and captures contact details. A sales funnel converts that demand into revenue. Most small businesses need both, connected, so no lead is lost in the hand-off between them.
+ | Marketing funnel | Sales funnel
+Goal | Turn strangers into leads | Turn leads into customers
+Starts with | An ad, post, video or search result | A new lead or a booked call
+Main steps | Attention, interest, opt-in | Offer, objection handling, purchase or booking
+Typical pages | Landing page, lead magnet, quiz | Sales page, VSL, application, checkout, calendar
+Owned by | Marketing | Sales, or the funnel itself when it sells online
+Key metrics | Cost per lead, opt-in rate | Booked call rate, close rate, revenue per lead
+How the two funnels connect:
+1. Marketing gets attention with ads, content or search.
+2. A landing page with one offer turns visitors into leads.
+3. Instant follow-up by text and email starts the sales funnel.
+4. The sales funnel presents the offer, answers objections and asks for the purchase or call.
+5. Reminders and follow-up bring back people who did not decide yet.
+The most common leak is between steps 2 and 3. A lead that waits hours for a reply often buys elsewhere, which is why we connect both funnels with speed to lead automation and missed call text back.
+Which one do you need first?:
+- If you get leads but few of them buy, fix the sales funnel first: the offer, the sales page or call, and follow-up.
+- If your sales process converts well but you do not get enough leads, build the marketing funnel first: the ads, the offer and the landing page.
+- If you have neither, start with one focused funnel that does both for one offer, then expand.
+A real example of both working together:
+For a mortgage client, eight Meta Ads campaigns sent loan shoppers to a short qualifying funnel with instant follow-up. That marketing funnel brought 10,172 leads in one month at $8.06 each, and the follow-up started the sales process within seconds. See the mortgage lead generation page for the receipt.
+On the sales side, a coaching client's done-for-you sales funnel sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend (case study).
+To go deeper, read sales funnel stages and what a lead generation funnel is.
+
+FAQ:
+Q: What is the difference between a sales funnel and a marketing funnel?
+A: A marketing funnel turns strangers into leads with ads, content and an offer. A sales funnel turns those leads into customers with a sales page, call or checkout and follow-up.
+Q: Is a lead generation funnel a marketing funnel?
+A: Yes. A lead generation funnel is a marketing funnel built to capture leads, usually an ad, a landing page with one offer, a short form and instant follow-up.
+Q: Which comes first, the marketing funnel or the sales funnel?
+A: The marketing funnel comes first in the buyer's journey, because it creates the lead. Fix first whichever one leaks most: few leads means marketing, few buyers means sales.
+Q: Can one funnel do both?
+A: Yes. Many online funnels capture the lead and sell in one path, for example an ad, an opt-in page, a VSL and a checkout or booking page.
+Q: How much does a sales funnel cost?
+A: Our published funnel packages are $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite. Ad spend and software are paid separately.
 
 ### Funnel Builder vs. Funnel Agency: Which Do You Need?
 https://milliondollarfunnels.us/blog/funnel-builder-vs-agency
+Published 2026-11-23, updated 2026-11-29
 
-A funnel builder is software, such as GoHighLevel, ClickFunnels or Systeme.io, that lets you create landing pages, checkouts and follow-up yourself. A funnel agency (or freelance funnel builder) uses that software to plan, write, build and launch the funnel for you. Choose software if you have the time and skills to write, design and connect everything; choose an agency if your time is better spent selling and you need it working fast.
+Short answer: A funnel builder is software, such as GoHighLevel, ClickFunnels or Systeme.io, that lets you create landing pages, checkouts and follow-up yourself. A funnel agency (or freelance funnel builder) uses that software to plan, write, build and launch the funnel for you. Choose software if you have the time and skills to write, design and connect everything; choose an agency if your time is better spent selling and you need it working fast.
+
+What a funnel builder is:
+A funnel builder is a platform for building the pages and steps of a sales funnel without coding: landing pages, opt-in forms, order forms and checkouts, upsells, thank-you pages and, in most platforms, the email and SMS follow-up that runs after someone signs up. Popular options include GoHighLevel, ClickFunnels and Systeme.io; website builders such as Kajabi or Leadpages cover parts of the same job.
+The software gives you the tools. It does not give you the offer, the copy, the design decisions, the tracking setup or the follow-up strategy. Those still have to come from someone.
+What a funnel agency does:
+The phrase "funnel builder" is also used for people: freelancers and agencies who build funnels for clients inside that software. A done-for-you funnel agency usually covers the full job:
+- Strategy: choosing the funnel type for the offer and price, such as a VSL, webinar, application or low-ticket funnel.
+- Copy and design: headlines, page copy, proof and a fast, mobile-first layout.
+- Build and integrations: checkout or calendar, CRM pipeline, tags, and email and SMS follow-up.
+- Tracking and launch: pixel and analytics on every step, then improving the weakest step after launch.
+That is what our done-for-you sales funnels include, usually built in GoHighLevel or ClickFunnels.
+Funnel builder software vs. a funnel agency:
+ | Funnel builder software (DIY) | Freelance funnel builder | Funnel agency (done for you)
+Who does the work | You or your team | One person, to your brief | A team: strategy, copy, design, build, follow-up
+Main cost | Monthly software subscription plus your time | A project fee, plus the software | A project fee or retainer, plus the software
+Skills you need | Copywriting, design, automation, tracking and ads | Writing a clear brief and often the copy | Knowing your offer and your customer
+Integrations | You connect checkout, calendar, CRM and messaging | Sometimes included | Connected and tested for you
+Testing after launch | Up to you | Rarely included | Every step tracked, weakest step improved first
+Best for | Simple offers, tight budgets, people who enjoy building | A single page or a fixed, clear brief | Busy owners, high-ticket offers, paid traffic at scale
+What is the best funnel builder?:
+There is no single best funnel builder. GoHighLevel suits businesses that want funnels, CRM, SMS and booking in one account; ClickFunnels is built around sales funnels and checkouts; Systeme.io is a lower-cost all-in-one. Pick the one your team can maintain, then decide whether you build in it yourself or hire someone. Our sales funnel agency page shows published prices if you want it built for you.
+When DIY funnel builder software is the right choice:
+- Your offer is simple, such as one lead magnet or one low-priced product.
+- You are comfortable writing copy and setting up automations and tracking.
+- You are still testing whether anyone wants the offer and need to spend as little as possible.
+- You have more time than budget.
+When hiring a funnel agency makes more sense:
+- You are spending, or about to spend, real money on ads, so every step that leaks costs you directly.
+- Your offer is high-ticket and needs a VSL, webinar or application step to qualify buyers before a call.
+- Leads need fast follow-up by text and email, reminders and a CRM pipeline, not just a page.
+- Your time is worth more selling and delivering than learning software.
+For example, in one of our client receipts a ClickFunnels webinar registration page reached a 27.01% opt-in rate: 1,515 registrations from 5,610 unique visitors (the screenshot is on our work proof page). The software was the same one anyone can buy; the difference was the offer, the copy and the testing.
+Questions to ask before hiring a funnel builder:
+1. Will the funnel, ad account and CRM be in my accounts, so I own them?
+2. Who writes the copy, and is it written for my offer rather than a template?
+3. What is connected at launch: checkout or calendar, CRM, email and SMS, tracking?
+4. Can I see real results from client accounts, with dates?
+5. What happens after launch: who looks at the numbers and fixes the weakest step?
+If you want the whole path built, including ads and follow-up, see our lead generation funnels by industry or our landing page design service for single pages.
+
+FAQ:
+Q: What is the best funnel builder?
+A: There is no single best one. GoHighLevel suits businesses that want funnels, CRM and SMS in one place; ClickFunnels is built around sales funnels and checkouts; Systeme.io is a lower-cost all-in-one. Choose based on what you need to connect, not on page templates.
+Q: Is a funnel builder the same as a website builder?
+A: Not quite. Website builders are made for multi-page sites. Funnel builders are made for step-by-step paths to one action, with checkouts, upsells and follow-up built in.
+Q: Can I hire someone to build my funnel?
+A: Yes. Freelancers and agencies build funnels inside the software you choose. Check that the work is done in your own accounts and that copy, integrations and tracking are included.
+Q: How long does it take to build a sales funnel?
+A: A single landing page can be quick; a full funnel with copy, checkout or booking, CRM, follow-up and tracking takes longer. The bigger factor is usually how clear the offer is before the build starts.
 
 ### What Is a Lead Generation Funnel? Stages, Examples and Costs
 https://milliondollarfunnels.us/blog/what-is-a-lead-generation-funnel
+Published 2026-11-23
 
-A lead generation funnel is the connected path that turns strangers into booked appointments: an offer promoted with ads, a short page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM that tracks each lead back to the ad that produced it. It is built to produce enquiries for a service, not to sell a product online.
+Short answer: A lead generation funnel is the connected path that turns strangers into booked appointments: an offer promoted with ads, a short page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM that tracks each lead back to the ad that produced it. It is built to produce enquiries for a service, not to sell a product online.
+
+Lead generation funnel meaning:
+A lead is someone who has shown interest and shared contact details. A lead generation funnel is the system that produces those leads in a predictable way and moves them to a conversation with your team. Service businesses use it when the sale happens on a call, at an estimate or in a consultation rather than at an online checkout.
+The five stages of a lead generation funnel:
+1. Offer: a reason to raise a hand now, such as a free inspection, a quote, a consultation or a low-cost first visit.
+2. Traffic: ads on Meta, Google or other channels, aimed at the people who can buy, in the area you serve.
+3. Capture and qualify: a landing page, quiz or form that collects contact details and the answers your team needs, such as job type, budget and timeline.
+4. Follow-up: an instant text and email, a booking link, missed call text back for phone enquiries, and reminders before the appointment.
+5. Tracking: a CRM pipeline that shows each lead's source, status and value, so you can see cost per lead, cost per appointment and revenue per campaign.
+Lead generation funnel vs. sales funnel:
+ | Lead generation funnel | Sales funnel
+Goal | An enquiry or booked appointment | A purchase
+Ends with | A call, estimate or consultation | A checkout
+Typical businesses | Home services, clinics, mortgage, local services | Courses, products, low-ticket offers
+Key metric | Cost per lead and per appointment | Cost per sale and return on ad spend
+Many businesses need both: a lead generation funnel for the first conversation and sales funnel stages behind it to turn the conversation into revenue.
+Examples from real client accounts:
+These figures come from dated ad-account screenshots on our work proof page. They show what a working lead generation funnel produced, not what yours will cost; cost per lead depends on industry, market and offer.
+Industry | Result | Cost per lead | Period
+Mortgage | 10,172 leads from 8 campaigns | $8.06 | Apr 2026
+Solar | 300 homeowner leads | $14.71 | Apr 10 to 20, 2026
+Pressure washing | 167 leads | $13.37 | Jul 2026
+Home services (Florida) | 211 website leads in 7 days | $11.27 | May 9 to 15, 2026
+See how the funnel is built for each industry on our lead generation funnels page, including HVAC, chiropractic and pressure washing.
+Why most lead generation funnels underperform:
+- Slow follow-up: leads that wait hours often book with someone else. See speed to lead.
+- No qualification: the calendar fills with people who were never a fit.
+- Shared leads: buying leads that are also sold to competitors turns every call into a price war.
+- No tracking: without a pipeline tied to each campaign, you cannot tell which spend to raise and which to cut.
+How to build one:
+Start with the offer and the qualification questions, then build the page, then the follow-up, then the tracking, and only then turn on ads. You can build it yourself in a funnel builder, or have it built for you: our done-for-you sales funnels and landing page design services cover each part.
+
+FAQ:
+Q: What is the difference between a lead generation funnel and a landing page?
+A: A landing page is one step. A lead generation funnel is the whole path: the offer and ads before the page, and the follow-up, booking and tracking after it.
+Q: How much does a lead from a lead generation funnel cost?
+A: In the client receipts above it ranged from $8.06 to $14.71 per lead, depending on industry and market. Your cost depends on your offer, area and competition.
+Q: Do I need a CRM for a lead generation funnel?
+A: Yes. Without a CRM you cannot follow up automatically or see which campaign produced which appointment and sale.
+Q: Which businesses benefit most from a lead generation funnel?
+A: Businesses that sell through a call, estimate or appointment: home services, clinics, mortgage brokers, solar installers, coaches and consultants.
 
 ### Sales Funnel Stages: Top, Middle and Bottom of the Funnel Explained
 https://milliondollarfunnels.us/blog/sales-funnel-stages
+Published 2026-11-18, updated 2026-11-26
 
-A sales funnel has four main stages: awareness (top of funnel), consideration (middle of funnel), decision (bottom of funnel) and retention. Top-of-funnel work attracts people who have never heard of you; bottom-of-funnel work converts people who are ready to buy.
+Short answer: A sales funnel has four main stages: awareness (top of funnel), consideration (middle of funnel), decision (bottom of funnel) and retention. Top-of-funnel work attracts people who have never heard of you; bottom-of-funnel work converts people who are ready to buy.
+
+What is a sales funnel?:
+A sales funnel is the path a buyer takes from first hearing about you to paying you. It usually starts with an ad, a post or a search result, moves through a page that explains one offer, and ends with a purchase or a booked call, followed by automated follow-up. Each step loses some people, so you measure every step and fix the weakest one first.
+See real sales funnel examples with published results, or how a sales funnel differs from a marketing funnel.
+The four sales funnel stages:
+1. Awareness (top of funnel, TOFU): a potential buyer notices a problem and discovers you exist, through an ad, a post, a video or a search.
+2. Consideration (middle of funnel, MOFU): they compare ways to solve the problem and decide whether you are credible, through case studies, a webinar, a VSL or a lead magnet.
+3. Decision (bottom of funnel, BOFU): they choose whether to buy from you, through a sales page, an application, a sales call or a checkout.
+4. Retention and expansion: after the first purchase, onboarding, results and follow-up turn customers into repeat buyers and referrers.
+Some models split the stages further, for example interest, evaluation and purchase, but every version describes the same journey from stranger to customer. What matters is that each stage has a clear job and a clear next step.
+Top of funnel vs. bottom of funnel:
+ | Top of funnel (TOFU) | Bottom of funnel (BOFU)
+Who is there | People who may not know they need a solution | People comparing options and ready to decide
+Goal | Attention and first contact | A purchase, application or booked call
+Typical content | Short videos, posts, ads, educational articles | Case studies, pricing, demos, sales pages, strategy calls
+Typical offer | Free content, a lead magnet or a low-cost entry offer | The core offer itself
+Main metrics | Reach, click-through rate, cost per lead | Conversion rate, show-up rate, close rate, cost per sale
+Most businesses that struggle with paid traffic are not short of top-of-funnel attention; they are leaking at the bottom. Leads arrive and are not followed up fast enough, calls are booked and not attended, or the sales page does not answer the buyer's last objections.
+What the middle of the funnel does:
+The middle of the funnel turns attention into trust. For high-ticket service businesses this is usually where a VSL, a webinar, a case study or a qualifying application sits. It filters out people who are not a fit and gives the right people enough proof to want a conversation.
+Sales funnel stages for a high-ticket service business:
+A typical path we build for coaches, consultants and agencies looks like this:
+1. Top: Meta or Google ads, or organic content, aimed at one clearly defined buyer.
+2. Middle: a VSL or webinar that explains the method and shows proof, or a low-ticket offer that turns strangers into buyers.
+3. Bottom: an application or booking page, followed by instant SMS and email follow-up and reminders so booked calls show up, see speed to lead.
+4. After the sale: onboarding, results tracking and a follow-up sequence that produces reviews, referrals and repeat purchases.
+How to measure each stage:
+- Top: cost per thousand impressions, click-through rate, cost per landing-page view.
+- Middle: opt-in rate, cost per lead (see our cost-per-lead benchmarks), video watch time or webinar attendance.
+- Bottom: application or booking rate, show-up rate, close rate, cost per acquisition.
+- Retention: refund rate, repeat purchase rate, referrals.
+Track every stage in one CRM so you can see where people drop out. Fixing the weakest stage is almost always cheaper than buying more traffic at the top.
+
+FAQ:
+Q: What is a sales funnel?
+A: A sales funnel is the path a buyer takes from first hearing about you to paying you: an ad or post, a page with one offer, a purchase or booked call, and follow-up.
+Q: Who can build a sales funnel for me?
+A: You can build one yourself with funnel builder software, or hire a sales funnel agency to plan, write, build and test it. Our published packages start at $1,497.
+Q: What are the stages of a sales funnel?
+A: Awareness (top of funnel), consideration (middle of funnel), decision (bottom of funnel) and retention. Each stage moves a prospect one step closer to buying, then to buying again.
+Q: What is the difference between top of funnel and bottom of funnel?
+A: Top of funnel reaches people who may not know they need a solution and aims for attention. Bottom of funnel serves people ready to decide and aims for a purchase, application or booked call.
+Q: What does MOFU mean?
+A: MOFU stands for middle of funnel: the consideration stage, where prospects evaluate whether you can solve their problem, often through case studies, webinars, VSLs or lead magnets.
 
 ### VSL Funnel: How a Video Sales Letter Funnel Works
 https://milliondollarfunnels.us/blog/what-is-a-vsl
+Published 2026-11-16, updated 2026-11-29
 
-A VSL, or video sales letter, is a sales video that does the job of a written sales page: it grabs attention, explains the problem, presents a solution and makes an offer with a clear call to action. It is usually placed on its own page at the centre of a sales funnel.
+Short answer: A VSL, or video sales letter, is a sales video that does the job of a written sales page: it grabs attention, explains the problem, presents a solution and makes an offer with a clear call to action. It is usually placed on its own page at the centre of a sales funnel.
+
+This guide covers the VSL funnel: the pages, steps and metrics around a video sales letter. For a deeper look at the video itself, its script and examples, see what is a VSL by our sister brand Million Dollar Media.
+VSL meaning:
+VSL stands for video sales letter. A traditional sales letter is a long piece of persuasive copy; a VSL delivers the same argument as a video, typically a person talking to camera or a sequence of slides with a voice-over. The goal is the same: move the viewer from interest to a single action, apply, book a call or buy.
+Because people will often watch what they would not read, a VSL lets a business explain an offer in depth, show proof and build trust before the prospect ever speaks to a salesperson.
+How a VSL is structured:
+Most effective VSLs follow the same broad sequence, adjusted to the offer:
+1. Hook: a specific promise or question that tells the right viewer this video is for them.
+2. Problem: the situation the viewer is in and what it is costing them.
+3. Why the usual fixes fail: the reasons common approaches do not solve it.
+4. Mechanism: the method or system that does solve it, and why it works.
+5. Proof: results, case studies, screenshots or testimonials that make the claim believable.
+6. Offer: exactly what the buyer gets, how it works and what it costs or what happens next.
+7. Call to action: one clear next step, repeated, with a reason to take it now.
+How long should a VSL be?:
+There is no single right length. A simple, lower-priced offer can be sold in a few minutes. A high-ticket coaching, consulting or done-for-you offer often needs a longer video, because the buyer has more questions to answer before they will apply. The practical rule: cover everything the buyer needs to make a decision, cut everything they do not, and use drop-off data to find where viewers lose interest.
+VSL vs. written sales page:
+- A VSL builds trust faster because the viewer sees and hears a real person.
+- A written page is easier to skim and update, and some buyers prefer to read.
+- Many high-converting pages use both: the VSL above the fold and written proof and FAQs below it.
+What is a VSL funnel?:
+A VSL funnel is the sequence of steps built around the video. A common version for high-ticket offers is: ad or email → VSL page → application or calendar booking → confirmation and reminders → sales call. For lower-priced offers the video page leads to a checkout with an order bump and upsell, followed by a delivery and follow-up sequence.
+The video only does part of the work. Viewers who watch but do not act need follow-up by email and SMS, booked calls need reminders so they show up, and every step needs tracking so you can see where people drop off. That is what our done-for-you VSL funnels include, and how one offer reached $1.52M in 19 months.
+Metrics that show whether a VSL is working:
+- Play rate: the share of page visitors who start the video.
+- Retention: where in the video viewers stop watching.
+- Call-to-action clicks: how many viewers reach and click the next step.
+- Application or checkout completion rate.
+- Show-up rate and close rate for booked calls.
+Improving the weakest of these numbers is usually cheaper than buying more traffic. A strong hook raises play rate and retention; a clearer offer raises clicks; reminders raise show-up rates. Where each number sits in the journey is covered in our guide to sales funnel stages.
+When a VSL is the right choice:
+Use a VSL when buyers need to understand something before they will buy: a new method, a premium price or a service they have not bought before. If your sales calls all start with the same explanation, that explanation probably belongs in a VSL. If your audience responds better to a scheduled event, consider a webinar funnel instead. If your offer is simple and price-driven, a short landing page will usually convert as well for far less effort.
+
+FAQ:
+Q: What does VSL stand for?
+A: VSL stands for video sales letter: a sales video that presents an offer and asks the viewer to take one action, such as booking a call or buying.
+Q: Is a VSL the same as a webinar?
+A: No. A webinar is usually longer, often live or scheduled, and teaches before it sells. A VSL is a focused, on-demand sales video placed on a single page.
+Q: Do VSLs still work?
+A: Yes, when the offer needs explaining. They work best as one part of a funnel with follow-up, not as a standalone video.
 
 ### A2P 10DLC Registration: What It Is and How to Get Approved
 https://milliondollarfunnels.us/blog/a2p-10dlc-registration
+Published 2026-11-16, updated 2026-11-26
 
-A2P 10DLC registration is the process of registering your business (the brand) and your texting use case (the campaign) with US mobile carriers through The Campaign Registry before sending business text messages from a standard 10-digit phone number. Unregistered business texts are filtered or blocked by carriers.
+Short answer: A2P 10DLC registration is the process of registering your business (the brand) and your texting use case (the campaign) with US mobile carriers through The Campaign Registry before sending business text messages from a standard 10-digit phone number. Unregistered business texts are filtered or blocked by carriers.
+
+What A2P 10DLC means:
+A2P means application-to-person: messages sent by a business system, such as a CRM, to a person's phone. 10DLC means 10-digit long code: an ordinary local US phone number, as opposed to a short code or a toll-free number. A2P 10DLC is the US carriers' framework for business texting from those local numbers.
+Under the framework, every business that texts customers from a 10-digit number must identify itself and describe how it uses SMS. Carriers use that information to decide how much traffic to allow and to filter spam.
+Why registration matters:
+Since 2023, US carriers have blocked SMS sent through unregistered 10DLC numbers. For any business that relies on text follow-up, appointment reminders, lead nurture, no-show recovery or an AI appointment setter, an unregistered or rejected campaign means messages silently fail to arrive, which wrecks your speed to lead.
+What you need before you register:
+For the brand:
+- Legal business name exactly as it appears on your tax registration
+- Business tax ID (EIN for US businesses, or the equivalent for your country)
+- Business type, industry and registered address
+- A working website that matches the business name
+- An authorised contact's name, email and phone number
+For the campaign:
+- The use case, such as customer care, appointment reminders or marketing
+- A clear description of what messages you send and why
+- Sample messages that include your business name and opt-out language
+- A description of how people opt in to receive texts, with the exact wording they agree to
+- Opt-out handling (STOP) and help handling (HELP)
+- A privacy policy that states mobile numbers and opt-in data are not shared with third parties for marketing
+The registration steps:
+1. Register the brand through your SMS provider or CRM, which submits it to The Campaign Registry for verification.
+2. Wait for brand verification. Some brands are verified quickly; others need extra vetting.
+3. Register the campaign: use case, description, sample messages, opt-in and opt-out details.
+4. Wait for carrier review of the campaign. This can take from a few days to several weeks.
+5. Attach your phone numbers to the approved campaign and send a test message.
+Brand registration vs campaign registration:
+ | Brand registration | Campaign registration
+What it identifies | Your business | How you use text messages
+Main details | Legal name, tax ID, address, website, contact | Use case, description, sample messages, opt-in and opt-out
+Reviewed by | The Campaign Registry (vetting) | The mobile carriers
+Common blocker | Name and tax ID do not match | Opt-in or sample messages unclear
+What is A2P verification?:
+A2P verification is the review your brand and campaign go through before carriers accept your texts. The registry checks that your business details are real and match each other, and carriers check that your use case, opt-in and sample messages follow their rules. Once both are approved, your numbers can send at the volume your registration allows.
+Common reasons campaigns are rejected:
+- The business name, tax ID and website do not match each other
+- The website is missing, unfinished or does not describe the business
+- The opt-in process is unclear or does not show consent language
+- The privacy policy does not cover SMS data sharing
+- Sample messages do not include the business name or opt-out instructions
+- The use case selected does not match the sample messages
+Most rejections come from mismatched or incomplete information rather than from the business itself. Fix the specific reason given, update the website or forms if needed, and resubmit.
+Do you need 10DLC registration for a lead generation funnel?:
+Yes, if the funnel texts leads in the US from a local number. Instant text replies, reminders and missed call text back all count as business texting. Register before launch, because a lead generation funnel that cannot text loses most of its speed advantage.
+A2P registration in GoHighLevel and other CRMs:
+If you text through a CRM such as GoHighLevel, registration is done inside that platform's phone settings, which pass your details to the carrier registry. The same requirements apply: matching business details, a compliant website and opt-in form, a privacy policy with SMS language, and sample messages with your name and opt-out instructions. Build the opt-in form and privacy policy before you submit, so the reviewer can see them. Our GoHighLevel team handles this as part of every install that uses SMS.
+
+FAQ:
+Q: What happens if I send texts without A2P 10DLC registration?
+A: US carriers filter or block business texts from unregistered 10-digit numbers, so most messages never arrive and your sending number can be flagged.
+Q: What is the difference between brand and campaign registration?
+A: Brand registration identifies your business: legal name, tax ID, address and website. Campaign registration describes how you text: the use case, sample messages, opt-in and opt-out.
+Q: Do I need A2P 10DLC for missed call text back?
+A: Yes. Missed call text back sends business texts from a 10-digit number, so the number must be attached to an approved A2P 10DLC campaign.
+Q: Is A2P 10DLC registration required?
+A: Yes, for businesses sending text messages to US numbers from standard 10-digit numbers. US carriers block SMS from unregistered 10DLC numbers.
+Q: How long does A2P 10DLC approval take?
+A: Brand verification can be quick, but campaign review commonly takes from a few days to several weeks, longer if the campaign is rejected and resubmitted.
+Q: Can I register as a sole proprietor?
+A: Yes. Sole proprietor registration exists for businesses without a tax ID, but it has lower sending limits and fewer numbers than a standard registration.
 
 ### Speed to Lead: Why the First Minutes Decide the Sale
 https://milliondollarfunnels.us/blog/speed-to-lead
+Published 2026-11-16, updated 2026-11-26
 
-Speed to lead is the time between a lead's enquiry and your first response. The faster you respond, the more likely you are to reach and qualify the lead; research in Harvard Business Review found that contacting leads within an hour made companies nearly seven times as likely to qualify them.
+Short answer: Speed to lead is the time between a lead's enquiry and your first response. The faster you respond, the more likely you are to reach and qualify the lead; research in Harvard Business Review found that contacting leads within an hour made companies nearly seven times as likely to qualify them.
+
+What speed to lead means:
+Every lead form, booking request or missed call starts a clock. Speed to lead measures how long it takes your business to make its first meaningful contact: a call, a text or a reply that moves the conversation forward. An automated "thanks, we'll be in touch" email does not count.
+What the research shows:
+A study published in Harvard Business Review in 2011, "The Short Life of Online Sales Leads", analysed how thousands of US companies responded to web leads. Companies that tried to contact a lead within an hour were nearly seven times as likely to qualify it as companies that waited even an hour longer, and far more likely than those that waited a day. Many companies took much longer than a day to respond at all.
+The reason is simple: when someone fills in a form, they are thinking about the problem right now. Minutes later they are back at work, talking to a competitor, or have forgotten they asked.
+Why most businesses respond slowly:
+- Leads arrive outside office hours, at night and at weekends
+- Leads land in an inbox or spreadsheet instead of a CRM that alerts someone
+- Sales staff are on calls or delivering work when the lead comes in
+- Nobody owns follow-up, so each person assumes someone else replied
+- Missed calls are never called back
+How to improve speed to lead:
+1. Measure it: record the time of each enquiry and the time of first contact in your CRM.
+2. Send every lead source into one CRM so nothing waits in an inbox.
+3. Trigger an instant SMS that starts a real conversation, not just an acknowledgement.
+4. Use missed-call text back so a call you could not answer becomes a text conversation within seconds.
+5. Alert the right person immediately and set a target response time.
+6. Use an AI appointment setter to qualify and book leads that arrive when nobody is available.
+7. Follow up several times over the following days: many leads respond on the second or third attempt.
+Missed call text back:
+Missed-call text back sends an automatic SMS to anyone whose call goes unanswered, for example: "Sorry we missed your call, this is (your business). How can we help?" It turns a lost call into a conversation that you or an assistant can continue by text. In the US, the number sending the text needs to be registered for A2P 10DLC so the message is delivered.
+Speed to lead checklist:
+Moment | What should happen | Tool
+Form submitted | Text and email within seconds, with a booking link | CRM workflow
+Call missed | Text back within seconds | Missed call text back
+No reply in minutes | A call from the team or an AI assistant | Call task or AI follow-up
+Call booked | Confirmation and reminders before the call | Calendar and SMS reminders
+No-show | Same-day text to rebook | No-show workflow
+Speed alone is not enough:
+A fast reply that says nothing useful still loses the lead. The first message should acknowledge what the person asked for, ask one easy question that moves toward qualification, and make the next step obvious, usually booking a time to talk. We build exactly this inside GoHighLevel for our clients.
+
+FAQ:
+Q: What is speed to lead in sales?
+A: Speed to lead is the time between a new lead coming in and your first reply. The shorter it is, the more likely the lead is to answer, book and buy.
+Q: How do I improve speed to lead without hiring more staff?
+A: Automate the first reply: an instant text and email with a booking link when a form comes in, missed call text back for unanswered calls, and reminders for booked calls.
+Q: What is a good speed to lead?
+A: Aim to make meaningful contact within five minutes, and never more than an hour. Automation can respond in seconds, around the clock.
+Q: How do you measure speed to lead?
+A: Subtract the time a lead was created from the time of the first real contact attempt, and track the average and the slowest cases in your CRM.
+Q: Does AI help with speed to lead?
+A: Yes. An AI appointment setter can text or call new leads within a minute, qualify them and book calls, so speed no longer depends on who is free.
 
 ## Contact
 
