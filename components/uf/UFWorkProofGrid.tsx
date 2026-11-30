@@ -12,6 +12,7 @@ import {
 import { ROUTES } from "@/lib/routes";
 import { playTick } from "@/components/audio/SoundToggle";
 import ReceiptLightbox from "./ReceiptLightbox";
+import { dims } from "@/lib/imgDims";
 
 function ProofCard({
   item,
@@ -57,7 +58,7 @@ function ProofCard({
       <div className="relative flex w-full min-h-[220px] sm:min-h-[240px] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#020617]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={item.src}
+          src={item.src} {...dims(item.src)}
           alt={`${item.niche}, ${item.metric} ${item.metricLabel}`}
           className="block h-auto w-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.025]"
           loading="lazy"

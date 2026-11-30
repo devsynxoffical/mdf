@@ -1,4 +1,5 @@
 "use client";
+import { dims } from "@/lib/imgDims";
 
 type Shot = { src: string; alt?: string; label?: string; caption?: string };
 
@@ -38,7 +39,7 @@ export default function PagePhotos({
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={item.src}
+              src={item.src} {...dims(item.src)}
               alt={item.alt || item.label || ""}
               className={imgCls}
               loading="lazy"
@@ -68,7 +69,7 @@ export default function PagePhotos({
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={item.src}
+              src={item.src} {...dims(item.src)}
               alt={item.alt || ""}
               className={imgCls}
               loading="lazy"
@@ -87,7 +88,7 @@ export default function PagePhotos({
         <figure className={`relative aspect-[16/11] overflow-hidden rounded-[24px] border md:aspect-auto md:min-h-[360px] ${frame}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={hero.src}
+            src={hero.src} {...dims(hero.src)}
             alt={hero.alt || ""}
             className={imgCls}
             loading="eager"
@@ -114,7 +115,7 @@ export default function PagePhotos({
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={item.src}
+                src={item.src} {...dims(item.src)}
                 alt={item.alt || ""}
                 className={imgCls}
                 loading="lazy"
@@ -139,7 +140,7 @@ export default function PagePhotos({
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={item.src}
+            src={item.src} {...dims(item.src)}
             alt={item.alt || item.label || ""}
             className={`${imgCls} transition duration-500 hover:scale-[1.02]`}
             loading="lazy"

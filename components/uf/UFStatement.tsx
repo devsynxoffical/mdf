@@ -52,7 +52,7 @@ const STATS = [
   },
   {
     label: "Typical time from kickoff to live traffic",
-    value: "3–4wk",
+    value: "3 to 4wk",
   },
   {
     label: "Facebook ad spend managed across 11 years",

@@ -63,7 +63,7 @@ const FAQ_DATA: FAQItem[] = [
     id: "faq-8",
     category: "Timeline & Guarantee",
     q: "What does the 1-on-1 strategy call actually cover?",
-    a: "A focused 15–20 minute live diagnostic: we review your offer, audit your current funnel and tracking, pinpoint where leads are dropping off, and show you exactly how the Million Dollar Funnel™ architecture would run in your niche.",
+    a: "A focused 15 to 20 minute live diagnostic: we review your offer, audit your current funnel and tracking, pinpoint where leads are dropping off, and show you exactly how the Million Dollar Funnel™ architecture would run in your niche.",
   },
   {
     id: "faq-9",
@@ -171,7 +171,7 @@ export default function FaqPage() {
               </div>
               <div className="border-l border-white/10 pl-3 text-center sm:text-left">
                 <p className="font-sans text-[clamp(30px,3.8vw,40px)] font-black leading-none text-amber-300">
-                  3–4 Wks
+                  3 to 4 Wks
                 </p>
                 <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-amber-300/90">
                   Go-Live Speed
@@ -362,7 +362,7 @@ export default function FaqPage() {
                 Have a unique offer or custom funnel question?
               </h3>
               <p className="mt-2 max-w-[46ch] font-sans text-[15px] text-slate-300">
-                Book a 15–20 minute strategy call, we’ll analyze your exact setup live.
+                Book a 15 to 20 minute strategy call, we’ll analyze your exact setup live.
               </p>
             </div>
             <Magnetic strength={0.2}>

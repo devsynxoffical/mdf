@@ -1436,6 +1436,596 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     cta: { label: "See home improvement lead generation", href: "/lead-generation/home-improvement" },
   },
+  {
+    slug: "how-long-does-it-take-to-build-a-sales-funnel",
+    title: "How Long Does It Take to Build a Sales Funnel? A Realistic Timeline",
+    metaTitle: "How Long Does It Take to Build a Sales Funnel?",
+    metaDescription:
+      "How long it takes to build a sales funnel, step by step: offer, copy, design, build, follow-up and launch. Most funnels launch in two to four weeks.",
+    primaryKeyword: "how long does it take to build a sales funnel",
+    published: "2026-11-30",
+    readMinutes: 7,
+    summary:
+      "A focused sales funnel usually takes about two to four weeks to build and launch when a team handles it. The time goes into the offer, the copy, the design, the build and the follow-up. The biggest delay is rarely the pages: it is an unclear offer or slow feedback and approvals.",
+    blocks: [
+      { type: "h2", text: "Sales funnel timeline at a glance" },
+      {
+        type: "table",
+        columns: ["Stage", "What happens", "What slows it down"],
+        rows: [
+          ["Offer and plan", "Who it is for, the promise, the steps and the tracking plan", "An offer that is not settled yet"],
+          ["Copy", "Headlines, page copy, VSL script, emails and texts", "Slow feedback on drafts"],
+          ["Design", "Mobile-first page design in your brand", "Missing logos, photos or proof"],
+          ["Build and connect", "Pages, checkout or calendar, CRM, follow-up", "Missing logins to tools"],
+          ["Test and launch", "Every form, payment and message tested, then traffic", "A2P 10DLC texting approval"],
+        ],
+      },
+      { type: "p", text: "In our published scope, most focused funnels launch in about two to four weeks, and a full install with traffic and follow-up is usually live on real traffic in three to four weeks." },
+      { type: "h2", text: "Who this timeline applies to" },
+      {
+        type: "p",
+        text: "This timeline fits a business with a proven offer that needs one funnel: a VSL, webinar, application, low ticket or lead generation funnel. A brand-new offer with no sales yet usually needs more time on positioning before any page is built. A single landing page is faster than a full funnel with checkout, upsells and booking.",
+      },
+      { type: "h2", text: "How a sales funnel gets built, step by step" },
+      {
+        type: "ol",
+        items: [
+          "Agree the offer, the audience and the one action the funnel must cause.",
+          "Map the steps from first click to sale or booked call, and the tracking for each step.",
+          "Write the copy for every page, email and text.",
+          "Design the pages for mobile first, with proof where buyers hesitate.",
+          "Build the pages and connect checkout or calendar, CRM and follow-up.",
+          "Test every path, then launch on real traffic and fix the weakest step first.",
+        ],
+      },
+      { type: "h2", text: "What is the fastest way to launch a funnel?" },
+      {
+        type: "p",
+        text: "Decide the offer before the build starts, send your logos, photos and proof on day one, and give the team access to your tools. If you text leads in the US, start [A2P 10DLC registration](/blog/a2p-10dlc-registration) early, because carrier approval can take longer than the build itself.",
+      },
+      { type: "h2", text: "How much does it cost to build a sales funnel?" },
+      {
+        type: "p",
+        text: "Our published packages are $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite. The full breakdown is in our guide on [how much a sales funnel costs](/blog/how-much-does-a-sales-funnel-cost).",
+      },
+      { type: "h2", text: "DIY vs done-for-you: which is faster?" },
+      {
+        type: "p",
+        text: "Building it yourself can be fast for a simple page, but slower for a full funnel, because you write, design, connect and test everything alone. A [done-for-you sales funnel](/services/done-for-you-sales-funnels) team works on copy, design and build in parallel. Compare both options in [funnel builder vs funnel agency](/blog/funnel-builder-vs-agency).",
+      },
+      { type: "h2", text: "What happens after launch?" },
+      {
+        type: "p",
+        text: "Launch is the start of the work, not the end. The first weeks show which step leaks: the ad, the page, the form or the follow-up. One coaching funnel we built went on to sell 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend, because each step kept improving ([case study](/cases/coaching-lto)). For a checklist of choosing who builds it, read [how to choose a sales funnel agency](/blog/how-to-choose-a-sales-funnel-agency).",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel)",
+          "[What is a tripwire offer?](/blog/what-is-a-tripwire-offer)",
+          "[Lead generation funnel examples](/blog/lead-generation-funnel-examples)",
+          "[How to choose a sales funnel agency](/blog/how-to-choose-a-sales-funnel-agency)",
+          "[Exclusive vs shared leads](/blog/exclusive-vs-shared-leads)",
+          "[About Million Dollar Funnel](/about)",
+          "[Sales funnel FAQ](/faq)",
+          "[All funnel and lead generation guides](/blog)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "How long does it take to build a sales funnel?",
+        a: "A focused sales funnel usually takes about two to four weeks to build and launch when a team handles it. A single landing page is faster, while a full funnel with checkout, upsells, booking, CRM and follow-up takes longer, especially if the offer is not settled yet.",
+      },
+      {
+        q: "What slows down a sales funnel build?",
+        a: "The most common delays are an unclear offer, slow feedback on copy, missing logos, photos or proof, missing logins to your tools, and waiting for A2P 10DLC texting approval. Settling the offer and sending assets on day one removes most of these delays.",
+      },
+      {
+        q: "Can a sales funnel be built in one week?",
+        a: "A single landing page with a form can sometimes be built in a week if the offer, copy and assets are ready. A complete funnel with copy written from scratch, checkout or booking, CRM, follow-up and testing usually needs two to four weeks to be done properly.",
+      },
+      {
+        q: "How long does it take for a sales funnel to work?",
+        a: "Most funnels need a few weeks of real traffic before the numbers are reliable. During that time you watch each step, from the ad to the sale, and fix the step where most people drop off. Results depend on the offer, the market and the traffic you send.",
+      },
+      {
+        q: "Is it faster to build a funnel myself or hire a team?",
+        a: "Building it yourself can be quick for a simple page if you already know the software. For a full funnel, a team is usually faster because copy, design and build happen at the same time, and integrations and tracking are connected and tested for you.",
+      },
+    ],
+    cta: { label: "See done-for-you sales funnels", href: "/services/done-for-you-sales-funnels" },
+  },
+  {
+    slug: "how-to-choose-a-sales-funnel-agency",
+    title: "How to Choose a Sales Funnel Agency: 8 Questions to Ask",
+    metaTitle: "How to Choose a Sales Funnel Agency: 8 Questions",
+    metaDescription:
+      "How to choose a sales funnel agency: 8 questions to ask about results, ownership, copy, integrations, tracking, pricing and what happens after launch.",
+    primaryKeyword: "how to choose a sales funnel agency",
+    published: "2026-11-30",
+    readMinutes: 7,
+    summary:
+      "To choose a sales funnel agency, ask for real results from client accounts with dates, confirm the funnel will be built in your own accounts, check that copy, integrations and tracking are included, see published prices, and ask what happens after launch. A good agency improves the funnel after it goes live.",
+    blocks: [
+      { type: "h2", text: "8 questions to ask a sales funnel agency" },
+      {
+        type: "ol",
+        items: [
+          "Can I see real results from client accounts, with dates?",
+          "Will the funnel, ad account and CRM be built in my accounts?",
+          "Who writes the copy, and is it written for my offer?",
+          "What is connected at launch: checkout or calendar, CRM, email and SMS?",
+          "How is every step tracked, and who reviews the numbers?",
+          "What does it cost, and what is not included?",
+          "How long until launch, and what do you need from me?",
+          "What happens after launch?",
+        ],
+      },
+      { type: "h2", text: "What good and weak answers look like" },
+      {
+        type: "table",
+        columns: ["Question", "Good answer", "Warning sign"],
+        rows: [
+          ["Results", "Dated screenshots and case studies", "Only testimonials, no numbers"],
+          ["Ownership", "Built in your own accounts", "The agency keeps the funnel and data"],
+          ["Copy", "Written for your offer and buyer", "A template with your logo"],
+          ["Integrations", "Checkout, CRM and follow-up connected and tested", "You connect them yourself"],
+          ["Tracking", "Every step measured, weakest step fixed first", "No reporting after launch"],
+          ["Pricing", "Clear packages or a fixed scope", "Price only after a long sales process"],
+        ],
+      },
+      { type: "h2", text: "Who should hire a sales funnel agency?" },
+      {
+        type: "p",
+        text: "An agency makes sense when your offer already sells, your time is better spent selling than building pages, and you want the funnel working within weeks. If your offer is still unproven, or you enjoy building and have the time, [funnel builder software](/blog/funnel-builder-vs-agency) may be the better first step.",
+      },
+      { type: "h2", text: "How a good agency works with you" },
+      {
+        type: "ol",
+        items: [
+          "A short call to understand the offer, the buyer and current results.",
+          "A clear scope: funnel type, pages, integrations, timeline and price.",
+          "Copy and design drafts you review before the build.",
+          "Build, connect and test in your accounts.",
+          "Launch on real traffic and a regular review of the numbers.",
+        ],
+      },
+      { type: "h2", text: "How much does a sales funnel agency cost?" },
+      {
+        type: "p",
+        text: "Prices vary widely between agencies. Ours are published: $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite, with ad spend and software paid separately. See [how much a sales funnel costs](/blog/how-much-does-a-sales-funnel-cost) for what each includes, and [how long it takes to build a sales funnel](/blog/how-long-does-it-take-to-build-a-sales-funnel) for the timeline.",
+      },
+      { type: "h2", text: "What proof should an agency show?" },
+      {
+        type: "p",
+        text: "Ask for results tied to a date and a real account. For example, our published results include a coaching funnel that sold 13,630 times at a 3.32 return on ad spend, an offer that reached $1,520,000 in 19 months, and 10,172 mortgage leads in one month at $8.06 each. Every receipt is on our [work proof page](/work-proof). See the full process on our [sales funnel agency](/sales-funnel-agency) page.",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[How long does it take to build a sales funnel?](/blog/how-long-does-it-take-to-build-a-sales-funnel)",
+          "[VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel)",
+          "[Exclusive vs shared leads](/blog/exclusive-vs-shared-leads)",
+          "[Lead generation funnel examples](/blog/lead-generation-funnel-examples)",
+          "[What is a tripwire offer?](/blog/what-is-a-tripwire-offer)",
+          "[About Million Dollar Funnel](/about)",
+          "[Sales funnel FAQ](/faq)",
+          "[All funnel and lead generation guides](/blog)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "How do I choose a sales funnel agency?",
+        a: "Ask for real results from client accounts with dates, confirm the funnel is built in your own accounts, check that copy, integrations and tracking are included, compare clear prices, and ask what happens after launch. An agency that cannot answer these clearly is a risk.",
+      },
+      {
+        q: "What should a sales funnel agency include?",
+        a: "A full-service agency should include strategy, copy, design, the build, checkout or booking, CRM and email and SMS follow-up, and tracking on every step. Ask whether testing and improvements after launch are included, because that is where most of the results come from.",
+      },
+      {
+        q: "Should I own my sales funnel?",
+        a: "Yes. The pages, automations, ad account and CRM data should be in your own accounts, so the funnel keeps working if you stop working with the agency. Ask this before you sign, because some agencies build in their own accounts and keep the data.",
+      },
+      {
+        q: "What are red flags when hiring a funnel agency?",
+        a: "Watch for testimonials with no numbers, results without dates, funnels built in the agency's own accounts, templates with your logo instead of copy written for your offer, no tracking after launch, and prices that only appear after a long sales process.",
+      },
+      {
+        q: "Is a funnel agency better than a freelancer?",
+        a: "A freelancer can be a good fit for a single page or a clear brief. An agency is usually better for a full funnel, because strategy, copy, design, integrations, follow-up and testing are handled by one team instead of being split between several people.",
+      },
+    ],
+    cta: { label: "See our sales funnel agency", href: "/sales-funnel-agency" },
+  },
+  {
+    slug: "vsl-funnel-vs-webinar-funnel",
+    title: "VSL Funnel vs Webinar Funnel: Which Sells Your Offer Better?",
+    metaTitle: "VSL Funnel vs Webinar Funnel: Which Should You Use?",
+    metaDescription:
+      "VSL funnel vs webinar funnel: how each works, costs, show-up rates and which fits your offer, with real results from our client accounts.",
+    primaryKeyword: "vsl funnel vs webinar funnel",
+    published: "2026-11-30",
+    readMinutes: 7,
+    summary:
+      "A VSL funnel sells with a recorded video people watch any time, so it works around the clock with no show-up problem. A webinar funnel sells through a scheduled or replayed event, which builds more trust but depends on show-up rates. Choose a VSL for simpler offers and a webinar when buyers need more teaching.",
+    blocks: [
+      { type: "h2", text: "VSL funnel vs webinar funnel at a glance" },
+      {
+        type: "table",
+        columns: ["", "VSL funnel", "Webinar funnel"],
+        rows: [
+          ["How it sells", "One recorded video sales letter", "A live or replayed teaching session"],
+          ["When people watch", "Any time, right after the click", "At a set time, or a replay"],
+          ["Main risk", "Viewers leave before the offer", "Registrants do not show up"],
+          ["Key numbers", "Watch time, click to the next step", "Registration rate, show-up rate"],
+          ["Best for", "Clear offers, cold traffic at scale", "Offers that need teaching and trust"],
+          ["Next step", "Application, call or checkout", "Call, application or checkout after the event"],
+        ],
+      },
+      { type: "h2", text: "How does a VSL funnel work?" },
+      {
+        type: "ol",
+        items: [
+          "An ad sends people to a page with one video sales letter.",
+          "The video explains the problem, the method and the offer.",
+          "Interested viewers apply, book a call or buy.",
+          "Email and text follow-up brings back people who did not act.",
+        ],
+      },
+      {
+        type: "p",
+        text: "One offer we worked on reached $1,520,000 in 19 months with a VSL funnel, qualification and automated follow-up ([case study](/cases/1-52m-case-study)). See our [VSL funnel](/services/vsl-funnels) service for how we build them.",
+      },
+      { type: "h2", text: "How does a webinar funnel work?" },
+      {
+        type: "ol",
+        items: [
+          "An ad sends people to a registration page.",
+          "Reminder emails and texts bring registrants to the event.",
+          "The webinar teaches, builds trust and makes the offer.",
+          "A replay and follow-up catch people who missed it.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Registration pages can convert well: one ClickFunnels page in our receipts reached a 27.01% opt-in rate, 1,515 registrations from 5,610 unique visitors (Apr 1 to May 4, 2026). See our [webinar funnel](/services/webinar-funnels) service.",
+      },
+      { type: "h2", text: "Which one should you choose?" },
+      {
+        type: "ul",
+        items: [
+          "Choose a VSL funnel if your offer can be explained in one video and you want to scale cold traffic without scheduling events.",
+          "Choose a webinar funnel if buyers need teaching and trust before they act, or your offer is new to the market.",
+          "Use both when it fits: a webinar to learn which message sells, then a VSL built from the best parts.",
+        ],
+      },
+      { type: "h2", text: "What does each one cost to build?" },
+      {
+        type: "p",
+        text: "Both use the same building blocks: pages, copy, checkout or booking and follow-up. Our published funnel packages run from $1,497 to $4,997. See [how much a sales funnel costs](/blog/how-much-does-a-sales-funnel-cost) and [how long it takes to build a sales funnel](/blog/how-long-does-it-take-to-build-a-sales-funnel).",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[What is a tripwire offer?](/blog/what-is-a-tripwire-offer)",
+          "[How to choose a sales funnel agency](/blog/how-to-choose-a-sales-funnel-agency)",
+          "[Sales funnel examples](/blog/sales-funnel-examples)",
+          "[How long does it take to build a sales funnel?](/blog/how-long-does-it-take-to-build-a-sales-funnel)",
+          "[All funnel and lead generation guides](/blog)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is the difference between a VSL funnel and a webinar funnel?",
+        a: "A VSL funnel sells with one recorded video that people can watch any time, then sends them to apply, book or buy. A webinar funnel sells through a scheduled or replayed teaching session, which builds more trust but needs reminders to get registrants to show up.",
+      },
+      {
+        q: "Which converts better, a VSL or a webinar?",
+        a: "Neither wins every time. A VSL often works better for clear offers and cold traffic because there is no show-up step. A webinar often works better when buyers need teaching and trust first. Test with your own offer and judge by cost per sale, not by opt-ins alone.",
+      },
+      {
+        q: "How long should a VSL be compared with a webinar?",
+        a: "A VSL is usually shorter, long enough to explain the problem, the method and the offer. A webinar is longer because it teaches before it sells. The right length is the shortest one that answers the buyer's main questions and objections.",
+      },
+      {
+        q: "Can I turn a webinar into a VSL?",
+        a: "Yes. Many businesses run a webinar first to learn which message, stories and objections matter most, then build a VSL from the parts that sold. The VSL can then run around the clock without scheduling live events, and the webinar can stay as a deeper option for warm leads.",
+      },
+      {
+        q: "Do VSL and webinar funnels need follow-up?",
+        a: "Yes. Most people do not buy on the first visit. Email and text follow-up, reminders before calls and events, and a replay or second chance to watch bring back many of the people who were interested but did not act right away, which lowers your cost per sale.",
+      },
+    ],
+    cta: { label: "See VSL funnels", href: "/services/vsl-funnels" },
+  },
+  {
+    slug: "lead-generation-funnel-examples",
+    title: "Lead Generation Funnel Examples: 5 Real Funnels With Results",
+    metaTitle: "Lead Generation Funnel Examples: 5 Real Funnels",
+    metaDescription:
+      "Five lead generation funnel examples from real client accounts: mortgage, home services, solar, pressure washing and chiropractic, with cost per lead.",
+    primaryKeyword: "lead generation funnel examples",
+    published: "2026-11-30",
+    readMinutes: 7,
+    summary:
+      "Good lead generation funnel examples share one pattern: a clear offer in the ad, a short page or form that asks only what is needed, and a text or email within minutes. Below are five real funnels from our client accounts, from 10,172 mortgage leads at $8.06 to 44 prepaid chiropractic consults in six days.",
+    blocks: [
+      { type: "h2", text: "5 lead generation funnel examples at a glance" },
+      {
+        type: "table",
+        columns: ["Industry", "Offer and steps", "Published result", "Period"],
+        rows: [
+          ["Mortgage", "Loan offer, qualifying funnel, instant follow-up", "10,172 leads at $8.06", "Apr 2026"],
+          ["Home services", "Project ads, quote form with photos, text back", "211 leads at $11.27", "May 9 to 15, 2026"],
+          ["Solar", "Homeowner questions, fast follow-up", "300 leads at $14.71", "Apr 10 to 20, 2026"],
+          ["Pressure washing", "Seasonal offer, quote form, text back", "167 leads at $13.37", "Jul 2026"],
+          ["Chiropractic", "Prepaid first visit, pay-and-book page, reminders", "44 prepaid consults", "Jun 28 to Jul 3, 2026"],
+        ],
+      },
+      { type: "h2", text: "1. Mortgage lead generation funnel" },
+      {
+        type: "p",
+        text: "Eight Meta Ads campaigns sent loan shoppers to a short qualifying funnel, and every lead got a text and email within seconds. In one month it produced 10,172 leads at $8.06 each in the client's own ad account. See [funnels for mortgage brokers](/lead-generation/mortgage).",
+      },
+      { type: "h2", text: "2. Home services quote funnel" },
+      {
+        type: "p",
+        text: "Project-specific ads sent homeowners to a quote form that asked for the job and photos, then a text booked the estimate. A Florida home-services company got 211 leads in 7 days at $11.27 each. More in [how to get home improvement leads](/blog/how-to-get-home-improvement-leads).",
+      },
+      { type: "h2", text: "3. Solar homeowner funnel" },
+      {
+        type: "p",
+        text: "Local ads asked a few qualifying questions about the home and the bill, and fast follow-up booked the consultation. The campaign brought 300 homeowner leads at $14.71 each. See [funnels for solar companies](/lead-generation/solar).",
+      },
+      { type: "h2", text: "4. Pressure washing quote funnel" },
+      {
+        type: "p",
+        text: "A seasonal offer and a quick quote form with photos brought 167 residential and commercial leads at $13.37 each in 30 days. See [pressure washing leads](/lead-generation/pressure-washing).",
+      },
+      { type: "h2", text: "5. Chiropractic prepaid consult funnel" },
+      {
+        type: "p",
+        text: "Instead of a free exam, the clinic sold a low-cost prepaid first visit through a pay-and-book page with reminders: 44 prepaid consults and $6,153 in revenue on $1,714 of ad spend in six days. See [chiropractic marketing](/lead-generation/chiropractic).",
+      },
+      { type: "h2", text: "What do these lead generation funnels have in common?" },
+      {
+        type: "ol",
+        items: [
+          "One specific offer per funnel.",
+          "A short page or form that asks only what the team needs.",
+          "A text and email to every lead within minutes.",
+          "Campaigns in the client's own ad account, so every lead is exclusive.",
+          "Tracking on every step, from cost per lead to booked appointment.",
+        ],
+      },
+      {
+        type: "p",
+        text: "To build one, follow [how to create a lead generation funnel](/blog/how-to-create-a-lead-generation-funnel), compare [cost per lead by industry](/blog/cost-per-lead-by-industry), or see our [lead generation funnels](/lead-generation) by industry.",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[Exclusive vs shared leads](/blog/exclusive-vs-shared-leads)",
+          "[HVAC marketing ideas](/blog/hvac-marketing-ideas)",
+          "[Chiropractic marketing ideas](/blog/chiropractic-marketing-ideas)",
+          "[How to choose a sales funnel agency](/blog/how-to-choose-a-sales-funnel-agency)",
+          "[All funnel and lead generation guides](/blog)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is an example of a lead generation funnel?",
+        a: "A common example is a Meta ad with a clear offer, a short form that asks a few qualifying questions, and an instant text and email to every lead. One mortgage funnel built this way brought 10,172 leads in one month at $8.06 each.",
+      },
+      {
+        q: "What makes a lead generation funnel work?",
+        a: "A specific offer, a short page or form, follow-up within minutes, and tracking on every step. Funnels that run in the business's own ad account also keep every lead exclusive, so the business is not competing with others for the same person.",
+      },
+      {
+        q: "Which industries use lead generation funnels?",
+        a: "Mortgage, home services, solar, pressure washing, chiropractic, coaching and many B2B services use them. The structure stays the same: an offer, a short page or form and fast follow-up. What changes is the offer, the qualifying questions and the follow-up script for each industry and buyer.",
+      },
+      {
+        q: "How much does a lead from a funnel cost?",
+        a: "It depends on the industry, the offer and the area. In our published examples, cost per lead ranged from $8.06 for mortgage to $14.71 for solar. Judge every funnel on cost per booked appointment and per sale, not cost per lead alone.",
+      },
+      {
+        q: "Is a lead form better than a landing page?",
+        a: "A lead form inside the ad can be cheaper per lead, while a landing page usually brings better-informed leads because people read the offer first. Many businesses test both and keep the one with the lowest cost per booked appointment.",
+      },
+    ],
+    cta: { label: "See lead generation funnels by industry", href: "/lead-generation" },
+  },
+  {
+    slug: "what-is-a-tripwire-offer",
+    title: "What Is a Tripwire Offer? How Low Ticket Offers Fund Your Ads",
+    metaTitle: "What Is a Tripwire Offer? Low Ticket Offers Explained",
+    metaDescription:
+      "A tripwire offer is a low-priced first purchase that turns cold traffic into buyers and helps pay for ads. How it works, examples and real results.",
+    primaryKeyword: "what is a tripwire offer",
+    published: "2026-11-30",
+    readMinutes: 6,
+    summary:
+      "A tripwire offer is a low-priced first purchase, such as a short course, template or paid workshop, that turns a cold visitor into a buyer. The revenue helps pay for the ads, and every buyer becomes a warm lead for your main offer. It sits at the front of a low ticket funnel.",
+    blocks: [
+      { type: "h2", text: "How does a tripwire offer work?" },
+      {
+        type: "ol",
+        items: [
+          "An ad promotes one small, specific result at a low price.",
+          "A short sales page explains the offer.",
+          "Checkout adds an order bump, a small extra at a low price.",
+          "An upsell offers the next step right after purchase.",
+          "Follow-up moves buyers toward your main offer or a call.",
+        ],
+      },
+      { type: "h2", text: "Tripwire offer examples from our client accounts" },
+      {
+        type: "table",
+        columns: ["Offer", "Published result", "Source"],
+        rows: [
+          ["Coaching low ticket funnel", "13,630 sales, $847,307 revenue, 3.32 ROAS", "Coaching case study"],
+          ["Paid webinar with a $5 ticket", "800 paid registrants at $4.34 each on $3,472 ad spend", "Work proof receipt"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The coaching client had been pitching a high-ticket program to cold audiences. A low ticket front end turned cold traffic into buyers first ([case study](/cases/coaching-lto)). The paid webinar asked people to pay $5 to register, which filtered for intent ([work proof](/work-proof)).",
+      },
+      { type: "h2", text: "Who is a tripwire offer for?" },
+      {
+        type: "p",
+        text: "It fits coaches, course creators and service businesses with a bigger offer behind it, and enough traffic to make small sales add up. It is a poor fit when there is no main offer to move buyers toward, because the low price alone rarely pays the bills.",
+      },
+      { type: "h2", text: "Tripwire offer vs free lead magnet" },
+      {
+        type: "table",
+        columns: ["", "Tripwire offer", "Free lead magnet"],
+        rows: [
+          ["Price", "Low, paid at checkout", "Free"],
+          ["Who you get", "Buyers", "Subscribers"],
+          ["Cost per lead", "Higher", "Lower"],
+          ["Helps pay for ads", "Yes", "No"],
+          ["Best for", "Offers with a main program behind them", "Building a list quickly"],
+        ],
+      },
+      { type: "h2", text: "How do you build a tripwire funnel?" },
+      {
+        type: "p",
+        text: "You need a sales page, a checkout with an order bump, one upsell and email follow-up. Our [low ticket funnel](/services/low-ticket-funnels) service builds all of it. See [how long it takes to build a sales funnel](/blog/how-long-does-it-take-to-build-a-sales-funnel) and [sales funnel examples](/blog/sales-funnel-examples) for other funnel types.",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel)",
+          "[How to choose a sales funnel agency](/blog/how-to-choose-a-sales-funnel-agency)",
+          "[How much does a sales funnel cost?](/blog/how-much-does-a-sales-funnel-cost)",
+          "[Sales funnel vs marketing funnel](/blog/sales-funnel-vs-marketing-funnel)",
+          "[Sales funnel FAQ](/faq)",
+          "[All funnel and lead generation guides](/blog)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is a tripwire offer?",
+        a: "A tripwire offer is a low-priced first purchase, such as a short course, a template or a paid workshop, that turns a cold visitor into a buyer. It sits at the front of a low ticket funnel, helps pay for the ads and creates warm leads for your main offer.",
+      },
+      {
+        q: "How much should a tripwire offer cost?",
+        a: "Low enough that people buy without much thought, and high enough to filter for real intent. In one of our client accounts, a $5 paid webinar ticket brought 800 paid registrants at $4.34 each. The right price depends on your audience and your main offer.",
+      },
+      {
+        q: "Is a tripwire the same as a low ticket offer?",
+        a: "Mostly, yes. Both describe an inexpensive first purchase. Tripwire usually refers to the first offer someone sees, while low ticket funnel describes the whole path around it: the sales page, the checkout, the order bump, the upsell and the email follow-up that moves buyers toward the main offer.",
+      },
+      {
+        q: "Do tripwire offers still work?",
+        a: "They work when the offer solves one small, urgent problem and there is a main program behind it. One coaching low ticket funnel we built sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend, because buyers kept moving to the next offer.",
+      },
+      {
+        q: "What is an order bump?",
+        a: "An order bump is a small extra offered on the checkout page with one click, such as a checklist or a bonus training. It raises the average order value without adding a step, which helps the funnel pay for more of its ad spend.",
+      },
+    ],
+    cta: { label: "See low ticket funnels", href: "/services/low-ticket-funnels" },
+  },
+  {
+    slug: "exclusive-vs-shared-leads",
+    title: "Exclusive vs Shared Leads: Which Is Worth the Money?",
+    metaTitle: "Exclusive vs Shared Leads: Which Is Worth Paying For?",
+    metaDescription:
+      "Exclusive vs shared leads: what each costs, who else gets the lead, close rates and data ownership, plus how to build your own exclusive lead system.",
+    primaryKeyword: "exclusive vs shared leads",
+    published: "2026-11-30",
+    readMinutes: 6,
+    summary:
+      "Shared leads are sold to several businesses at once, so you race competitors on speed and price. Exclusive leads go to you alone, which usually means better close rates. The most exclusive option is your own lead system: ads in your account, your funnel and your follow-up, so the leads and data stay yours.",
+    blocks: [
+      { type: "h2", text: "Exclusive vs shared leads at a glance" },
+      {
+        type: "table",
+        columns: ["", "Shared leads", "Exclusive leads", "Your own lead system"],
+        rows: [
+          ["Who gets the lead", "Several businesses", "Only you", "Only you"],
+          ["Price", "Lower per lead", "Higher per lead", "Your ad spend; cost per lead varies"],
+          ["Competition", "A race on speed and price", "None for that lead", "None for that lead"],
+          ["Data and ad history", "Kept by the vendor", "Usually kept by the vendor", "Stays in your accounts"],
+          ["Control over volume", "Limited", "Limited", "You scale the ads"],
+        ],
+      },
+      { type: "h2", text: "Who are shared leads for?" },
+      {
+        type: "p",
+        text: "Shared leads can fill gaps in the calendar quickly and suit teams that can call every lead within minutes and win on speed. They are a weak fit when your price is higher than competitors', because the homeowner hears several quotes at once.",
+      },
+      { type: "h2", text: "How do you build your own exclusive lead system?" },
+      {
+        type: "ol",
+        items: [
+          "Pick one offer for one service and one area.",
+          "Run ads in your own ad account.",
+          "Send them to a short funnel that asks only what your team needs.",
+          "Text and email every lead within minutes.",
+          "Track cost per booked appointment and per sale.",
+        ],
+      },
+      { type: "h2", text: "What does an exclusive lead cost?" },
+      {
+        type: "p",
+        text: "With your own system, cost per lead depends on your ads, offer and area. In our published receipts, a Florida home-services company paid $11.27 per lead (May 2026), a pressure washing company $13.37 (Jul 2026) and a mortgage account $8.06 (Apr 2026). Compare more in [cost per lead by industry](/blog/cost-per-lead-by-industry).",
+      },
+      { type: "h2", text: "Which is worth the money?" },
+      {
+        type: "p",
+        text: "Judge both on cost per signed job, not cost per lead. A cheap shared lead that three companies call is often more expensive per sale than an exclusive lead you reach first. See real funnels in [lead generation funnel examples](/blog/lead-generation-funnel-examples), learn [how to get home improvement leads](/blog/how-to-get-home-improvement-leads), or see our [lead generation funnels](/lead-generation) by industry.",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[Lead generation funnel examples](/blog/lead-generation-funnel-examples)",
+          "[HVAC marketing ideas](/blog/hvac-marketing-ideas)",
+          "[Chiropractic marketing ideas](/blog/chiropractic-marketing-ideas)",
+          "[How to choose a sales funnel agency](/blog/how-to-choose-a-sales-funnel-agency)",
+          "[About Million Dollar Funnel](/about)",
+          "[All funnel and lead generation guides](/blog)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is the difference between exclusive and shared leads?",
+        a: "A shared lead is sold to several businesses at the same time, so each one races to call first and often competes on price. An exclusive lead goes to one business only. With your own lead system, the ads, the funnel and the data are also in your accounts.",
+      },
+      {
+        q: "Are exclusive leads worth the higher price?",
+        a: "Often, yes, because you are not competing with other companies for the same person. The fair test is cost per signed job: a cheaper shared lead can cost more per sale if you rarely win it. Track both sources for a few weeks before deciding.",
+      },
+      {
+        q: "Why are shared leads cheaper?",
+        a: "The vendor sells the same lead to several businesses, so each one pays only part of the cost of getting it. The trade-off is competition: the homeowner or buyer hears from several companies within minutes and often chooses on price or speed.",
+      },
+      {
+        q: "How do I get exclusive leads?",
+        a: "Buy from a vendor that sells each lead once, or build your own system with ads in your own account, a short funnel and fast follow-up. Your own system costs more to set up but keeps every lead, the data and the ad history with your business.",
+      },
+      {
+        q: "How fast should I call a shared lead?",
+        a: "Within minutes. With shared leads, the first company to reach the person often wins the appointment. An automatic text the moment the lead arrives, followed by a call and a booking link, gives you the best chance before competitors reach them. Missed call text back covers calls you cannot answer.",
+      },
+    ],
+    cta: { label: "See lead generation funnels by industry", href: "/lead-generation" },
+  },
 ];
 
 export const getPostBySlug = (slug: string) => BLOG_POSTS.find((p) => p.slug === slug);

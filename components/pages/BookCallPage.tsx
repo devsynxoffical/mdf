@@ -9,11 +9,12 @@ import { playTick } from "@/components/audio/SoundToggle";
 import { SITE } from "@/lib/site";
 import { WORK_PROOF } from "@/lib/workproof";
 import { track } from "@/lib/track";
+import { dims } from "@/lib/imgDims";
 
 const REVENUE = [
   "Under $10k / month",
-  "$10k – $30k / month",
-  "$30k – $100k / month",
+  "$10k to $30k / month",
+  "$30k to $100k / month",
   "$100k+ / month",
 ];
 
@@ -195,7 +196,7 @@ export default function BookCallPage() {
             {/* Trust Badges */}
             <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
               <div className="rounded-xl border border-white/10 bg-white/[0.02] p-3.5 text-center">
-                <p className="font-mono text-[18px] font-bold text-sky">15–20m</p>
+                <p className="font-mono text-[18px] font-bold text-sky">15 to 20m</p>
                 <p className="font-mono text-[10px] uppercase tracking-wider text-slate-400">Duration</p>
               </div>
               <div className="rounded-xl border border-white/10 bg-white/[0.02] p-3.5 text-center">
@@ -500,7 +501,7 @@ export default function BookCallPage() {
                   <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-black">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={r.src}
+                      src={r.src} {...dims(r.src)}
                       alt={r.metricLabel}
                       loading="lazy"
                       className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
@@ -615,7 +616,7 @@ export default function BookCallPage() {
 
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={activeReceipt.src}
+              src={activeReceipt.src} {...dims(activeReceipt.src)}
               alt={activeReceipt.metricLabel}
               className="max-h-[70vh] w-auto max-w-full rounded-xl object-contain shadow-2xl border border-white/10"
             />

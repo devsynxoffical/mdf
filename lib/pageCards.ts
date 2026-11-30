@@ -30,7 +30,7 @@ const CARDS: Record<string, PageCard> = {
   "/work-proof#benchmarks": { href: "/work-proof#benchmarks", title: "Cost-per-lead benchmarks by niche", desc: "What leads actually cost on Meta Ads across our published receipts.", tag: "Data" },
   "/funnels": { href: "/funnels", title: "Funnel designs we built", desc: "Eight live funnels we built, with the strategy and stack behind each.", tag: "Examples" },
   "/services": { href: "/services", title: "All services", desc: "Every funnel, automation and AI follow-up service we build.", tag: "Services" },
-  "/book": { href: "/book", title: "Book a strategy call", desc: "15–20 minutes to review your offer, funnel and follow-up.", tag: "Next step" },
+  "/book": { href: "/book", title: "Book a strategy call", desc: "15 to 20 minutes to review your offer, funnel and follow-up.", tag: "Next step" },
 };
 
 /** Card text without em dashes (house style), whatever the source page uses. */

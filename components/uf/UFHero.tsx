@@ -1,6 +1,7 @@
 "use client";
 
 import ResnDiamond from "./ResnDiamond";
+import { dims } from "@/lib/imgDims";
 
 const CAPABILITIES = [
   {
@@ -194,7 +195,7 @@ function HeroCapabilityCard({
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={iconSrc}
+            src={iconSrc} {...dims(iconSrc)}
             alt=""
             className="relative z-[1] h-8 w-8 object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,0.45)] transition-transform duration-300 group-hover:scale-110 sm:h-9 sm:w-9"
             loading="lazy"

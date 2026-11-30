@@ -13,6 +13,7 @@ import {
   type WorkProofTag,
 } from "@/lib/workproof";
 import { ROUTES } from "@/lib/routes";
+import { dims } from "@/lib/imgDims";
 
 /* ─── HOMEPAGE BENTO TESTIMONIALS DATA ─── */
 interface BentoTestimonialItem {
@@ -514,7 +515,7 @@ export default function WorkProofPage() {
                   <div className="relative flex w-full min-h-[200px] sm:min-h-[220px] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#020617]">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={item.src}
+                      src={item.src} {...dims(item.src)}
                       alt={`${item.niche}, ${item.metric} ${item.metricLabel}`}
                       loading="lazy"
                       className="block h-auto w-full object-contain transition-transform duration-500 group-hover:scale-[1.025]"
@@ -747,7 +748,7 @@ export default function WorkProofPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               key={activeReceipt.src}
-              src={activeReceipt.src}
+              src={activeReceipt.src} {...dims(activeReceipt.src)}
               alt={`${activeReceipt.niche} receipt`}
               className="max-h-[66vh] sm:max-h-[72vh] w-auto max-w-full rounded-xl object-contain shadow-2xl border border-white/10"
             />

@@ -189,7 +189,7 @@ export default function RichLanding({
                 Send us a few details. We will reply with what we would build, how long it takes and a realistic cost range for your market.
               </p>
               <p className="mt-5 font-sans text-[14.5px] text-slate-400">
-                Prefer a call? <Link href="/book" className="rt-link">Book a 15–20 minute strategy session</Link>.
+                Prefer a call? <Link href="/book" className="rt-link">Book a 15 to 20 minute strategy session</Link>.
               </p>
             </div>
             <LeadForm id="lead-bottom" source={`${path}#bottom`} industry={d.name} heading="Get your free plan" compact />

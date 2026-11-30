@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
 import type { WorkProofItem } from "@/lib/workproof";
+import { dims } from "@/lib/imgDims";
 
 /** Full-screen inspector for a work-proof receipt, with keyboard prev/next. */
 export default function ReceiptLightbox({
@@ -106,7 +107,7 @@ export default function ReceiptLightbox({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               key={active.src}
-              src={active.src}
+              src={active.src} {...dims(active.src)}
               alt={`${active.niche} receipt`}
               className="max-h-[66vh] sm:max-h-[72vh] w-auto max-w-full rounded-xl object-contain shadow-2xl border border-white/10"
             />

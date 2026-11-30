@@ -1,4 +1,5 @@
 "use client";
+import { dims } from "@/lib/imgDims";
 
 import { useEffect, useId, useRef, useState } from "react";
 import { joinBudget, leaveBudget } from "@/lib/playerBudget";
@@ -88,7 +89,7 @@ export default function CreativeCard({
         {imgOk ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={vimeoThumb(video.id)}
+            src={vimeoThumb(video.id)} {...dims(vimeoThumb(video.id))}
             alt=""
             loading="lazy"
             onError={() => setImgOk(false)}

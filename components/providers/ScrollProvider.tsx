@@ -21,14 +21,14 @@ if (typeof window !== "undefined") {
 type FunnelEvents = {
   /** Registered by the 3D scene; fires a brass emissive pulse through the lattice. */
   pulseLattice: () => void;
-  /** Registered by the 3D scene; pulses a specific stage ring (0–5). */
+  /** Registered by the 3D scene; pulses a specific stage ring (0 to 5). */
   pulseRing: (index: number) => void;
 };
 
 type ScrollContextValue = {
   /** Whole-page scroll progress 0→1, updated every frame. Read inside rAF/useFrame. */
   progressRef: MutableRefObject<number>;
-  /** Index of the active pillar stage (0–5), or -1 outside the pillars section. */
+  /** Index of the active pillar stage (0 to 5), or -1 outside the pillars section. */
   activeStage: number;
   setActiveStage: (i: number) => void;
   /** Event sink registered by the canvas so 2D sections can trigger 3D moments. */

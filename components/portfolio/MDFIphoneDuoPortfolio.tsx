@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
+import { dims } from "@/lib/imgDims";
 
 const FUNNELS_LIST = [
   { id: 8, name: "Mortgage AI System", desc: "Webinar funnel, mortgage leads" },
@@ -330,7 +331,7 @@ export default function MDFIphoneDuoPortfolio() {
                   <img
                     className="fimg"
                     id="fimg2"
-                    src={`/img/funnels/f${currentFunnel.id}.webp`}
+                    src={`/img/funnels/f${currentFunnel.id}.webp`} {...dims(`/img/funnels/f${currentFunnel.id}.webp`)}
                     alt=""
                     loading="lazy"
                     decoding="async"
@@ -350,7 +351,7 @@ export default function MDFIphoneDuoPortfolio() {
                   <img
                     className="fimg"
                     id="fimg"
-                    src={`/img/funnels/f${currentFunnel.id}.webp`}
+                    src={`/img/funnels/f${currentFunnel.id}.webp`} {...dims(`/img/funnels/f${currentFunnel.id}.webp`)}
                     alt={`${currentFunnel.name} funnel`}
                     loading="lazy"
                     decoding="async"
@@ -366,7 +367,7 @@ export default function MDFIphoneDuoPortfolio() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   className="cph"
-                  src="/images/mdf-wallpaper.webp"
+                  src="/images/mdf-wallpaper.webp" {...dims("/images/mdf-wallpaper.webp")}
                   alt="Million Dollar Funnel™ 3D Crystal"
                   loading="lazy"
                 />
@@ -380,7 +381,7 @@ export default function MDFIphoneDuoPortfolio() {
                 <div className="notifs">
                   <div className="notif">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/img/funnels/f8-t.webp" alt="Mortgage AI System webinar funnel" loading="lazy" />
+                    <img src="/img/funnels/f8-t.webp" {...dims("/img/funnels/f8-t.webp")} alt="Mortgage AI System webinar funnel" loading="lazy" />
                     <div>
                       <b>Mortgage AI System is live</b>
                       <span className="mono">WEBINAR FUNNEL &middot; NOW</span>
@@ -388,7 +389,7 @@ export default function MDFIphoneDuoPortfolio() {
                   </div>
                   <div className="notif">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/img/funnels/f7-t.webp" alt="Rowan Security high-ticket funnel" loading="lazy" />
+                    <img src="/img/funnels/f7-t.webp" {...dims("/img/funnels/f7-t.webp")} alt="Rowan Security high-ticket funnel" loading="lazy" />
                     <div>
                       <b>Rowan Security, 41 calls booked</b>
                       <span className="mono">HIGH-TICKET FUNNEL &middot; 2H AGO</span>
@@ -496,10 +497,10 @@ export default function MDFIphoneDuoPortfolio() {
 
                         <label style={{ marginTop: "4px" }}>
                           <span>Current Monthly Revenue</span>
-                          <select name="revenue" defaultValue="$30k – $100k / month">
+                          <select name="revenue" defaultValue="$30k to $100k / month">
                             <option value="Under $10k / month">Under $10k / month</option>
-                            <option value="$10k – $30k / month">$10k – $30k / month</option>
-                            <option value="$30k – $100k / month">$30k – $100k / month</option>
+                            <option value="$10k to $30k / month">$10k to $30k / month</option>
+                            <option value="$30k to $100k / month">$30k to $100k / month</option>
                             <option value="$100k+ / month">$100k+ / month</option>
                           </select>
                         </label>
@@ -595,7 +596,7 @@ export default function MDFIphoneDuoPortfolio() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={`/img/funnels/f${f.id}-t.webp`}
+                src={`/img/funnels/f${f.id}-t.webp`} {...dims(`/img/funnels/f${f.id}-t.webp`)}
                 alt={`${f.name} funnel thumbnail`}
                 loading="lazy"
               />

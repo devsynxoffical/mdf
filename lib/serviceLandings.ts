@@ -30,7 +30,7 @@ export const SERVICE_LANDINGS: Landing[] = [
         figure: "10,172 leads · $8.06",
         label: "Mortgage · 8 campaigns",
         detail: "$81,984 spend, 19,513 link clicks and 13,797 landing-page views.",
-        period: "Apr 1 – Apr 30, 2026",
+        period: "Apr 1 to Apr 30, 2026",
         tag: "Scale",
       },
       {
@@ -39,7 +39,7 @@ export const SERVICE_LANDINGS: Landing[] = [
         figure: "530 leads in 7 days",
         label: "Personal injury law firm · Texas",
         detail: "$14,270.43 spend at a $26.93 average cost per lead.",
-        period: "Jun 1 – Jun 7, 2026",
+        period: "Jun 1 to Jun 7, 2026",
       },
       {
         id: "ma-webinar",
@@ -47,7 +47,7 @@ export const SERVICE_LANDINGS: Landing[] = [
         figure: "1,018 sign-ups · $4.50",
         label: "Agency webinar · 21 ad sets",
         detail: "$4,582.17 spend, 3,251 link clicks at $1.41 each.",
-        period: "May 1 – May 31, 2026",
+        period: "May 1 to May 31, 2026",
       },
       {
         id: "ma-solar",
@@ -55,7 +55,7 @@ export const SERVICE_LANDINGS: Landing[] = [
         figure: "300 leads · $14.71",
         label: "Solar company · 4 ad sets",
         detail: "$4,412.03 spend at an average CPM of $50.57.",
-        period: "Apr 10 – Apr 20, 2026",
+        period: "Apr 10 to Apr 20, 2026",
       },
       {
         id: "ma-pw",
@@ -63,7 +63,7 @@ export const SERVICE_LANDINGS: Landing[] = [
         figure: "167 leads · $13.37",
         label: "Pressure washing · 5 ad sets",
         detail: "$2,232.11 spend, 1,348 link clicks.",
-        period: "Jul 1 – Jul 31, 2026",
+        period: "Jul 1 to Jul 31, 2026",
       },
     ],
     problems: [
@@ -128,9 +128,9 @@ export const SERVICE_LANDINGS: Landing[] = [
     ],
     receiptsIntro: "CRM and ad-account screenshots from systems we built and run. Click to inspect.",
     receipts: [
-      { id: "ca-fl", src: "/workprof/wp-023.webp", figure: "$111.2K won", label: "Florida roofing · CRM pipeline", detail: "26 won from 142 opportunities, $511.2K total pipeline.", period: "Jan 12 – Feb 11, 2026", tag: "CRM" },
-      { id: "ca-tx", src: "/workprof/wp-024.webp", figure: "$77.1K won", label: "Texas roofing · CRM pipeline", detail: "19 won from 164 opportunities, $582.6K total pipeline.", period: "Jan 10 – Feb 10, 2026", tag: "CRM" },
-      { id: "ca-web", src: "/workprof/wp-004.webp", figure: "1,018 sign-ups", label: "Agency webinar · Meta Ads", detail: "$4.50 per registration on $4,582.17 spend.", period: "May 1 – May 31, 2026" },
+      { id: "ca-fl", src: "/workprof/wp-023.webp", figure: "$111.2K won", label: "Florida roofing · CRM pipeline", detail: "26 won from 142 opportunities, $511.2K total pipeline.", period: "Jan 12 to Feb 11, 2026", tag: "CRM" },
+      { id: "ca-tx", src: "/workprof/wp-024.webp", figure: "$77.1K won", label: "Texas roofing · CRM pipeline", detail: "19 won from 164 opportunities, $582.6K total pipeline.", period: "Jan 10 to Feb 10, 2026", tag: "CRM" },
+      { id: "ca-web", src: "/workprof/wp-004.webp", figure: "1,018 sign-ups", label: "Agency webinar · Meta Ads", detail: "$4.50 per registration on $4,582.17 spend.", period: "May 1 to May 31, 2026" },
     ],
     problems: [
       { title: "Referral roller-coaster", body: "Good months and empty months, because new clients depend on word of mouth instead of a system you control." },
@@ -198,8 +198,8 @@ export const SERVICE_LANDINGS: Landing[] = [
     ],
     receiptsIntro: "Real funnels, real numbers: one done-for-you funnel sold 13,630 times, a [lead generation funnel](/lead-generation) brought 10,172 mortgage leads in one month and a chiropractor booked 44 prepaid consults in six days.",
     receipts: [
-      { id: "fn-cf", src: "/workprof/wp-007.webp", figure: "1,515 opt-ins · 27.01%", label: "Webinar registration page · ClickFunnels", detail: "7,750 page views and 5,610 unique visitors on the registration step.", period: "Apr 1 – May 4, 2026", tag: "Scale" },
-      { id: "fn-web", src: "/workprof/wp-004.webp", figure: "1,018 sign-ups · $4.50", label: "Agency webinar funnel · Meta Ads", detail: "$4,582.17 ad spend across 21 ad sets.", period: "May 1 – May 31, 2026" },
+      { id: "fn-cf", src: "/workprof/wp-007.webp", figure: "1,515 opt-ins · 27.01%", label: "Webinar registration page · ClickFunnels", detail: "7,750 page views and 5,610 unique visitors on the registration step.", period: "Apr 1 to May 4, 2026", tag: "Scale" },
+      { id: "fn-web", src: "/workprof/wp-004.webp", figure: "1,018 sign-ups · $4.50", label: "Agency webinar funnel · Meta Ads", detail: "$4,582.17 ad spend across 21 ad sets.", period: "May 1 to May 31, 2026" },
     ],
     caseResult: {
       eyebrow: "Case result",
@@ -351,8 +351,8 @@ export const SERVICE_LANDINGS: Landing[] = [
     ],
     receiptsIntro: "Screenshots of landing-page and ad results. Click to inspect.",
     receipts: [
-      { id: "lp-cf", src: "/workprof/wp-007.webp", figure: "27.01% opt-in rate", label: "Webinar registration page · ClickFunnels", detail: "1,515 opt-ins from 5,610 unique visitors (7,750 page views).", period: "Apr 1 – May 4, 2026", tag: "Scale" },
-      { id: "lp-web", src: "/workprof/wp-004.webp", figure: "$4.50 per sign-up", label: "Agency webinar · Meta Ads to landing page", detail: "1,018 registrations on $4,582.17 spend, 3,015 landing-page views.", period: "May 1 – May 31, 2026" },
+      { id: "lp-cf", src: "/workprof/wp-007.webp", figure: "27.01% opt-in rate", label: "Webinar registration page · ClickFunnels", detail: "1,515 opt-ins from 5,610 unique visitors (7,750 page views).", period: "Apr 1 to May 4, 2026", tag: "Scale" },
+      { id: "lp-web", src: "/workprof/wp-004.webp", figure: "$4.50 per sign-up", label: "Agency webinar · Meta Ads to landing page", detail: "1,018 registrations on $4,582.17 spend, 3,015 landing-page views.", period: "May 1 to May 31, 2026" },
     ],
     caseResult: {
       eyebrow: "Case result",
@@ -430,8 +430,8 @@ export const SERVICE_LANDINGS: Landing[] = [
     ],
     receiptsIntro: "Webinar and funnel screenshots. The full coaching case study is linked below. Click any card to inspect it.",
     receipts: [
-      { id: "co-cf", src: "/workprof/wp-007.webp", figure: "1,515 opt-ins · 27.01%", label: "Webinar registration page · ClickFunnels", detail: "5,610 unique visitors on the registration step.", period: "Apr 1 – May 4, 2026", tag: "Scale" },
-      { id: "co-web", src: "/workprof/wp-004.webp", figure: "1,018 sign-ups · $4.50", label: "Agency webinar · Meta Ads", detail: "$4,582.17 spend across 21 ad sets.", period: "May 1 – May 31, 2026" },
+      { id: "co-cf", src: "/workprof/wp-007.webp", figure: "1,515 opt-ins · 27.01%", label: "Webinar registration page · ClickFunnels", detail: "5,610 unique visitors on the registration step.", period: "Apr 1 to May 4, 2026", tag: "Scale" },
+      { id: "co-web", src: "/workprof/wp-004.webp", figure: "1,018 sign-ups · $4.50", label: "Agency webinar · Meta Ads", detail: "$4,582.17 spend across 21 ad sets.", period: "May 1 to May 31, 2026" },
     ],
     problems: [
       { title: "Chasing high-ticket with no front end", body: "Pitching a big program to cold audiences rarely works. A low-ticket offer or webinar builds trust and buyers first." },

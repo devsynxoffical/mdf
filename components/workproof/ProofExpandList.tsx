@@ -1,4 +1,5 @@
 "use client";
+import { dims } from "@/lib/imgDims";
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
@@ -235,7 +236,7 @@ export default function ProofExpandList({
                       >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                          src={src}
+                          src={src} {...dims(src)}
                           alt={`${row.displayName} receipt ${idx + 1}`}
                           className="aspect-[16/10] w-full object-cover object-top"
                           loading="lazy"
@@ -299,7 +300,7 @@ export default function ProofExpandList({
             <div className="flex-1 overflow-y-auto bg-black p-3 sm:p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={lightbox.src}
+                src={lightbox.src} {...dims(lightbox.src)}
                 alt={`${lightbox.title} receipt`}
                 className="mx-auto h-auto w-full rounded-lg"
               />

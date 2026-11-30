@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Reveal from "./Reveal";
+import { dims } from "@/lib/imgDims";
 
 interface FunnelItem {
   id: string;
@@ -148,7 +149,7 @@ export default function UFFunnelDesigns() {
                   {/* The Long Full-Length Funnel Image */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={item.image}
+                    src={item.image} {...dims(item.image)}
                     alt={item.name}
                     loading="lazy"
                     className="w-full h-auto block select-none pointer-events-none transition-transform duration-[var(--time)] ease-linear group-hover:[transform:translateY(calc(-100%+var(--viewH)))]"
@@ -214,7 +215,7 @@ export default function UFFunnelDesigns() {
             <div className="relative flex-1 overflow-y-auto bg-black p-4 sm:p-6">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={activeModal.image}
+                src={activeModal.image} {...dims(activeModal.image)}
                 alt={activeModal.name}
                 className="w-full h-auto mx-auto rounded-lg shadow-2xl"
               />

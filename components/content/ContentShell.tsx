@@ -107,7 +107,7 @@ export default function ContentShell({
                 <div className="rounded-2xl border border-sky/25 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 shadow-[0_0_30px_rgba(18,84,236,0.15)]">
                   <p className="font-sans text-[16px] font-bold leading-snug text-white">Want this built for your offer?</p>
                   <p className="mt-2 font-sans text-[13.5px] leading-relaxed text-slate-400">
-                    15–20 minute strategy call. We review your funnel and follow-up and tell you plainly if we can help.
+                    15 to 20 minute strategy call. We review your funnel and follow-up and tell you plainly if we can help.
                   </p>
                   <Link href="/book" className="mdf-cta-btn mt-4 w-full justify-center">
                     Book a strategy call <span aria-hidden>↗</span>

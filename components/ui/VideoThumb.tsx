@@ -3,6 +3,7 @@
 import { useState } from "react";
 import PlayButton from "@/components/ui/PlayButton";
 import { type PortfolioVideo, vimeoThumb } from "@/lib/videos";
+import { dims } from "@/lib/imgDims";
 
 /**
  * Poster card for a Vimeo creative: thumbnail (with a gradient fallback if
@@ -35,7 +36,7 @@ export default function VideoThumb({
       {imgOk && (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={vimeoThumb(video.id)}
+          src={vimeoThumb(video.id)} {...dims(vimeoThumb(video.id))}
           alt=""
           loading="lazy"
           onError={() => setImgOk(false)}

@@ -87,7 +87,7 @@ export default function ServicesPage() {
         actions={<HeroActions secondaryHref="/funnels" secondaryLabel="See funnels we built" />}
         stats={[
           { value: String(SERVICE_CATALOG.length), label: "Services in one team" },
-          { value: "3–4 wks", label: "Typical time to launch" },
+          { value: "3 to 4 wks", label: "Typical time to launch" },
           { value: String(WORK_PROOF.length), label: "Verified receipts" },
           { value: "$1.52M", label: "Largest case study" },
         ]}
@@ -195,7 +195,7 @@ export default function ServicesPage() {
 
         <ContentCta
           heading="Not sure which funnel you need?"
-          body="Book a 15–20 minute strategy call. We look at your offer and current setup and recommend the shortest path to predictable booked calls."
+          body="Book a 15 to 20 minute strategy call. We look at your offer and current setup and recommend the shortest path to predictable booked calls."
         />
       </ContentShell>
       <UFFooter />

@@ -38,7 +38,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     h1: "Done-For-You VSL Funnels That Turn Watch Time Into Booked Calls",
     stats: [
       { value: "$1.52M", label: "VSL case study, 19 months" },
-      { value: "3–4 wks", label: "Typical time to launch" },
+      { value: "3 to 4 wks", label: "Typical time to launch" },
       { value: "40", label: "Verified receipts" },
       { value: "1 team", label: "Script to follow-up" },
     ],
@@ -126,7 +126,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     h1: "GoHighLevel Funnel Setup: Funnels, Pipelines and Workflows Built for You",
     stats: [
       { value: "<60s", label: "AI first response" },
-      { value: "3–4 wks", label: "Typical time to launch" },
+      { value: "3 to 4 wks", label: "Typical time to launch" },
       { value: "A2P", label: "Registration included" },
       { value: "0", label: "Software to learn" },
     ],

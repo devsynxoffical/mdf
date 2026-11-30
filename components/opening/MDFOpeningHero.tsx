@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
+import { dims } from "@/lib/imgDims";
 
 const ROTATING_WORDS = [
   "booked calls.",
@@ -276,19 +277,19 @@ export default function MDFOpeningHero() {
             <b>Stack & Automations</b>
             <div className="mdf-tool-icons">
               <span title="HighLevel">
-                <img src="/img/tools/highlevel.webp" alt="HighLevel" />
+                <img src="/img/tools/highlevel.webp" {...dims("/img/tools/highlevel.webp")} alt="HighLevel" />
               </span>
               <span title="ClickFunnels">
-                <img src="/img/tools/clickfunnels.webp" alt="ClickFunnels" />
+                <img src="/img/tools/clickfunnels.webp" {...dims("/img/tools/clickfunnels.webp")} alt="ClickFunnels" />
               </span>
               <span title="Zapier">
-                <img src="/img/tools/zapier.svg" alt="Zapier" />
+                <img src="/img/tools/zapier.svg" {...dims("/img/tools/zapier.svg")} alt="Zapier" />
               </span>
               <span title="OpenAI">
-                <img src="/img/tools/openai.svg" alt="OpenAI" />
+                <img src="/img/tools/openai.svg" {...dims("/img/tools/openai.svg")} alt="OpenAI" />
               </span>
               <span title="Twilio">
-                <img src="/img/tools/twilio.svg" alt="Twilio" />
+                <img src="/img/tools/twilio.svg" {...dims("/img/tools/twilio.svg")} alt="Twilio" />
               </span>
             </div>
           </div>
@@ -311,7 +312,7 @@ export default function MDFOpeningHero() {
               <div className="flex items-center gap-4">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] p-2 transition-transform duration-300 group-hover:scale-110">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={c.iconSrc} alt="" className="h-full w-full object-contain" />
+                  <img src={c.iconSrc} {...dims(c.iconSrc)} alt="" className="h-full w-full object-contain" />
                 </div>
                 <div>
                   <div className="mdf-cap-num">{c.num}</div>

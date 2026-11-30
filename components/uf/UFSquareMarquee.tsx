@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { dims } from "@/lib/imgDims";
 
 const RANDOM_PHOTOS = [
   {
@@ -117,7 +118,7 @@ export default function UFSquareMarquee() {
                   <div className="relative h-[155px] sm:h-[190px] md:h-[225px] w-full overflow-hidden rounded-xl border border-white/10 bg-[#060816]">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={p.src}
+                      src={p.src} {...dims(p.src)}
                       alt={copy === 0 ? p.alt : ""}
                       className="h-full w-full object-contain object-center transition-transform duration-700 ease-out group-hover:scale-105"
                       loading="lazy"
