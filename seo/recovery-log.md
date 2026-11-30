@@ -775,3 +775,27 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
 - **Validation:**
   - 52 pages: one H1, titles of 60 characters or fewer, descriptions under 155, no duplicates.
   - FAQPage matches the visible text, no em dashes, no mobile overflow on the changed pages.
+
+### Results and daily guide — 00:40 run, 2026-11-30 (GSC data through 2026-11-28)
+- **Site:**
+  - Hostinger (LiteSpeed, no x-vercel), lead.php returns 422 on an invalid lead.
+  - 301, 410, /thank-you and /llms-full.txt return 200 as expected.
+  - Audit: 49 pages, no duplicates, 0 bad links.
+- **Indexed:** 43 / 49 (41 / 47 last run).
+  - Both guides published 29 Nov are already indexed: /blog/cost-per-lead-by-industry and /blog/how-to-create-a-lead-generation-funnel.
+  - /cases/ecommerce is now Discovered.
+  - Not indexed: /services, /services/vsl-funnels, /services/application-funnels, /blog, /faq, /cases/ecommerce.
+- **Impressions:** 1,209 / 28d (1,215 last run, as the window rolled forward), 6 clicks; 1,082 / 7d. 7d: non-brand 877, brand 1.
+- **Target keywords:**
+  - lead generation funnel 90 at 38.5;
+  - sales funnel examples 18 at 30.1;
+  - done for you sales funnel 11 at 30.5;
+  - vsl funnel 11 at 45.7;
+  - sales funnel agency 3 at 34.3.
+  - Not yet showing: hvac lead generation, chiropractic marketing, missed call text back, landing page design, pressure washing leads, home improvement marketing.
+- **City queries:** only "home improvement lead generation southern california". No action.
+- **Daily guide (day 2):** /blog/how-to-get-home-improvement-leads, about 1,030 words.
+  - Targets "home improvement leads" and the home improvement cluster: 41 impressions at 66 for "home improvement lead generation".
+  - 8 ways, a shared vs own-system table, 5 FAQs, and the published $11.27 receipt.
+  - Links to /lead-generation/home-improvement (anchor "home improvement lead generation"), how to create a lead generation funnel, missed call text back, and cost per lead by industry.
+  - Title 48 characters, description 143; FAQ schema matches; no mobile overflow.

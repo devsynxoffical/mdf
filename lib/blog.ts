@@ -1353,6 +1353,89 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     cta: { label: "Get a lead generation funnel built", href: "/lead-generation" },
   },
+  {
+    slug: "how-to-get-home-improvement-leads",
+    title: "How to Get Home Improvement Leads: 8 Ways That Book Estimates",
+    metaTitle: "How to Get Home Improvement Leads: 8 Proven Ways",
+    metaDescription:
+      "How to get home improvement leads that book estimates: project ads, quote funnels, fast follow-up and exclusive leads. Real cost: $11.27 each.",
+    primaryKeyword: "home improvement leads",
+    published: "2026-11-30",
+    readMinutes: 7,
+    summary:
+      "The most reliable way to get home improvement leads is to run project-specific ads in your own ad account, send them to a short quote form that asks for the job type and photos, and text every lead within minutes. A Florida home-services company using this system got 211 leads in 7 days at $11.27 each.",
+    blocks: [
+      { type: "h2", text: "8 ways to get home improvement leads" },
+      {
+        type: "ol",
+        items: [
+          "Run project-specific Facebook and Instagram ads, one campaign per job type.",
+          "Send ads to a quote funnel, not your homepage.",
+          "Ask for the job type, the timeline and photos in the form.",
+          "Text and email every lead within minutes, with a link to book the estimate.",
+          "Turn on missed call text back so no caller is lost.",
+          "Keep your Google Business Profile complete and collect reviews after every job.",
+          "Show before and after photos from real projects in ads and on the page.",
+          "Track cost per booked estimate and per signed job, not only cost per lead.",
+        ],
+      },
+      { type: "h2", text: "Shared leads vs your own lead system" },
+      {
+        type: "table",
+        columns: ["", "Shared lead services", "Your own lead system"],
+        rows: [
+          ["Who gets the lead", "Often several contractors", "Only you"],
+          ["Speed to the homeowner", "A race with other companies", "You reply first"],
+          ["Cost per lead", "Fixed price per lead", "Depends on your ads; $11.27 in our Florida receipt"],
+          ["Data and ad history", "Kept by the vendor", "Stays in your accounts"],
+          ["Best for", "Filling gaps quickly", "Steady, scalable estimates"],
+        ],
+      },
+      { type: "h2", text: "What ads work for home improvement leads?" },
+      {
+        type: "p",
+        text: "Ads that name one project and one area work best: a kitchen remodel, a bathroom, a deck, gutters or exterior painting. Use photos of your own finished work, a short caption with the benefit and a clear next step such as a free estimate. Separate campaigns per project let you see which jobs bring the cheapest booked estimates.",
+      },
+      { type: "h2", text: "Why a quote funnel beats your homepage" },
+      {
+        type: "p",
+        text: "A homepage has ten links and no single action. A quote funnel asks a few questions, collects photos and books the estimate, so your team knows the job before the first call. This is the core of our [home improvement lead generation](/lead-generation/home-improvement) system, and the steps are in our guide on [how to create a lead generation funnel](/blog/how-to-create-a-lead-generation-funnel).",
+      },
+      { type: "h2", text: "How fast should you call a home improvement lead?" },
+      {
+        type: "p",
+        text: "Within minutes. Homeowners often ask several contractors for quotes, and the first to respond usually gets the visit. Send an automatic text the moment the form comes in, then call. [Missed call text back](/services/missed-call-text-back) covers calls your team cannot answer while on a job.",
+      },
+      { type: "h2", text: "How much do home improvement leads cost?" },
+      {
+        type: "p",
+        text: "In our published receipt, a Florida home-services company paid $11.27 per lead: 211 website leads on $2,377.62 of ad spend between May 9 and 15, 2026. Your cost depends on the project, the area and the offer. Compare it with other industries in our [cost per lead by industry](/blog/cost-per-lead-by-industry) table.",
+      },
+    ],
+    faq: [
+      {
+        q: "How do I get home improvement leads?",
+        a: "Run project-specific ads in your own ad account, send them to a short quote form that asks for the job type and photos, and text every lead within minutes with a link to book the estimate.",
+      },
+      {
+        q: "How much do home improvement leads cost?",
+        a: "In our published receipt, a Florida home-services company paid $11.27 per lead for 211 leads in 7 days. Costs vary by project, area and offer.",
+      },
+      {
+        q: "Are exclusive home improvement leads better than shared leads?",
+        a: "Usually, yes. Exclusive leads go only to you, so you are not racing other contractors on price, and the data and ad history stay in your accounts.",
+      },
+      {
+        q: "What is the best way to follow up with home improvement leads?",
+        a: "Send an automatic text and email within minutes with a booking link, call soon after, and use missed call text back for calls you cannot answer.",
+      },
+      {
+        q: "Do Facebook ads work for home improvement contractors?",
+        a: "Yes, when the ads show one project with real photos and send people to a short quote form. Separate campaigns per project show which jobs bring the cheapest estimates.",
+      },
+    ],
+    cta: { label: "See home improvement lead generation", href: "/lead-generation/home-improvement" },
+  },
 ];
 
 export const getPostBySlug = (slug: string) => BLOG_POSTS.find((p) => p.slug === slug);

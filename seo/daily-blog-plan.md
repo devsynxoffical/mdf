@@ -31,7 +31,7 @@ The 12:40 UTC run measures Search Console data and enhances one or two landing p
 |---|---|---|---|---|---|---|
 | 1 | 29 Nov | cost-per-lead-by-industry | cost per lead by industry | /lead-generation | 15 published CPL receipts | Done |
 | 1 | 29 Nov | how-to-create-a-lead-generation-funnel | how to create a lead generation funnel | /lead-generation | 10,172 mortgage leads; 44 prepaid consults | Done |
-| 2 | 30 Nov | how-to-get-home-improvement-leads | home improvement leads | /lead-generation/home-improvement | 211 leads at $11.27 | Planned |
+| 2 | 30 Nov | how-to-get-home-improvement-leads | home improvement leads | /lead-generation/home-improvement | 211 leads at $11.27 | Done |
 | 3 | 1 Dec | missed-call-text-back-for-small-business | missed call text back service for small business | /services/missed-call-text-back | $1.52M follow-up case | Planned |
 | 4 | 2 Dec | lead-generation-funnel-examples | lead generation funnel examples | /blog/what-is-a-lead-generation-funnel | mortgage, home services, solar, pressure washing receipts | Planned |
 | 5 | 3 Dec | how-to-get-hvac-leads | how to get hvac leads | /lead-generation/hvac | closest: 211 home-service leads (state that no HVAC receipt is published) | Planned |
