@@ -835,7 +835,8 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
   - all 6 new pages return 200 with the new title, one H1, BlogPosting, FAQPage and BreadcrumbList, and "Last updated";
   - all 56 sitemap URLs return 200 and are indexable, with 0 em or en dashes across the live pages;
   - /post 301s, /blog/tag and /projects 410s, and /thank-you noindex all confirmed; /llms-full.txt returns 200 (25,706 words).
-- **Submitted:** IndexNow (api.indexnow.org and Bing) for all 56 sitemap URLs plus both llms files; sitemap resubmitted to Google.
+- **Submitted:** IndexNow (api.indexnow.org, which passes submissions to Bing) for all 56 sitemap URLs plus both llms files.
+- **Not done:** the Google sitemap resubmit. The session container was replaced and the scratchpad, including the Search Console service-account key and scripts, was wiped. The owner needs to re-attach the key, or resubmit the sitemap in Search Console by hand.
 - **Found, needs the owner (hosting settings):**
   - Hostinger answers GPTBot with 429. A request claiming to be Bingbot from a non-Microsoft IP gets 403, which is likely spoof protection.
   - http://www takes 2 hops (Hostinger's Force HTTPS runs before .htaccess).
