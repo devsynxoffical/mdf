@@ -1,0 +1,49 @@
+Tier,Page,Action,Keyword,Keyword role,Monthly searches (US),Difficulty
+A,/sales-funnel-agency,Retarget,funnel builder,Main,1900,23
+A,/sales-funnel-agency,Retarget,sales funnel builder,Secondary,1600,30
+A,/services/gohighlevel-agency,Retarget,go high level crm,Main,1900,31
+A,/services/gohighlevel-agency,Retarget,gohighlevel crm,Secondary,1600,19
+A,/services/client-acquisition-system,Retarget,client acquisition,Main,1600,31
+A,/lead-generation/hvac,Keep,hvac marketing agency,Main,2900,24
+A,/lead-generation/chiropractic,Keep,chiropractic marketing,Main,1300,13
+A,/lead-generation/home-improvement,Retarget,home improvement leads,Main,1000,20
+A,/lead-generation/home-improvement,Retarget,home improvement lead generation,Secondary,1000,17
+A,/lead-generation/mortgage,Retarget,mortgage marketing,Main,1600,24
+A,/lead-generation/mortgage,Retarget,mortgage leads,Secondary,1000,22
+A,/lead-generation/solar,Retarget,solar leads,Main,1600,21
+A,/services/marketing-automation-agency,New,marketing automation agency,Main,1900,32
+A,/lead-generation/dental,New,dental marketing,Main,5400,27
+A,/lead-generation/dental,New,marketing for dentists,Secondary,1900,20
+A,/lead-generation/construction,New,construction marketing,Main,2900,23
+A,/lead-generation/construction,New,construction leads,Secondary,1300,34
+A,/lead-generation/real-estate,New,real estate lead generation,Main,2400,34
+A,/lead-generation/lawn-care,New,lawn care marketing,Main,1900,26
+A,/lead-generation/plumbing,New,plumber marketing,Main,1600,26
+A,/lead-generation/pest-control,New,pest control marketing,Main,1600,6
+A,/lead-generation/electricians,New,electrician marketing,Main,1300,23
+A,/lead-generation/financial-advisors,New,financial advisor marketing,Main,1300,26
+A,/lead-generation/insurance,New,insurance marketing,Main,1300,30
+A,/lead-generation/med-spa,New,med spa marketing,Main,1000,26
+A,/lead-generation/med-spa,New,med spa marketing agency,Secondary,1300,27
+B,/blog/sales-funnel-stages,Retarget,marketing funnel,Main,18100,31
+B,/blog/sales-funnel-stages,Retarget,top of funnel,Secondary,1300,29
+B,/blog/speed-to-lead,Keep,speed to lead,Main,2400,31
+B,/blog/what-is-a-lead-generation-funnel,Keep,lead generation funnel,Main,1000,17
+B,/blog/funnel-builder-vs-agency,Retarget,sales funnel software,Main,1000,33
+B,/blog/high-ticket-sales,New,high ticket sales,Main,18100,33
+B,/blog/high-ticket-sales,New,what is high ticket sales,Secondary,6600,29
+B,/blog/gohighlevel-pricing,New,gohighlevel pricing,Main,3600,29
+B,/blog/gohighlevel-pricing,New,go high level pricing,Secondary,2400,1
+B,/blog/thank-you-page,New,thank you page,Main,3600,28
+B,/blog/coaching-business,New,coaching business,Main,2900,34
+B,/blog/direct-response-marketing,New,direct response marketing,Main,2900,33
+B,/blog/discovery-call,New,discovery call,Main,2400,19
+B,/blog/clickfunnels-pricing,New,click funnels,Main,2900,33
+B,/blog/clickfunnels-pricing,New,clickfunnels pricing,Secondary,1300,23
+B,/blog/clickfunnels-pricing,New,clickfunnels cost,Secondary,1300,28
+B,/blog/leadpages-pricing,New,leadpages pricing,Main,1600,31
+B,/blog/leadpages-pricing,New,leadpages alternatives,Secondary,1000,22
+B,/blog/what-is-gohighlevel,New,what is gohighlevel,Main,1000,31
+B,/blog/what-is-gohighlevel,New,what is go high level,Secondary,1000,34
+C,/compare/samcart-vs-thrivecart,New,samcart,Main,5400,34
+C,/compare/samcart-vs-thrivecart,New,thrivecart,Secondary,4400,29

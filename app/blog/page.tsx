@@ -27,6 +27,9 @@ const TOPICS: { label: string; links: [string, string][] }[] = [
       ["/blog/how-to-choose-a-sales-funnel-agency", "how to choose a sales funnel agency"],
       ["/blog/vsl-funnel-vs-webinar-funnel", "VSL funnel vs webinar funnel"],
       ["/blog/what-is-a-tripwire-offer", "what a tripwire offer is"],
+      ["/blog/high-ticket-sales", "high ticket sales"],
+      ["/blog/thank-you-page", "what to put on a thank you page"],
+      ["/blog/direct-response-marketing", "direct response marketing"],
       ["/blog/what-is-a-vsl", "VSL funnels"],
     ],
   },
@@ -41,6 +44,13 @@ const TOPICS: { label: string; links: [string, string][] }[] = [
       ["/blog/exclusive-vs-shared-leads", "exclusive vs shared leads"],
       ["/blog/chiropractic-marketing-ideas", "chiropractic marketing ideas"],
       ["/blog/hvac-marketing-ideas", "HVAC marketing ideas"],
+    ],
+  },
+  {
+    label: "Coaching and sales calls",
+    links: [
+      ["/blog/coaching-business", "how to grow a coaching business"],
+      ["/blog/discovery-call", "how to run a discovery call"],
     ],
   },
   {
