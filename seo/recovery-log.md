@@ -841,3 +841,20 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
   - Hostinger answers GPTBot with 429. A request claiming to be Bingbot from a non-Microsoft IP gets 403, which is likely spoof protection.
   - http://www takes 2 hops (Hostinger's Force HTTPS runs before .htaccess).
 - **Not changed:** homepage TBT 240 to 410 ms (lab) is driven by style and layout on a very long page. The fix (content-visibility on below-the-fold sections) risks the scroll animations, so it is held for a separate, tested change. LCP 2.2 to 2.4 s and CLS 0.03 already pass.
+
+### C21: 2026-12-02 · High-volume keyword plan, stages 1 to 4 (new pages)
+- Status and the waiting list are in seo/plan-2026-12-02-status.md.
+- **Homepage H1:** "High-TicketSales Funnels" → "High-Ticket Sales Funnel Agency" (bug: no space between the two spans).
+- **16 new pages:**
+  - 11 Tier A: marketing automation agency, plus 10 industries (pest control, plumbing, electricians, lawn care, dental, construction, real estate, med spa, financial advisors, insurance).
+  - 5 Tier B: high ticket sales, thank you page, coaching business, direct response marketing, discovery call.
+- **Proof rule:** only the financial advisors page has its own receipt (wp-025, 1,308 phone-verified leads at $14.67). The other industries show the closest receipt, labeled "No X result is published yet". Calculators use example inputs, labeled as such.
+- **Validation (local build):**
+  - 75 pages: no title over 60 characters or description over 155, no duplicates, one H1 each, self canonicals.
+  - JSON-LD parses on every page, and FAQ schema matches the visible text.
+  - 0 em or en dashes, 0 broken internal links, sitemap 72 URLs.
+  - Every new page has at least 3 contextual links in.
+  - No overflow at 375 px and 1440 px on the 18 new or changed pages.
+- **llms.txt** lists all new pages. **llms-full.txt** (generated) is now about 35,100 words.
+- **Not built:** GoHighLevel, ClickFunnels and Leadpages pricing guides, what is GoHighLevel, and SamCart vs ThriveCart. The vendors' sites are blocked by this session's network, and prices must come from a source.
+- **Not changed (7-day rule):** the 8 retargets of existing pages.

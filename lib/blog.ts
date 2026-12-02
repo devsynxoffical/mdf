@@ -2026,6 +2026,412 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     cta: { label: "See lead generation funnels by industry", href: "/lead-generation" },
   },
+  {
+    slug: "high-ticket-sales",
+    title: "High Ticket Sales: What It Is and How to Sell Premium Offers",
+    metaTitle: "High Ticket Sales: What It Is and How It Works",
+    metaDescription:
+      "What high ticket sales are, how the process works from first click to closed deal, the funnel behind it and how to qualify buyers before the call.",
+    primaryKeyword: "high ticket sales",
+    published: "2026-12-02",
+    readMinutes: 8,
+    summary:
+      "High ticket sales means selling premium offers, such as coaching programs, consulting or done-for-you services, where each sale is worth thousands of dollars. Because the price is high, buyers need trust and a conversation first, so the process usually runs from content or ads to a qualifying step, a sales call and follow-up.",
+    blocks: [
+      { type: "h2", text: "What is high ticket sales?" },
+      {
+        type: "p",
+        text: "High ticket sales is the process of selling an offer with a high price, where one sale can be worth as much as many small ones. The buyer takes more time to decide, wants proof, and usually needs to speak with someone before paying. That is why most high ticket offers are sold on a call rather than through a checkout page.",
+      },
+      { type: "h2", text: "How the high ticket sales process works" },
+      {
+        type: "ol",
+        items: [
+          "Attention: ads, content or referrals bring the right people to your offer.",
+          "Education: a VSL, webinar or long page explains the problem, the method and the result.",
+          "Qualification: an application asks budget, timeline and fit before anyone books.",
+          "Sales call: a closer or the owner has a conversation with qualified applicants only.",
+          "Follow-up: reminders before the call and follow-up after it bring back people who need time.",
+        ],
+      },
+      { type: "h2", text: "High ticket vs low ticket sales" },
+      {
+        type: "table",
+        columns: ["", "Low ticket sales", "High ticket sales"],
+        rows: [
+          ["Price", "Low, often an impulse buy", "Thousands of dollars"],
+          ["Where the sale happens", "Checkout page", "Sales call"],
+          ["Time to decide", "Minutes", "Days or weeks"],
+          ["Main funnel", "Sales page, order bump, upsell", "VSL or webinar, application, booked call"],
+          ["Key number", "Conversion rate at checkout", "Close rate on qualified calls"],
+        ],
+      },
+      { type: "p", text: "Many businesses use both: a [low ticket funnel](/services/low-ticket-funnels) to turn cold traffic into buyers, then a high ticket offer for the buyers who want more." },
+      { type: "h2", text: "What funnel sells high ticket offers?" },
+      {
+        type: "p",
+        text: "Most high ticket offers use a VSL or webinar to educate, then an [application funnel](/services/application-funnels) that qualifies people before they reach the calendar. For one high ticket offer, a VSL funnel with qualification and automated follow-up reached $1,520,000 in 19 months ([case study](/cases/1-52m-case-study)). Our [sales funnel agency](/sales-funnel-agency) builds the whole path.",
+      },
+      { type: "h2", text: "How to qualify high ticket buyers" },
+      {
+        type: "ul",
+        items: [
+          "Ask budget and timeline in the application, in plain words.",
+          "Ask what they have tried and why it did not work.",
+          "Route qualified applicants straight to the calendar.",
+          "Send others a helpful resource or a lower-priced offer instead of a call.",
+          "Use a [discovery call](/blog/discovery-call) structure so every call follows the same steps.",
+        ],
+      },
+      { type: "h2", text: "Why follow-up decides high ticket sales" },
+      {
+        type: "p",
+        text: "High ticket buyers rarely decide on the first contact. Reminders before the call raise show-up rates, and follow-up after the call brings back people who needed time. A [marketing automation](/services/marketing-automation-agency) setup sends these messages every time, so no qualified lead is forgotten. Our [client acquisition system](/services/client-acquisition-system) combines the traffic, funnel and follow-up.",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[Coaching business: how to get clients](/blog/coaching-business)",
+          "[Direct response marketing](/blog/direct-response-marketing)",
+          "[What to put on a thank you page](/blog/thank-you-page)",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is high ticket sales?", a: "High ticket sales means selling premium offers, such as coaching, consulting or done-for-you services, where each sale is worth thousands of dollars. Because the price is high, the buyer usually needs education, trust and a sales conversation before paying, so the sale happens on a call." },
+      { q: "What counts as a high ticket offer?", a: "There is no fixed number, but it usually means an offer priced high enough that most buyers want to talk to someone first. Coaching programs, consulting retainers, done-for-you services and premium courses are common examples. What they share is a buyer who needs trust and a conversation before paying." },
+      { q: "What is the best funnel for high ticket sales?", a: "Most high ticket offers use a VSL or webinar to educate, then an application that qualifies buyers before they book a call. Reminders and follow-up around the call matter as much as the pages, because most buyers need time and more than one touch to decide." },
+      { q: "How do you qualify high ticket leads?", a: "Ask budget, timeline, situation and what they have already tried in a short application before the call. Send qualified applicants straight to the calendar, and give everyone else a helpful resource or a lower-priced offer, so closers only spend time with good fits." },
+      { q: "Is high ticket sales better than low ticket?", a: "Neither is better on its own. High ticket brings more revenue per sale but needs calls and trust; low ticket brings more buyers and can help pay for ads. Many businesses use a low ticket offer first and then sell a high ticket program to the buyers who want more." },
+    ],
+    cta: { label: "See application funnels", href: "/services/application-funnels" },
+  },
+  {
+    slug: "thank-you-page",
+    title: "Thank You Page: What to Put on It So Leads Take the Next Step",
+    metaTitle: "Thank You Page: What to Include and Examples",
+    metaDescription:
+      "What a thank you page is, what to include after a form or purchase, and how to use it to book calls, cut no-shows and start follow-up.",
+    primaryKeyword: "thank you page",
+    published: "2026-12-02",
+    readMinutes: 6,
+    summary:
+      "A thank you page is the page people see right after they fill in a form, book a call or buy. A good one confirms what happened, tells them exactly what comes next, and gives one clear next step, such as booking a call, watching a short video or adding the appointment to their calendar.",
+    blocks: [
+      { type: "h2", text: "What is a thank you page?" },
+      {
+        type: "p",
+        text: "A thank you page is the confirmation page that loads after a form, booking or purchase. Most businesses treat it as an afterthought, but it is the moment a new lead is paying the most attention. A thank you page that sets expectations and offers one next step turns that attention into a booked call or a show-up.",
+      },
+      { type: "h2", text: "What to include on a thank you page" },
+      {
+        type: "ol",
+        items: [
+          "A clear confirmation: what they signed up for or bought.",
+          "What happens next and when, such as a text within minutes or an email with details.",
+          "One next step: book a call, watch a short video or add the appointment to the calendar.",
+          "A reason to show up, such as what they will get from the call.",
+          "Contact details in case they have a question.",
+        ],
+      },
+      { type: "h2", text: "Thank you page examples by funnel type" },
+      {
+        type: "table",
+        columns: ["Funnel", "What the thank you page should do"],
+        rows: [
+          ["Lead generation form", "Confirm the request, say when you will call, offer a booking link"],
+          ["Booked call", "Confirm the time, add to calendar, show a short video that prepares them"],
+          ["Webinar registration", "Confirm the date, add to calendar, ask them to watch for reminders"],
+          ["Purchase", "Confirm the order, explain access, offer the next step or upsell"],
+          ["Application", "Say how applications are reviewed and what happens if approved"],
+        ],
+      },
+      { type: "h2", text: "How a thank you page reduces no-shows" },
+      {
+        type: "p",
+        text: "People who understand why the call matters are more likely to attend. A short video from the person they will speak with, a clear agenda and an add-to-calendar button all help. Reminder texts and emails then repeat the same message before the call. This is part of every [marketing automation](/services/marketing-automation-agency) setup we build, and our published Design + Copy Build package includes the thank you page with a show-up script.",
+      },
+      { type: "h2", text: "Common thank you page mistakes" },
+      {
+        type: "ul",
+        items: [
+          "A plain thank you message with no next step.",
+          "Sending people back to the homepage.",
+          "Saying nothing about when they will hear from you.",
+          "Offering several next steps, so they choose none.",
+          "Forgetting to track the page as a conversion in your ads.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The thank you page is one step in a bigger path. See [how to create a lead generation funnel](/blog/how-to-create-a-lead-generation-funnel), or have the whole funnel built by our [sales funnel agency](/sales-funnel-agency).",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[Direct response marketing](/blog/direct-response-marketing)",
+          "[How to run a discovery call](/blog/discovery-call)",
+          "[Coaching business: how to get clients](/blog/coaching-business)",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is a thank you page?", a: "A thank you page is the page people see right after they submit a form, book a call or make a purchase. It confirms what happened, tells them what comes next and gives them one clear next step, so their attention turns into action instead of a closed tab." },
+      { q: "What should a thank you page say?", a: "Confirm what they signed up for, explain what happens next and when, and give one next step, such as booking a call or watching a short video. Add contact details in case they have a question, and keep the page short and focused." },
+      { q: "Why is the thank you page important?", a: "It is the moment a new lead is most engaged. A good thank you page sets expectations, can book the call right away, and prepares people so more of them show up. It is also the page your ad platform uses to count conversions." },
+      { q: "Should a thank you page have an upsell?", a: "After a purchase, a relevant upsell or next offer can work well, because the buyer has just said yes. After a lead form or booking, it is usually better to focus on one step that helps them show up or book, rather than selling something else." },
+      { q: "How do you track a thank you page as a conversion?", a: "Add your ad pixel and analytics to the thank you page and set it as the conversion event, so a visit to that page counts as a lead or purchase. Make sure the page only loads after a real submission, so the numbers stay accurate." },
+    ],
+    cta: { label: "Get a funnel built", href: "/sales-funnel-agency" },
+  },
+  {
+    slug: "coaching-business",
+    title: "Coaching Business: How to Get Clients With a Simple Funnel",
+    metaTitle: "Coaching Business: How to Get Clients Predictably",
+    metaDescription:
+      "How to grow a coaching business: pick a niche and offer, build a simple funnel, qualify buyers and follow up, with a real coaching funnel result.",
+    primaryKeyword: "coaching business",
+    published: "2026-12-02",
+    readMinutes: 7,
+    summary:
+      "A coaching business grows predictably when it has one clear offer for one audience, a simple way to reach new people, a funnel that turns interest into booked calls or sales, and follow-up that brings back people who need time. Referrals help, but a funnel gives you control over how many new clients arrive each month.",
+    blocks: [
+      { type: "h2", text: "How to start getting coaching clients" },
+      {
+        type: "ol",
+        items: [
+          "Choose one audience and one problem you solve well.",
+          "Turn it into one clear offer with a result and a timeline.",
+          "Share proof: client results, stories and examples.",
+          "Build a simple funnel from first contact to booked call or sale.",
+          "Follow up with everyone who shows interest but does not buy yet.",
+        ],
+      },
+      { type: "h2", text: "Which funnel works for a coaching business?" },
+      {
+        type: "table",
+        columns: ["Offer type", "Funnel that usually fits"],
+        rows: [
+          ["Low-priced course or workshop", "Low ticket funnel: sales page, checkout, upsell"],
+          ["Group program", "Webinar funnel: registration, reminders, offer"],
+          ["High ticket one-to-one coaching", "VSL or webinar, application, booked call"],
+          ["Brand new offer", "Simple lead magnet and conversations to test demand"],
+        ],
+      },
+      {
+        type: "p",
+        text: "See our [sales funnels for coaches](/services/sales-funnels-for-coaches) for how each type is built, or compare a [VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel).",
+      },
+      { type: "h2", text: "A real coaching business result" },
+      {
+        type: "p",
+        text: "One coaching client was pitching a high ticket program to cold audiences, and it was not working. We built a low ticket front end with automated follow-up. The funnel sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend ([case study](/cases/coaching-lto)).",
+      },
+      { type: "h2", text: "Why coaching businesses stall" },
+      {
+        type: "ul",
+        items: [
+          "Relying on referrals alone, so good months and empty months alternate.",
+          "Pitching a high ticket program to people who have never heard of you.",
+          "Booking discovery calls with anyone, so the calendar fills with poor fits.",
+          "No follow-up after a call, so people who needed time never come back.",
+        ],
+      },
+      { type: "h2", text: "How to scale a coaching business" },
+      {
+        type: "p",
+        text: "Once the offer sells, scale the part that is limiting you: more traffic, a better funnel step or faster follow-up. A [client acquisition system](/services/client-acquisition-system) connects the ads, funnel, follow-up and CRM, so you can see which campaign produced each client. [Marketing automation](/services/marketing-automation-agency) handles reminders and follow-up so nothing depends on memory. Before calls, use a clear [discovery call](/blog/discovery-call) structure, and read about [high ticket sales](/blog/high-ticket-sales).",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[What to put on a thank you page](/blog/thank-you-page)",
+          "[Direct response marketing](/blog/direct-response-marketing)",
+          "[What is a tripwire offer?](/blog/what-is-a-tripwire-offer)",
+        ],
+      },
+    ],
+    faq: [
+      { q: "How do I get clients for my coaching business?", a: "Choose one audience and one problem, turn it into a clear offer, share proof, and build a simple funnel that turns interest into booked calls or sales. Follow up with everyone who shows interest, because many people need several touches before they decide." },
+      { q: "What is the best funnel for coaches?", a: "It depends on the offer. Low-priced courses often use a low ticket funnel, group programs often use a webinar, and high ticket coaching usually uses a VSL or webinar followed by an application and a booked call. Follow-up matters in every case." },
+      { q: "How do coaches get clients without referrals?", a: "With their own funnel: ads or content bring new people, a page or webinar explains the offer, and a booking or checkout step turns interest into clients. Referrals still help, but a funnel lets you control how many new conversations start each month." },
+      { q: "Should a new coach start with high ticket or low ticket?", a: "Many coaches start with conversations to learn what people will pay for, then add a low-priced offer to reach more people. One coaching low ticket funnel we built sold 13,630 times, which also created warm buyers for the bigger program." },
+      { q: "How do I stop booking discovery calls with bad-fit prospects?", a: "Add a short application before the calendar that asks budget, timeline and situation. Send qualified people straight to booking and offer everyone else a resource or a lower-priced option, so your call time goes to people who are ready and able to buy." },
+    ],
+    cta: { label: "See sales funnels for coaches", href: "/services/sales-funnels-for-coaches" },
+  },
+  {
+    slug: "direct-response-marketing",
+    title: "Direct Response Marketing: What It Is and How It Works",
+    metaTitle: "Direct Response Marketing: What It Is With Examples",
+    metaDescription:
+      "Direct response marketing asks for an action now and measures every result. How it works, examples, metrics and real numbers from client accounts.",
+    primaryKeyword: "direct response marketing",
+    published: "2026-12-02",
+    readMinutes: 7,
+    summary:
+      "Direct response marketing is marketing that asks people to take one action now, such as filling in a form, booking a call or buying, and measures exactly how many do. Every ad, page and email is judged by the response it gets, so you can see what each dollar returns and improve the weakest step.",
+    blocks: [
+      { type: "h2", text: "Direct response vs brand marketing" },
+      {
+        type: "table",
+        columns: ["", "Brand marketing", "Direct response marketing"],
+        rows: [
+          ["Goal", "Awareness and recall", "An action now"],
+          ["Call to action", "Often none", "One clear action"],
+          ["How it is measured", "Reach, recall, surveys", "Leads, sales, cost per result"],
+          ["Time to see results", "Months", "Days"],
+          ["Best for", "Large brands with big budgets", "Businesses that need customers and proof of return"],
+        ],
+      },
+      { type: "h2", text: "How direct response marketing works" },
+      {
+        type: "ol",
+        items: [
+          "A specific offer for a specific audience.",
+          "An ad or message that makes one promise and asks for one action.",
+          "A landing page or form that keeps the promise.",
+          "Follow-up that turns the response into a call or a sale.",
+          "Tracking on every step, so the weakest step is fixed first.",
+        ],
+      },
+      { type: "h2", text: "Direct response marketing examples from client accounts" },
+      {
+        type: "ul",
+        items: [
+          "A ClickFunnels registration page that converted 27.01% of 5,610 visitors (Apr 1 to May 4, 2026).",
+          "A mortgage lead funnel that brought 10,172 leads in one month at $8.06 each (Apr 2026).",
+          "A coaching low ticket funnel that sold 13,630 times at a 3.32 return on ad spend.",
+          "A home-service quote funnel that brought 211 leads in 7 days at $11.27 each (May 2026).",
+        ],
+      },
+      {
+        type: "p",
+        text: "All of these are on our [work proof page](/work-proof). See more in [lead generation funnel examples](/blog/lead-generation-funnel-examples) and [cost per lead by industry](/blog/cost-per-lead-by-industry).",
+      },
+      { type: "h2", text: "Which metrics matter in direct response?" },
+      {
+        type: "ul",
+        items: [
+          "Cost per lead: ad spend divided by leads.",
+          "Opt-in rate: the share of page visitors who respond.",
+          "Booked call or appointment rate.",
+          "Close rate and cost per sale.",
+          "Return on ad spend: revenue divided by ad spend.",
+        ],
+      },
+      { type: "h2", text: "How to start with direct response" },
+      {
+        type: "p",
+        text: "Start with one offer, one ad angle, one landing page and fast follow-up, then measure each step. Our [sales funnel agency](/sales-funnel-agency) builds these funnels for you, and our [client acquisition system](/services/client-acquisition-system) connects the ads, funnel, follow-up and CRM.",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[High ticket sales](/blog/high-ticket-sales)",
+          "[Coaching business: how to get clients](/blog/coaching-business)",
+          "[What to put on a thank you page](/blog/thank-you-page)",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is direct response marketing?", a: "Direct response marketing is marketing that asks people to take one specific action right away, such as filling in a form, booking a call or buying, and measures how many do. Every ad, page and email is judged by the response it brings, not by awareness alone." },
+      { q: "What is an example of direct response marketing?", a: "A Facebook ad with one offer that sends people to a landing page with a short form, followed by an instant text and email, is a common example. One mortgage funnel built this way brought 10,172 leads in one month at $8.06 each." },
+      { q: "What is the difference between direct response and brand marketing?", a: "Brand marketing builds awareness over time and is hard to measure directly. Direct response asks for an action now and measures it, so you can see the cost per lead, cost per sale and return on ad spend of every campaign." },
+      { q: "Is direct response marketing still effective?", a: "Yes. The channels change, from mail and TV to social ads and landing pages, but the principles stay the same: a clear offer, one call to action, fast follow-up and tracking on every step. That is how most performance marketing works today." },
+      { q: "What are the key metrics in direct response marketing?", a: "Cost per lead, opt-in rate, booked call rate, close rate, cost per sale and return on ad spend. Tracking each step shows exactly where people drop off, so you fix the weakest step first instead of guessing where the problem is." },
+    ],
+    cta: { label: "See our sales funnel agency", href: "/sales-funnel-agency" },
+  },
+  {
+    slug: "discovery-call",
+    title: "Discovery Call: What It Is and How to Run One That Converts",
+    metaTitle: "Discovery Call: What It Is and How to Run One",
+    metaDescription:
+      "What a discovery call is, a simple structure to run one, questions to ask, and how to get more qualified people to book and show up.",
+    primaryKeyword: "discovery call",
+    published: "2026-12-02",
+    readMinutes: 7,
+    summary:
+      "A discovery call is a short first conversation between a business and a potential client to understand their situation, goals and fit before any offer is made. A good one follows a clear structure, asks questions more than it pitches, and ends with an agreed next step, either a proposal, a sales call or a polite no.",
+    blocks: [
+      { type: "h2", text: "How to run a discovery call: a simple structure" },
+      {
+        type: "ol",
+        items: [
+          "Open: thank them, confirm the time and say what the call will cover.",
+          "Situation: ask where they are today and what led them to book.",
+          "Goal: ask what result they want and by when.",
+          "Obstacles: ask what has stopped them and what they have tried.",
+          "Fit: decide together whether you can help.",
+          "Next step: agree on a proposal, a sales call or a referral elsewhere.",
+        ],
+      },
+      { type: "h2", text: "Discovery call questions to ask" },
+      {
+        type: "ul",
+        items: [
+          "What made you book this call now?",
+          "What does success look like in six months?",
+          "What have you already tried, and what happened?",
+          "What happens if nothing changes?",
+          "Who else is involved in the decision?",
+          "What budget have you set aside for solving this?",
+        ],
+      },
+      { type: "h2", text: "Discovery call vs sales call" },
+      {
+        type: "table",
+        columns: ["", "Discovery call", "Sales call"],
+        rows: [
+          ["Goal", "Understand the situation and fit", "Present the offer and close"],
+          ["Who talks most", "The prospect", "Shared"],
+          ["Length", "Usually short", "Usually longer"],
+          ["Ends with", "Agreed next step", "A yes, a no or a follow-up date"],
+        ],
+      },
+      { type: "h2", text: "How to get more qualified discovery calls" },
+      {
+        type: "p",
+        text: "Put a short application before the calendar that asks budget, timeline and situation. Qualified applicants book straight away; others get a helpful resource. This is how an [application funnel](/services/application-funnels) works, and it is one part of a [client acquisition system](/services/client-acquisition-system). For offers sold on calls, see [high ticket sales](/blog/high-ticket-sales).",
+      },
+      { type: "h2", text: "How to stop discovery call no-shows" },
+      {
+        type: "ul",
+        items: [
+          "Confirm the booking right away by text and email.",
+          "Show a short video or agenda on the [thank you page](/blog/thank-you-page).",
+          "Send reminders the day before and an hour before.",
+          "Text anyone who misses the call the same day with a rebooking link.",
+        ],
+      },
+      {
+        type: "p",
+        text: "These reminders are part of every [marketing automation](/services/marketing-automation-agency) setup we build, so they go out every time without anyone remembering to send them.",
+      },
+      { type: "h2", text: "Related guides" },
+      {
+        type: "ul",
+        items: [
+          "[Coaching business: how to get clients](/blog/coaching-business)",
+          "[Direct response marketing](/blog/direct-response-marketing)",
+          "[How to choose a sales funnel agency](/blog/how-to-choose-a-sales-funnel-agency)",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is a discovery call?", a: "A discovery call is a short first conversation with a potential client to understand their situation, goals, obstacles and fit before making an offer. The aim is to learn whether you can help, not to pitch, and to agree on a clear next step at the end." },
+      { q: "How long should a discovery call be?", a: "Long enough to understand the situation and decide on fit, which for many businesses is a short call. Keep it focused with a simple structure: situation, goal, obstacles, fit and next step. A longer sales call can follow if there is a fit." },
+      { q: "What questions should I ask on a discovery call?", a: "Ask what made them book now, what success looks like, what they have tried, what happens if nothing changes, who else decides and what budget they have set aside. Let them talk most of the time, take notes, and repeat back what you heard before you suggest a next step." },
+      { q: "What is the difference between a discovery call and a sales call?", a: "A discovery call is about understanding the prospect and deciding whether there is a fit. A sales call presents the offer and asks for a decision. Many businesses combine them for smaller offers and keep them separate for high ticket offers." },
+      { q: "How do I get more people to show up to discovery calls?", a: "Confirm the booking immediately, prepare people with a short video or agenda on the thank you page, send reminders the day before and an hour before, and text anyone who misses the call the same day with a link to rebook a time that suits them." },
+    ],
+    cta: { label: "See application funnels", href: "/services/application-funnels" },
+  },
 ];
 
 export const getPostBySlug = (slug: string) => BLOG_POSTS.find((p) => p.slug === slug);

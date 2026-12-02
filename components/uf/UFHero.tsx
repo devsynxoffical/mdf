@@ -60,9 +60,9 @@ export default function UFHero() {
         <h1 className="pointer-events-auto mb-2 font-normal leading-normal sm:mb-3">
           <span className="font-serif mr-2 text-[clamp(26px,4.5vw,54px)] font-normal italic text-white/90 drop-shadow-lg sm:mr-3">
             High-Ticket
-          </span>
+          </span>{" "}
           <span className="font-sans text-[clamp(26px,4.5vw,54px)] font-extrabold tracking-tight text-white drop-shadow-lg">
-            Sales Funnels
+            Sales Funnel Agency
           </span>
         </h1>
       </div>

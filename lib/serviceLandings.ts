@@ -537,6 +537,72 @@ export const SERVICE_LANDINGS: Landing[] = [
     ],
     related: ["/cases/1-52m-case-study", "/services/vsl-funnels", "/services/sales-funnels-for-coaches", "/services/client-acquisition-system"],
   },
+  {
+    slug: "marketing-automation-agency",
+    name: "Marketing Automation Agency",
+    keyword: "marketing automation agency",
+    metaTitle: "Marketing Automation Agency for Lead Follow-Up | MDF™",
+    metaDescription:
+      "Marketing automation agency for service businesses: CRM pipelines, email and SMS follow-up, reminders and missed call text back, built and run for you.",
+    eyebrow: "Marketing automation agency",
+    h1: "Marketing Automation Agency That Follows Up With Every Lead for You",
+    intro:
+      "A marketing automation agency that builds the follow-up behind your funnel: the CRM pipeline, email and SMS sequences, reminders, missed call text back and reporting. Every lead gets a reply in seconds, and nobody has to remember to call back.",
+    stats: [
+      { value: "$1.52M", label: "One offer · 19 months" },
+      { value: "Seconds", label: "Until a new lead gets a reply" },
+      { value: "24/7", label: "Follow-up that never sleeps" },
+      { value: "1", label: "CRM for every lead" },
+    ],
+    caseResult: {
+      eyebrow: "Case result",
+      title: "Automated follow-up behind a $1.52M offer",
+      body: "Leads were leaking because follow-up was manual. We replaced it with automated email and SMS follow-up and lead qualification behind a VSL funnel, and the offer reached $1,520,000 in 19 months.",
+      metrics: [
+        { value: "$1.52M", label: "Revenue · one offer" },
+        { value: "19", label: "Months" },
+        { value: "Auto", label: "Email and SMS follow-up" },
+        { value: "VSL", label: "Funnel in front" },
+      ],
+      href: "/cases/1-52m-case-study",
+      linkLabel: "Read the $1.52M case study",
+    },
+    problems: [
+      { title: "Manual follow-up", body: "When follow-up depends on someone remembering to call, leads go cold within hours." },
+      { title: "Tools that do not talk", body: "Forms, calendar, email and texts set up separately mean leads fall between them." },
+      { title: "No view of the pipeline", body: "Without one CRM, you cannot see which leads were contacted, booked or lost." },
+    ],
+    steps: [
+      { title: "Map the journey", body: "We map every step from new lead to booked call to client, and what should happen at each one.", points: ["Lead stages", "Messages per stage", "Hand-off to your team"] },
+      { title: "Build the CRM", body: "Pipelines, tags and forms in GoHighLevel or your CRM, connected to your funnel and calendar.", points: ["Pipeline stages", "Lead source tracking", "Calendar connected"] },
+      { title: "Write the sequences", body: "Email and SMS follow-up, reminders, no-show recovery and [missed call text back](/services/missed-call-text-back), written in your voice.", points: ["New lead sequence", "Reminders", "No-show recovery"] },
+      { title: "Test and report", body: "Every path tested before launch, then simple reporting on replies, bookings and revenue by source.", points: ["End-to-end tests", "A2P 10DLC registration", "Weekly numbers"] },
+    ],
+    calculator: {
+      defaults: { budget: 2000, cpl: 13.5, book: 25, close: 20, value: 3000 },
+      note: "Cost per lead defaults to the $13.50 median of our published receipts. The other values are example inputs, so replace them with yours.",
+      valueLabel: "Average customer value",
+    },
+    comparison: {
+      heading: "Manual follow-up vs marketing automation",
+      intro: "The difference is speed and consistency.",
+      columns: ["", "Manual follow-up", "Marketing automation"],
+      rows: [
+        ["First reply", "When someone is free", "Within seconds"],
+        ["Reminders", "Often forgotten", "Sent every time"],
+        ["No-shows", "Rarely followed up", "Same-day rebooking message"],
+        ["Reporting", "Spreadsheets", "One CRM pipeline"],
+      ],
+    },
+    faq: [
+      { q: "What does a marketing automation agency do?", a: "A marketing automation agency builds the systems that follow up with leads for you: the CRM pipeline, email and SMS sequences, appointment reminders, no-show recovery and reporting. The goal is that every lead gets a reply in seconds and moves to a booked call without anyone chasing it by hand." },
+      { q: "What tools do you use for marketing automation?", a: "We usually build in GoHighLevel, which combines the CRM, email, SMS, calendars and pipelines in one account. We can also work in your existing CRM when it has the features needed. Everything is built in your own accounts." },
+      { q: "How long does it take to set up marketing automation?", a: "Most setups take a few weeks, because the sequences have to be written, connected to your funnel and calendar, registered for US texting and tested end to end. Most full installs are live on real traffic in three to four weeks." },
+      { q: "Do I need A2P 10DLC registration for SMS automation?", a: "Yes, if you text leads in the US from a local number. Carriers filter unregistered business texts. We handle the registration as part of the setup, so your messages are delivered." },
+      { q: "What results can marketing automation bring?", a: "It depends on your offer and traffic. In our published case, replacing manual follow-up with automated email and SMS follow-up and qualification behind a VSL funnel helped one offer reach $1,520,000 in 19 months." },
+    ],
+    related: ["/services/missed-call-text-back", "/services/client-acquisition-system", "/services/gohighlevel-agency", "/blog/speed-to-lead", "/services/ai-appointment-setter"],
+  },
 ];
 
 export const getServiceLanding = (slug: string) => SERVICE_LANDINGS.find((s) => s.slug === slug);
