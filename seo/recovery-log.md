@@ -858,3 +858,7 @@ Daily impressions are flat at 1–13/day since launch, so the site has not lost 
 - **llms.txt** lists all new pages. **llms-full.txt** (generated) is now about 35,100 words.
 - **Not built:** GoHighLevel, ClickFunnels and Leadpages pricing guides, what is GoHighLevel, and SamCart vs ThriveCart. The vendors' sites are blocked by this session's network, and prices must come from a source.
 - **Not changed (7-day rule):** the 8 retargets of existing pages.
+- **Live verification (2 Dec):**
+  - all 16 new pages and the homepage return 200 with the new title, H1 and FAQPage schema;
+  - sitemap has 72 URLs; /llms-full.txt is live (35,086 words).
+  - IndexNow (covers Bing) accepted all 72 sitemap URLs plus both llms files.
