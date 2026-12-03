@@ -123,57 +123,56 @@ export default function FaqPage() {
   }, [selectedCategory, searchQuery]);
 
   return (
-    <div className="bg-[#020926] text-white">
+    <div className="bg-white text-[#070B1E]">
       {/* ─── 1. HERO SECTION ─── */}
-      <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28 border-b border-white/10">
-        <ContourBG tone="dark" />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(18,84,236,0.4),transparent_70%)]" />
-        <div className="pointer-events-none absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[450px] w-[700px] bg-gradient-to-tr from-sky/15 via-blue-600/10 to-purple-600/10 blur-[120px]" />
+      <section className="relative overflow-hidden border-b border-slate-200 bg-[#F4F7FC] pt-32 pb-20 md:pt-40 md:pb-28">
+        <ContourBG tone="light" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(18,84,236,0.07),transparent_65%)]" />
 
         <div className="relative mx-auto max-w-[1040px] px-4 sm:px-6 md:px-10">
           {/* Eyebrow Pill */}
-          <div className="inline-flex items-center gap-2.5 rounded-full border border-sky/30 bg-sky/10 px-4 py-1.5 backdrop-blur-md">
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-[#1254EC]/15 bg-[#EEF4FF] px-4 py-1.5">
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-sky" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#1254EC] opacity-40" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-[#1254EC]" />
             </span>
-            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-sky">
+            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-cobalt">
               Direct Answers · System Clearance
             </span>
           </div>
 
           <div className="mt-8 grid gap-10 lg:grid-cols-[1.3fr_0.7fr] lg:items-end">
             <div>
-              <h1 className="font-sans text-[clamp(40px,5.8vw,68px)] font-extrabold leading-[1.04] tracking-[-0.035em] text-white">
+              <h1 className="font-sans text-[clamp(40px,5.8vw,68px)] font-extrabold leading-[1.04] tracking-[-0.035em] text-[#070B1E]">
                 <Reveal as="span">
                   <span className="block">Everything You Need to Know</span>
                 </Reveal>
                 <Reveal as="span" delay={90}>
-                  <span className="block bg-gradient-to-r from-sky via-[#93C5FD] to-amber-300 bg-clip-text text-transparent drop-shadow-[0_0_35px_rgba(56,189,248,0.3)]">
+                  <span className="block bg-gradient-to-r from-[#1254EC] to-[#0EA5E9] bg-clip-text text-transparent">
                     Before Booking.
                   </span>
                 </Reveal>
               </h1>
-              <p className="mt-6 max-w-[50ch] font-sans text-[16.5px] leading-[1.75] text-slate-300 sm:text-[18px]">
+              <p className="mt-6 max-w-[50ch] font-sans text-[16.5px] leading-[1.75] text-slate-600 sm:text-[18px]">
                 Transparent, unfiltered answers on client fit, funnel deliverables, tech integrations, ad management, and launch timelines.
               </p>
             </div>
 
             {/* Quick Metrics Glass Pods */}
-            <div className="grid grid-cols-2 gap-3 rounded-2xl border border-white/15 bg-gradient-to-b from-white/[0.08] via-white/[0.03] to-white/[0.01] p-4 sm:p-6 shadow-[0_20px_50px_rgba(0,0,0,0.6)] backdrop-blur-xl">
+            <div className="grid grid-cols-2 gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] sm:p-6">
               <div className="text-center sm:text-left">
-                <p className="font-sans text-[clamp(30px,3.8vw,40px)] font-black leading-none text-sky">
+                <p className="font-sans text-[clamp(30px,3.8vw,40px)] font-black leading-none text-cobalt">
                   10 Core
                 </p>
-                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-400">
+                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500">
                   Topics Covered
                 </p>
               </div>
-              <div className="border-l border-white/10 pl-3 text-center sm:text-left">
-                <p className="font-sans text-[clamp(30px,3.8vw,40px)] font-black leading-none text-amber-300">
+              <div className="border-l border-slate-200 pl-3 text-center sm:text-left">
+                <p className="font-sans text-[clamp(30px,3.8vw,40px)] font-black leading-none text-[#070B1E]">
                   3 to 4 Wks
                 </p>
-                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-amber-300/90">
+                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500">
                   Go-Live Speed
                 </p>
               </div>
@@ -181,7 +180,7 @@ export default function FaqPage() {
           </div>
 
           {/* ─── Search & Category Filters Bar ─── */}
-          <div className="mt-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between border-t border-white/10 pt-8">
+          <div className="mt-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between border-t border-slate-200 pt-8">
             {/* Category Tabs */}
             <div className="flex flex-wrap gap-2">
               {CATEGORIES.map((cat) => {
@@ -196,8 +195,8 @@ export default function FaqPage() {
                     }}
                     className={`rounded-full px-4 py-1.5 font-mono text-[11px] font-bold uppercase tracking-wider transition-all cursor-pointer ${
                       isActive
-                        ? "bg-sky text-[#020926] shadow-[0_0_15px_rgba(56,189,248,0.4)]"
-                        : "bg-white/[0.06] text-slate-300 hover:bg-white/15 hover:text-white border border-white/10"
+                        ? "border border-[#1254EC] bg-[#1254EC] text-white shadow-[0_6px_16px_rgba(18,84,236,0.25)]"
+                        : "border border-slate-200 bg-white text-slate-700 hover:border-[#1254EC40] hover:text-[#1254EC]"
                     }`}
                   >
                     {cat}
@@ -213,7 +212,7 @@ export default function FaqPage() {
                 placeholder="Search questions..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full rounded-full border border-white/15 bg-white/[0.06] px-4 py-1.5 pl-8 font-sans text-[13px] text-white placeholder-slate-400 outline-none transition focus:border-sky focus:bg-white/[0.1]"
+                className="w-full rounded-full border border-slate-200 bg-white px-4 py-1.5 pl-8 font-sans text-[13px] text-[#070B1E] placeholder-slate-500 outline-none transition focus:border-[#1254EC] focus:ring-2 focus:ring-[#1254EC]/15"
               />
               <span className="absolute left-3 top-2 text-slate-400 text-xs">
                 🔍
@@ -222,7 +221,7 @@ export default function FaqPage() {
                 <button
                   type="button"
                   onClick={() => setSearchQuery("")}
-                  className="absolute right-3 top-1.5 font-mono text-[11px] text-slate-400 hover:text-white"
+                  className="absolute right-3 top-1.5 font-mono text-[11px] text-slate-500 hover:text-[#070B1E]"
                 >
                   ✕
                 </button>
@@ -231,13 +230,13 @@ export default function FaqPage() {
           </div>
 
           {/* Expand / Collapse Controls */}
-          <div className="mt-4 flex items-center justify-between text-xs font-mono text-slate-400">
+          <div className="mt-4 flex items-center justify-between text-xs font-mono text-slate-500">
             <span>Showing {filteredFAQs.length} questions</span>
             <div className="flex gap-3">
               <button
                 type="button"
                 onClick={expandAll}
-                className="hover:text-sky transition cursor-pointer"
+                className="hover:text-cobalt transition cursor-pointer"
               >
                 Expand All
               </button>
@@ -245,7 +244,7 @@ export default function FaqPage() {
               <button
                 type="button"
                 onClick={collapseAll}
-                className="hover:text-sky transition cursor-pointer"
+                className="hover:text-cobalt transition cursor-pointer"
               >
                 Collapse All
               </button>
@@ -255,12 +254,11 @@ export default function FaqPage() {
       </section>
 
       {/* ─── 2. FAQ ACCORDION LIST ─── */}
-      <section className="relative py-16 sm:py-20">
-        <ContourBG tone="dark" />
+      <section className="relative bg-white py-16 sm:py-20">
         <div className="relative mx-auto max-w-[1040px] px-4 sm:px-6 md:px-10">
           {filteredFAQs.length === 0 ? (
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-12 text-center">
-              <p className="font-sans text-[18px] text-slate-300">
+            <div className="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-12 text-center">
+              <p className="font-sans text-[18px] text-slate-600">
                 No questions match &ldquo;{searchQuery}&rdquo;.
               </p>
               <button
@@ -269,7 +267,7 @@ export default function FaqPage() {
                   setSearchQuery("");
                   setSelectedCategory("All FAQs");
                 }}
-                className="mt-4 text-sky hover:underline font-mono text-xs uppercase font-bold"
+                className="mt-4 text-cobalt hover:underline font-mono text-xs uppercase font-bold"
               >
                 Reset filter
               </button>
@@ -285,8 +283,8 @@ export default function FaqPage() {
                     key={item.id}
                     className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
                       isOpen
-                        ? "border-sky/40 bg-white/[0.06] shadow-[0_10px_30px_rgba(18,84,236,0.15)]"
-                        : "border-white/10 bg-white/[0.02] hover:border-white/20 hover:bg-white/[0.04]"
+                        ? "border-[#1254EC40] bg-white shadow-[0_2px_4px_rgba(15,23,42,.05),0_16px_36px_rgba(15,23,42,.08)]"
+                        : "border-slate-200 bg-[#F8FAFC] hover:border-[#1254EC40] hover:bg-white"
                     }`}
                   >
                     <button
@@ -296,18 +294,18 @@ export default function FaqPage() {
                       aria-expanded={isOpen}
                     >
                       <div className="flex items-start gap-3 sm:gap-4 min-w-0">
-                        <span className="font-mono text-[12px] font-bold text-sky mt-0.5 shrink-0">
+                        <span className="font-mono text-[12px] font-bold text-cobalt mt-0.5 shrink-0">
                           {num}
                         </span>
                         <div>
                           <div className="mb-1.5 flex items-center gap-2">
-                            <span className="rounded-full bg-sky/10 border border-sky/20 px-2.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-wider text-sky">
+                            <span className="rounded-full bg-[#EEF4FF] px-2.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-wider text-cobalt">
                               {item.category}
                             </span>
                           </div>
                           <h2
                             className={`font-sans text-[16.5px] sm:text-[18px] font-bold leading-snug transition-colors ${
-                              isOpen ? "text-white" : "text-slate-200"
+                              isOpen ? "text-[#070B1E]" : "text-[#1E293B]"
                             }`}
                           >
                             {item.q}
@@ -319,8 +317,8 @@ export default function FaqPage() {
                       <span
                         className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${
                           isOpen
-                            ? "border-sky bg-sky text-[#020926] rotate-45"
-                            : "border-white/20 bg-white/5 text-slate-300"
+                            ? "border-[#1254EC] bg-[#1254EC] text-white rotate-45"
+                            : "border-slate-200 bg-white text-slate-600"
                         }`}
                         aria-hidden
                       >
@@ -339,8 +337,8 @@ export default function FaqPage() {
                       }}
                     >
                       <div className="overflow-hidden">
-                        <div className="border-t border-white/10 px-5 pt-4 pb-6 sm:px-6 sm:pt-4 sm:pb-6 pl-11 sm:pl-14">
-                          <p className="font-sans text-[15px] sm:text-[16px] leading-[1.7] text-slate-300">
+                        <div className="border-t border-slate-200 px-5 pt-4 pb-6 sm:px-6 sm:pt-4 sm:pb-6 pl-11 sm:pl-14">
+                          <p className="font-sans text-[15px] sm:text-[16px] leading-[1.7] text-slate-600">
                             {item.a}
                           </p>
                         </div>
@@ -353,15 +351,15 @@ export default function FaqPage() {
           )}
 
           {/* ─── 3. STILL HAVE A QUESTION CTA CARD ─── */}
-          <div className="mt-16 rounded-3xl border border-white/15 bg-gradient-to-r from-[#07133D] via-[#09184D] to-[#040C29] p-8 sm:p-10 md:p-12 shadow-2xl flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div className="mt-16 rounded-3xl border border-slate-200 bg-[#F4F7FC] p-8 sm:p-10 md:p-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div>
-              <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-amber-300">
+              <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-cobalt">
                 Custom Question?
               </span>
-              <h3 className="mt-2 font-sans text-[clamp(22px,3vw,32px)] font-extrabold text-white">
+              <h3 className="mt-2 font-sans text-[clamp(22px,3vw,32px)] font-extrabold text-[#070B1E]">
                 Have a unique offer or custom funnel question?
               </h3>
-              <p className="mt-2 max-w-[46ch] font-sans text-[15px] text-slate-300">
+              <p className="mt-2 max-w-[46ch] font-sans text-[15px] text-slate-600">
                 Book a 15 to 20 minute strategy call, we’ll analyze your exact setup live.
               </p>
             </div>
@@ -369,7 +367,7 @@ export default function FaqPage() {
               <Link
                 href={ROUTES.book}
                 onClick={() => playTick()}
-                className="btn-gold shadow-[0_10px_35px_rgba(234,179,8,0.35)] shrink-0 self-start md:self-auto"
+                className="btn-gold shrink-0 self-start whitespace-nowrap md:self-auto"
               >
                 Book a Strategy Call →
               </Link>
