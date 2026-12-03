@@ -154,7 +154,7 @@ export default function MDFIphoneDuoPortfolio() {
       `Notes / Context: ${notes || "None"}`,
     ].join("\n");
 
-    window.location.href = `mailto:info@milliondollarfunnel.com?subject=${encodeURIComponent(
+    window.location.href = `mailto:hello@milliondollarfunnel.com?subject=${encodeURIComponent(
       "Million Dollar Funnel™, Strategy Call Booking from " + name
     )}&body=${encodeURIComponent(body)}`;
 
