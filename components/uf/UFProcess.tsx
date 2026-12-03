@@ -116,27 +116,26 @@ export default function UFProcess() {
     <section
       ref={sectionRef}
       id="process"
-      className="uf-dark relative z-10 overflow-hidden bg-gradient-to-b from-[#020926] via-[#05163F] to-[#072151]"
+      className="relative z-10 overflow-hidden bg-[#F4F7FC] text-[#070B1E]"
     >
       <div className="flex h-auto flex-col py-[12vh] md:h-screen md:py-0">
         <div className="px-4 pt-0 sm:px-6 md:px-14 md:pt-16">
-          <p className="uf-eyebrow tracking-[0.16em] text-sky">The Process</p>
+          <p className="uf-eyebrow tracking-[0.16em] text-cobalt">The Process</p>
           <h2 className="mt-5 leading-[0.96]">
-            <span className="block font-sans text-[clamp(40px,5.4vw,72px)] font-extrabold tracking-tight text-white">
+            <span className="block font-sans text-[clamp(40px,5.4vw,72px)] font-extrabold tracking-tight text-[#070B1E]">
               Start To
             </span>
-            <span className="block font-sans text-[clamp(32px,4.2vw,58px)] font-bold tracking-tight text-sky">
+            <span className="block font-sans text-[clamp(32px,4.2vw,58px)] font-bold tracking-tight text-cobalt">
               Finish.
             </span>
           </h2>
-          <p className="mt-5 max-w-[52ch] font-sans text-[15px] leading-[1.65] text-slate-400 sm:text-[16px]">
+          <p className="mt-5 max-w-[52ch] font-sans text-[15px] leading-[1.65] text-slate-600 sm:text-[16px]">
             How we install a Million Dollar Funnel™, from offer clarity to live traffic,
             so the pages, follow-up, and CRM run as one acquisition machine.
           </p>
 
           <div className="relative mt-8 hidden h-11 md:block">
-            <span className="absolute left-0 right-0 top-1/2 h-[1.5px] -translate-y-1/2 bg-gradient-to-r from-sky-400/10 via-sky-400/25 to-sky-400/10" />
-            <span className="absolute left-0 right-0 top-1/2 h-[6px] -translate-y-1/2 bg-sky-400/5 blur-sm" />
+            <span className="absolute left-0 right-0 top-1/2 h-[1.5px] -translate-y-1/2 bg-gradient-to-r from-[#1254EC]/10 via-[#1254EC]/25 to-[#1254EC]/10" />
             <div
               ref={squiggleRef}
               className="pointer-events-none absolute top-1/2 -translate-x-1/2 -translate-y-1/2 transition-[left] duration-150 ease-linear"
@@ -160,31 +159,31 @@ export default function UFProcess() {
                 <div className="relative max-w-[560px]">
                   <span
                     aria-hidden
-                    className="block select-none font-sans text-[clamp(72px,18vw,230px)] font-black leading-[0.8] text-cobalt/30"
+                    className="block select-none font-sans text-[clamp(72px,18vw,230px)] font-black leading-[0.8] text-[#1254EC]/15"
                   >
                     {s.num}
                   </span>
-                  <p className="mt-2 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-sky">
+                  <p className="mt-2 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-cobalt">
                     {s.funnel}
                   </p>
                   <h3 className="mt-3 leading-none sm:whitespace-nowrap">
-                    <span className="font-sans text-[clamp(30px,4.6vw,64px)] font-extrabold tracking-tight text-white">
+                    <span className="font-sans text-[clamp(30px,4.6vw,64px)] font-extrabold tracking-tight text-[#070B1E]">
                       {s.plain}{" "}
                     </span>
-                    <span className="font-sans text-[clamp(26px,4.2vw,58px)] font-bold tracking-tight text-sky">
+                    <span className="font-sans text-[clamp(26px,4.2vw,58px)] font-bold tracking-tight text-cobalt">
                       {s.italic}
                     </span>
                   </h3>
-                  <p className="mt-5 max-w-[46ch] font-sans text-[15px] font-normal leading-[1.65] text-slate-300 sm:text-[16px]">
+                  <p className="mt-5 max-w-[46ch] font-sans text-[15px] font-normal leading-[1.65] text-slate-600 sm:text-[16px]">
                     {s.body}
                   </p>
                   <ul className="mt-6 grid gap-2.5 sm:grid-cols-2">
                     {s.details.map((d) => (
                       <li
                         key={d}
-                        className="flex items-start gap-2.5 font-sans text-[13px] leading-snug text-slate-400"
+                        className="flex items-start gap-2.5 font-sans text-[13px] leading-snug text-slate-600"
                       >
-                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-sky" />
+                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-cobalt" />
                         {d}
                       </li>
                     ))}
@@ -195,18 +194,18 @@ export default function UFProcess() {
 
             <article className="shrink-0 md:flex md:h-full md:w-[70vw] md:items-center md:px-[8vw]">
               <div>
-                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-sky">
+                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-cobalt">
                   Next step
                 </p>
                 <h3 className="mt-3 leading-[0.96]">
-                  <span className="block font-sans text-[clamp(40px,6vw,88px)] font-extrabold tracking-tight text-white">
+                  <span className="block font-sans text-[clamp(40px,6vw,88px)] font-extrabold tracking-tight text-[#070B1E]">
                     One Funnel
                   </span>
-                  <span className="block font-sans text-[clamp(32px,4.8vw,70px)] font-bold tracking-tight text-sky">
+                  <span className="block font-sans text-[clamp(32px,4.8vw,70px)] font-bold tracking-tight text-cobalt">
                     At A Time.
                   </span>
                 </h3>
-                <p className="mt-5 max-w-[40ch] font-sans text-[15px] leading-[1.65] text-slate-400">
+                <p className="mt-5 max-w-[40ch] font-sans text-[15px] leading-[1.65] text-slate-600">
                   We map your offer, path, and follow-up, then install the Million Dollar
                   Funnel™ stack so traffic turns into booked calls, not leaked leads.
                 </p>

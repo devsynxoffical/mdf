@@ -14,8 +14,8 @@ export default function LivingWave({
   className = "",
   width = 180,
   height = 44,
-  glowColor = "#38BDF8",
-  strokeColor = "#38BDF8",
+  glowColor = "#1254EC",
+  strokeColor = "#1254EC",
 }: LivingWaveProps) {
   const pathRef = useRef<SVGPathElement>(null);
   const glowPathRef = useRef<SVGPathElement>(null);
@@ -108,11 +108,11 @@ export default function LivingWave({
         <defs>
           {/* Luminous Neon Gradient */}
           <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.4" />
-            <stop offset="30%" stopColor="#38BDF8" stopOpacity="1" />
-            <stop offset="50%" stopColor="#E0F2FE" stopOpacity="1" />
-            <stop offset="70%" stopColor="#38BDF8" stopOpacity="1" />
-            <stop offset="100%" stopColor="#38BDF8" stopOpacity="0.4" />
+            <stop offset="0%" stopColor="#1254EC" stopOpacity="0.35" />
+            <stop offset="30%" stopColor="#1254EC" stopOpacity="1" />
+            <stop offset="50%" stopColor="#0EA5E9" stopOpacity="1" />
+            <stop offset="70%" stopColor="#1254EC" stopOpacity="1" />
+            <stop offset="100%" stopColor="#1254EC" stopOpacity="0.35" />
           </linearGradient>
 
           {/* Core Electric Glow Filter */}
@@ -134,7 +134,7 @@ export default function LivingWave({
           strokeWidth="6"
           strokeLinecap="round"
           strokeLinejoin="round"
-          opacity="0.3"
+          opacity="0.12"
           filter="url(#waveNeonGlow)"
         />
 
@@ -145,24 +145,23 @@ export default function LivingWave({
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
-          filter="drop-shadow(0 0 6px rgba(56,189,248,0.7))"
+          filter="drop-shadow(0 1px 2px rgba(18,84,236,0.25))"
         />
 
         {/* Energy Orb Crest Pulse */}
         <circle
           ref={orbGlowRef}
           r="6"
-          fill="#38BDF8"
-          opacity="0.4"
+          fill="#1254EC"
+          opacity="0.25"
           className="animate-ping"
         />
         <circle
           ref={orbRef}
           r="3"
           fill="#FFFFFF"
-          stroke="#38BDF8"
+          stroke="#1254EC"
           strokeWidth="1.5"
-          filter="drop-shadow(0 0 4px #38BDF8)"
         />
       </svg>
     </div>
