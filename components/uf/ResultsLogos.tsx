@@ -65,8 +65,8 @@ export default function ResultsLogos({
 
   const rule = isLight ? "bg-blue-200/80" : "bg-white/20";
   const title = isLight
-    ? "font-serif text-[14px] sm:text-[17px] italic tracking-wide text-slate-600 text-center"
-    : "font-serif text-[14px] sm:text-[17px] italic tracking-wide text-blue-100 text-center";
+    ? "font-serif font-semibold text-[14px] sm:text-[17px] tracking-wide text-slate-600 text-center"
+    : "font-serif font-semibold text-[14px] sm:text-[17px] tracking-wide text-blue-100 text-center";
   const cellBg = isLight
     ? "bg-white group-hover:bg-blue-50"
     : tone === "dark"
@@ -102,7 +102,7 @@ export default function ResultsLogos({
                 className={`px-3 py-5 text-center backdrop-blur-md transition duration-300 sm:px-5 sm:py-8 ${cellBg}`}
               >
                 <p
-                  className={`font-serif text-[clamp(24px,7vw,42px)] italic leading-none tracking-tight ${valueCls}`}
+                  className={`font-serif font-extrabold text-[clamp(24px,7vw,42px)] leading-none tracking-tight ${valueCls}`}
                 >
                   {r.value}
                 </p>

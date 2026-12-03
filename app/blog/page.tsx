@@ -94,7 +94,7 @@ export default function BlogIndex() {
         }}
       />
       <ContentShell
-        eyebrow="( Guides ) · Funnels & follow-up"
+        eyebrow="Funnels & follow-up"
         title="Sales Funnel and Lead Generation Guides"
         intro="Straight answers on sales funnels, lead generation funnels and lead follow-up, written by the team that builds them every week and backed by real client results."
         crumbs={crumbs}

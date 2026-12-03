@@ -199,7 +199,7 @@ export default function UFFooter() {
 
         <h2 className="mt-5 font-sans text-[clamp(32px,5.2vw,56px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-white">
           Scale your acquisition{" "}
-          <span className="bg-gradient-to-r from-cyan-400 via-sky-300 to-indigo-300 bg-clip-text text-transparent italic font-serif font-normal">
+          <span className="bg-gradient-to-r from-cyan-400 via-sky-300 to-indigo-300 bg-clip-text text-transparent font-serif font-extrabold">
             without leaks.
           </span>
         </h2>

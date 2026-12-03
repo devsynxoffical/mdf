@@ -32,7 +32,7 @@ export default function CasesPage() {
 
       {/* Full case-study breakdowns */}
       <section className="mx-auto max-w-[1100px] px-4 pb-24 sm:px-6 md:px-14">
-        <p className="uf-eyebrow text-sky">( Breakdowns ) · Full case studies</p>
+        <p className="uf-eyebrow text-sky">Full case studies</p>
         <h2 className="mt-4 font-sans text-[clamp(26px,3.4vw,40px)] font-extrabold tracking-tight">
           How the results were built
         </h2>

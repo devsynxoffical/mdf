@@ -181,7 +181,7 @@ export default function ProofExpandList({
                           {row.body}
                         </p>
                         <div className="mt-5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                          <p className="font-serif text-[clamp(32px,4vw,48px)] italic leading-none text-white">
+                          <p className="font-serif font-extrabold text-[clamp(32px,4vw,48px)] leading-none text-white">
                             {row.metric}
                           </p>
                           <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-white/75">
@@ -279,7 +279,7 @@ export default function ProofExpandList({
                   {lightbox.title}
                 </p>
                 <p className="mt-1 font-sans text-[18px] font-bold text-white">
-                  <span className="font-serif italic">{lightbox.metric}</span>
+                  <span className="font-serif font-extrabold">{lightbox.metric}</span>
                   <span className="ml-2 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-white/60">
                     {lightbox.metricLabel}
                   </span>

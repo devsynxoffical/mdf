@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
 export default function Page() {
   return (
     <>
-      <LegalPage title="DMCA Policy" eyebrow="( Legal ) · DMCA">
+      <LegalPage title="DMCA Policy" eyebrow="DMCA">
         <p>
           Million Dollar Funnel™ respects intellectual property rights. If you believe content on
           this site infringes your copyright, send a notice that includes:

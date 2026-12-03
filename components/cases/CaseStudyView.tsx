@@ -64,7 +64,7 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
                 </span>
               </Reveal>
             </h1>
-            <p className="mx-auto mt-4 max-w-[34ch] font-serif text-[clamp(18px,2.4vw,28px)] italic text-cyan-200/90">
+            <p className="mx-auto mt-4 max-w-[34ch] font-serif font-extrabold text-[clamp(18px,2.4vw,28px)] text-cyan-200/90">
               {study.subtitle}
             </p>
           </div>
@@ -85,7 +85,7 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
                 className="group relative overflow-hidden rounded-2xl border border-white/10 bg-[#050f2e]/80 p-6 sm:p-7 text-center shadow-[0_12px_36px_rgba(0,0,0,0.4)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/40 hover:shadow-[0_16px_45px_rgba(18,84,236,0.25)]"
               >
                 <div className="pointer-events-none absolute -right-6 -top-6 h-24 w-24 rounded-full bg-cyan-500/10 blur-xl transition-opacity duration-300 group-hover:opacity-100" />
-                <p className="font-serif text-[clamp(36px,4.5vw,52px)] italic leading-none tracking-tight text-white group-hover:text-cyan-200 transition-colors">
+                <p className="font-serif font-extrabold text-[clamp(36px,4.5vw,52px)] leading-none tracking-tight text-white group-hover:text-cyan-200 transition-colors">
                   {m.value}
                 </p>
                 <p className="mt-3 font-mono text-[11.5px] font-bold uppercase tracking-[0.18em] text-cyan-400">
@@ -137,7 +137,7 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-12">
           <div className="max-w-[840px]">
             <p className="uf-eyebrow tracking-[0.18em] text-cyan-400 font-mono text-[12px] uppercase font-semibold">
-              ( 01 ) · The Diagnostic Breakdown
+              The Diagnostic Breakdown
             </p>
             <h2 className="mt-4 font-sans text-[clamp(28px,4vw,52px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-white">
               {study.problemLead}
@@ -252,7 +252,7 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
                 <div className="flex items-center justify-between gap-3 border-b border-white/10 pb-5">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-red-500/30 bg-red-500/10 px-3 py-1 font-mono text-[11px] font-bold text-red-300">
                     <span className="h-1.5 w-1.5 rounded-full bg-red-400 animate-pulse" />
-                    {study.beforeCard?.tag || "( 02 ) · Pre-MDF"}
+                    {study.beforeCard?.tag || "Pre-MDF"}
                   </span>
                   <span className="font-mono text-xs font-semibold text-red-400/80 uppercase">
                     {study.beforeCard?.subtitle || "Leaking Funnel"}
@@ -291,7 +291,7 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
                 <div className="flex items-center justify-between gap-3 border-b border-white/10 pb-5">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-bold text-emerald-300">
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                    {study.afterCard?.tag || "( 03 ) · Post-MDF"}
+                    {study.afterCard?.tag || "Post-MDF"}
                   </span>
                   <span className="font-mono text-xs font-semibold text-cyan-300 uppercase">
                     {study.afterCard?.subtitle || "Verified Scale"}
@@ -341,7 +341,7 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
             {/* Sticky FAQ Intro */}
             <div className="md:sticky md:top-28 md:self-start">
               <p className="uf-eyebrow font-mono text-[12px] font-bold tracking-[0.18em] text-cyan-400 uppercase">
-                ( 05 ) · The Questions
+                The Questions
               </p>
               <h2 className="mt-4 leading-tight">
                 <Reveal as="span">

@@ -146,7 +146,7 @@ export default function MDFWhoSection() {
     >
       <div className="mhead">
         <div className="rv">
-          <div className="eyebrow mono">( 04 ) · Who we work with</div>
+          <div className="eyebrow mono">Who we work with</div>
           <h2 className="mh2">
             <span>Built For</span>
             <span className="sky">Conversations.</span>

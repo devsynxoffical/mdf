@@ -114,7 +114,7 @@ export default function UFWorkProofGrid({
   items,
   showFilters = true,
   hideAllLink = false,
-  eyebrow = "( 03 ) · VERIFIED PERFORMANCE",
+  eyebrow = "VERIFIED PERFORMANCE",
   compactHeader = false,
 }: Props) {
   const source = items ?? WORK_PROOF;

@@ -128,7 +128,7 @@ export default function MDFFaqSection() {
     <section className="sec box" id="faq">
       <div className="fx-head">
         <div>
-          <div className="eyebrow mono">( 07 ) · The Questions</div>
+          <div className="eyebrow mono">The Questions</div>
           <h2 className="mh2">
             <span>Before You</span>
             <span className="sky">Book.</span>

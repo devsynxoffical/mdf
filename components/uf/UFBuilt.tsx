@@ -44,7 +44,7 @@ export default function UFBuilt() {
     <section id="work" className="uf-light relative overflow-hidden py-[15vh]">
       <ContourBG tone="light" />
       <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-14">
-        <p className="uf-eyebrow text-mint-deep">( 06 ) · The Work</p>
+        <p className="uf-eyebrow text-mint-deep">The Work</p>
 
         <div className="mt-6 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <h2 className="type-xl text-inkdeep">

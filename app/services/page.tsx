@@ -79,7 +79,7 @@ export default function ServicesPage() {
       <JsonLd data={breadcrumbJsonLd(crumbs.map((c) => ({ name: c.name, path: c.href })))} />
       <JsonLd data={faqJsonLd(FAQ)} />
       <ContentShell
-        eyebrow="( Services ) · What we build"
+        eyebrow="What we build"
         title="Sales Funnel Agency Services for High-Ticket Businesses"
         intro="We are a done-for-you sales funnel agency. We build the whole client acquisition system (the funnel, the follow-up and the CRM), then launch it on real traffic and keep improving it. You never touch the tech."
         crumbs={crumbs}

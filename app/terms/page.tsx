@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
 export default function Page() {
   return (
     <>
-      <LegalPage title="Terms of Service" eyebrow="( Legal ) · Terms">
+      <LegalPage title="Terms of Service" eyebrow="Terms">
         <p>
           By accessing Million Dollar Funnel™ websites and services, you agree to these Terms.
           If you do not agree, do not use our site or book services with us.
