@@ -153,14 +153,16 @@ export default function UFStatement() {
   }, []);
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#1254EC] via-[#104FE3] to-[#1254EC] pt-16 pb-24 text-white">
-      <ContourBG tone="cobalt" />
+    <section className="relative overflow-hidden bg-white pt-16 pb-24 text-[#070B1E]">
+      <ContourBG tone="light" />
+      {/* Soft fade into the ice background of the crystal section below */}
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-b from-white to-[#EBF2FC]" />
 
       <div className="relative mx-auto max-w-[1320px] px-4 sm:px-6 md:px-12">
         {/* 1. SHOWREEL / VIDEO SECTION */}
         <div className="mx-auto w-full max-w-[1200px]">
-          <div className="relative rounded-[28px] border border-white/25 bg-[#818CF8]/25 p-3 shadow-[0_25px_60px_rgba(0,0,0,0.25)] backdrop-blur-xl sm:rounded-[36px] sm:p-5 md:p-7">
-            <div className="group relative flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-[20px] border border-white/15 bg-[#020926] shadow-2xl sm:rounded-[26px]">
+          <div className="relative rounded-[28px] border border-[#E2E8F0] bg-white p-3 shadow-[0_1px_2px_rgba(15,23,42,0.04),0_24px_60px_rgba(15,23,42,0.10)] sm:rounded-[36px] sm:p-5 md:p-7">
+            <div className="group relative flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-[20px] border border-[#E2E8F0] bg-[#020926] sm:rounded-[26px]">
               <video
                 ref={videoRef}
                 src="/video/testimonials/million_dollar_funnels_brand_demo_45s.mp4"
@@ -222,21 +224,21 @@ export default function UFStatement() {
       </div>
 
       {/* 2. TRUSTED LOGOS, edge-to-edge marquee (outside padded container) */}
-      <ResultsLogos tone="cobalt" className="mt-20" logosOnly fullWidthMarquee />
+      <ResultsLogos tone="light" className="uf-statement-logos mt-20" logosOnly fullWidthMarquee />
 
       <div className="relative mx-auto max-w-[1320px] px-4 sm:px-6 md:px-12">
         {/* 3. EXPERTISE STATEMENT & SEAL BADGE WITH SCROLL-DRIVEN TYPEWRITER REVEAL & SOUND */}
         <div className="mx-auto mt-24 grid max-w-[1180px] grid-cols-1 items-center gap-10 lg:grid-cols-[240px_1fr]">
           {/* Left Seal Stamp */}
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
-            <div className="relative flex h-20 w-20 items-center justify-center text-white">
-              <svg viewBox="0 0 64 64" fill="none" className="h-full w-full drop-shadow-[0_0_15px_rgba(56,189,248,0.4)]">
-                <circle cx="32" cy="32" r="28" stroke="rgba(255,255,255,0.4)" strokeWidth="1.5" strokeDasharray="3 3" />
-                <circle cx="32" cy="32" r="22" stroke="white" strokeWidth="2" />
-                <path d="M22 32l7 7 13-13" stroke="#38BDF8" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+            <div className="relative flex h-20 w-20 items-center justify-center text-[#1254EC]">
+              <svg viewBox="0 0 64 64" fill="none" className="h-full w-full">
+                <circle cx="32" cy="32" r="28" stroke="rgba(18,84,236,0.35)" strokeWidth="1.5" strokeDasharray="3 3" />
+                <circle cx="32" cy="32" r="22" stroke="#1254EC" strokeWidth="2" />
+                <path d="M22 32l7 7 13-13" stroke="#1254EC" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </div>
-            <p className="mt-3 font-sans text-[12px] font-semibold leading-tight text-blue-100">
+            <p className="mt-3 font-sans text-[12px] font-semibold leading-tight text-slate-500">
               Crafted by Humans.<br />
               Accelerated by AI.
             </p>
@@ -245,7 +247,7 @@ export default function UFStatement() {
           {/* Right Main Statement: Typewriter Writing Reveal */}
           <p
             ref={statementRef}
-            className="font-sans text-[clamp(24px,3.2vw,44px)] font-semibold leading-[1.3] text-white select-none"
+            className="font-sans text-[clamp(24px,3.2vw,44px)] font-semibold leading-[1.3] text-[#070B1E] select-none"
           >
             {STATEMENT_TOKENS.map((token, i) => {
               if (token.type === "pill") {
@@ -255,7 +257,7 @@ export default function UFStatement() {
                     ref={(el) => {
                       wordElsRef.current[i] = el;
                     }}
-                    className="inline-flex items-center gap-1.5 align-middle rounded-lg bg-white/15 px-2.5 py-1 text-[0.8em] font-medium backdrop-blur-md mx-1 opacity-25 transition-[opacity,filter,transform] duration-150 ease-out will-change-[opacity,transform]"
+                    className="inline-flex items-center gap-1.5 align-middle rounded-lg bg-[#EEF4FF] px-2.5 py-1 text-[0.8em] font-medium text-[#1254EC] mx-1 opacity-25 transition-[opacity,filter,transform] duration-150 ease-out will-change-[opacity,transform]"
                   >
                     {token.text}
                   </span>
@@ -282,7 +284,7 @@ export default function UFStatement() {
           {STATS.map((s) => (
             <div
               key={s.label}
-              className="flex items-center justify-between gap-4 rounded-2xl bg-white px-5 py-5 text-[#070B1E] shadow-[0_20px_50px_rgba(0,0,0,0.18)] transition-transform duration-300 hover:scale-[1.01] sm:px-8 sm:py-7"
+              className="flex items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] px-5 py-5 text-[#070B1E] shadow-[0_1px_2px_rgba(15,23,42,0.04),0_8px_24px_rgba(15,23,42,0.06)] transition-all duration-300 hover:border-[#1254EC40] hover:shadow-[0_2px_4px_rgba(15,23,42,0.05),0_14px_36px_rgba(15,23,42,0.09)] sm:px-8 sm:py-7"
             >
               <p className="max-w-[18ch] font-sans text-[12px] font-medium leading-snug text-slate-500 sm:max-w-[22ch] sm:text-[13px]">
                 {s.label}
