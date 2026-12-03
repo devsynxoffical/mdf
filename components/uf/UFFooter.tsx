@@ -222,7 +222,33 @@ export default function UFFooter() {
         </div>
       </div>
 
-      {/* 3. Bottom bar */}
+      {/* 3. Direct reach: the email, big and clickable */}
+      <div className="relative overflow-hidden border-t border-white/10">
+        <span
+          aria-hidden
+          className="pointer-events-none absolute -bottom-40 left-0 h-[360px] w-[760px] rounded-full bg-[#1254EC]/20 blur-[120px]"
+        />
+        <div className="relative mx-auto flex max-w-[1600px] flex-col gap-8 px-7 py-12 md:px-9 md:py-16 xl:flex-row xl:items-end xl:justify-between">
+          <div className="min-w-0">
+            <p className={colHead}>Direct reach</p>
+            <a
+              href={`mailto:${SITE.email}`}
+              className="group mt-4 inline-block max-w-full whitespace-nowrap font-sans text-[clamp(20px,5.3vw,104px)] font-extrabold leading-[1.05] tracking-[-0.04em] text-[#5B8CFF] transition-colors hover:text-white"
+            >
+              {SITE.email}
+              <span className="mt-2 block h-[3px] w-0 bg-white transition-all duration-500 group-hover:w-full" aria-hidden />
+            </a>
+          </div>
+          <div className="shrink-0 xl:text-right">
+            <p className="font-sans text-[14px] text-slate-400">Prefer to talk it through?</p>
+            <Link href={ROUTES.book} className="mt-1 inline-flex items-center gap-2 font-sans text-[16px] font-bold text-white hover:text-[#5B8CFF]">
+              Book a strategy call <Arrow className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      {/* 4. Bottom bar */}
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1600px] flex-col gap-6 px-7 py-7 md:px-9 lg:flex-row lg:items-center lg:justify-between">
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
