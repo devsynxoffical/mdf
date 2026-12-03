@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import Magnetic from "@/components/uf/Magnetic";
 import { NAV_CASES, NAV_GUIDES, NAV_INDUSTRIES, NAV_PROOF, NAV_SERVICES } from "@/lib/nav";
 
@@ -16,8 +17,7 @@ const TOP: ({ id: MenuId; label: string; href: string } | { id?: undefined; labe
   { label: "FAQ", href: "/faq" },
 ];
 
-const linkCls =
-  "whitespace-nowrap font-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-300 transition-colors hover:text-white";
+const linkBase = "whitespace-nowrap font-sans text-[12px] font-semibold uppercase tracking-[0.12em] transition-colors";
 
 function Chevron({ open }: { open: boolean }) {
   return (
@@ -51,16 +51,16 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
           <a
             key={c.href}
             href={c.href}
-            className="group relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 transition-colors hover:border-sky-400/50"
+            className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-[#F4F7FC] p-5 transition-all hover:border-[#1254EC]/40 hover:bg-white hover:shadow-[0_8px_24px_rgba(15,23,42,0.08)]"
           >
-            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">Case study</span>
+            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#1254EC]">Case study</span>
             <span className="mt-3 flex items-baseline gap-2">
-              <span className="font-sans text-[30px] font-extrabold leading-none tracking-tight text-white">{c.figure}</span>
-              <span className="font-sans text-[12.5px] text-slate-400">{c.figureLabel}</span>
+              <span className="font-sans text-[30px] font-extrabold leading-none tracking-tight text-[#070B1E]">{c.figure}</span>
+              <span className="font-sans text-[12.5px] text-slate-500">{c.figureLabel}</span>
             </span>
-            <span className="mt-3 block font-sans text-[15px] font-bold text-white">{c.label}</span>
-            <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-400">{c.desc}</span>
-            <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-sky-400 group-hover:text-white">
+            <span className="mt-3 block font-sans text-[15px] font-bold text-[#070B1E]">{c.label}</span>
+            <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-500">{c.desc}</span>
+            <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-[#1254EC] group-hover:text-[#0B3BB3]">
               Read the case study <Arrow />
             </span>
           </a>
@@ -68,9 +68,9 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
         <ul className="flex flex-col gap-1">
           {NAV_PROOF.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className="block rounded-xl px-3 py-2.5 transition-colors hover:bg-white/[0.06]">
-                <span className="block font-sans text-[14px] font-semibold text-white">{l.label}</span>
-                <span className="block font-sans text-[12.5px] text-slate-400">{l.desc}</span>
+              <a href={l.href} className="block rounded-xl px-3 py-2.5 transition-colors hover:bg-[#F4F7FC]">
+                <span className="block font-sans text-[14px] font-semibold text-[#070B1E]">{l.label}</span>
+                <span className="block font-sans text-[12.5px] text-slate-500">{l.desc}</span>
               </a>
             </li>
           ))}
@@ -82,13 +82,13 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
       <div className={compact ? "grid gap-4" : "grid gap-6 lg:grid-cols-[1.25fr_1fr_0.8fr]"}>
         {NAV_SERVICES.map((g) => (
           <div key={g.title}>
-            <p className="px-3 font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">{g.title}</p>
+            <p className="px-3 font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#1254EC]">{g.title}</p>
             <ul className={`mt-2 grid gap-0.5 ${!compact && g.links.length > 6 ? "sm:grid-cols-2" : ""}`}>
               {g.links.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href} className="block rounded-xl px-3 py-2 transition-colors hover:bg-white/[0.06]">
-                    <span className="block font-sans text-[14px] font-semibold text-white">{l.label}</span>
-                    {!compact && <span className="block font-sans text-[12px] text-slate-400">{l.desc}</span>}
+                  <a href={l.href} className="block rounded-xl px-3 py-2 transition-colors hover:bg-[#F4F7FC]">
+                    <span className="block font-sans text-[14px] font-semibold text-[#070B1E]">{l.label}</span>
+                    {!compact && <span className="block font-sans text-[12px] text-slate-500">{l.desc}</span>}
                   </a>
                 </li>
               ))}
@@ -97,15 +97,15 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
         ))}
         <a
           href="/services#pricing"
-          className="group flex flex-col justify-between rounded-2xl border border-sky-400/25 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 transition-colors hover:border-sky-400/60"
+          className="group flex flex-col justify-between rounded-2xl border border-[#1254EC]/20 bg-[#EEF4FF] p-5 transition-all hover:border-[#1254EC]/50 hover:shadow-[0_8px_24px_rgba(18,84,236,0.12)]"
         >
           <span>
-            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">Published pricing</span>
-            <span className="mt-3 block font-sans text-[13px] text-slate-400">Funnel packages from</span>
-            <span className="block font-sans text-[30px] font-extrabold leading-tight tracking-tight text-white">$1,497</span>
-            <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-400">Design, copy, build, integrations and follow-up.</span>
+            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#1254EC]">Published pricing</span>
+            <span className="mt-3 block font-sans text-[13px] text-slate-500">Funnel packages from</span>
+            <span className="block font-sans text-[30px] font-extrabold leading-tight tracking-tight text-[#070B1E]">$1,497</span>
+            <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-500">Design, copy, build, integrations and follow-up.</span>
           </span>
-          <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-sky-400 group-hover:text-white">
+          <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-[#1254EC] group-hover:text-[#0B3BB3]">
             See all services and prices <Arrow />
           </span>
         </a>
@@ -117,7 +117,7 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
         <ul className={`grid gap-0.5 ${compact ? "grid-cols-2" : "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4"}`}>
           {NAV_INDUSTRIES.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className="block rounded-xl px-3 py-2 font-sans text-[14px] font-semibold text-white transition-colors hover:bg-white/[0.06]">
+              <a href={l.href} className="block rounded-xl px-3 py-2 font-sans text-[14px] font-semibold text-[#070B1E] transition-colors hover:bg-[#F4F7FC]">
                 {l.label}
               </a>
             </li>
@@ -125,17 +125,17 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
         </ul>
         <a
           href="/lead-generation"
-          className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 transition-colors hover:border-sky-400/50"
+          className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-[#F4F7FC] p-5 transition-all hover:border-[#1254EC]/40 hover:bg-white hover:shadow-[0_8px_24px_rgba(15,23,42,0.08)]"
         >
           <span>
-            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">Lead generation funnels</span>
+            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#1254EC]">Lead generation funnels</span>
             <span className="mt-3 flex items-baseline gap-2">
-              <span className="font-sans text-[30px] font-extrabold leading-none tracking-tight text-white">10,172</span>
-              <span className="font-sans text-[12.5px] text-slate-400">leads in a month</span>
+              <span className="font-sans text-[30px] font-extrabold leading-none tracking-tight text-[#070B1E]">10,172</span>
+              <span className="font-sans text-[12.5px] text-slate-500">leads in a month</span>
             </span>
-            <span className="mt-2 block font-sans text-[13px] leading-snug text-slate-400">One mortgage funnel at $8.06 per lead. Exclusive leads, in your own accounts.</span>
+            <span className="mt-2 block font-sans text-[13px] leading-snug text-slate-500">One mortgage funnel at $8.06 per lead. Exclusive leads, in your own accounts.</span>
           </span>
-          <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-sky-400 group-hover:text-white">
+          <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-[#1254EC] group-hover:text-[#0B3BB3]">
             All industries <Arrow />
           </span>
         </a>
@@ -146,23 +146,23 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
       <ul className={`grid gap-0.5 ${compact ? "" : "sm:grid-cols-2"}`}>
         {NAV_GUIDES.map((l) => (
           <li key={l.href}>
-            <a href={l.href} className="block rounded-xl px-3 py-2 transition-colors hover:bg-white/[0.06]">
-              <span className="block font-sans text-[14px] font-semibold text-white">{l.label}</span>
-              {!compact && <span className="block font-sans text-[12px] text-slate-400">{l.desc}</span>}
+            <a href={l.href} className="block rounded-xl px-3 py-2 transition-colors hover:bg-[#F4F7FC]">
+              <span className="block font-sans text-[14px] font-semibold text-[#070B1E]">{l.label}</span>
+              {!compact && <span className="block font-sans text-[12px] text-slate-500">{l.desc}</span>}
             </a>
           </li>
         ))}
       </ul>
       <a
         href="/blog"
-        className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 transition-colors hover:border-sky-400/50"
+        className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-[#F4F7FC] p-5 transition-all hover:border-[#1254EC]/40 hover:bg-white hover:shadow-[0_8px_24px_rgba(15,23,42,0.08)]"
       >
         <span>
-          <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">Guides</span>
-          <span className="mt-3 block font-sans text-[15px] font-bold text-white">Funnels, lead generation and follow-up</span>
-          <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-400">Straight answers backed by real client results.</span>
+          <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#1254EC]">Guides</span>
+          <span className="mt-3 block font-sans text-[15px] font-bold text-[#070B1E]">Funnels, lead generation and follow-up</span>
+          <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-500">Straight answers backed by real client results.</span>
         </span>
-        <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-sky-400 group-hover:text-white">
+        <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-[#1254EC] group-hover:text-[#0B3BB3]">
           All guides <Arrow />
         </span>
       </a>
@@ -225,13 +225,18 @@ export default function MinimalNav() {
     };
   }, [menuOpen]);
 
-  const solid = scrolled || open !== null || menuOpen;
+  const pathname = usePathname();
+  /** White header everywhere, except over the dark 3D hero at the top of the homepage. */
+  const light = pathname !== "/" || scrolled || open !== null || menuOpen;
+  const linkCls = `${linkBase} ${light ? "text-slate-700 hover:text-[#1254EC]" : "text-slate-200 hover:text-white"}`;
 
   return (
     <header
       ref={headerRef}
       className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
-        solid ? "border-white/[0.1] bg-[#03050E]/95 backdrop-blur-xl" : "border-white/[0.06] bg-[#000000]/55 backdrop-blur-lg"
+        light
+          ? "border-slate-200 bg-white/95 shadow-[0_1px_12px_rgba(15,23,42,0.06)] backdrop-blur-xl"
+          : "border-white/[0.06] bg-black/30 backdrop-blur-md"
       }`}
       onMouseLeave={scheduleClose}
     >
@@ -244,24 +249,28 @@ export default function MinimalNav() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/mdf-logo-white-168.webp"
+            src={light ? "/images/mdf-logo-ink-168.webp" : "/images/mdf-logo-white-168.webp"}
             width={39}
             height={56}
             alt="Million Dollar Funnel™"
-            className="h-11 w-auto object-contain drop-shadow-[0_0_15px_rgba(255,255,255,0.2)] sm:h-12"
+            className="h-11 w-auto object-contain sm:h-12"
           />
         </a>
 
         {/* Desktop nav */}
         <nav className="hidden lg:block" aria-label="Main navigation">
-          <ul className="flex items-center gap-1 rounded-full border border-white/[0.08] bg-white/[0.03] px-2 py-1">
+          <ul
+            className={`flex items-center gap-1 rounded-full border px-2 py-1 ${
+              light ? "border-slate-200 bg-[#F4F7FC]" : "border-white/[0.08] bg-white/[0.03]"
+            }`}
+          >
             {TOP.map((t) =>
               t.id ? (
                 <li key={t.label} onMouseEnter={() => openMenu(t.id!)}>
                   <button
                     type="button"
                     className={`${linkCls} inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 xl:px-4 ${
-                      open === t.id ? "bg-white/[0.08] text-white" : ""
+                      open === t.id ? (light ? "bg-white text-[#1254EC] shadow-sm" : "bg-white/[0.08] text-white") : ""
                     }`}
                     aria-expanded={open === t.id}
                     aria-controls={`menu-${t.id}`}
@@ -287,15 +296,19 @@ export default function MinimalNav() {
           <Magnetic strength={0.2}>
             <a
               href="/book"
-              className="group inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.06] py-1.5 pl-3 pr-1.5 backdrop-blur-md transition-all duration-300 hover:border-white/50 hover:bg-white hover:text-[#070B1E] sm:gap-2.5 sm:pl-4"
+              className={`group inline-flex items-center gap-2 rounded-full border py-1.5 pl-3 pr-1.5 transition-all duration-300 sm:gap-2.5 sm:pl-4 ${
+                light
+                  ? "border-[#1254EC] bg-[#1254EC] text-white hover:border-[#0B3BB3] hover:bg-[#0B3BB3]"
+                  : "border-white/20 bg-white/[0.06] text-white backdrop-blur-md hover:border-white/50 hover:bg-white hover:text-[#070B1E]"
+              }`}
             >
-              <span className="hidden font-sans text-[11.5px] font-bold uppercase tracking-[0.14em] text-white transition-colors group-hover:text-[#070B1E] sm:inline">
-                Book a Call
-              </span>
-              <span className="font-sans text-[11px] font-bold uppercase tracking-[0.12em] text-white transition-colors group-hover:text-[#070B1E] sm:hidden">
-                Book
-              </span>
-              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white text-[#070B1E] shadow-sm transition-transform duration-200 group-hover:scale-95 group-hover:bg-[#070B1E] group-hover:text-white">
+              <span className="hidden font-sans text-[11.5px] font-bold uppercase tracking-[0.14em] sm:inline">Book a Call</span>
+              <span className="font-sans text-[11px] font-bold uppercase tracking-[0.12em] sm:hidden">Book</span>
+              <span
+                className={`flex h-7 w-7 items-center justify-center rounded-full bg-white shadow-sm transition-transform duration-200 group-hover:scale-95 ${
+                  light ? "text-[#1254EC]" : "text-[#070B1E] group-hover:bg-[#070B1E] group-hover:text-white"
+                }`}
+              >
                 <Arrow />
               </span>
             </a>
@@ -304,7 +317,9 @@ export default function MinimalNav() {
           {/* Mobile menu toggle */}
           <button
             type="button"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-white lg:hidden"
+            className={`flex h-10 w-10 items-center justify-center rounded-full border lg:hidden ${
+              light ? "border-slate-200 bg-white text-[#070B1E]" : "border-white/15 bg-white/[0.06] text-white"
+            }`}
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
             aria-label={menuOpen ? "Close menu" : "Open menu"}
@@ -325,7 +340,7 @@ export default function MinimalNav() {
           key={id}
           id={`menu-${id}`}
           onMouseEnter={() => openMenu(id)}
-          className={`absolute inset-x-0 top-full hidden border-b border-white/[0.08] bg-[#03050E] shadow-[0_30px_80px_rgba(0,0,0,0.55)] backdrop-blur-xl transition-[opacity,transform,visibility] duration-200 lg:block ${
+          className={`absolute inset-x-0 top-full hidden border-b border-slate-200 bg-white shadow-[0_24px_60px_rgba(15,23,42,0.12)] transition-[opacity,transform,visibility] duration-200 lg:block ${
             open === id ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"
           }`}
         >
@@ -338,7 +353,7 @@ export default function MinimalNav() {
       {/* Mobile drawer */}
       <div
         id="mobile-nav"
-        className={`overflow-y-auto border-t border-white/[0.08] bg-[#020926] backdrop-blur-xl transition-[max-height,opacity] duration-300 ease-out lg:hidden ${
+        className={`overflow-y-auto border-t border-slate-200 bg-white transition-[max-height,opacity] duration-300 ease-out lg:hidden ${
           menuOpen ? "max-h-[calc(100vh-72px)] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
@@ -348,7 +363,7 @@ export default function MinimalNav() {
               <div key={t.label} className="rounded-2xl">
                 <button
                   type="button"
-                  className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 font-sans text-[14px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white/[0.06]"
+                  className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 font-sans text-[14px] font-semibold uppercase tracking-[0.12em] text-[#070B1E] transition-colors hover:bg-[#F4F7FC]"
                   aria-expanded={mobileOpen === t.id}
                   onClick={() => setMobileOpen((o) => (o === t.id ? null : t.id!))}
                 >
@@ -366,7 +381,7 @@ export default function MinimalNav() {
                 key={t.label}
                 href={t.href}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-xl px-4 py-3.5 font-sans text-[14px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white/[0.06]"
+                className="rounded-xl px-4 py-3.5 font-sans text-[14px] font-semibold uppercase tracking-[0.12em] text-[#070B1E] transition-colors hover:bg-[#F4F7FC]"
               >
                 {t.label}
               </a>
