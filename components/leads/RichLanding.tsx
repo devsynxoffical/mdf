@@ -52,43 +52,43 @@ export default function RichLanding({
       <JsonLd data={faqJsonLd(d.faq)} />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
 
-      <div className="bg-[#020926] text-white">
-        <header className="relative overflow-hidden border-b border-white/10 pb-14 pt-28 md:pb-20 md:pt-36">
-          <ContourBG tone="dark" />
-          <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,rgba(18,84,236,0.32),transparent_55%),radial-gradient(ellipse_at_95%_90%,rgba(56,189,248,0.14),transparent_50%)]" />
+      <div className="bg-white text-[#070B1E]">
+        <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
+          <ContourBG tone="light" />
+          <div aria-hidden className="lt-hero-tint" />
           <div className="ind-wrap relative grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-14">
             <div>
-              <nav aria-label="Breadcrumb" className="mb-7 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">
+              <nav aria-label="Breadcrumb" className="lt-crumbs mb-7">
                 <ol className="flex flex-wrap items-center gap-2">
                   <li>
-                    <Link href="/" className="hover:text-sky">Home</Link>
+                    <Link href="/">Home</Link>
                   </li>
-                  <li className="text-slate-600">/</li>
+                  <li className="sep">/</li>
                   <li>
-                    <Link href={parent.path} className="hover:text-sky">{parent.name}</Link>
+                    <Link href={parent.path}>{parent.name}</Link>
                   </li>
-                  <li className="text-slate-600">/</li>
-                  <li className="text-slate-400" aria-current="page">{d.name}</li>
+                  <li className="sep">/</li>
+                  <li aria-current="page">{d.name}</li>
                 </ol>
               </nav>
-              <p className="uf-eyebrow text-sky">{d.eyebrow}</p>
-              <h1 className="mt-5 font-sans text-[clamp(34px,4.6vw,60px)] font-extrabold leading-[1.05] tracking-[-0.035em]">{d.h1}</h1>
-              <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-slate-300 md:text-[18.5px]">{d.intro}</p>
+              <p className="uf-eyebrow text-[#1254EC]">{d.eyebrow}</p>
+              <h1 className="mt-5 font-sans text-[clamp(34px,4.6vw,60px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-[#070B1E]">{d.h1}</h1>
+              <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-slate-600 md:text-[18.5px]">{d.intro}</p>
               {d.introMore && (
-                <p className="mt-4 max-w-[620px] font-sans text-[17px] leading-[1.7] text-slate-300 md:text-[18.5px]">
-                  <strong className="text-white">{d.introMore.q}</strong> <RichText text={d.introMore.a} />
+                <p className="mt-4 max-w-[620px] font-sans text-[17px] leading-[1.7] text-slate-600 md:text-[18.5px]">
+                  <strong className="text-[#070B1E]">{d.introMore.q}</strong> <RichText text={d.introMore.a} />
                 </p>
               )}
               <div className="mt-8 flex flex-wrap gap-3">
                 {d.receipts && d.receipts.length > 0 && <a href="#proof" className="mdf-ghost-btn">See the receipts ↓</a>}
                 <a href="#system" className="mdf-ghost-btn">How it works ↓</a>
               </div>
-              <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-4">
+              <dl className="lt-stats mt-10 grid-cols-2 sm:grid-cols-4">
                 {d.stats.map((s) => (
-                  <div key={s.label} className="bg-[#050f30] p-4">
+                  <div key={s.label} className="p-4">
                     <dt className="sr-only">{s.label}</dt>
-                    <dd className="font-sans text-[22px] font-extrabold tracking-tight text-white">{s.value}</dd>
-                    <dd className="mt-1 font-mono text-[10px] uppercase leading-snug tracking-[0.1em] text-slate-400">{s.label}</dd>
+                    <dd className="lt-stat-value text-[22px]">{s.value}</dd>
+                    <dd className="lt-stat-label !text-[10px]">{s.label}</dd>
                   </div>
                 ))}
               </dl>
@@ -110,7 +110,7 @@ export default function RichLanding({
             <div className="ind-wrap">
               <div className="case-result">
                 <div>
-                  <p className="uf-eyebrow text-sky">{d.caseResult.eyebrow}</p>
+                  <p className="uf-eyebrow text-[#1254EC]">{d.caseResult.eyebrow}</p>
                   <h2 id="case-h" className="ind-h2 !mt-3">{d.caseResult.title}</h2>
                   <p className="ind-intro"><RichText text={d.caseResult.body} /></p>
                   <div className="mt-7 flex flex-wrap gap-3">
@@ -180,15 +180,15 @@ export default function RichLanding({
           </div>
         </Band>
 
-        <section className="ind-band ind-band-a" aria-labelledby="final-h">
+        <section className="ind-band ind-band-final" aria-labelledby="final-h">
           <div className="ind-wrap grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_440px]">
             <div>
-              <p className="uf-eyebrow text-sky">Next step</p>
+              <p className="uf-eyebrow text-[#1254EC]">Next step</p>
               <h2 id="final-h" className="ind-h2">Want {label} running for your business?</h2>
               <p className="ind-intro">
                 Send us a few details. We will reply with what we would build, how long it takes and a realistic cost range for your market.
               </p>
-              <p className="mt-5 font-sans text-[14.5px] text-slate-400">
+              <p className="mt-5 font-sans text-[14.5px] text-slate-500">
                 Prefer a call? <Link href="/book" className="rt-link">Book a 15 to 20 minute strategy session</Link>.
               </p>
             </div>

@@ -8,7 +8,7 @@ export function Band({ id, eyebrow, title, intro, children, tone = "a" }: { id: 
   return (
     <section id={id} className={`ind-band ind-band-${tone}`} aria-labelledby={`${id}-h`}>
       <div className="ind-wrap">
-        <p className="uf-eyebrow text-sky">{eyebrow}</p>
+        <p className="uf-eyebrow text-[#1254EC]">{eyebrow}</p>
         <h2 id={`${id}-h`} className="ind-h2">
           {title}
         </h2>
@@ -53,7 +53,7 @@ export function Showcase({ src, title, body, href, alt, height }: { src: string;
       <div className="showcase-copy">
         <h3 className="pcard-title text-[22px]">{title}</h3>
         <p className="pcard-body mt-3">{body}</p>
-        <p className="pcard-body mt-3 text-slate-400">Hover or tap the preview to scroll through the page.</p>
+        <p className="pcard-body mt-3 !text-slate-500">Hover or tap the preview to scroll through the page.</p>
         <Link href={href} className="mdf-ghost-btn mt-6">
           See all 8 live funnels ↗
         </Link>
@@ -80,7 +80,7 @@ export function CompareTable({ columns, rows }: { columns: [string, string, stri
             <tr key={r[0]}>
               <th scope="row">{r[0]}</th>
               <td>{r[1]}</td>
-              <td className="text-white">{r[2]}</td>
+              <td className="td-strong">{r[2]}</td>
             </tr>
           ))}
         </tbody>
