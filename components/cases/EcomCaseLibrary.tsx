@@ -141,7 +141,7 @@ export default function EcomCaseLibrary() {
                 <span className="tg">{c.nic}</span>
                 <h3>{c.t}</h3>
                 {figs(c)[1] && (
-                  <span className="text-xs text-slate-400 font-mono block mb-1">
+                  <span className="text-xs text-slate-500 font-mono block mb-1">
                     {figs(c)[1].value} {figs(c)[1].label}
                   </span>
                 )}
@@ -152,7 +152,7 @@ export default function EcomCaseLibrary() {
                   <b>{figs(c)[0]?.value ?? (c.type === "video" ? "Video" : "Dashboard")}</b>
                   <span>{figs(c)[0]?.label ?? "case proof"}</span>
                 </div>
-                <span className="text-cyan-400 text-sm font-semibold">Read case →</span>
+                <span className="text-[#1254EC] text-[12.5px] font-semibold whitespace-nowrap">Read case →</span>
               </div>
             </div>
           </Link>
@@ -160,7 +160,7 @@ export default function EcomCaseLibrary() {
       </div>
 
       {filteredCases.length === 0 && (
-        <div className="text-center py-16 text-slate-400 font-sans">
+        <div className="text-center py-16 text-slate-600 font-sans">
           No case studies match that search term. Try another niche or keyword.
         </div>
       )}
@@ -177,7 +177,7 @@ export default function EcomCaseLibrary() {
               Load more case studies <i>&#8599;</i>
             </button>
           )}
-          <span className="font-mono text-xs text-slate-400">
+          <span className="font-mono text-xs text-slate-500">
             Showing {Math.min(visibleCount, filteredCases.length)} of {filteredCases.length} verified results
           </span>
         </div>
