@@ -10,6 +10,7 @@ import UFFooter from "@/components/uf/UFFooter";
 import { BLOG_POSTS, getPostBySlug, type BlogBlock } from "@/lib/blog";
 import { pageCard } from "@/lib/pageCards";
 import { SEO, SITE_URL, absoluteUrl, breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
+import "../blog.css";
 
 type Props = { params: { slug: string } };
 
@@ -125,6 +126,7 @@ export default function BlogPostPage({ params }: Props) {
       />
       <JsonLd data={faqJsonLd(p.faq)} />
       <JsonLd data={breadcrumbJsonLd(crumbs.map((c) => ({ name: c.name, path: c.href })))} />
+      <div className="blog-light">
       <ContentShell
         eyebrow={p.published >= "2026-11-23" ? "Funnels & follow-up" : "Funnels & follow-up"}
         title={p.title}
@@ -163,8 +165,8 @@ export default function BlogPostPage({ params }: Props) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/mdf-logo-white-168.webp" alt="" width={52} height={52} loading="lazy" />
           <div>
-            <p className="!m-0 font-bold text-white">About the authors</p>
-            <p className="!mt-1 text-[15px] leading-relaxed text-slate-400">
+            <p className="!m-0 font-bold text-[#070B1E]">About the authors</p>
+            <p className="!mt-1 text-[15.5px] leading-relaxed text-slate-600">
               Written by the {SEO.name} team, who build and run funnels, CRM automation and follow-up for high-ticket
               service businesses. Our results are public: see the{" "}
               <Link href="/work-proof" className="rt-link">
@@ -179,8 +181,8 @@ export default function BlogPostPage({ params }: Props) {
           </div>
         </div>
 
-        <div className="not-prose rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
-          <p className="!m-0 text-[15px] leading-relaxed text-slate-300">If this guide was useful, add us as a preferred source on Google to see more of our guides in Top Stories.</p>
+        <div className="not-prose rounded-2xl border border-slate-200 bg-[#F8FAFC] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
+          <p className="!m-0 text-[15.5px] leading-relaxed text-slate-700">If this guide was useful, add us as a preferred source on Google to see more of our guides in Top Stories.</p>
           <PreferredSourceButton label="Add us as a preferred source on Google" className="mt-4 shrink-0 sm:mt-0" />
         </div>
 
@@ -194,6 +196,7 @@ export default function BlogPostPage({ params }: Props) {
           body="We build and run the funnels, follow-up and CRM described in this guide. Tell us about your business and we will send a plan."
         />
       </ContentShell>
+      </div>
       <UFFooter />
     </>
   );

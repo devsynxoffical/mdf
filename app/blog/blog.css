@@ -1,0 +1,108 @@
+/* ==========================================================================
+   Blog (index + posts): light reading theme.
+   Everything is scoped to .blog-light, the wrapper used only by app/blog/**,
+   so the shared content layout keeps its own look on other pages.
+   ========================================================================== */
+
+.blog-light{--ink:#070B1E;--body:#334155;--muted:#64748B;--line:#E2E8F0;--ice:#F4F7FC;--cobalt:#1254EC;--card-shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.06);--card-shadow-hover:0 2px 4px rgba(15,23,42,.05),0 16px 36px rgba(15,23,42,.1)}
+
+/* Page shell */
+.blog-light > div{background:#fff;color:var(--ink)}
+.blog-light > div > header{background:var(--ice);border-color:var(--line)}
+.blog-light > div > header > svg{display:none}
+.blog-light > div > header > div[aria-hidden]{background:radial-gradient(ellipse at 15% 0%,rgba(18,84,236,.07),transparent 55%)}
+.blog-light nav[aria-label="Breadcrumb"]{color:var(--muted)}
+.blog-light nav[aria-label="Breadcrumb"] a:hover{color:var(--cobalt)}
+.blog-light nav[aria-label="Breadcrumb"] .text-slate-600{color:#94A3B8}
+.blog-light nav[aria-label="Breadcrumb"] [aria-current="page"]{color:#475569}
+.blog-light h1{color:var(--ink)}
+
+/* Utility colours used by the shared shell, mapped to the light palette */
+.blog-light .text-sky{color:var(--cobalt)!important}
+.blog-light .hover\:text-sky:hover{color:var(--cobalt)!important}
+.blog-light .text-white:not(a){color:var(--ink)}
+.blog-light .hover\:text-white:hover{color:#0B3BB3}
+.blog-light .text-slate-300{color:#475569}
+.blog-light .text-slate-400{color:var(--muted)}
+
+/* Sidebar */
+.blog-light aside nav{border-color:var(--line);background:#fff;box-shadow:var(--card-shadow)}
+.blog-light aside nav a{color:#475569}
+.blog-light aside nav a:hover{color:var(--cobalt)}
+.blog-light aside .bg-gradient-to-br{background:var(--ice);border-color:var(--line);box-shadow:none}
+
+/* Buttons */
+.blog-light .mdf-cta-btn{box-shadow:0 6px 18px rgba(18,84,236,.25)}
+.blog-light .mdf-cta-btn:hover{box-shadow:0 10px 26px rgba(18,84,236,.32)}
+.blog-light .mdf-ghost-btn{background:#fff;border-color:var(--line);color:var(--ink)}
+.blog-light .mdf-ghost-btn:hover{border-color:rgba(18,84,236,.25);background:#fff;color:var(--cobalt)}
+
+/* Prose */
+.blog-light .content-prose{font-size:18px;line-height:1.75;color:var(--body)}
+.blog-light .content-prose p{max-width:70ch}
+.blog-light .content-prose .content-h2{color:var(--ink)}
+.blog-light .content-prose h3{color:var(--ink);font-size:20px}
+.blog-light .content-prose strong{color:var(--ink)}
+.blog-light .content-prose ul:not([class]) > li::before{background:var(--cobalt);box-shadow:none}
+.blog-light .content-prose ol:not([class]) > li::before{background:#EEF4FF;border-color:rgba(18,84,236,.18);color:var(--cobalt)}
+.blog-light .rt-link{color:var(--cobalt);font-weight:600;text-decoration-color:rgba(18,84,236,.35)}
+.blog-light .rt-link:hover{color:#0B3BB3;text-decoration-color:#0B3BB3}
+
+/* Short answer */
+.blog-light .answer-box{border:1px solid #DCE6FB;border-left:4px solid var(--cobalt);background:#F5F8FF;color:var(--body);font-size:18px}
+.blog-light .answer-box-label{color:var(--cobalt)}
+
+/* Callout */
+.blog-light .callout{border-color:var(--line);border-left-color:var(--cobalt);background:#F8FAFC}
+.blog-light .callout-label{color:var(--cobalt)}
+
+/* Tables */
+.blog-light .content-table{border-color:var(--line);background:#fff;box-shadow:var(--card-shadow)}
+.blog-light .content-table table{font-size:15.5px}
+.blog-light .content-table thead{background:#F8FAFC;border-bottom:1px solid var(--line)}
+.blog-light .content-table thead th{color:#475569}
+.blog-light .content-table tbody tr{border-top-color:var(--line)}
+.blog-light .content-table tbody tr:first-child{border-top:0}
+.blog-light .content-table tbody tr:nth-child(even){background:#FBFCFE}
+.blog-light .content-table tbody th{color:var(--ink)}
+.blog-light .content-table tbody td{color:var(--body)}
+
+/* FAQ */
+.blog-light .faq-item{border-color:var(--line);background:#fff}
+.blog-light .faq-item:hover{border-color:rgba(18,84,236,.25)}
+.blog-light .faq-item[open]{border-color:rgba(18,84,236,.25);background:#fff;box-shadow:var(--card-shadow)}
+.blog-light .faq-item summary{color:var(--ink)}
+.blog-light .faq-icon{border-color:var(--line);color:var(--cobalt)}
+.blog-light .faq-item[open] .faq-icon{color:#fff}
+.blog-light .faq-item p{color:var(--body);font-size:16.5px}
+
+/* Link cards */
+.blog-light .link-card{border-color:var(--line);background:#fff;box-shadow:var(--card-shadow)}
+.blog-light .link-card:hover{border-color:rgba(18,84,236,.25);box-shadow:var(--card-shadow-hover)}
+.blog-light .link-card-tag{color:var(--cobalt)}
+.blog-light .link-card-title{color:var(--ink)}
+.blog-light .link-card-desc{color:#475569}
+.blog-light .link-card-go{color:var(--cobalt);font-weight:700}
+
+/* CTA band */
+.blog-light .content-cta{border-color:var(--line);background:var(--ice);box-shadow:none}
+.blog-light .content-cta-heading{color:var(--ink)}
+
+/* Lead section + form */
+.blog-light .lead-section{border-color:var(--line);background:var(--ice)}
+.blog-light .lead-section ul,.blog-light .lead-section p{color:#475569}
+.blog-light .lead-card{border-color:var(--line);background:#fff;box-shadow:var(--card-shadow-hover);backdrop-filter:none}
+.blog-light .lead-card-eyebrow{color:var(--cobalt)}
+.blog-light .lead-card-title{color:var(--ink)}
+.blog-light .lead-card-sub,.blog-light .lead-note{color:var(--muted)}
+.blog-light .lead-field > span{color:#334155}
+.blog-light .lead-field input,.blog-light .lead-field select,.blog-light .lead-field textarea{border-color:#CBD5E1;background-color:#fff;color:var(--ink)}
+.blog-light .lead-field select{background-image:linear-gradient(45deg,transparent 50%,#1254EC 50%),linear-gradient(135deg,#1254EC 50%,transparent 50%)}
+.blog-light .lead-field input::placeholder,.blog-light .lead-field textarea::placeholder{color:#94A3B8}
+.blog-light .lead-field input:focus,.blog-light .lead-field select:focus,.blog-light .lead-field textarea:focus{border-color:var(--cobalt);box-shadow:0 0 0 3px rgba(18,84,236,.15)}
+.blog-light .lead-done-icon{background:#ECFDF5;border-color:#A7F3D0;color:#059669}
+
+@media (max-width:640px){
+  .blog-light .content-prose{font-size:17px}
+  .blog-light .answer-box{font-size:17px}
+}

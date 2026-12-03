@@ -35,31 +35,31 @@ const STATS = [
 
 export default function AboutPage() {
   return (
-    <div className="bg-[#020926] text-white">
+    <div className="bg-white text-[#070B1E]">
       {/* Hero */}
-      <section className="relative overflow-hidden pt-28 pb-20 md:pt-36 md:pb-24">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_30%_0%,rgba(18,84,236,0.3),transparent_50%)]" />
-        <ContourBG tone="dark" />
+      <section className="relative overflow-hidden bg-white pt-28 pb-20 md:pt-36 md:pb-24">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_30%_0%,rgba(18,84,236,0.07),transparent_55%)]" />
+        <ContourBG tone="light" />
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
-          <p className="uf-eyebrow text-sky">The operator</p>
+          <p className="uf-eyebrow text-cobalt">The operator</p>
           <h1 className="mt-5 max-w-[16ch] font-sans text-[clamp(40px,5.5vw,72px)] font-extrabold leading-[1.05] tracking-tight">
             <Reveal as="span">
               <span className="block">This Is How We</span>
             </Reveal>
             <Reveal as="span" delay={90}>
-              <span className="block text-sky">Make It Happen</span>
+              <span className="block bg-gradient-to-r from-[#1254EC] to-[#0EA5E9] bg-clip-text text-transparent">Make It Happen</span>
             </Reveal>
           </h1>
 
           <div className="mt-14 grid gap-12 lg:grid-cols-[1fr_1.05fr] lg:items-start lg:gap-14">
             <div>
-              <p className="font-sans text-[28px] font-extrabold tracking-tight md:text-[34px]">
+              <p className="font-sans text-[28px] font-extrabold tracking-tight text-[#070B1E] md:text-[34px]">
                 Vaishali Kapoor
               </p>
-              <p className="mt-2 font-sans text-[14px] font-semibold uppercase tracking-[0.14em] text-sky">
+              <p className="mt-2 font-sans text-[14px] font-semibold uppercase tracking-[0.14em] text-cobalt">
                 Founder · Million Dollar Funnel™
               </p>
-              <div className="mt-8 space-y-5 font-sans text-[16px] leading-[1.75] text-slate-300 md:text-[17px]">
+              <div className="mt-8 space-y-5 font-sans text-[16px] leading-[1.75] text-slate-600 md:text-[17px]">
                 <p>
                   Big 4 Market Scaling Expert across the US, UK, Canada, and Australia, focused
                   on tight niches where offer clarity and backend systems decide who scales.
@@ -91,18 +91,18 @@ export default function AboutPage() {
                   caption: i === 0 ? "Founders and operators in the work." : undefined,
                 }))}
                 layout="featured"
-                tone="dark"
+                tone="light"
               />
               <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-4">
                 {STATS.map((s) => (
                   <div
                     key={s.label}
-                    className="rounded-2xl border border-white/10 bg-white/[0.04] px-3 py-5 sm:px-5 sm:py-6"
+                    className="rounded-2xl border border-slate-200 bg-white px-3 py-5 shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] sm:px-5 sm:py-6"
                   >
-                    <p className="font-serif font-extrabold text-[clamp(24px,7vw,40px)] leading-none text-white">
+                    <p className="font-serif font-extrabold text-[clamp(24px,7vw,40px)] leading-none text-[#070B1E]">
                       {s.value}
                     </p>
-                    <p className="mt-2 font-sans text-[10px] font-semibold uppercase tracking-[0.1em] text-slate-400 sm:text-[11px] sm:tracking-[0.12em]">
+                    <p className="mt-2 font-sans text-[10px] font-semibold uppercase tracking-[0.1em] text-slate-500 sm:text-[11px] sm:tracking-[0.12em]">
                       {s.label}
                     </p>
                   </div>
@@ -114,46 +114,46 @@ export default function AboutPage() {
       </section>
 
       {/* What we build + how we work + how results are verified */}
-      <section className="relative overflow-hidden border-t border-white/10 bg-[#030b2c] py-20 md:py-24">
+      <section className="relative overflow-hidden border-t border-slate-200 bg-[#F4F7FC] py-20 md:py-24">
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
-          <p className="uf-eyebrow text-sky">( What we build )</p>
-          <h2 className="mt-4 max-w-[22ch] font-sans text-[clamp(28px,3.6vw,44px)] font-extrabold tracking-tight">
+          <p className="uf-eyebrow text-cobalt">( What we build )</p>
+          <h2 className="mt-4 max-w-[22ch] font-sans text-[clamp(28px,3.6vw,44px)] font-extrabold tracking-tight text-[#070B1E]">
             One team for the funnel, the traffic and the follow-up
           </h2>
-          <p className="mt-5 max-w-[70ch] font-sans text-[16.5px] leading-[1.75] text-slate-300">
+          <p className="mt-5 max-w-[70ch] font-sans text-[16.5px] leading-[1.75] text-slate-600">
             Million Dollar Funnel™ is a done-for-you client acquisition team led by founder Vaishali Kapoor. We build the whole
             path a new customer takes, from the first ad to the booked call, and connect every step so nothing leaks between tools.
           </p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
             {BUILD.map((b) => (
-              <Link key={b.title} href={b.href} className="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:border-sky/40 hover:bg-white/[0.05]">
-                <h3 className="font-sans text-[19px] font-bold text-white">{b.title}</h3>
-                <p className="mt-2 font-sans text-[15px] leading-[1.65] text-slate-400">{b.body}</p>
-                <span className="mt-4 inline-block font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-sky group-hover:text-white">Learn more ↗</span>
+              <Link key={b.title} href={b.href} className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] transition hover:-translate-y-0.5 hover:border-[#1254EC40] hover:shadow-[0_2px_4px_rgba(15,23,42,.05),0_16px_36px_rgba(15,23,42,.10)]">
+                <h3 className="font-sans text-[19px] font-bold text-[#070B1E]">{b.title}</h3>
+                <p className="mt-2 font-sans text-[15px] leading-[1.65] text-slate-600">{b.body}</p>
+                <span className="mt-4 inline-block font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-cobalt group-hover:underline">Learn more ↗</span>
               </Link>
             ))}
           </div>
 
           <div className="mt-20 grid gap-12 lg:grid-cols-2">
             <div>
-              <p className="uf-eyebrow text-sky">( How an engagement works )</p>
-              <h2 className="mt-4 font-sans text-[clamp(24px,3vw,36px)] font-extrabold tracking-tight">From first call to a running system</h2>
+              <p className="uf-eyebrow text-cobalt">( How an engagement works )</p>
+              <h2 className="mt-4 font-sans text-[clamp(24px,3vw,36px)] font-extrabold tracking-tight text-[#070B1E]">From first call to a running system</h2>
               <ol className="mt-8 space-y-5">
                 {ENGAGEMENT.map(([t, d], i) => (
                   <li key={t} className="flex gap-4">
-                    <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-sky/40 bg-[#1254EC]/25 font-mono text-[12px] font-bold text-sky">{i + 1}</span>
+                    <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-[#1254EC]/20 bg-[#EEF4FF] font-mono text-[12px] font-bold text-cobalt">{i + 1}</span>
                     <div>
-                      <p className="font-sans text-[16px] font-bold text-white">{t}</p>
-                      <p className="mt-1 font-sans text-[15px] leading-[1.6] text-slate-400">{d}</p>
+                      <p className="font-sans text-[16px] font-bold text-[#070B1E]">{t}</p>
+                      <p className="mt-1 font-sans text-[15px] leading-[1.6] text-slate-600">{d}</p>
                     </div>
                   </li>
                 ))}
               </ol>
             </div>
             <div>
-              <p className="uf-eyebrow text-sky">( How we verify results )</p>
-              <h2 className="mt-4 font-sans text-[clamp(24px,3vw,36px)] font-extrabold tracking-tight">Receipts, not claims</h2>
-              <div className="mt-8 space-y-4 font-sans text-[15.5px] leading-[1.7] text-slate-300">
+              <p className="uf-eyebrow text-cobalt">( How we verify results )</p>
+              <h2 className="mt-4 font-sans text-[clamp(24px,3vw,36px)] font-extrabold tracking-tight text-[#070B1E]">Receipts, not claims</h2>
+              <div className="mt-8 [&_.rt-link]:font-semibold [&_.rt-link]:text-[#1254EC] [&_.rt-link]:decoration-[#1254EC]/40 [&_.rt-link:hover]:text-[#0B3BB3] [&_.rt-link:hover]:decoration-[#0B3BB3] space-y-4 font-sans text-[15.5px] leading-[1.7] text-slate-600">
                 <p>
                   Every result we publish is a dated screenshot from a client&apos;s own ad account or CRM. Our{" "}
                   <Link href="/work-proof" className="rt-link">work proof page</Link> holds {WORK_PROOF.length} of them. When we found
@@ -176,21 +176,21 @@ export default function AboutPage() {
       </section>
 
       {/* Culture gallery */}
-      <section className="relative overflow-hidden border-y border-white/10 py-16 md:py-20">
+      <section className="relative overflow-hidden border-y border-slate-200 bg-white py-16 md:py-20">
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
-          <p className="uf-eyebrow text-sky">( In the frame )</p>
-          <h2 className="mt-4 max-w-[18ch] font-sans text-[clamp(26px,3.2vw,40px)] font-extrabold tracking-tight">
+          <p className="uf-eyebrow text-cobalt">( In the frame )</p>
+          <h2 className="mt-4 max-w-[18ch] font-sans text-[clamp(26px,3.2vw,40px)] font-extrabold tracking-tight text-[#070B1E]">
             Operators we build beside
           </h2>
-          <PagePhotos items={ABOUT_GALLERY} layout="mosaic" className="mt-10" tone="dark" />
+          <PagePhotos items={ABOUT_GALLERY} layout="mosaic" className="mt-10" tone="light" />
         </div>
       </section>
 
       {/* Results + logos */}
-      <section className="relative overflow-hidden bg-[#020926] py-20 md:py-24">
-        <ContourBG tone="dark" />
+      <section className="relative overflow-hidden bg-[#F3F7FD] py-20 md:py-24">
+        <ContourBG tone="light" />
         <div className="relative px-4 sm:px-6 md:px-14">
-          <ResultsLogos tone="dark" />
+          <ResultsLogos tone="light" />
         </div>
       </section>
 
@@ -205,7 +205,7 @@ export default function AboutPage() {
           <div className="mt-14 grid gap-8 sm:grid-cols-2">
             {ABOUT_PRINCIPLES.map((p, i) => (
               <div key={p.title} className="border-t border-white/25 pt-6">
-                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-sky">
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-blue-100">
                   0{i + 1}
                 </p>
                 <h3 className="mt-3 font-sans text-[22px] font-bold">{p.title}</h3>
@@ -217,7 +217,7 @@ export default function AboutPage() {
       </section>
 
       {/* People + timeline */}
-      <section className="relative overflow-hidden bg-[#F3F7FD] py-24 text-[#070B1E] md:py-32">
+      <section className="relative overflow-hidden bg-white py-24 text-[#070B1E] md:py-32">
         <ContourBG tone="light" />
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
           <p className="uf-eyebrow text-cobalt">( Clients in frame )</p>
@@ -234,7 +234,7 @@ export default function AboutPage() {
             {ABOUT_TIMELINE.map((t) => (
               <div
                 key={t.label}
-                className="grid gap-3 border-t border-blue-200/80 py-8 md:grid-cols-[140px_160px_1fr] md:items-baseline md:gap-8"
+                className="grid gap-3 border-t border-slate-200 py-8 md:grid-cols-[140px_160px_1fr] md:items-baseline md:gap-8"
               >
                 <p className="font-serif font-extrabold text-[32px] text-cobalt">{t.year}</p>
                 <p className="font-sans text-[14px] font-bold uppercase tracking-[0.12em] text-[#070B1E]">
@@ -253,7 +253,7 @@ export default function AboutPage() {
             </Magnetic>
             <a
               href="/book"
-              className="inline-flex items-center justify-center rounded-full border border-cobalt/30 px-7 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-cobalt transition hover:bg-cobalt hover:text-white"
+              className="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white px-7 py-3.5 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-[#070B1E] transition hover:border-[#1254EC40] hover:text-cobalt"
             >
               Book a call
             </a>

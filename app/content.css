@@ -74,8 +74,8 @@
 .content-cta-heading{font-size:22px;font-weight:800;color:#fff;letter-spacing:-.02em}
 
 /* Author box */
-.author-box{display:flex;gap:16px;align-items:flex-start;border-radius:20px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.025);padding:20px 22px}
-.author-box img{width:52px;height:52px;flex:none;border-radius:14px;background:#0a1430;padding:8px;object-fit:contain;border:1px solid rgba(56,189,248,.35)}
+.author-box{display:flex;gap:16px;align-items:flex-start;border-radius:20px;border:1px solid #E2E8F0;background:#F8FAFC;padding:20px 22px}
+.author-box img{width:52px;height:52px;flex:none;border-radius:14px;background:#070B1E;padding:8px;object-fit:contain;border:1px solid #070B1E}
 
 @media (max-width:640px){
   .feature-grid{grid-template-columns:1fr}
