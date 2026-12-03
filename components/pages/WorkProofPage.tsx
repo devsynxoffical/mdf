@@ -13,6 +13,7 @@ import {
   type WorkProofTag,
 } from "@/lib/workproof";
 import { ROUTES } from "@/lib/routes";
+import { workProofHref } from "@/lib/caseSlugs";
 import { dims } from "@/lib/imgDims";
 
 /* ─── HOMEPAGE BENTO TESTIMONIALS DATA ─── */
@@ -419,7 +420,7 @@ export default function WorkProofPage() {
                 The Proof Vault ({WORK_PROOF.length} Live Accounts)
               </h2>
               <p className="mt-2 font-sans text-[15px] sm:text-[16px] text-slate-300 max-w-[54ch]">
-                Click any screenshot receipt to inspect high-resolution ad spend, CPL, ROAS, and booked revenue data.
+                Open any receipt for its own case study page: the full screenshot, the numbers and how the campaign was run.
               </p>
             </div>
 
@@ -478,12 +479,10 @@ export default function WorkProofPage() {
           ) : (
             <div className="grid gap-4 sm:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
               {visibleReceipts.map((item, index) => (
-                <div
+                <Link
                   key={item.id}
-                  onClick={() => {
-                    playTick();
-                    setActiveReceipt(item);
-                  }}
+                  href={workProofHref(item)}
+                  onClick={() => playTick()}
                   className="group relative flex flex-col overflow-hidden rounded-[20px] border border-white/10 bg-[#060c24] p-3.5 shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-cyan-400/40 hover:shadow-[0_20px_50px_rgba(18,84,236,0.3)] cursor-pointer"
                 >
                   {/* Top Device Bar */}
@@ -524,7 +523,7 @@ export default function WorkProofPage() {
                     {/* Hover Zoom Overlay */}
                     <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/35 opacity-0 backdrop-blur-[2px] transition-opacity duration-300 group-hover:opacity-100">
                       <span className="rounded-full border border-white/30 bg-black/80 px-3.5 py-1.5 font-sans text-[12px] font-bold text-white shadow-xl backdrop-blur-md">
-                        🔍 Click to Inspect
+                        Open case study
                       </span>
                     </div>
                   </div>
@@ -549,7 +548,7 @@ export default function WorkProofPage() {
                       →
                     </span>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           )}

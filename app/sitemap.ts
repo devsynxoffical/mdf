@@ -6,6 +6,8 @@ import { ACTIVE_INDUSTRIES as INDUSTRIES } from "@/lib/industries";
 import { SERVICE_LANDINGS } from "@/lib/serviceLandings";
 import { STATIC_ROUTES, absoluteUrl } from "@/lib/seo";
 import { execSync } from "node:child_process";
+import { WORK_PROOF } from "@/lib/workproof";
+import { ECOM_CASES, ecomHref, ecomIndexable, workProofHref } from "@/lib/caseSlugs";
 
 /** Last real change of the page's source files (git), so lastmod is honest instead of the build time. */
 function lastChange(files: string[]): Date {
@@ -22,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const services = lastChange(["lib/services.ts"]);
   const landings = lastChange(["lib/serviceLandings.ts"]);
   const industries = lastChange(["lib/industries.ts"]);
-  const cases = lastChange(["lib/cases.ts", "components/cases"]);
+  const cases = lastChange(["lib/cases.ts", "lib/caseSlugs.ts", "components/cases"]);
   return [
     ...STATIC_ROUTES.map((r) => ({
       url: absoluteUrl(r.path),
@@ -59,6 +61,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: cases,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+    })),
+    ...WORK_PROOF.map((w) => ({
+      url: absoluteUrl(workProofHref(w)),
+      lastModified: cases,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })),
+    ...ECOM_CASES.filter(ecomIndexable).map((c) => ({
+      url: absoluteUrl(ecomHref(c)),
+      lastModified: cases,
+      changeFrequency: "yearly" as const,
+      priority: 0.5,
     })),
   ];
 }

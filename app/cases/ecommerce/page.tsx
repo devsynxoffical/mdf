@@ -3,16 +3,16 @@ import Link from "next/link";
 import JsonLd from "@/components/seo/JsonLd";
 import EcomCaseLibrary from "@/components/cases/EcomCaseLibrary";
 import UFFooter from "@/components/uf/UFFooter";
-import { CASES } from "@/lib/data/cases";
+import { ECOM_CASES as CASES } from "@/lib/caseSlugs";
 import { SITE_URL, absoluteUrl, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 const PATH = "/cases/ecommerce";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "eCommerce and DTC Case Studies: 126 Brand Results | MDF™",
+  title: "eCommerce and DTC Case Studies: 123 Brand Results | MDF™",
   description:
-    "126 eCommerce and DTC brand results from client ad accounts: apparel, supplements, beauty, fitness and dropshipping stores, with videos and breakdowns.",
+    "123 eCommerce and DTC brand results from client ad accounts: apparel, supplements, beauty, fitness and dropshipping stores, with videos and breakdowns.",
 });
 
 export default function EcommerceCasesPage() {
@@ -51,7 +51,7 @@ export default function EcommerceCasesPage() {
           </h1>
           <p className="mdf-case-desc">
             Results from apparel, supplement, beauty, fitness and dropshipping brands. Filter by niche, search by revenue or
-            keyword, and open any case for the video or breakdown.
+            keyword, and open any case for its own page with the video or screenshot and the full story.
           </p>
         </div>
       </section>

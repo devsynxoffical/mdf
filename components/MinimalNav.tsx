@@ -1,21 +1,215 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Magnetic from "@/components/uf/Magnetic";
-import { CASE_STUDIES } from "@/lib/cases";
+import { NAV_CASES, NAV_GUIDES, NAV_INDUSTRIES, NAV_PROOF, NAV_SERVICES } from "@/lib/nav";
 
-const LINKS = [
-  ["Services", "/services"],
-  ["Industries", "/lead-generation"],
-  ["Case Studies", "/cases"],
-  ["Work Proof", "/work-proof"],
-  ["Funnels", "/funnels"],
-  ["Guides", "/blog"],
-  ["FAQ", "/faq"],
-] as const;
+type MenuId = "cases" | "services" | "industries" | "guides";
+
+const TOP: ({ id: MenuId; label: string; href: string } | { id?: undefined; label: string; href: string })[] = [
+  { id: "cases", label: "Case Studies", href: "/cases" },
+  { id: "services", label: "Services", href: "/services" },
+  { id: "industries", label: "Industries", href: "/lead-generation" },
+  { label: "Funnels", href: "/funnels" },
+  { id: "guides", label: "Guides", href: "/blog" },
+  { label: "Work Proof", href: "/work-proof" },
+  { label: "FAQ", href: "/faq" },
+];
+
+const linkCls =
+  "whitespace-nowrap font-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-300 transition-colors hover:text-white";
+
+function Chevron({ open }: { open: boolean }) {
+  return (
+    <svg
+      viewBox="0 0 12 12"
+      className={`h-2.5 w-2.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      aria-hidden
+    >
+      <path d="M2.5 4.5L6 8l3.5-3.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function Arrow() {
+  return (
+    <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden>
+      <path d="M7 17L17 7M17 7H7M17 7V17" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Panel content shared by the desktop mega menu and the mobile accordion. */
+function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }) {
+  if (id === "cases")
+    return (
+      <div className={compact ? "grid gap-3" : "grid gap-5 lg:grid-cols-[1fr_1fr_0.9fr]"}>
+        {NAV_CASES.map((c) => (
+          <a
+            key={c.href}
+            href={c.href}
+            className="group relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 transition-colors hover:border-sky-400/50"
+          >
+            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">Case study</span>
+            <span className="mt-3 flex items-baseline gap-2">
+              <span className="font-sans text-[30px] font-extrabold leading-none tracking-tight text-white">{c.figure}</span>
+              <span className="font-sans text-[12.5px] text-slate-400">{c.figureLabel}</span>
+            </span>
+            <span className="mt-3 block font-sans text-[15px] font-bold text-white">{c.label}</span>
+            <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-400">{c.desc}</span>
+            <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-sky-400 group-hover:text-white">
+              Read the case study <Arrow />
+            </span>
+          </a>
+        ))}
+        <ul className="flex flex-col gap-1">
+          {NAV_PROOF.map((l) => (
+            <li key={l.href}>
+              <a href={l.href} className="block rounded-xl px-3 py-2.5 transition-colors hover:bg-white/[0.06]">
+                <span className="block font-sans text-[14px] font-semibold text-white">{l.label}</span>
+                <span className="block font-sans text-[12.5px] text-slate-400">{l.desc}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    );
+  if (id === "services")
+    return (
+      <div className={compact ? "grid gap-4" : "grid gap-6 lg:grid-cols-[1.25fr_1fr_0.8fr]"}>
+        {NAV_SERVICES.map((g) => (
+          <div key={g.title}>
+            <p className="px-3 font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">{g.title}</p>
+            <ul className={`mt-2 grid gap-0.5 ${!compact && g.links.length > 6 ? "sm:grid-cols-2" : ""}`}>
+              {g.links.map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} className="block rounded-xl px-3 py-2 transition-colors hover:bg-white/[0.06]">
+                    <span className="block font-sans text-[14px] font-semibold text-white">{l.label}</span>
+                    {!compact && <span className="block font-sans text-[12px] text-slate-400">{l.desc}</span>}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <a
+          href="/services#pricing"
+          className="group flex flex-col justify-between rounded-2xl border border-sky-400/25 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 transition-colors hover:border-sky-400/60"
+        >
+          <span>
+            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">Published pricing</span>
+            <span className="mt-3 block font-sans text-[13px] text-slate-400">Funnel packages from</span>
+            <span className="block font-sans text-[30px] font-extrabold leading-tight tracking-tight text-white">$1,497</span>
+            <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-400">Design, copy, build, integrations and follow-up.</span>
+          </span>
+          <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-sky-400 group-hover:text-white">
+            See all services and prices <Arrow />
+          </span>
+        </a>
+      </div>
+    );
+  if (id === "industries")
+    return (
+      <div className={compact ? "grid gap-3" : "grid gap-6 lg:grid-cols-[1fr_0.42fr]"}>
+        <ul className={`grid gap-0.5 ${compact ? "grid-cols-2" : "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4"}`}>
+          {NAV_INDUSTRIES.map((l) => (
+            <li key={l.href}>
+              <a href={l.href} className="block rounded-xl px-3 py-2 font-sans text-[14px] font-semibold text-white transition-colors hover:bg-white/[0.06]">
+                {l.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a
+          href="/lead-generation"
+          className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 transition-colors hover:border-sky-400/50"
+        >
+          <span>
+            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">Lead generation funnels</span>
+            <span className="mt-3 flex items-baseline gap-2">
+              <span className="font-sans text-[30px] font-extrabold leading-none tracking-tight text-white">10,172</span>
+              <span className="font-sans text-[12.5px] text-slate-400">leads in a month</span>
+            </span>
+            <span className="mt-2 block font-sans text-[13px] leading-snug text-slate-400">One mortgage funnel at $8.06 per lead. Exclusive leads, in your own accounts.</span>
+          </span>
+          <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-sky-400 group-hover:text-white">
+            All industries <Arrow />
+          </span>
+        </a>
+      </div>
+    );
+  return (
+    <div className={compact ? "grid gap-1" : "grid gap-6 lg:grid-cols-[1fr_0.42fr]"}>
+      <ul className={`grid gap-0.5 ${compact ? "" : "sm:grid-cols-2"}`}>
+        {NAV_GUIDES.map((l) => (
+          <li key={l.href}>
+            <a href={l.href} className="block rounded-xl px-3 py-2 transition-colors hover:bg-white/[0.06]">
+              <span className="block font-sans text-[14px] font-semibold text-white">{l.label}</span>
+              {!compact && <span className="block font-sans text-[12px] text-slate-400">{l.desc}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a
+        href="/blog"
+        className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 transition-colors hover:border-sky-400/50"
+      >
+        <span>
+          <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-400">Guides</span>
+          <span className="mt-3 block font-sans text-[15px] font-bold text-white">Funnels, lead generation and follow-up</span>
+          <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-400">Straight answers backed by real client results.</span>
+        </span>
+        <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-sky-400 group-hover:text-white">
+          All guides <Arrow />
+        </span>
+      </a>
+    </div>
+  );
+}
 
 export default function MinimalNav() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [open, setOpen] = useState<MenuId | null>(null);
+  const [mobileOpen, setMobileOpen] = useState<MenuId | null>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const headerRef = useRef<HTMLElement>(null);
+
+  const openMenu = useCallback((id: MenuId) => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    setOpen(id);
+  }, []);
+  const scheduleClose = useCallback(() => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    closeTimer.current = setTimeout(() => setOpen(null), 140);
+  }, []);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // Escape and outside clicks close the desktop menu.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(null);
+    };
+    const onDown = (e: MouseEvent) => {
+      if (headerRef.current && !headerRef.current.contains(e.target as Node)) setOpen(null);
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("mousedown", onDown);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("mousedown", onDown);
+    };
+  }, [open]);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -31,9 +225,17 @@ export default function MinimalNav() {
     };
   }, [menuOpen]);
 
+  const solid = scrolled || open !== null || menuOpen;
+
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/[0.08] bg-[#000000]/60 backdrop-blur-xl transition-all duration-300">
-      <div className="flex items-center justify-between px-4 py-3.5 sm:px-6 md:px-14 md:py-4">
+    <header
+      ref={headerRef}
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
+        solid ? "border-white/[0.1] bg-[#03050E]/95 backdrop-blur-xl" : "border-white/[0.06] bg-[#000000]/55 backdrop-blur-lg"
+      }`}
+      onMouseLeave={scheduleClose}
+    >
+      <div className="mx-auto flex max-w-[1440px] items-center justify-between px-4 py-3 sm:px-6 md:px-10 md:py-3.5">
         <a
           href="/"
           className="flex items-center gap-2 transition-transform duration-200 hover:scale-105"
@@ -46,32 +248,39 @@ export default function MinimalNav() {
             width={39}
             height={56}
             alt="Million Dollar Funnel™"
-            className="h-11 sm:h-13 md:h-14 w-auto object-contain drop-shadow-[0_0_15px_rgba(255,255,255,0.2)]"
+            className="h-11 w-auto object-contain drop-shadow-[0_0_15px_rgba(255,255,255,0.2)] sm:h-12"
           />
         </a>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-6 xl:gap-7 lg:flex" aria-label="Main navigation">
-          {/* Case-study shortcuts only where there is room; "Case Studies" covers them below xl */}
-          {CASE_STUDIES.map((study) => (
-            <a
-              key={study.slug}
-              href={`/cases/${study.slug}`}
-              className="hidden whitespace-nowrap font-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-300 transition-colors hover:text-white xl:inline"
-            >
-              {study.navLabel}
-            </a>
-          ))}
-
-          {LINKS.map(([label, href]) => (
-            <a
-              key={label}
-              href={href}
-              className="whitespace-nowrap font-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-slate-300 transition-colors hover:text-white"
-            >
-              {label}
-            </a>
-          ))}
+        <nav className="hidden lg:block" aria-label="Main navigation">
+          <ul className="flex items-center gap-1 rounded-full border border-white/[0.08] bg-white/[0.03] px-2 py-1">
+            {TOP.map((t) =>
+              t.id ? (
+                <li key={t.label} onMouseEnter={() => openMenu(t.id!)}>
+                  <button
+                    type="button"
+                    className={`${linkCls} inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 xl:px-4 ${
+                      open === t.id ? "bg-white/[0.08] text-white" : ""
+                    }`}
+                    aria-expanded={open === t.id}
+                    aria-controls={`menu-${t.id}`}
+                    onClick={() => setOpen((o) => (o === t.id ? null : t.id!))}
+                    onFocus={() => openMenu(t.id!)}
+                  >
+                    {t.label}
+                    <Chevron open={open === t.id} />
+                  </button>
+                </li>
+              ) : (
+                <li key={t.label} onMouseEnter={scheduleClose}>
+                  <a href={t.href} className={`${linkCls} block rounded-full px-3.5 py-2 xl:px-4`}>
+                    {t.label}
+                  </a>
+                </li>
+              )
+            )}
+          </ul>
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3">
@@ -87,9 +296,7 @@ export default function MinimalNav() {
                 Book
               </span>
               <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white text-[#070B1E] shadow-sm transition-transform duration-200 group-hover:scale-95 group-hover:bg-[#070B1E] group-hover:text-white">
-                <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.5">
-                  <path d="M7 17L17 7M17 7H7M17 7V17" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
+                <Arrow />
               </span>
             </a>
           </Magnetic>
@@ -104,54 +311,67 @@ export default function MinimalNav() {
             onClick={() => setMenuOpen((v) => !v)}
           >
             <span className="relative block h-3.5 w-4">
-              <span
-                className={`absolute left-0 h-0.5 w-full bg-current transition-all duration-200 ${
-                  menuOpen ? "top-1.5 rotate-45" : "top-0"
-                }`}
-              />
-              <span
-                className={`absolute left-0 top-1.5 h-0.5 w-full bg-current transition-opacity duration-200 ${
-                  menuOpen ? "opacity-0" : "opacity-100"
-                }`}
-              />
-              <span
-                className={`absolute left-0 h-0.5 w-full bg-current transition-all duration-200 ${
-                  menuOpen ? "top-1.5 -rotate-45" : "top-3"
-                }`}
-              />
+              <span className={`absolute left-0 h-0.5 w-full bg-current transition-all duration-200 ${menuOpen ? "top-1.5 rotate-45" : "top-0"}`} />
+              <span className={`absolute left-0 top-1.5 h-0.5 w-full bg-current transition-opacity duration-200 ${menuOpen ? "opacity-0" : "opacity-100"}`} />
+              <span className={`absolute left-0 h-0.5 w-full bg-current transition-all duration-200 ${menuOpen ? "top-1.5 -rotate-45" : "top-3"}`} />
             </span>
           </button>
         </div>
       </div>
 
+      {/* Desktop mega menu panels: always in the HTML (crawlable links), shown on hover, focus or click */}
+      {(["cases", "services", "industries", "guides"] as MenuId[]).map((id) => (
+        <div
+          key={id}
+          id={`menu-${id}`}
+          onMouseEnter={() => openMenu(id)}
+          className={`absolute inset-x-0 top-full hidden border-b border-white/[0.08] bg-[#03050E] shadow-[0_30px_80px_rgba(0,0,0,0.55)] backdrop-blur-xl transition-[opacity,transform,visibility] duration-200 lg:block ${
+            open === id ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"
+          }`}
+        >
+          <div className="mx-auto max-w-[1200px] px-10 py-7">
+            <PanelContent id={id} />
+          </div>
+        </div>
+      ))}
+
       {/* Mobile drawer */}
       <div
         id="mobile-nav"
-        className={`lg:hidden overflow-hidden border-t border-white/[0.08] bg-[#020926]/98 backdrop-blur-xl transition-[max-height,opacity] duration-300 ease-out ${
-          menuOpen ? "max-h-[80vh] opacity-100" : "max-h-0 opacity-0"
+        className={`overflow-y-auto border-t border-white/[0.08] bg-[#020926] backdrop-blur-xl transition-[max-height,opacity] duration-300 ease-out lg:hidden ${
+          menuOpen ? "max-h-[calc(100vh-72px)] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
         <nav className="flex flex-col gap-1 px-4 py-4" aria-label="Mobile navigation">
-          {CASE_STUDIES.map((study) => (
-            <a
-              key={study.slug}
-              href={`/cases/${study.slug}`}
-              onClick={() => setMenuOpen(false)}
-              className="rounded-xl px-4 py-3 font-sans text-[14px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white/[0.06]"
-            >
-              {study.navLabel}
-            </a>
-          ))}
-          {LINKS.map(([label, href]) => (
-            <a
-              key={label}
-              href={href}
-              onClick={() => setMenuOpen(false)}
-              className="rounded-xl px-4 py-3.5 font-sans text-[14px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white/[0.06]"
-            >
-              {label}
-            </a>
-          ))}
+          {TOP.map((t) =>
+            t.id ? (
+              <div key={t.label} className="rounded-2xl">
+                <button
+                  type="button"
+                  className="flex w-full items-center justify-between rounded-xl px-4 py-3.5 font-sans text-[14px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white/[0.06]"
+                  aria-expanded={mobileOpen === t.id}
+                  onClick={() => setMobileOpen((o) => (o === t.id ? null : t.id!))}
+                >
+                  {t.label}
+                  <Chevron open={mobileOpen === t.id} />
+                </button>
+                <div className={`overflow-hidden px-1 transition-all duration-300 ${mobileOpen === t.id ? "max-h-[1400px] pb-3 opacity-100" : "max-h-0 opacity-0"}`}>
+                  <div onClick={() => setMenuOpen(false)}>
+                    <PanelContent id={t.id} compact />
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <a
+                key={t.label}
+                href={t.href}
+                onClick={() => setMenuOpen(false)}
+                className="rounded-xl px-4 py-3.5 font-sans text-[14px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white/[0.06]"
+              >
+                {t.label}
+              </a>
+            )
+          )}
           <a
             href="/book"
             onClick={() => setMenuOpen(false)}
