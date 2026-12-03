@@ -34,7 +34,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     metaTitle: "VSL Funnels: Done-For-You Video Sales Letter Funnels",
     metaDescription:
       "VSL funnels scripted, built and launched for you: video page, application or checkout, CRM and follow-up. One VSL funnel offer hit $1.52M in 19 months.",
-    eyebrow: "( Service ) · VSL Funnels",
+    eyebrow: "VSL Funnels",
     h1: "Done-For-You VSL Funnels That Turn Watch Time Into Booked Calls",
     stats: [
       { value: "$1.52M", label: "VSL case study, 19 months" },
@@ -122,7 +122,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     metaTitle: "GoHighLevel Funnel Setup: Funnels, Pipelines and Workflows",
     metaDescription:
       "GoHighLevel funnel setup done for you: pages, forms, pipelines, workflows, A2P registration and follow-up built inside your HighLevel account.",
-    eyebrow: "( Service ) · GoHighLevel",
+    eyebrow: "GoHighLevel",
     h1: "GoHighLevel Funnel Setup: Funnels, Pipelines and Workflows Built for You",
     stats: [
       { value: "<60s", label: "AI first response" },
@@ -197,7 +197,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     metaTitle: "AI Follow-Up Inside Your Funnel: Qualify and Book Leads",
     metaDescription:
       "AI follow-up built into your funnel: new leads get a text or call within a minute, answer your qualifying questions and book a call on your calendar.",
-    eyebrow: "( Service ) · AI Appointment Setting",
+    eyebrow: "AI Appointment Setting",
     h1: "AI Follow-Up Inside Your Funnel That Books Qualified Calls",
     stats: [
       { value: "<60s", label: "First response, 24/7" },
@@ -271,7 +271,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     metaTitle: "Webinar Funnels That Fill Seats and Sell | MDF™",
     metaDescription:
       "Done-for-you webinar funnels: registration page, ads, reminders, replay and booking. Receipts: 1,515 registrations at a 27.01% opt-in rate, $4.50 each.",
-    eyebrow: "( Service ) · Webinar Funnels",
+    eyebrow: "Webinar Funnels",
     h1: "Webinar Funnels That Fill the Room and Book the Calls",
     stats: [
       { value: "$4.34", label: "Lowest cost per registration" },
@@ -364,7 +364,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     metaTitle: "Low Ticket Funnels: Tripwire Offers That Fund Your Ads",
     metaDescription:
       "Low ticket (tripwire) funnels with order bumps and upsells that help pay for ads and feed your main offer. One coaching funnel sold 13,630 times.",
-    eyebrow: "( Service ) · Low-Ticket Funnels",
+    eyebrow: "Low-Ticket Funnels",
     h1: "Low-Ticket Funnels That Pay for Your Ads and Feed High-Ticket Sales",
     stats: [
       { value: "13,630", label: "Low-ticket sales, one client" },

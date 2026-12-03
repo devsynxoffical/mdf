@@ -11,7 +11,7 @@ export default function CasesIndex() {
       <ContourBG tone="dark" />
 
       <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
-        <p className="uf-eyebrow text-sky">( Cases ) · Real funnels. Real numbers.</p>
+        <p className="uf-eyebrow text-sky">Real funnels. Real numbers.</p>
         <h1 className="mt-6 max-w-[14ch] font-sans text-[clamp(40px,6vw,84px)] font-extrabold leading-[1.02] tracking-tight text-white">
           <Reveal as="span">
             <span className="block">Proof You</span>
@@ -91,7 +91,7 @@ export default function CasesIndex() {
                   <div className="relative z-10 flex h-full flex-col justify-end gap-5 p-8 sm:flex-row sm:items-end lg:flex-col lg:items-stretch lg:p-10">
                     {study.metrics.map((m) => (
                       <div key={m.label} className="sm:flex-1">
-                        <p className="font-serif text-[clamp(28px,3vw,40px)] italic leading-none text-white drop-shadow">
+                        <p className="font-serif font-extrabold text-[clamp(28px,3vw,40px)] leading-none text-white drop-shadow">
                           {m.value}
                         </p>
                         <p className="mt-2 font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-sky">

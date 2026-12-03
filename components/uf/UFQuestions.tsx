@@ -41,7 +41,7 @@ export default function UFQuestions() {
       <div className="relative mx-auto max-w-[1100px] px-4 sm:px-6 md:px-14">
         <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr] md:gap-16">
           <div className="md:sticky md:top-28 md:self-start">
-            <p className="uf-eyebrow text-cobalt font-bold tracking-[0.16em] font-sans">( 07 ) · The Questions</p>
+            <p className="uf-eyebrow text-cobalt font-bold tracking-[0.16em] font-sans">The Questions</p>
             <h2 className="type-lg mt-6 text-[#070B1E]">
               <Reveal as="span">
                 <span className="font-sans block text-[clamp(36px,4.6vw,68px)] font-extrabold text-[#070B1E] tracking-tight leading-[1.05]">

@@ -120,7 +120,7 @@ export default function UFProcess() {
     >
       <div className="flex h-auto flex-col py-[12vh] md:h-screen md:py-0">
         <div className="px-4 pt-0 sm:px-6 md:px-14 md:pt-16">
-          <p className="uf-eyebrow tracking-[0.16em] text-sky">( 06 ) · The Process</p>
+          <p className="uf-eyebrow tracking-[0.16em] text-sky">The Process</p>
           <h2 className="mt-5 leading-[0.96]">
             <span className="block font-sans text-[clamp(40px,5.4vw,72px)] font-extrabold tracking-tight text-white">
               Start To

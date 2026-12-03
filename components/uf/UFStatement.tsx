@@ -287,7 +287,7 @@ export default function UFStatement() {
               <p className="max-w-[18ch] font-sans text-[12px] font-medium leading-snug text-slate-500 sm:max-w-[22ch] sm:text-[13px]">
                 {s.label}
               </p>
-              <span className="shrink-0 font-serif text-[34px] italic font-normal tracking-tight text-[#070B1E] sm:text-[50px]">
+              <span className="shrink-0 font-serif font-extrabold text-[34px] tracking-tight text-[#070B1E] sm:text-[50px]">
                 {s.value}
               </span>
             </div>

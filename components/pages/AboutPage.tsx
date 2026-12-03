@@ -41,7 +41,7 @@ export default function AboutPage() {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_30%_0%,rgba(18,84,236,0.3),transparent_50%)]" />
         <ContourBG tone="dark" />
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
-          <p className="uf-eyebrow text-sky">( About ) · The operator</p>
+          <p className="uf-eyebrow text-sky">The operator</p>
           <h1 className="mt-5 max-w-[16ch] font-sans text-[clamp(40px,5.5vw,72px)] font-extrabold leading-[1.05] tracking-tight">
             <Reveal as="span">
               <span className="block">This Is How We</span>
@@ -99,7 +99,7 @@ export default function AboutPage() {
                     key={s.label}
                     className="rounded-2xl border border-white/10 bg-white/[0.04] px-3 py-5 sm:px-5 sm:py-6"
                   >
-                    <p className="font-serif text-[clamp(24px,7vw,40px)] italic leading-none text-white">
+                    <p className="font-serif font-extrabold text-[clamp(24px,7vw,40px)] leading-none text-white">
                       {s.value}
                     </p>
                     <p className="mt-2 font-sans text-[10px] font-semibold uppercase tracking-[0.1em] text-slate-400 sm:text-[11px] sm:tracking-[0.12em]">
@@ -236,7 +236,7 @@ export default function AboutPage() {
                 key={t.label}
                 className="grid gap-3 border-t border-blue-200/80 py-8 md:grid-cols-[140px_160px_1fr] md:items-baseline md:gap-8"
               >
-                <p className="font-serif text-[32px] italic text-cobalt">{t.year}</p>
+                <p className="font-serif font-extrabold text-[32px] text-cobalt">{t.year}</p>
                 <p className="font-sans text-[14px] font-bold uppercase tracking-[0.12em] text-[#070B1E]">
                   {t.label}
                 </p>

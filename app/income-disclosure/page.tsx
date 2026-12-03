@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
 export default function Page() {
   return (
     <>
-      <LegalPage title="Income Disclosure" eyebrow="( Legal ) · Earnings">
+      <LegalPage title="Income Disclosure" eyebrow="Earnings">
         <p>
           Any earnings, revenue, ROAS, or sales figures shown on Million Dollar Funnel™ sites,
           including case studies such as 13,630 LTO sales, $847,307 revenue, and 3.32 ROAS,

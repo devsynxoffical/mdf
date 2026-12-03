@@ -72,13 +72,13 @@ export const CASE_STUDIES: CaseStudy[] = [
       roasBadge: "Multi-Million Scale",
     },
     beforeCard: {
-      tag: "( 02 ) · Pre-MDF",
+      tag: "Pre-MDF",
       subtitle: "Fragmented Funnel",
       title: "How The Business Looked Before MDF™",
       footer: "Result: Unpredictable conversion & wasted acquisition spend.",
     },
     afterCard: {
-      tag: "( 03 ) · Post-MDF",
+      tag: "Post-MDF",
       subtitle: "19 Months Verified Scale",
       title: "The Million Dollar Funnel™ System Did",
       footer: "✓ $1,520,000 Generated in 19 Months · Automated End-To-End",
@@ -173,13 +173,13 @@ export const CASE_STUDIES: CaseStudy[] = [
       roasBadge: "3.32x ROAS",
     },
     beforeCard: {
-      tag: "( 02 ) · Pre-MDF",
+      tag: "Pre-MDF",
       subtitle: "Leaking Funnel",
       title: "This Is How He Came To Us",
       footer: "Result: Inconsistent ad spend & lost conversions.",
     },
     afterCard: {
-      tag: "( 03 ) · Post-MDF",
+      tag: "Post-MDF",
       subtitle: "3.32x Verified ROAS",
       title: "The Million Dollar Funnel™ System Did",
       footer: "✓ $847,307 Revenue Collected · 13,630 Sales at Scale",

@@ -381,7 +381,7 @@ export default function UFProof() {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div className="max-w-[700px]">
             <p className="uf-eyebrow tracking-[0.18em] text-[#38BDF8] font-mono text-[12px] uppercase font-semibold">
-              ( 04 ) · The System
+              The System
             </p>
             <h2 className="mt-4">
               <Reveal as="span">

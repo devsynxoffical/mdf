@@ -121,7 +121,7 @@ export default function UFLeaks() {
               data-funnel-fade
               className="uf-eyebrow tracking-[0.18em] text-cobalt"
             >
-              ( 02 ) · Funnel Systems
+              Funnel Systems
             </p>
             <h2 className="mt-5 font-sans text-[clamp(40px,6vw,72px)] font-extrabold leading-[0.96] tracking-[-0.04em] text-[#070B1E]">
               <span className="block overflow-hidden">

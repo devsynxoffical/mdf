@@ -70,7 +70,7 @@ export default function Founder() {
                 {/* brass rim light on the right edge */}
                 <path d="M258 130 Q276 175 262 228" stroke="#D9A441" strokeWidth="3" fill="none" opacity="0.7" />
                 <path d="M300 340 Q316 410 318 500" stroke="#D9A441" strokeWidth="3" fill="none" opacity="0.5" />
-                <text x="200" y="470" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontSize="12" fill="#8F887C">
+                <text x="200" y="470" textAnchor="middle" fontFamily="Plus Jakarta Sans, sans-serif" fontSize="12" fill="#8F887C">
                   PORTRAIT, VAISHALI KAPOOR
                 </text>
               </svg>

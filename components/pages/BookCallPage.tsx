@@ -450,19 +450,19 @@ export default function BookCallPage() {
           {/* Live Metric Stats Bar */}
           <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-4">
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-center">
-              <p className="font-serif text-[clamp(28px,3.5vw,38px)] italic font-bold text-sky">3.8x+</p>
+              <p className="font-serif text-[clamp(28px,3.5vw,38px)] font-bold text-sky">3.8x+</p>
               <p className="mt-1 font-mono text-[11px] uppercase tracking-wider text-slate-300">Ecom & Scale ROAS</p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-center">
-              <p className="font-serif text-[clamp(28px,3.5vw,38px)] italic font-bold text-amber-300">$7 CPL</p>
+              <p className="font-serif text-[clamp(28px,3.5vw,38px)] font-bold text-amber-300">$7 CPL</p>
               <p className="mt-1 font-mono text-[11px] uppercase tracking-wider text-slate-300">$4,500 Client Won</p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-center">
-              <p className="font-serif text-[clamp(28px,3.5vw,38px)] italic font-bold text-emerald-400">2,000+</p>
+              <p className="font-serif text-[clamp(28px,3.5vw,38px)] font-bold text-emerald-400">2,000+</p>
               <p className="mt-1 font-mono text-[11px] uppercase tracking-wider text-slate-300">Summit Registrations</p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-center">
-              <p className="font-serif text-[clamp(28px,3.5vw,38px)] italic font-bold text-cyan-300">50%</p>
+              <p className="font-serif text-[clamp(28px,3.5vw,38px)] font-bold text-cyan-300">50%</p>
               <p className="mt-1 font-mono text-[11px] uppercase tracking-wider text-slate-300">Lower Acquisition Cost</p>
             </div>
           </div>

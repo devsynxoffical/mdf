@@ -34,9 +34,9 @@ const config: Config = {
       },
       fontFamily: {
         sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
-        serif: ["Instrument Serif", "Georgia", "serif"],
-        mono: ["JetBrains Mono", "ui-monospace", "monospace"],
-        anton: ["Anton", "Plus Jakarta Sans", "sans-serif"],
+        serif: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
+        mono: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
+        anton: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
         display: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
         body: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
         editorial: ["Plus Jakarta Sans", "system-ui", "sans-serif"],

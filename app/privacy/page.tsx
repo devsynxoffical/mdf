@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
 export default function Page() {
   return (
     <>
-      <LegalPage title="Privacy Policy" eyebrow="( Legal ) · Privacy">
+      <LegalPage title="Privacy Policy" eyebrow="Privacy">
         <p>
           This policy explains how Million Dollar Funnel™ collects and uses information when you
           visit our site or book a call.
