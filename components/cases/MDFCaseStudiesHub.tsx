@@ -32,7 +32,7 @@ export default function MDFCaseStudiesHub({ standalone = false }: { standalone?:
       {/* Header */}
       <div className="mdf-case-header">
         <div className="mdf-case-tag">
-          <span className="inline-block h-2 w-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#38BDF8]" />
+          <span className="inline-block h-2 w-2 rounded-full bg-[#1254EC]" />
           Backed by 200+ Live Case Studies
         </div>
         <Heading className="mdf-case-title">
