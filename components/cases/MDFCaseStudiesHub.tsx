@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { ROUTES } from "@/lib/routes";
 import LeadReceiptsStrip from "@/components/cases/LeadReceiptsStrip";
 import { ECOM_CHIPS } from "@/components/cases/EcomCaseLibrary";
@@ -19,6 +20,13 @@ const LEAD_CHIPS: [string, string][] = [
 /** `standalone` is true on /cases, where this is the page's H1; on the homepage it is an H2. */
 export default function MDFCaseStudiesHub({ standalone = false }: { standalone?: boolean }) {
   const Heading = standalone ? "h1" : "h2";
+  const router = useRouter();
+  /** The whole card opens its library; links inside the card (chips, receipts) keep their own target. */
+  const openCard = (href: string) => (e: React.MouseEvent<HTMLDivElement>) => {
+    if ((e.target as HTMLElement).closest("a, button")) return;
+    if (e.metaKey || e.ctrlKey) window.open(href, "_blank");
+    else router.push(href);
+  };
   return (
     <section className="mdf-case-hub" id="cases">
       {/* Header */}
@@ -39,7 +47,7 @@ export default function MDFCaseStudiesHub({ standalone = false }: { standalone?:
       {/* Top Split Hero Cards (Lead Gen & eCommerce) */}
       <div className="mdf-hub-cards">
         {/* Card 1: Lead Gen, real receipts from the Work Proof page */}
-        <div className="mdf-hc active">
+        <div className="mdf-hc active cursor-pointer" onClick={openCard(ROUTES.workProof)}>
           <LeadReceiptsStrip />
           <div className="mdf-hb">
             <span className="mdf-ht">High-Ticket Client Acquisition</span>
@@ -62,7 +70,7 @@ export default function MDFCaseStudiesHub({ standalone = false }: { standalone?:
         </div>
 
         {/* Card 2: eCommerce */}
-        <div className="mdf-hc">
+        <div className="mdf-hc cursor-pointer" onClick={openCard("/cases/ecommerce")}>
           <div className="mdf-fan">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img

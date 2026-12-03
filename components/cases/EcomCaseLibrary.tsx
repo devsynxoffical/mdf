@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { CASES, type CaseItem } from "@/lib/data/cases";
+import { type CaseItem } from "@/lib/data/cases";
+import { ECOM_CASES, ecomFigures, ecomHref } from "@/lib/caseSlugs";
 import { dims } from "@/lib/imgDims";
 
 /** Chip label on the case hub -> filter on this page (?niche= or ?q=). */
@@ -15,13 +16,15 @@ export const ECOM_CHIPS: { label: string; query: string }[] = [
   { label: "Dropshipping", query: "q=dropshipping" },
 ];
 
-/** eCommerce and DTC case library: filters, search, grid and a breakdown modal (restored from the earlier case hub). */
+/** eCommerce and DTC case library: filters, search and a grid; each card opens its own case page. */
+/** Figures the client post itself states (see lib/caseSlugs). */
+const figs = (c: CaseItem) => ecomFigures(c);
+
 export default function EcomCaseLibrary() {
-  const rawItems: CaseItem[] = CASES;
+  const rawItems: CaseItem[] = ECOM_CASES;
   const [filter, setFilter] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(12);
-  const [activeModalCase, setActiveModalCase] = useState<CaseItem | null>(null);
 
   // Deep links from the case hub chips: /cases/ecommerce?niche=... or ?q=...
   useEffect(() => {
@@ -64,26 +67,6 @@ export default function EcomCaseLibrary() {
 
   const displayedCases = useMemo(() => filteredCases.slice(0, visibleCount), [filteredCases, visibleCount]);
 
-  useEffect(() => {
-    if (!activeModalCase) return;
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setActiveModalCase(null);
-      else if (e.key === "ArrowLeft") {
-        const i = filteredCases.findIndex((c) => c.id === activeModalCase.id);
-        if (i > 0) setActiveModalCase(filteredCases[i - 1]);
-      } else if (e.key === "ArrowRight") {
-        const i = filteredCases.findIndex((c) => c.id === activeModalCase.id);
-        if (i >= 0 && i < filteredCases.length - 1) setActiveModalCase(filteredCases[i + 1]);
-      }
-    };
-    window.addEventListener("keydown", handleKeyDown);
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => {
-      window.removeEventListener("keydown", handleKeyDown);
-      document.body.style.overflow = prevOverflow;
-    };
-  }, [activeModalCase, filteredCases]);
 
   return (
     <section className="mdf-case-hub !pt-0" id="ecommerce-cases">
@@ -126,19 +109,7 @@ export default function EcomCaseLibrary() {
       {/* Grid of Case Cards */}
       <div className="mdf-cgrid">
         {displayedCases.map((c) => (
-          <div
-            key={c.id}
-            className="mdf-ck"
-            onClick={() => setActiveModalCase(c)}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") {
-                e.preventDefault();
-                setActiveModalCase(c);
-              }
-            }}
-            role="button"
-            tabIndex={0}
-          >
+          <Link key={c.id} href={ecomHref(c)} className="mdf-ck">
             <div className="mdf-ck-im">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -169,22 +140,22 @@ export default function EcomCaseLibrary() {
               <div>
                 <span className="tg">{c.nic}</span>
                 <h3>{c.t}</h3>
-                {c.ro && (
+                {figs(c)[1] && (
                   <span className="text-xs text-slate-400 font-mono block mb-1">
-                    {c.ro} {c.rol}
+                    {figs(c)[1].value} {figs(c)[1].label}
                   </span>
                 )}
               </div>
 
               <div className="fig">
                 <div>
-                  <b>{c.rev}</b>
-                  <span>{c.revl}</span>
+                  <b>{figs(c)[0]?.value ?? (c.type === "video" ? "Video" : "Dashboard")}</b>
+                  <span>{figs(c)[0]?.label ?? "case proof"}</span>
                 </div>
-                <span className="text-cyan-400 text-sm font-semibold">Inspect →</span>
+                <span className="text-cyan-400 text-sm font-semibold">Read case →</span>
               </div>
             </div>
-          </div>
+          </Link>
         ))}
       </div>
 
@@ -212,131 +183,6 @@ export default function EcomCaseLibrary() {
         </div>
       )}
 
-      {/* Lightbox Modal for Case Breakdown */}
-      {activeModalCase && (
-        <div
-          className="mdf-modal-backdrop"
-          onClick={() => setActiveModalCase(null)}
-        >
-          <div
-            className="mdf-modal-content"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              type="button"
-              className="mdf-modal-close"
-              aria-label="Close modal"
-              onClick={() => setActiveModalCase(null)}
-            >
-              ✕
-            </button>
-
-            <div className="mdf-modal-grid">
-              {/* Media Player Column */}
-              <div className="mdf-modal-media">
-                {activeModalCase.type === "video" ? (
-                  <video
-                    src={`/vid/cs2/${activeModalCase.id}.mp4`}
-                    poster={`/img/cs2/${activeModalCase.id}.webp`}
-                    controls
-                    autoPlay
-                    playsInline
-                    preload="metadata"
-                  />
-                ) : (
-                  /* eslint-disable-next-line @next/next/no-img-element */
-                  <img
-                    src={`/img/cs2/${activeModalCase.id}.webp`} {...dims(`/img/cs2/${activeModalCase.id}.webp`)}
-                    alt={`${activeModalCase.nic} breakdown`}
-                  />
-                )}
-              </div>
-
-              {/* Breakdown Details Column */}
-              <div className="flex flex-col justify-between">
-                <div>
-                  <div className="flex items-center gap-2 mb-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-cyan-400/10 border border-cyan-400/30 text-cyan-400 text-xs font-mono font-semibold uppercase tracking-wider">
-                      {activeModalCase.nic}
-                    </span>
-                    <span className="text-slate-400 text-xs font-mono">
-                      Case #{String(activeModalCase.i).padStart(3, "0")}
-                    </span>
-                  </div>
-
-                  <h2 className="text-xl sm:text-2xl font-extrabold text-white leading-snug mb-3">
-                    {activeModalCase.t}
-                  </h2>
-
-                  {/* Metrics Row */}
-                  <div className="mdf-modal-metrics">
-                    <div>
-                      <span>Verified Result</span>
-                      <b>{activeModalCase.rev}</b>
-                    </div>
-                    <div>
-                      <span>Efficiency / Scale</span>
-                      <b>{activeModalCase.ro || (activeModalCase.type === "video" ? "Video Proof" : "Verified Dashboard")}</b>
-                    </div>
-                    <div>
-                      <span>Niche Market</span>
-                      <b className="text-sm text-slate-200">{activeModalCase.nic}</b>
-                    </div>
-                    <div>
-                      <span>Architecture</span>
-                      <b className="text-sm text-slate-200">{activeModalCase.sys}</b>
-                    </div>
-                  </div>
-
-                  {/* Key Highlights */}
-                  {activeModalCase.pts && activeModalCase.pts.length > 0 && (
-                    <div className="mb-4">
-                      <p className="text-xs uppercase tracking-wider font-mono text-cyan-400 mb-2">
-                        Key Architecture Elements:
-                      </p>
-                      <ul className="space-y-1.5 text-xs text-slate-300">
-                        {activeModalCase.pts.map((pt, idx) => (
-                          <li key={idx} className="flex items-start gap-2">
-                            <span className="text-cyan-400 mt-0.5">✦</span>
-                            <span>{pt}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-
-                  {/* Narrative Caption */}
-                  <div className="max-h-48 overflow-y-auto pr-2 text-xs text-slate-300 leading-relaxed space-y-2 border-t border-white/10 pt-3">
-                    <p style={{ whiteSpace: "pre-line" }}>{activeModalCase.cap}</p>
-                  </div>
-                </div>
-
-                {/* Actions */}
-                <div className="flex items-center gap-3 mt-6 pt-4 border-t border-white/10">
-                  <Link
-                    href="/book"
-                    className="mdf-btn-primary flex-1 justify-center"
-                    onClick={() => setActiveModalCase(null)}
-                  >
-                    Deploy this Architecture <i>&#8599;</i>
-                  </Link>
-
-                  {activeModalCase.ig && (
-                    <a
-                      href={activeModalCase.ig}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mdf-tag-pill"
-                    >
-                      Instagram Proof <i>&#8599;</i>
-                    </a>
-                  )}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
     </section>
   );
 }
