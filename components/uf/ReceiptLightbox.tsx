@@ -87,19 +87,19 @@ export default function ReceiptLightbox({
           </button>
 
           <div
-            className="relative flex max-h-[92vh] max-w-[94vw] sm:max-w-[90vw] md:max-w-[850px] flex-col items-center justify-center overflow-hidden rounded-2xl border border-white/15 bg-[#030922] p-4 sm:p-6 shadow-2xl transition-all duration-200"
+            className="relative flex max-h-[92vh] max-w-[94vw] sm:max-w-[90vw] md:max-w-[850px] flex-col items-center justify-center overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 shadow-2xl transition-all duration-200"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="mb-3 flex w-full items-center justify-between border-b border-white/10 pb-3">
+            <div className="mb-3 flex w-full items-center justify-between gap-3 border-b border-slate-200 pb-3">
               <div>
-                <h3 className="font-sans text-[17px] sm:text-[19px] font-bold text-white">
-                  {active.metric} <span className="text-cyan-300 text-[13.5px] sm:text-[14.5px]">{active.metricLabel}</span>
+                <h3 className="font-sans text-[17px] sm:text-[19px] font-bold text-[#070B1E]">
+                  {active.metric} <span className="text-[#1254EC] text-[13.5px] sm:text-[14.5px]">{active.metricLabel}</span>
                 </h3>
-                <p className="font-mono text-[11.5px] text-slate-400">
+                <p className="font-mono text-[11.5px] text-slate-500">
                   {active.niche} · {active.tag}
                 </p>
               </div>
-              <span className="rounded-full bg-emerald-500/15 border border-emerald-400/30 px-3 py-1 font-mono text-[11px] font-bold text-emerald-300">
+              <span className="shrink-0 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 font-mono text-[11px] font-bold text-emerald-700">
                 ✓ Verified Account
               </span>
             </div>
@@ -109,10 +109,10 @@ export default function ReceiptLightbox({
               key={active.src}
               src={active.src} {...dims(active.src)}
               alt={`${active.niche} receipt`}
-              className="max-h-[66vh] sm:max-h-[72vh] w-auto max-w-full rounded-xl object-contain shadow-2xl border border-white/10"
+              className="max-h-[66vh] sm:max-h-[72vh] w-auto max-w-full rounded-xl object-contain border border-slate-200"
             />
 
-            <p className="mt-3 text-center font-sans text-[13px] sm:text-[14px] text-slate-300 max-w-[650px]">
+            <p className="mt-3 text-center font-sans text-[13px] sm:text-[14px] text-slate-600 max-w-[650px]">
               {active.note}
             </p>
           </div>

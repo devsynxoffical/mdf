@@ -2,7 +2,6 @@
 
 import React, { useState, useMemo, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
-import ContourBG from "@/components/uf/ContourBG";
 import Reveal from "@/components/uf/Reveal";
 import Magnetic from "@/components/uf/Magnetic";
 import { playTick } from "@/components/audio/SoundToggle";
@@ -150,7 +149,7 @@ function BentoVideoCard({
 
   return (
     <div
-      className={`group relative overflow-hidden rounded-[22px] sm:rounded-[26px] border border-white/15 bg-[#030922]/90 shadow-[0_12px_36px_rgba(0,0,0,0.5)] backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-cyan-400/40 hover:shadow-[0_20px_50px_rgba(18,84,236,0.3)] ${item.gridClass}`}
+      className={`group relative overflow-hidden rounded-[22px] sm:rounded-[26px] border border-slate-200 bg-[#030922] shadow-[0_2px_4px_rgba(15,23,42,.06),0_12px_32px_rgba(15,23,42,.12)] transition-all duration-500 hover:-translate-y-1.5 hover:border-[#1254EC59] hover:shadow-[0_4px_8px_rgba(15,23,42,.06),0_20px_44px_rgba(15,23,42,.16)] ${item.gridClass}`}
     >
       <div
         className="relative h-full w-full overflow-hidden bg-black cursor-pointer"
@@ -320,65 +319,63 @@ export default function WorkProofPage() {
   }, [filteredReceipts.length]);
 
   return (
-    <div className="bg-[#020926] text-white">
+    <div className="bg-white text-[#070B1E]">
       {/* ─── 1. HERO SECTION ─── */}
-      <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28 border-b border-white/10">
-        <ContourBG tone="dark" />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(18,84,236,0.4),transparent_70%)]" />
-        <div className="pointer-events-none absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[450px] w-[700px] bg-gradient-to-tr from-sky/15 via-blue-600/10 to-purple-600/10 blur-[120px]" />
+      <section className="relative overflow-hidden bg-white pt-32 pb-20 md:pt-40 md:pb-28 border-b border-slate-200">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(18,84,236,0.07),transparent_65%)]" />
 
         <div className="relative mx-auto max-w-[1240px] px-4 sm:px-6 md:px-10 lg:px-14">
           {/* Eyebrow Pill */}
-          <div className="inline-flex items-center gap-2.5 rounded-full border border-sky/30 bg-sky/10 px-4 py-1.5 backdrop-blur-md">
+          <div className="inline-flex items-center gap-2.5 rounded-full bg-[#EEF4FF] px-4 py-1.5">
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-sky" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#1254EC] opacity-40" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-[#1254EC]" />
             </span>
-            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-sky">
+            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#1254EC]">
               Verified Ad Accounts & Live Receipts
             </span>
           </div>
 
           <div className="mt-8 grid gap-10 lg:grid-cols-[1.3fr_0.7fr] lg:items-end">
             <div>
-              <h1 className="font-sans text-[clamp(40px,6vw,72px)] font-extrabold leading-[1.04] tracking-[-0.035em] text-white">
+              <h1 className="font-sans text-[clamp(40px,6vw,72px)] font-extrabold leading-[1.04] tracking-[-0.035em] text-[#070B1E]">
                 <Reveal as="span">
                   <span className="block">The Receipts First.</span>
                 </Reveal>
                 <Reveal as="span" delay={90}>
-                  <span className="block bg-gradient-to-r from-sky via-[#93C5FD] to-amber-300 bg-clip-text text-transparent drop-shadow-[0_0_35px_rgba(56,189,248,0.3)]">
+                  <span className="block bg-gradient-to-r from-[#1254EC] to-[#0EA5E9] bg-clip-text text-transparent">
                     The Client Reviews Next.
                   </span>
                 </Reveal>
               </h1>
-              <p className="mt-6 max-w-[56ch] font-sans text-[16.5px] leading-[1.75] text-slate-300 sm:text-[18px]">
+              <p className="mt-6 max-w-[56ch] font-sans text-[16.5px] leading-[1.75] text-slate-600 sm:text-[18px]">
                 Every single metric below is pulled directly from active Meta Ads Manager accounts, HighLevel pipelines, and real client Stripe dashboards, zero vanity claims.
               </p>
             </div>
 
             {/* Quick Stats Glass Pods */}
-            <div className="grid grid-cols-3 gap-3 rounded-2xl border border-white/15 bg-gradient-to-b from-white/[0.08] via-white/[0.03] to-white/[0.01] p-4 sm:p-6 shadow-[0_20px_50px_rgba(0,0,0,0.6)] backdrop-blur-xl">
+            <div className="grid grid-cols-3 gap-3 rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)]">
               <div className="text-center sm:text-left">
-                <p className="font-sans text-[clamp(32px,4vw,44px)] font-black leading-none text-white">
+                <p className="font-sans text-[clamp(32px,4vw,44px)] font-black leading-none text-[#070B1E]">
                   {WORK_PROOF.length}
                 </p>
-                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-sky">
+                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-[#1254EC]">
                   Receipts
                 </p>
               </div>
-              <div className="border-x border-white/10 px-3 text-center sm:text-left">
-                <p className="font-sans text-[clamp(32px,4vw,44px)] font-black leading-none text-amber-300">
+              <div className="border-x border-slate-200 px-3 text-center sm:text-left">
+                <p className="font-sans text-[clamp(32px,4vw,44px)] font-black leading-none text-amber-600">
                   6
                 </p>
-                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-amber-300/90">
+                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-amber-700">
                   Video Reviews
                 </p>
               </div>
               <div className="text-center sm:text-left pl-1">
-                <p className="font-sans text-[clamp(32px,4vw,44px)] font-black leading-none text-emerald-400">
+                <p className="font-sans text-[clamp(32px,4vw,44px)] font-black leading-none text-emerald-600">
                   100%
                 </p>
-                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-emerald-400/90">
+                <p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-emerald-700">
                   Live Verified
                 </p>
               </div>
@@ -386,11 +383,11 @@ export default function WorkProofPage() {
           </div>
 
           {/* Quick Anchor Navigation */}
-          <div className="mt-12 flex flex-wrap items-center gap-3.5 border-t border-white/10 pt-7">
+          <div className="mt-12 flex flex-wrap items-center gap-3.5 border-t border-slate-200 pt-7">
             <a
               href="#receipts"
               onClick={() => playTick()}
-              className="group inline-flex items-center gap-2.5 rounded-full border border-sky/40 bg-sky/15 px-5 py-2.5 font-mono text-[11.5px] font-bold uppercase tracking-wider text-sky shadow-[0_0_20px_rgba(56,189,248,0.2)] hover:bg-sky hover:text-black transition-all duration-300"
+              className="group inline-flex items-center gap-2.5 rounded-full border border-[#1254EC] bg-[#1254EC] px-5 py-2.5 font-mono text-[11.5px] font-bold uppercase tracking-wider text-white shadow-[0_6px_18px_rgba(18,84,236,0.25)] hover:bg-[#0B3BB3] hover:border-[#0B3BB3] transition-all duration-300"
             >
               <span>1. Inspect {WORK_PROOF.length} Screenshot Receipts</span>
               <span className="transition-transform duration-300 group-hover:translate-y-0.5">↓</span>
@@ -398,7 +395,7 @@ export default function WorkProofPage() {
             <a
               href="#testimonials"
               onClick={() => playTick()}
-              className="group inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 font-mono text-[11.5px] font-bold uppercase tracking-wider text-slate-300 hover:border-white/30 hover:bg-white/10 hover:text-white transition-all duration-300"
+              className="group inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-5 py-2.5 font-mono text-[11.5px] font-bold uppercase tracking-wider text-[#070B1E] hover:border-[#1254EC40] hover:text-[#1254EC] transition-all duration-300"
             >
               <span>2. Watch Video Testimonials</span>
               <span className="transition-transform duration-300 group-hover:translate-y-0.5">↓</span>
@@ -408,18 +405,17 @@ export default function WorkProofPage() {
       </section>
 
       {/* ─── 2. SECTION 1: PROOF FIRST (SCREENSHOT RECEIPTS) ─── */}
-      <section id="receipts" className="relative py-16 sm:py-24 border-b border-white/10">
-        <ContourBG tone="dark" />
+      <section id="receipts" className="relative bg-[#F4F7FC] py-16 sm:py-24 border-b border-slate-200">
         <div className="relative mx-auto max-w-[1240px] px-4 sm:px-6 md:px-10 lg:px-14">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between mb-10">
             <div>
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-sky bg-sky/10 px-3 py-1 rounded-md border border-sky/20">
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#1254EC] bg-[#EEF4FF] px-3 py-1 rounded-md">
                 SECTION 01 · VERIFIED RECEIPTS
               </span>
-              <h2 className="mt-3 font-sans text-[clamp(28px,4vw,44px)] font-extrabold tracking-tight text-white">
+              <h2 className="mt-3 font-sans text-[clamp(28px,4vw,44px)] font-extrabold tracking-tight text-[#070B1E]">
                 The Proof Vault ({WORK_PROOF.length} Live Accounts)
               </h2>
-              <p className="mt-2 font-sans text-[15px] sm:text-[16px] text-slate-300 max-w-[54ch]">
+              <p className="mt-2 font-sans text-[15px] sm:text-[16px] text-slate-600 max-w-[54ch]">
                 Open any receipt for its own case study page: the full screenshot, the numbers and how the campaign was run.
               </p>
             </div>
@@ -439,8 +435,8 @@ export default function WorkProofPage() {
                       }}
                       className={`rounded-full px-3.5 py-1.5 font-mono text-[10.5px] font-bold uppercase tracking-wider transition-all cursor-pointer ${
                         isActive
-                          ? "bg-sky text-[#020926] shadow-[0_0_15px_rgba(56,189,248,0.4)]"
-                          : "bg-white/[0.06] text-slate-300 hover:bg-white/15 hover:text-white border border-white/10"
+                          ? "bg-[#1254EC] text-white border border-[#1254EC] shadow-[0_4px_12px_rgba(18,84,236,0.22)]"
+                          : "bg-white text-slate-700 hover:text-[#1254EC] hover:border-[#1254EC59] border border-slate-200"
                       }`}
                     >
                       {tag === "All" ? `All (${WORK_PROOF.length})` : tag}
@@ -454,15 +450,15 @@ export default function WorkProofPage() {
                 placeholder="Search niche/stat..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full sm:w-[180px] rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-1.5 font-sans text-[12px] text-white placeholder-slate-400 outline-none transition focus:border-sky"
+                className="w-full sm:w-[180px] rounded-full border border-slate-200 bg-white px-3.5 py-1.5 font-sans text-[12px] text-[#070B1E] placeholder-slate-500 outline-none transition focus:border-[#1254EC] focus:ring-2 focus:ring-[#1254EC26]"
               />
             </div>
           </div>
 
           {/* Receipts Grid */}
           {visibleReceipts.length === 0 ? (
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-12 text-center">
-              <p className="font-sans text-[18px] text-slate-300">
+            <div className="rounded-2xl border border-slate-200 bg-white p-12 text-center">
+              <p className="font-sans text-[18px] text-slate-600">
                 No receipts found matching &ldquo;{searchQuery}&rdquo;.
               </p>
               <button
@@ -471,7 +467,7 @@ export default function WorkProofPage() {
                   setSearchQuery("");
                   setSelectedTag("All");
                 }}
-                className="mt-4 text-sky hover:underline font-mono text-xs uppercase font-bold"
+                className="mt-4 text-[#1254EC] hover:underline font-mono text-xs uppercase font-bold"
               >
                 Reset filters
               </button>
@@ -483,35 +479,35 @@ export default function WorkProofPage() {
                   key={item.id}
                   href={workProofHref(item)}
                   onClick={() => playTick()}
-                  className="group relative flex flex-col overflow-hidden rounded-[20px] border border-white/10 bg-[#060c24] p-3.5 shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-cyan-400/40 hover:shadow-[0_20px_50px_rgba(18,84,236,0.3)] cursor-pointer"
+                  className="group relative flex flex-col overflow-hidden rounded-[20px] border border-slate-200 bg-white p-3.5 shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#1254EC40] hover:shadow-[0_2px_4px_rgba(15,23,42,.05),0_16px_36px_rgba(15,23,42,.1)] cursor-pointer"
                 >
                   {/* Top Device Bar */}
-                  <div className="mb-2.5 flex items-center justify-between border-b border-white/10 pb-2 px-1">
+                  <div className="mb-2.5 flex items-center justify-between border-b border-slate-200 pb-2 px-1">
                     <div className="flex items-center gap-1.5">
-                      <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
+                      <span className="h-2.5 w-2.5 rounded-full bg-red-400" />
+                      <span className="h-2.5 w-2.5 rounded-full bg-amber-400" />
+                      <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
                     </div>
                     <div className="flex items-center gap-2">
                       <span
                         className={`rounded-md px-2 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-wider ${
                           item.tag === "Meta Ads"
-                            ? "bg-blue-500/15 text-blue-300 border border-blue-400/20"
+                            ? "bg-blue-50 text-blue-700 border border-blue-200"
                             : item.tag === "CRM"
-                            ? "bg-purple-500/15 text-purple-300 border border-purple-400/20"
-                            : "bg-emerald-500/15 text-emerald-300 border border-emerald-400/20"
+                            ? "bg-purple-50 text-purple-700 border border-purple-200"
+                            : "bg-emerald-50 text-emerald-700 border border-emerald-200"
                         }`}
                       >
                         {item.tag}
                       </span>
-                      <span className="font-mono text-[10.5px] font-medium text-slate-400">
+                      <span className="font-mono text-[10.5px] font-medium text-slate-500">
                         {item.niche}
                       </span>
                     </div>
                   </div>
 
                   {/* Image Viewport (Uncropped Contain) */}
-                  <div className="relative flex w-full min-h-[200px] sm:min-h-[220px] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#020617]">
+                  <div className="relative flex w-full min-h-[200px] sm:min-h-[220px] items-center justify-center overflow-hidden rounded-xl border border-slate-200 bg-[#F8FAFC]">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={item.src} {...dims(item.src)}
@@ -521,29 +517,29 @@ export default function WorkProofPage() {
                     />
 
                     {/* Hover Zoom Overlay */}
-                    <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/35 opacity-0 backdrop-blur-[2px] transition-opacity duration-300 group-hover:opacity-100">
-                      <span className="rounded-full border border-white/30 bg-black/80 px-3.5 py-1.5 font-sans text-[12px] font-bold text-white shadow-xl backdrop-blur-md">
+                    <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-[#070B1E]/25 opacity-0 backdrop-blur-[1px] transition-opacity duration-300 group-hover:opacity-100">
+                      <span className="rounded-full bg-[#1254EC] px-3.5 py-1.5 font-sans text-[12px] font-bold text-white shadow-xl">
                         Open case study
                       </span>
                     </div>
                   </div>
 
                   {/* Bottom Metric Bar */}
-                  <div className="mt-3 flex items-center justify-between gap-2 px-1 pt-1 border-t border-white/5">
+                  <div className="mt-3 flex items-center justify-between gap-2 px-1 pt-2 border-t border-slate-100">
                     <div className="min-w-0">
-                      <p className="truncate font-sans text-[15px] font-extrabold tracking-tight text-white">
+                      <p className="truncate font-sans text-[15px] font-extrabold tracking-tight text-[#070B1E]">
                         {item.metric}
-                        <span className="ml-1.5 font-semibold text-cyan-300 text-[12.5px]">
+                        <span className="ml-1.5 font-semibold text-[#1254EC] text-[12.5px]">
                           {item.metricLabel}
                         </span>
                       </p>
-                      <p className="truncate font-sans text-[11.5px] text-slate-400">
+                      <p className="truncate font-sans text-[11.5px] text-slate-500">
                         {item.note}
                       </p>
                     </div>
                     <span
                       aria-hidden
-                      className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white/10 text-xs font-bold text-white transition-all duration-300 group-hover:bg-[#1254EC] group-hover:scale-110 shadow-sm"
+                      className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#EEF4FF] text-xs font-bold text-[#1254EC] transition-all duration-300 group-hover:bg-[#1254EC] group-hover:text-white group-hover:scale-110 shadow-sm"
                     >
                       →
                     </span>
@@ -559,7 +555,7 @@ export default function WorkProofPage() {
               <button
                 type="button"
                 onClick={loadMore}
-                className="inline-flex items-center gap-2 rounded-full border border-sky/30 bg-white/5 px-8 py-3.5 font-mono text-[12px] font-bold uppercase tracking-wider text-sky hover:bg-sky/20 transition shadow-lg cursor-pointer"
+                className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-8 py-3.5 font-mono text-[12px] font-bold uppercase tracking-wider text-[#1254EC] hover:border-[#1254EC40] hover:bg-[#EEF4FF] transition shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] cursor-pointer"
               >
                 <span>Load More Receipts ({filteredReceipts.length - visibleCount} remaining)</span>
                 <span>↓</span>
@@ -570,27 +566,26 @@ export default function WorkProofPage() {
       </section>
 
       {/* ─── 3. SECTION 2: TESTIMONIALS NEXT (HOMEPAGE BENTO STYLE) ─── */}
-      <section id="testimonials" className="relative py-16 sm:py-24 border-b border-white/10">
-        <ContourBG tone="dark" />
+      <section id="testimonials" className="relative bg-white py-16 sm:py-24 border-b border-slate-200">
         <div className="relative mx-auto max-w-[1280px] px-4 sm:px-6 md:px-10 lg:px-12">
           {/* Section Header */}
           <div className="max-w-[760px]">
-            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-amber-300 bg-amber-400/10 px-3 py-1 rounded-md border border-amber-400/20">
+            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#1254EC] bg-[#EEF4FF] px-3 py-1 rounded-md">
               SECTION 02 · CLIENT VIDEO AUDITS
             </span>
             <h2 className="mt-4">
               <Reveal as="span">
-                <span className="block font-sans text-[clamp(34px,5vw,56px)] font-extrabold leading-[1.05] tracking-[-0.03em] text-white">
+                <span className="block font-sans text-[clamp(34px,5vw,56px)] font-extrabold leading-[1.05] tracking-[-0.03em] text-[#070B1E]">
                   Enough from us.
                 </span>
               </Reveal>
               <Reveal as="span" delay={80}>
-                <span className="mt-1 block font-sans text-[clamp(34px,5vw,56px)] font-extrabold leading-[1.05] tracking-[-0.03em] bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-300 bg-clip-text text-transparent">
+                <span className="mt-1 block font-sans text-[clamp(34px,5vw,56px)] font-extrabold leading-[1.05] tracking-[-0.03em] bg-gradient-to-r from-[#1254EC] to-[#0EA5E9] bg-clip-text text-transparent">
                   In their own words.
                 </span>
               </Reveal>
             </h2>
-            <p className="mt-4 max-w-[54ch] font-sans text-[16px] leading-[1.65] text-slate-300 sm:text-[17px]">
+            <p className="mt-4 max-w-[54ch] font-sans text-[16px] leading-[1.65] text-slate-600 sm:text-[17px]">
               Unfiltered video walkthroughs, agency retainers, and revenue audits from owners who scaled with the system.
             </p>
           </div>
@@ -609,14 +604,14 @@ export default function WorkProofPage() {
       </section>
 
       {/* ─── 4. FINAL CTA BANNER ─── */}
-      <section className="relative py-20 sm:py-28 bg-[#030B2E] overflow-hidden">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(18,84,236,0.25),transparent_60%)]" />
+      <section className="relative py-20 sm:py-28 bg-white overflow-hidden">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(18,84,236,0.07),transparent_60%)]" />
         <div className="relative mx-auto max-w-[720px] px-4 text-center sm:px-6">
-          <p className="uf-eyebrow justify-center text-sky">Next Step</p>
-          <h2 className="mt-4 font-sans text-[clamp(30px,4.5vw,48px)] font-extrabold tracking-[-0.03em] text-white leading-tight">
+          <p className="uf-eyebrow justify-center text-[#1254EC]">Next Step</p>
+          <h2 className="mt-4 font-sans text-[clamp(30px,4.5vw,48px)] font-extrabold tracking-[-0.03em] text-[#070B1E] leading-tight">
             Ready to Build Your Own Million Dollar Funnel™?
           </h2>
-          <p className="mt-4 font-sans text-[16px] sm:text-[17.5px] leading-relaxed text-slate-300">
+          <p className="mt-4 font-sans text-[16px] sm:text-[17.5px] leading-relaxed text-slate-600">
             We map your offer, write the high-converting copy, build the landing architecture, wire the CRM automations, and launch traffic with you.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
@@ -624,7 +619,7 @@ export default function WorkProofPage() {
               <Link
                 href={ROUTES.book}
                 onClick={() => playTick()}
-                className="btn-gold shadow-[0_12px_40px_rgba(234,179,8,0.35)]"
+                className="btn-gold shadow-[0_10px_28px_rgba(18,84,236,0.28)]"
               >
                 Book a Strategy Call →
               </Link>
@@ -724,22 +719,22 @@ export default function WorkProofPage() {
           </button>
 
           <div
-            className="relative flex max-h-[92vh] max-w-[94vw] sm:max-w-[90vw] md:max-w-[850px] flex-col items-center justify-center overflow-hidden rounded-2xl border border-white/15 bg-[#030922] p-4 sm:p-6 shadow-2xl transition-all duration-200"
+            className="relative flex max-h-[92vh] max-w-[94vw] sm:max-w-[90vw] md:max-w-[850px] flex-col items-center justify-center overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 shadow-2xl transition-all duration-200"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="mb-3 flex w-full items-center justify-between border-b border-white/10 pb-3">
+            <div className="mb-3 flex w-full items-center justify-between gap-3 border-b border-slate-200 pb-3">
               <div>
-                <h3 className="font-sans text-[17px] sm:text-[19px] font-bold text-white">
+                <h3 className="font-sans text-[17px] sm:text-[19px] font-bold text-[#070B1E]">
                   {activeReceipt.metric}{" "}
-                  <span className="text-cyan-300 text-[13.5px] sm:text-[14.5px]">
+                  <span className="text-[#1254EC] text-[13.5px] sm:text-[14.5px]">
                     {activeReceipt.metricLabel}
                   </span>
                 </h3>
-                <p className="font-mono text-[11.5px] text-slate-400">
+                <p className="font-mono text-[11.5px] text-slate-500">
                   {activeReceipt.niche} · {activeReceipt.tag}
                 </p>
               </div>
-              <span className="rounded-full bg-emerald-500/15 border border-emerald-400/30 px-3 py-1 font-mono text-[11px] font-bold text-emerald-300">
+              <span className="shrink-0 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 font-mono text-[11px] font-bold text-emerald-700">
                 ✓ Verified Account
               </span>
             </div>
@@ -749,10 +744,10 @@ export default function WorkProofPage() {
               key={activeReceipt.src}
               src={activeReceipt.src} {...dims(activeReceipt.src)}
               alt={`${activeReceipt.niche} receipt`}
-              className="max-h-[66vh] sm:max-h-[72vh] w-auto max-w-full rounded-xl object-contain shadow-2xl border border-white/10"
+              className="max-h-[66vh] sm:max-h-[72vh] w-auto max-w-full rounded-xl object-contain border border-slate-200"
             />
 
-            <p className="mt-3 text-center font-sans text-[13px] sm:text-[14px] text-slate-300 max-w-[650px]">
+            <p className="mt-3 text-center font-sans text-[13px] sm:text-[14px] text-slate-600 max-w-[650px]">
               {activeReceipt.note}
             </p>
           </div>

@@ -787,3 +787,11 @@ body {
 .font-serif, .font-anton {
   font-style: normal;
 }
+
+/* Homepage statement section (white): logo marquee edge fades match the white background */
+.uf-statement-logos .bg-gradient-to-r.from-\[\#F3F7FD\] {
+  background-image: linear-gradient(to right, #FFFFFF, rgba(255, 255, 255, 0));
+}
+.uf-statement-logos .bg-gradient-to-l.from-\[\#F3F7FD\] {
+  background-image: linear-gradient(to left, #FFFFFF, rgba(255, 255, 255, 0));
+}

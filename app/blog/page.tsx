@@ -6,6 +6,7 @@ import UFFooter from "@/components/uf/UFFooter";
 import { BLOG_POSTS } from "@/lib/blog";
 import { pageCard } from "@/lib/pageCards";
 import { absoluteUrl, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
+import "./blog.css";
 
 export const metadata: Metadata = pageMetadata({
   path: "/blog",
@@ -93,6 +94,7 @@ export default function BlogIndex() {
           itemListElement: posts.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: absoluteUrl(`/blog/${p.slug}`), name: p.title })),
         }}
       />
+      <div className="blog-light">
       <ContentShell
         eyebrow="Funnels & follow-up"
         title="Sales Funnel and Lead Generation Guides"
@@ -100,15 +102,15 @@ export default function BlogIndex() {
         crumbs={crumbs}
         aside={false}
       >
-        <Link href={`/blog/${featured.slug}`} className="group block overflow-hidden rounded-[28px] border border-sky/25 bg-gradient-to-br from-[#0B1A45] via-[#071233] to-[#050B1E] p-7 shadow-[0_0_40px_rgba(18,84,236,0.15)] transition hover:border-sky/50 md:p-10">
-          <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-sky">
+        <Link href={`/blog/${featured.slug}`} className="group block overflow-hidden rounded-[28px] border border-slate-200 bg-gradient-to-br from-[#F5F8FF] via-white to-white p-7 shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] transition hover:border-[#1254EC40] hover:shadow-[0_2px_4px_rgba(15,23,42,.05),0_16px_36px_rgba(15,23,42,.10)] md:p-10">
+          <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-cobalt">
             Latest · {fmt(featured.published)} · {featured.readMinutes} min read
           </span>
-          <span className="mt-4 block max-w-[760px] font-sans text-[clamp(24px,3vw,36px)] font-extrabold leading-tight tracking-tight text-white">
+          <span className="mt-4 block max-w-[760px] font-sans text-[clamp(24px,3vw,36px)] font-extrabold leading-tight tracking-tight text-[#070B1E]">
             {featured.title}
           </span>
-          <span className="mt-4 block max-w-[720px] text-[16px] leading-relaxed text-slate-300">{featured.metaDescription}</span>
-          <span className="mt-6 inline-flex items-center gap-2 font-sans text-[14px] font-semibold text-sky group-hover:text-white">
+          <span className="mt-4 block max-w-[720px] text-[16px] leading-relaxed text-slate-600">{featured.metaDescription}</span>
+          <span className="mt-6 inline-flex items-center gap-2 font-sans text-[14px] font-semibold text-cobalt group-hover:underline">
             Read the guide <span aria-hidden>↗</span>
           </span>
         </Link>
@@ -139,6 +141,7 @@ export default function BlogIndex() {
           body="We build and run the funnels, follow-up and CRM these guides describe. Book a 15 to 20 minute strategy call."
         />
       </ContentShell>
+      </div>
       <UFFooter />
     </>
   );

@@ -7,7 +7,7 @@ type TocItem = { id: string; label: string };
 
 /**
  * Shared layout for service pages, guides and hubs: hero band, two-column body
- * with a sticky table of contents + booking card, in the site's navy/sky style.
+ * with a sticky table of contents + booking card, in the site's light ice/cobalt style.
  */
 export default function ContentShell({
   eyebrow,
@@ -33,26 +33,23 @@ export default function ContentShell({
   children: ReactNode;
 }) {
   return (
-    <div className="bg-[#020926] text-white">
+    <div className="bg-white text-[#070B1E]">
       {/* Hero */}
-      <header className="relative overflow-hidden border-b border-white/10 pb-14 pt-28 md:pb-20 md:pt-36">
-        <ContourBG tone="dark" />
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_15%_0%,rgba(18,84,236,0.28),transparent_55%),radial-gradient(ellipse_at_90%_100%,rgba(56,189,248,0.12),transparent_50%)]"
-        />
+      <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
+        <ContourBG tone="light" />
+        <div aria-hidden className="lt-hero-tint" />
         <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 md:px-10">
-          <nav aria-label="Breadcrumb" className="mb-7 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">
+          <nav aria-label="Breadcrumb" className="lt-crumbs mb-7">
             <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
               {crumbs.map((c, i) => (
                 <li key={c.href} className="flex items-center gap-2">
-                  {i > 0 && <span className="text-slate-600">/</span>}
+                  {i > 0 && <span className="sep">/</span>}
                   {i < crumbs.length - 1 ? (
-                    <Link href={c.href} className="transition-colors hover:text-sky">
+                    <Link href={c.href}>
                       {c.name}
                     </Link>
                   ) : (
-                    <span className="line-clamp-1 text-slate-400" aria-current="page">
+                    <span className="line-clamp-1" aria-current="page">
                       {c.name}
                     </span>
                   )}
@@ -60,22 +57,22 @@ export default function ContentShell({
               ))}
             </ol>
           </nav>
-          <p className="uf-eyebrow text-sky">{eyebrow}</p>
-          <h1 className="mt-5 max-w-[920px] font-sans text-[clamp(34px,5vw,64px)] font-extrabold leading-[1.05] tracking-[-0.035em]">
+          <p className="uf-eyebrow text-[#1254EC]">{eyebrow}</p>
+          <h1 className="mt-5 max-w-[920px] font-sans text-[clamp(34px,5vw,64px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-[#070B1E]">
             {title}
           </h1>
-          {meta && <div className="mt-5 font-sans text-[13.5px] text-slate-400">{meta}</div>}
+          {meta && <div className="mt-5 font-sans text-[13.5px] text-slate-500">{meta}</div>}
           {intro && (
-            <div className="mt-6 max-w-[760px] font-sans text-[17px] leading-[1.7] text-slate-300 md:text-[19px]">{intro}</div>
+            <div className="mt-6 max-w-[760px] font-sans text-[17px] leading-[1.7] text-slate-600 md:text-[19px]">{intro}</div>
           )}
           {actions && <div className="mt-9 flex flex-wrap items-center gap-3">{actions}</div>}
           {stats && stats.length > 0 && (
-            <dl className="mt-12 grid max-w-[920px] grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-4">
+            <dl className="lt-stats mt-12 max-w-[920px] grid-cols-2 sm:grid-cols-4">
               {stats.map((s) => (
-                <div key={s.label} className="bg-[#050f30] p-5">
+                <div key={s.label} className="p-5">
                   <dt className="sr-only">{s.label}</dt>
-                  <dd className="font-sans text-[26px] font-extrabold tracking-tight text-white">{s.value}</dd>
-                  <dd className="mt-1 font-mono text-[10.5px] uppercase tracking-[0.12em] text-slate-400">{s.label}</dd>
+                  <dd className="lt-stat-value text-[26px]">{s.value}</dd>
+                  <dd className="lt-stat-label">{s.label}</dd>
                 </div>
               ))}
             </dl>
@@ -91,12 +88,12 @@ export default function ContentShell({
             <aside className="hidden lg:block">
               <div className="sticky top-28 space-y-5">
                 {toc && toc.length > 1 && (
-                  <nav aria-label="On this page" className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
-                    <p className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky">On this page</p>
+                  <nav aria-label="On this page" className="lt-aside-card lt-toc">
+                    <p className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#1254EC]">On this page</p>
                     <ol className="mt-4 space-y-2.5">
                       {toc.map((t) => (
                         <li key={t.id}>
-                          <a href={`#${t.id}`} className="block font-sans text-[13.5px] leading-snug text-slate-400 transition-colors hover:text-white">
+                          <a href={`#${t.id}`} className="font-sans">
                             {t.label}
                           </a>
                         </li>
@@ -104,15 +101,15 @@ export default function ContentShell({
                     </ol>
                   </nav>
                 )}
-                <div className="rounded-2xl border border-sky/25 bg-gradient-to-br from-[#0B1A45] to-[#050B1E] p-5 shadow-[0_0_30px_rgba(18,84,236,0.15)]">
-                  <p className="font-sans text-[16px] font-bold leading-snug text-white">Want this built for your offer?</p>
-                  <p className="mt-2 font-sans text-[13.5px] leading-relaxed text-slate-400">
+                <div className="lt-aside-card border-t-[3px] border-t-[#1254EC]">
+                  <p className="font-sans text-[16px] font-bold leading-snug text-[#070B1E]">Want this built for your offer?</p>
+                  <p className="mt-2 font-sans text-[13.5px] leading-relaxed text-slate-600">
                     15 to 20 minute strategy call. We review your funnel and follow-up and tell you plainly if we can help.
                   </p>
                   <Link href="/book" className="mdf-cta-btn mt-4 w-full justify-center">
                     Book a strategy call <span aria-hidden>↗</span>
                   </Link>
-                  <Link href="/work-proof" className="mt-3 block text-center font-sans text-[12.5px] text-sky hover:text-white">
+                  <Link href="/work-proof" className="mt-3 block text-center font-sans text-[12.5px] font-semibold text-[#1254EC] hover:text-[#0B3BB3]">
                     See 40 verified receipts →
                   </Link>
                 </div>
@@ -205,7 +202,7 @@ export function ContentCta({ heading, body, href = "/book", label = "Book a stra
     <div className="content-cta">
       <div>
         <p className="content-cta-heading">{heading}</p>
-        <p className="mt-2 text-slate-300">{body}</p>
+        <p className="content-cta-body mt-2">{body}</p>
       </div>
       <Link href={href} className="mdf-cta-btn shrink-0">
         {label} <span aria-hidden>↗</span>

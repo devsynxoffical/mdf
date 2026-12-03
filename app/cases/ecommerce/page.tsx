@@ -22,7 +22,7 @@ export default function EcommerceCasesPage() {
     { name: "eCommerce and DTC", path: PATH },
   ];
   return (
-    <main className="min-h-screen bg-[#050508] pt-16 text-white">
+    <main className="min-h-screen bg-[#F4F7FC] pt-16 text-[#070B1E]">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -36,14 +36,14 @@ export default function EcommerceCasesPage() {
       />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
       <section className="mdf-case-hub !min-h-0 !pb-0">
-        <nav aria-label="Breadcrumb" className="mb-6 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">
-          <Link href="/" className="hover:text-sky">Home</Link> <span className="text-slate-600">/</span>{" "}
-          <Link href="/cases" className="hover:text-sky">Case Studies</Link> <span className="text-slate-600">/</span>{" "}
-          <span className="text-slate-400">eCommerce and DTC</span>
+        <nav aria-label="Breadcrumb" className="mx-auto mb-6 max-w-[1280px] font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">
+          <Link href="/" className="hover:text-[#1254EC]">Home</Link> <span className="text-slate-400">/</span>{" "}
+          <Link href="/cases" className="hover:text-[#1254EC]">Case Studies</Link> <span className="text-slate-400">/</span>{" "}
+          <span className="text-slate-700">eCommerce and DTC</span>
         </nav>
         <div className="mdf-case-header">
           <div className="mdf-case-tag">
-            <span className="inline-block h-2 w-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#38BDF8]" />
+            <span className="inline-block h-2 w-2 rounded-full bg-[#1254EC]" />
             {CASES.length} eCommerce and DTC results
           </div>
           <h1 className="mdf-case-title">

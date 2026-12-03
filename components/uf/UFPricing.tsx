@@ -86,13 +86,8 @@ export default function UFPricing() {
   return (
     <section
       id="pricing"
-      className="relative overflow-hidden bg-[#03050E] py-[12vh] sm:py-[16vh] text-white selection:bg-blue-600/40"
+      className="relative overflow-hidden bg-white py-[12vh] sm:py-[16vh] text-[#070B1E]"
     >
-      {/* Cosmic background ambient lighting */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute top-1/2 left-1/2 h-[700px] w-[950px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-600/[0.07] blur-[180px]" />
-      </div>
-
       <div className="relative mx-auto max-w-[1340px] px-4 sm:px-6 lg:px-8">
         {/* 3 Pricing Cards Grid */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3 lg:gap-8 items-stretch">
@@ -101,26 +96,17 @@ export default function UFPricing() {
 
             if (isPop) {
               return (
-                <Reveal as="div" key={tier.id} delay={idx * 100} className="h-full flex flex-col">
-                  {/* Glowing gradient border wrapper */}
-                  <div className="relative flex flex-col flex-1 rounded-[30px] p-[2px] bg-gradient-to-br from-[#1d4ed8] via-[#2563eb] to-[#00f0ff] shadow-[0_0_45px_rgba(37,99,235,0.35)] transition-all duration-500 hover:shadow-[0_0_65px_rgba(56,189,248,0.45)]">
-                    <div className="relative flex h-full flex-col justify-between rounded-[28px] bg-[#070b1f] p-7 sm:p-9 overflow-hidden flex-1">
-                      {/* Subtle starry particles in top space */}
-                      <div className="pointer-events-none absolute inset-x-0 top-0 h-44 overflow-hidden">
-                        <span className="absolute top-7 left-14 h-[2px] w-[2px] rounded-full bg-white opacity-90 shadow-[0_0_6px_#fff]" />
-                        <span className="absolute top-14 left-1/3 h-[2px] w-[2px] rounded-full bg-blue-200 opacity-60 shadow-[0_0_4px_#93c5fd]" />
-                        <span className="absolute top-9 right-16 h-[2.5px] w-[2.5px] rounded-full bg-cyan-200 opacity-95 shadow-[0_0_8px_#67e8f9]" />
-                        <span className="absolute top-24 right-28 h-[1.5px] w-[1.5px] rounded-full bg-white opacity-70" />
-                        <span className="absolute top-16 left-3/4 h-[2px] w-[2px] rounded-full bg-blue-300 opacity-80 shadow-[0_0_6px_#60a5fa]" />
-                        <span className="absolute top-28 left-20 h-[1.5px] w-[1.5px] rounded-full bg-cyan-100 opacity-50" />
-                      </div>
+                <Reveal as="div" key={tier.id} delay={idx * 100} className="h-full flex flex-col -mx-5 -mb-9 !px-5 pb-9">
+                  {/* Highlighted plan: solid cobalt card */}
+                  <div className="relative flex flex-col flex-1 rounded-[28px] bg-[#1254EC] shadow-[0_2px_4px_rgba(15,23,42,0.06),0_8px_20px_rgba(18,84,236,0.22)] transition-all duration-500 hover:shadow-[0_2px_4px_rgba(15,23,42,0.08),0_10px_24px_rgba(18,84,236,0.30)]">
+                    <div className="relative flex h-full flex-col justify-between rounded-[28px] p-7 sm:p-9 overflow-hidden flex-1">
 
                       {/* Content Stack */}
                       <div className="relative flex-1 flex flex-col">
                         {/* Badge */}
                         <div className="flex justify-center">
-                          <div className="inline-flex items-center justify-center rounded-full border border-[#3b82f6] bg-[#0c1a4d] px-6 py-1.5 shadow-[0_0_15px_rgba(59,130,246,0.6)]">
-                            <span className="font-sans text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#60a5fa]">
+                          <div className="inline-flex items-center justify-center rounded-full bg-white px-6 py-1.5">
+                            <span className="font-sans text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#1254EC]">
                               {tier.badge}
                             </span>
                           </div>
@@ -133,16 +119,16 @@ export default function UFPricing() {
 
                         {/* Pricing */}
                         <div className="mt-3 flex flex-col items-center justify-center">
-                          <span className="font-sans text-[17px] sm:text-[18px] font-semibold tracking-tight text-[#64748b] line-through">
+                          <span className="font-sans text-[17px] sm:text-[18px] font-semibold tracking-tight text-blue-100 line-through">
                             {tier.originalPrice}
                           </span>
-                          <span className="mt-1 font-sans text-[52px] sm:text-[58px] font-black tracking-tight leading-none bg-gradient-to-b from-[#67e8f9] via-[#38bdf8] to-[#2563eb] bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(56,189,248,0.45)]">
+                          <span className="mt-1 font-sans text-[52px] sm:text-[58px] font-black tracking-tight leading-none text-white">
                             {tier.price}
                           </span>
                         </div>
 
                         {/* Description */}
-                        <p className="mx-auto mt-5 max-w-[290px] text-center font-sans text-[14px] leading-[1.62] text-slate-300 font-normal">
+                        <p className="mx-auto mt-5 max-w-[290px] text-center font-sans text-[14px] leading-[1.62] text-blue-50 font-normal">
                           {tier.description}
                         </p>
 
@@ -150,9 +136,9 @@ export default function UFPricing() {
                         <ul className="mt-8 sm:mt-9 space-y-4 flex-1">
                           {tier.features.map((feature, fIdx) => (
                             <li key={fIdx} className="flex items-start gap-3.5 text-left">
-                              <div className="mt-0.5 flex h-[21px] w-[21px] shrink-0 items-center justify-center rounded-full bg-gradient-to-tr from-[#1d4ed8] via-[#2563eb] to-[#38bdf8] shadow-[0_0_12px_rgba(59,130,246,0.75)]">
+                              <div className="mt-0.5 flex h-[21px] w-[21px] shrink-0 items-center justify-center rounded-full bg-white">
                                 <svg
-                                  className="h-3 w-3 text-white"
+                                  className="h-3 w-3 text-[#1254EC]"
                                   fill="none"
                                   viewBox="0 0 24 24"
                                   stroke="currentColor"
@@ -165,7 +151,7 @@ export default function UFPricing() {
                                   />
                                 </svg>
                               </div>
-                              <span className="font-sans text-[14px] sm:text-[14.5px] font-medium leading-snug text-slate-200">
+                              <span className="font-sans text-[14px] sm:text-[14.5px] font-medium leading-snug text-white">
                                 {feature}
                               </span>
                             </li>
@@ -177,7 +163,7 @@ export default function UFPricing() {
                       <div className="mt-10 sm:mt-11 pt-2">
                         <Link
                           href={`${ROUTES.book}?tier=${tier.bookQuery}`}
-                          className="block w-full rounded-2xl py-4 text-center font-sans text-[13px] font-bold uppercase tracking-[0.14em] text-white bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#3b82f6] shadow-[0_0_35px_rgba(37,99,235,0.6)] hover:from-[#2563eb] hover:to-[#60a5fa] hover:shadow-[0_0_50px_rgba(59,130,246,0.9)] transition-all duration-300 hover:scale-[1.01]"
+                          className="block w-full rounded-2xl py-4 text-center font-sans text-[13px] font-bold uppercase tracking-[0.14em] text-[#1254EC] bg-white shadow-[0_4px_14px_rgba(7,11,30,0.15)] hover:bg-[#EEF4FF] hover:text-[#0B3BB3] focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#1254EC] transition-all duration-300 hover:scale-[1.01]"
                         >
                           {tier.buttonText}
                         </Link>
@@ -189,21 +175,21 @@ export default function UFPricing() {
             }
 
             return (
-              <Reveal as="div" key={tier.id} delay={idx * 100} className="h-full flex flex-col">
-                <div className="relative flex h-full flex-col justify-between rounded-[28px] border border-[#161d3d] bg-[#060817] p-7 sm:p-9 shadow-[0_15px_40px_rgba(0,0,0,0.7)] transition-all duration-500 hover:border-[#2b3a80] hover:shadow-[0_20px_50px_rgba(18,84,236,0.18)] flex-1">
+              <Reveal as="div" key={tier.id} delay={idx * 100} className="h-full flex flex-col -mx-5 -mb-9 !px-5 pb-9">
+                <div className="relative flex h-full flex-col justify-between rounded-[28px] border border-[#E2E8F0] bg-white p-7 sm:p-9 shadow-[0_1px_2px_rgba(15,23,42,0.04),0_8px_24px_rgba(15,23,42,0.06)] transition-all duration-500 hover:border-[#1254EC40] hover:shadow-[0_2px_4px_rgba(15,23,42,0.05),0_10px_24px_rgba(15,23,42,0.09)] flex-1">
                   {/* Content Stack */}
                   <div className="flex-1 flex flex-col">
                     {/* Badge */}
                     <div className="flex justify-center">
-                      <div className="inline-flex items-center justify-center rounded-full border border-[#273575] bg-[#0b1133] px-6 py-1.5 shadow-[0_0_10px_rgba(39,53,117,0.3)]">
-                        <span className="font-sans text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#818cf8]">
+                      <div className="inline-flex items-center justify-center rounded-full bg-[#EEF4FF] px-6 py-1.5">
+                        <span className="font-sans text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#1254EC]">
                           {tier.badge}
                         </span>
                       </div>
                     </div>
 
                     {/* Title */}
-                    <h3 className="mt-6 text-center font-sans text-[26px] sm:text-[28px] font-bold tracking-tight text-white">
+                    <h3 className="mt-6 text-center font-sans text-[26px] sm:text-[28px] font-bold tracking-tight text-[#070B1E]">
                       {tier.title}
                     </h3>
 
@@ -212,13 +198,13 @@ export default function UFPricing() {
                       <span className="font-sans text-[17px] sm:text-[18px] font-semibold tracking-tight text-[#64748b] line-through">
                         {tier.originalPrice}
                       </span>
-                      <span className="mt-1 font-sans text-[52px] sm:text-[58px] font-black tracking-tight leading-none bg-gradient-to-b from-[#67e8f9] via-[#38bdf8] to-[#2563eb] bg-clip-text text-transparent drop-shadow-[0_0_28px_rgba(56,189,248,0.4)]">
+                      <span className="mt-1 font-sans text-[52px] sm:text-[58px] font-black tracking-tight leading-none text-[#070B1E]">
                         {tier.price}
                       </span>
                     </div>
 
                     {/* Description */}
-                    <p className="mx-auto mt-5 max-w-[290px] text-center font-sans text-[14px] leading-[1.62] text-slate-300 font-normal">
+                    <p className="mx-auto mt-5 max-w-[290px] text-center font-sans text-[14px] leading-[1.62] text-slate-600 font-normal">
                       {tier.description}
                     </p>
 
@@ -226,9 +212,9 @@ export default function UFPricing() {
                     <ul className="mt-8 sm:mt-9 space-y-4 flex-1">
                       {tier.features.map((feature, fIdx) => (
                         <li key={fIdx} className="flex items-start gap-3.5 text-left">
-                          <div className="mt-0.5 flex h-[21px] w-[21px] shrink-0 items-center justify-center rounded-full bg-gradient-to-tr from-[#1d4ed8] via-[#2563eb] to-[#38bdf8] shadow-[0_0_12px_rgba(59,130,246,0.75)]">
+                          <div className="mt-0.5 flex h-[21px] w-[21px] shrink-0 items-center justify-center rounded-full bg-[#EEF4FF]">
                             <svg
-                              className="h-3 w-3 text-white"
+                              className="h-3 w-3 text-[#1254EC]"
                               fill="none"
                               viewBox="0 0 24 24"
                               stroke="currentColor"
@@ -241,7 +227,7 @@ export default function UFPricing() {
                               />
                             </svg>
                           </div>
-                          <span className="font-sans text-[14px] sm:text-[14.5px] font-medium leading-snug text-slate-200">
+                          <span className="font-sans text-[14px] sm:text-[14.5px] font-medium leading-snug text-slate-700">
                             {feature}
                           </span>
                         </li>
@@ -253,7 +239,7 @@ export default function UFPricing() {
                   <div className="mt-10 sm:mt-11 pt-2">
                     <Link
                       href={`${ROUTES.book}?tier=${tier.bookQuery}`}
-                      className="block w-full rounded-2xl py-4 text-center font-sans text-[13px] font-bold uppercase tracking-[0.14em] text-white bg-[#060817] border border-[#1d2752] shadow-[0_4px_25px_rgba(0,0,0,0.6)] hover:border-[#3b82f6] hover:bg-[#0c1438] hover:shadow-[0_0_25px_rgba(59,130,246,0.3)] transition-all duration-300 hover:scale-[1.01]"
+                      className="block w-full rounded-2xl py-4 text-center font-sans text-[13px] font-bold uppercase tracking-[0.14em] text-[#070B1E] bg-white border border-[#E2E8F0] hover:border-[#1254EC] hover:text-[#1254EC] hover:bg-[#F8FAFC] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1254EC] focus-visible:ring-offset-2 transition-all duration-300 hover:scale-[1.01]"
                     >
                       {tier.buttonText}
                     </Link>

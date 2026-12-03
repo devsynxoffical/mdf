@@ -24,7 +24,7 @@ export default function PagePhotos({
 
   const frame =
     tone === "light"
-      ? "border-blue-200/80 bg-[#E8EEF8] shadow-[0_20px_50px_rgba(18,84,236,0.08)]"
+      ? "border-slate-200 bg-[#F8FAFC] shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)]"
       : "border-white/12 bg-[#0A1228]";
 
   const imgCls = "h-full w-full object-contain object-center";
