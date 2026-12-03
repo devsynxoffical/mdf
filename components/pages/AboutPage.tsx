@@ -116,7 +116,7 @@ export default function AboutPage() {
       {/* What we build + how we work + how results are verified */}
       <section className="relative overflow-hidden border-t border-slate-200 bg-[#F4F7FC] py-20 md:py-24">
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
-          <p className="uf-eyebrow text-cobalt">( What we build )</p>
+          <p className="uf-eyebrow text-cobalt">What we build</p>
           <h2 className="mt-4 max-w-[22ch] font-sans text-[clamp(28px,3.6vw,44px)] font-extrabold tracking-tight text-[#070B1E]">
             One team for the funnel, the traffic and the follow-up
           </h2>
@@ -136,7 +136,7 @@ export default function AboutPage() {
 
           <div className="mt-20 grid gap-12 lg:grid-cols-2">
             <div>
-              <p className="uf-eyebrow text-cobalt">( How an engagement works )</p>
+              <p className="uf-eyebrow text-cobalt">How an engagement works</p>
               <h2 className="mt-4 font-sans text-[clamp(24px,3vw,36px)] font-extrabold tracking-tight text-[#070B1E]">From first call to a running system</h2>
               <ol className="mt-8 space-y-5">
                 {ENGAGEMENT.map(([t, d], i) => (
@@ -151,7 +151,7 @@ export default function AboutPage() {
               </ol>
             </div>
             <div>
-              <p className="uf-eyebrow text-cobalt">( How we verify results )</p>
+              <p className="uf-eyebrow text-cobalt">How we verify results</p>
               <h2 className="mt-4 font-sans text-[clamp(24px,3vw,36px)] font-extrabold tracking-tight text-[#070B1E]">Receipts, not claims</h2>
               <div className="mt-8 [&_.rt-link]:font-semibold [&_.rt-link]:text-[#1254EC] [&_.rt-link]:decoration-[#1254EC]/40 [&_.rt-link:hover]:text-[#0B3BB3] [&_.rt-link:hover]:decoration-[#0B3BB3] space-y-4 font-sans text-[15.5px] leading-[1.7] text-slate-600">
                 <p>
@@ -178,7 +178,7 @@ export default function AboutPage() {
       {/* Culture gallery */}
       <section className="relative overflow-hidden border-y border-slate-200 bg-white py-16 md:py-20">
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
-          <p className="uf-eyebrow text-cobalt">( In the frame )</p>
+          <p className="uf-eyebrow text-cobalt">In the frame</p>
           <h2 className="mt-4 max-w-[18ch] font-sans text-[clamp(26px,3.2vw,40px)] font-extrabold tracking-tight text-[#070B1E]">
             Operators we build beside
           </h2>
@@ -198,7 +198,7 @@ export default function AboutPage() {
       <section className="relative overflow-hidden bg-gradient-to-b from-[#1254EC] to-[#0B3BB3] py-24 text-white md:py-28">
         <ContourBG tone="cobalt" />
         <div className="relative mx-auto max-w-[1100px] px-4 sm:px-6 md:px-14">
-          <p className="uf-eyebrow text-blue-100">( Principles )</p>
+          <p className="uf-eyebrow text-blue-100">Principles</p>
           <h2 className="mt-4 max-w-[16ch] font-sans text-[clamp(28px,3.8vw,48px)] font-extrabold tracking-tight">
             What we refuse to compromise
           </h2>
@@ -220,13 +220,13 @@ export default function AboutPage() {
       <section className="relative overflow-hidden bg-white py-24 text-[#070B1E] md:py-32">
         <ContourBG tone="light" />
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
-          <p className="uf-eyebrow text-cobalt">( Clients in frame )</p>
+          <p className="uf-eyebrow text-cobalt">Clients in frame</p>
           <h2 className="mt-4 font-sans text-[clamp(28px,3.6vw,48px)] font-extrabold tracking-tight">
             Operators we build beside
           </h2>
           <PagePhotos items={ABOUT_PEOPLE} layout="strip" className="mt-10" tone="light" />
 
-          <p className="uf-eyebrow mt-20 text-cobalt">( Track record )</p>
+          <p className="uf-eyebrow mt-20 text-cobalt">Track record</p>
           <h2 className="mt-4 font-sans text-[clamp(28px,3.6vw,48px)] font-extrabold tracking-tight">
             Built in the trenches, not in theory
           </h2>

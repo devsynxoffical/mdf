@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <LegalPage title="Thank you" eyebrow="( Message received )">
+      <LegalPage title="Thank you" eyebrow="Message received">
         <p>Thanks for getting in touch. We will reply by email, usually within one business day.</p>
         <p>
           Want to talk sooner? <Link href="/book">Book a strategy call</Link>, or see{" "}
