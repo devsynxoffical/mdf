@@ -181,34 +181,34 @@ export default function FunnelDetailCard({
           role="dialog"
           aria-modal="true"
           aria-labelledby={`${funnel.id}-modal-title`}
-          className="fixed inset-0 z-[120] flex items-center justify-center bg-[#070B1E]/95 p-3 sm:p-6 backdrop-blur-2xl"
+          className="fixed inset-0 z-[120] flex items-center justify-center bg-[#070B1E]/70 p-3 sm:p-6 backdrop-blur-md"
           onClick={() => setExpanded(false)}
         >
           <div
-            className="flex max-h-[94vh] w-full max-w-[1040px] flex-col overflow-hidden rounded-3xl border border-white/20 bg-[#0A1020] shadow-2xl"
+            className="flex max-h-[94vh] w-full max-w-[1040px] flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="flex items-center justify-between gap-4 border-b border-white/10 bg-[#030922] px-6 py-4">
+            <div className="flex items-center justify-between gap-4 border-b border-slate-200 bg-white px-6 py-4">
               <div>
-                <p className="font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-sky">
+                <p className="font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-[#1254EC]">
                   {funnel.category} · Build #{funnel.num}
                 </p>
                 <h3
                   id={`${funnel.id}-modal-title`}
-                  className="font-sans text-[18px] font-bold tracking-tight text-white sm:text-[20px]"
+                  className="font-sans text-[18px] font-bold tracking-tight text-[#070B1E] sm:text-[20px]"
                 >
                   {funnel.name}
                 </h3>
               </div>
               <div className="flex items-center gap-3">
-                <span className="hidden sm:inline-block font-mono text-[11px] text-slate-400">
+                <span className="hidden sm:inline-block font-mono text-[11px] text-slate-500">
                   Scroll inside to inspect entire page
                 </span>
                 <button
                   type="button"
                   onClick={() => setExpanded(false)}
-                  className="rounded-full bg-white/10 px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-white hover:bg-white/25 transition cursor-pointer"
+                  className="rounded-full border border-slate-200 bg-white px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[#070B1E] hover:border-[#1254EC] hover:text-[#1254EC] transition cursor-pointer"
                   aria-label="Close"
                 >
                   Close ✕
@@ -217,22 +217,22 @@ export default function FunnelDetailCard({
             </div>
 
             {/* Scrollable Funnel Body */}
-            <div className="flex-1 overflow-y-auto bg-black p-4 sm:p-8">
+            <div className="flex-1 overflow-y-auto bg-[#F4F7FC] p-4 sm:p-8">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={funnel.image} {...dims(funnel.image)}
                 alt={funnel.name}
-                className="mx-auto w-full max-w-[880px] rounded-xl shadow-2xl border border-white/10"
+                className="mx-auto w-full max-w-[880px] rounded-xl border border-slate-200 shadow-[0_8px_24px_rgba(15,23,42,0.08)]"
               />
             </div>
 
             {/* Modal Bottom Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/10 bg-[#030922] px-6 py-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 bg-white px-6 py-3.5">
               <div className="flex flex-wrap gap-1.5">
                 {funnel.stack.map((s) => (
                   <span
                     key={s}
-                    className="rounded-full bg-white/10 px-2.5 py-0.5 font-mono text-[10px] text-slate-300"
+                    className="rounded-full bg-[#EEF4FF] px-2.5 py-0.5 font-mono text-[10px] text-[#1254EC]"
                   >
                     {s}
                   </span>
@@ -241,7 +241,7 @@ export default function FunnelDetailCard({
               <a
                 href="/book"
                 onClick={() => playTick()}
-                className="btn-gold !py-2 !px-4 !text-xs"
+                className="mdf-cta-btn !py-2 !px-4 !text-xs"
               >
                 Build A Funnel Like This →
               </a>
