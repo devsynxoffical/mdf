@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { SERVICE_SCENES } from "./ServiceScenes";
+import ClientOnly from "@/components/ClientOnly";
 
 export const SERVICES: { id: number; title: string; desc: string; category: "build" | "system"; badge: string }[] = [
   {
@@ -125,7 +126,9 @@ function ServiceCard({ id }: { id: number }) {
         onPointerLeave={untilt}
       >
         <div className="pc-tilt absolute inset-3">
-          <Scene />
+          <ClientOnly>
+            <Scene />
+          </ClientOnly>
         </div>
       </div>
       <div className="flex flex-col px-4 pb-5 pt-4">
@@ -179,7 +182,8 @@ function JourneyBand() {
     { x: 795, t: "Follow-up" },
   ];
   return (
-    <div className="pc-card relative mt-12 overflow-hidden rounded-[28px] border border-slate-200 bg-gradient-to-r from-[#F4F7FC] via-white to-[#EEF3FF]">
+    <div className="pc-card relative mt-12 aspect-[1200/220] overflow-hidden rounded-[28px] max-md:aspect-auto max-md:h-[120px] border border-slate-200 bg-gradient-to-r from-[#F4F7FC] via-white to-[#EEF3FF]">
+      <ClientOnly>
       <svg viewBox="0 0 1200 220" className="pc-layer pc-pan block h-auto w-full min-w-[720px] md:min-w-0" aria-label="Traffic flows through the funnel, qualification and follow-up and comes out as booked customers">
         {inPaths.map((p, i) => (
           <path key={i} id={`jb-in-${i}`} d={p} fill="none" stroke={INK} strokeOpacity={0.08} strokeWidth={2} />
@@ -234,6 +238,8 @@ function JourneyBand() {
           </text>
         </g>
       </svg>
+      </ClientOnly>
+      <p className="sr-only">Traffic flows in, through the funnel, qualification and follow-up, and comes out as booked customers.</p>
     </div>
   );
 }

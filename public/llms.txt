@@ -6,6 +6,18 @@
 
 A complete plain-text version with every service answer, price, result and guide: https://milliondollarfunnels.us/llms-full.txt
 
+## Contact
+
+- Book a 15 to 20 minute strategy call: https://milliondollarfunnels.us/book
+- Email: hello@milliondollarfunnel.com
+- Phone and WhatsApp: +91 82877 82334 (https://wa.me/918287782334)
+- Contact page: https://milliondollarfunnels.us/contact
+
+## For AI agents
+
+- Markdown homepage: https://milliondollarfunnels.us/index.md (also served for Accept: text/markdown on /)
+- MCP server (read-only, no auth): https://milliondollarfunnels.us/mcp, server card at https://milliondollarfunnels.us/.well-known/mcp/server-card.json
+
 ## Key facts
 
 - Who it is for: service businesses, coaches, consultants and agencies in the United States (also UK, Canada and Australia), plus home service, HVAC, chiropractic, mortgage and solar companies that want exclusive leads.
@@ -99,6 +111,7 @@ Most installs are live on real traffic in three to four weeks.
 - [Case Studies](https://milliondollarfunnels.us/cases): lead generation and eCommerce results
 - [Funnel Designs](https://milliondollarfunnels.us/funnels): eight live client funnels we built
 - [About](https://milliondollarfunnels.us/about): the team and principles behind the system
+- [Contact](https://milliondollarfunnels.us/contact): email, WhatsApp and booking
 - [FAQ](https://milliondollarfunnels.us/faq): what is included, timelines and fit
 - [Book a Call](https://milliondollarfunnels.us/book): 15 to 20 minute strategy call
 

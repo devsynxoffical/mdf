@@ -20,6 +20,8 @@ ErrorDocument 410 /404.html
   AddType video/webm .webm
   AddType font/woff2 .woff2
   AddType font/woff .woff
+  AddType "text/markdown; charset=utf-8" .md
+  AddCharset utf-8 .txt .md
 </IfModule>
 
 <IfModule mod_rewrite.c>
@@ -29,6 +31,13 @@ RewriteEngine On
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://milliondollarfunnels.us/$1 [L,R=301]
+
+# AI agents: the homepage as Markdown when an agent asks for it (Accept: text/markdown)
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^$ /index.md [L]
+
+# AI agents: public read-only MCP server (card: /.well-known/mcp/server-card.json)
+RewriteRule ^mcp/?$ /api/mcp.php [L]
 
 # URLs from the domain's earlier site that Google still crawls (SEO plan, 25 Nov 2026)
 RewriteRule ^post/sales-funnels-for-coaches/?$ /services/sales-funnels-for-coaches [L,R=301]
@@ -85,7 +94,7 @@ ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
 
 <IfModule mod_deflate.c>
-AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json image/svg+xml text/plain application/xml
+AddOutputFilterByType DEFLATE text/html text/markdown text/css application/javascript text/javascript application/json image/svg+xml text/plain application/xml
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -96,6 +105,14 @@ Header always set Strict-Transport-Security "max-age=31536000"
 # Asset streaming for the embedded 3D scene (same as the previous cPanel config)
 Header set Access-Control-Allow-Origin "*"
 Header set Access-Control-Expose-Headers "Content-Length, Content-Range"
+</IfModule>
+
+# Homepage: point agents at the Markdown version, llms.txt and the MCP server card (RFC 8288)
+<IfModule mod_headers.c>
+<FilesMatch "^index\.(html|md)$">
+  Header set Link "<https://milliondollarfunnels.us/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://milliondollarfunnels.us/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://milliondollarfunnels.us/.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+  Header merge Vary "Accept"
+</FilesMatch>
 </IfModule>
 
 # Never serve private files if they are ever uploaded by mistake
