@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import ReactDOM from "react-dom";
-import JsonLd from "@/components/seo/JsonLd";
-import { faqJsonLd, pageMetadata } from "@/lib/seo";
-import { FAQS_DATA } from "@/lib/homeFaq";
+import { pageMetadata } from "@/lib/seo";
+import HomeFaqJsonLd from "@/components/seo/HomeFaqJsonLd";
 import StartScreen from "@/components/uf/StartScreen";
 import UFHero from "@/components/uf/UFHero";
 import MDFIphoneDuoPortfolio from "@/components/portfolio/MDFIphoneDuoPortfolio";
@@ -19,19 +18,25 @@ import LusionAstronautSection from "@/components/uf/LusionAstronautSection";
 import UFSquareMarquee from "@/components/uf/UFSquareMarquee";
 import UFFooter from "@/components/uf/UFFooter";
 
-export const metadata: Metadata = pageMetadata({
+const baseMeta = pageMetadata({
   path: "/",
   title: "Million Dollar Funnel™: Done-For-You Sales Funnel Agency",
   description:
     "Done-for-you sales funnels, lead generation funnels, CRM automation and SMS and email follow-up for US service businesses. Funnel packages from $1,497.",
 });
 
+/** Also advertise the Markdown version of the homepage for AI agents. */
+export const metadata: Metadata = {
+  ...baseMeta,
+  alternates: { ...baseMeta.alternates, types: { "text/markdown": "/index.md" } },
+};
+
 export default function Home() {
   // Hero still (LCP element) is fetched first; the 3D scene loads on interaction.
   ReactDOM.preload("/models/resn/diamond-poster.webp", { as: "image", fetchPriority: "high" });
   return (
     <div id="top">
-      <JsonLd data={faqJsonLd(FAQS_DATA)} />
+      <HomeFaqJsonLd />
       {/* Opening loader: homepage only, so inner pages render their content immediately */}
       <StartScreen />
       {/* User's Original Opening Hero with 3D Resn Diamond & Infinite Headline */}

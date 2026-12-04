@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { PROCESS_STEPS } from "@/lib/site";
 import { SCENES } from "./ProcessScenes";
+import ClientOnly from "@/components/ClientOnly";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -210,7 +211,9 @@ export default function UFProcess() {
                   >
                     <div className="absolute inset-3 overflow-hidden rounded-[22px] sm:inset-4" style={{ background: s.deep }}>
                       <div className="pc-tilt absolute inset-[2%]">
-                        <Scene />
+                        <ClientOnly>
+                          <Scene />
+                        </ClientOnly>
                       </div>
                       <span
                         aria-hidden

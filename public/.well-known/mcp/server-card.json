@@ -1,0 +1,52 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "name": "milliondollarfunnels",
+  "title": "Million Dollar Funnel™",
+  "serverVersion": "1.0.0",
+  "description": "Public, read-only MCP server for Million Dollar Funnel™, a done-for-you sales funnel agency: services, build process, FAQ, contact details and a search over the site pages.",
+  "serverInfo": {
+    "name": "milliondollarfunnels",
+    "title": "Million Dollar Funnel™",
+    "version": "1.0.0"
+  },
+  "endpoint": "https://milliondollarfunnels.us/mcp",
+  "url": "https://milliondollarfunnels.us/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://milliondollarfunnels.us/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://milliondollarfunnels.us/mcp"
+    }
+  ],
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": { "listChanged": false }
+  },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
+  "tools": [
+    { "name": "get_business_info", "description": "Name, description, founder, prices, areas served and how to contact or book a call." },
+    { "name": "list_services", "description": "All services with a one-line description and the URL of each service page." },
+    { "name": "get_process", "description": "The five steps used to build and launch a funnel." },
+    { "name": "get_faq", "description": "Common questions and answers." },
+    { "name": "search_site", "description": "Find service, industry and guide pages that match a query." }
+  ],
+  "resources": [
+    { "uri": "https://milliondollarfunnels.us/index.md", "name": "homepage", "mimeType": "text/markdown" },
+    { "uri": "https://milliondollarfunnels.us/llms.txt", "name": "llms", "mimeType": "text/plain" }
+  ],
+  "iconUrl": "https://milliondollarfunnels.us/images/mdf-logo-ink-168.webp",
+  "websiteUrl": "https://milliondollarfunnels.us",
+  "documentationUrl": "https://milliondollarfunnels.us/llms.txt",
+  "contact": {
+    "email": "hello@milliondollarfunnel.com",
+    "url": "https://milliondollarfunnels.us/contact"
+  }
+}

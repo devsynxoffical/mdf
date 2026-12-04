@@ -2,6 +2,10 @@
 
 export const SITE = {
   email: "hello@milliondollarfunnel.com",
+  /** Business phone, also on WhatsApp (given by the owner, 4 Dec 2026). */
+  phone: "+918287782334",
+  phoneDisplay: "+91 82877 82334",
+  whatsapp: "https://wa.me/918287782334",
   brand: "Million Dollar Funnel™",
 };
 

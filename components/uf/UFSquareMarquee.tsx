@@ -2,6 +2,7 @@
 
 import React from "react";
 import { dims } from "@/lib/imgDims";
+import ClientOnly from "@/components/ClientOnly";
 
 const RANDOM_PHOTOS = [
   {
@@ -87,7 +88,8 @@ export default function UFSquareMarquee() {
         className="marquee-track-left flex w-max hover:[animation-play-state:paused]"
         style={{ "--marquee-duration": "48s" } as React.CSSProperties}
       >
-        {[0, 1].map((copy) => (
+        {[0, 1].map((copy) => {
+          const row = (
           <div
             key={copy}
             className="flex shrink-0 items-center gap-6 py-4 pr-6 sm:gap-8 sm:pr-8 md:gap-10 md:pr-10"
@@ -142,7 +144,9 @@ export default function UFSquareMarquee() {
               </div>
             ))}
           </div>
-        ))}
+          );
+          return copy === 0 ? row : <ClientOnly key={copy}>{row}</ClientOnly>;
+        })}
       </div>
     </section>
   );

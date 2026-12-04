@@ -1,5 +1,4 @@
 import Link from "next/link";
-import UFFooter from "@/components/uf/UFFooter";
 
 export const metadata = {
   title: "Page not found | MDF™",
@@ -11,6 +10,7 @@ const LINKS = [
   { label: "Case studies", href: "/cases" },
   { label: "Work proof", href: "/work-proof" },
   { label: "Guides", href: "/blog" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function NotFound() {
@@ -45,7 +45,6 @@ export default function NotFound() {
           </Link>
         </div>
       </main>
-      <UFFooter />
     </>
   );
 }

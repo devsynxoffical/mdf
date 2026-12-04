@@ -1,5 +1,6 @@
 "use client";
 import { dims } from "@/lib/imgDims";
+import ClientOnly from "@/components/ClientOnly";
 
 const CLIENT_LOGOS_A = [
   "/logos/cropped/logo-01.png",
@@ -194,7 +195,8 @@ function LogoRow({
   return (
     <div className="marquee-row overflow-hidden py-2">
       <div className={`${track} flex w-max items-center`} style={{ ["--marquee-duration" as string]: duration }}>
-        {[0, 1].map((copy) => (
+        {[0, 1].map((copy) => {
+          const row = (
           <div
             key={copy}
             className="flex shrink-0 items-center gap-8 pr-8 sm:gap-16 sm:pr-16 md:gap-20 md:pr-20"
@@ -216,7 +218,9 @@ function LogoRow({
               </div>
             ))}
           </div>
-        ))}
+          );
+          return copy === 0 ? row : <ClientOnly key={copy}>{row}</ClientOnly>;
+        })}
       </div>
     </div>
   );
