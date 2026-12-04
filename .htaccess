@@ -110,7 +110,7 @@ Header set Access-Control-Expose-Headers "Content-Length, Content-Range"
 # Homepage: point agents at the Markdown version, llms.txt and the MCP server card (RFC 8288)
 <IfModule mod_headers.c>
 <FilesMatch "^index\.(html|md)$">
-  Header set Link "<https://milliondollarfunnels.us/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://milliondollarfunnels.us/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://milliondollarfunnels.us/.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+  Header set Link '<https://milliondollarfunnels.us/index.md>; rel="alternate"; type="text/markdown", <https://milliondollarfunnels.us/llms.txt>; rel="describedby"; type="text/plain", <https://milliondollarfunnels.us/.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json"'
   Header merge Vary "Accept"
 </FilesMatch>
 </IfModule>
