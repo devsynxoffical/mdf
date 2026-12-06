@@ -465,3 +465,34 @@
 .mdf-svc-v2 .svc-more{margin:6px 0 0;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#64748B;line-height:2}
 .mdf-svc-v2 .svc-more a{color:#1254EC;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(18,84,236,.3);transition:color .3s,border-color .3s}
 .mdf-svc-v2 .svc-more a:hover{color:#0B3BB3;border-color:#0B3BB3}
+
+/* ---- Who we work with: dark band (homepage rhythm: dark, light, dark) ---- */
+.mdf-ftp.mdf-who-v2{background:radial-gradient(70% 55% at 85% 0%,rgba(18,84,236,.28),transparent 60%),radial-gradient(50% 45% at 0% 100%,rgba(18,84,236,.16),transparent 65%),#050816;color:#fff}
+.mdf-ftp.mdf-who-v2 .eyebrow{color:#5B8CFF}
+.mdf-ftp.mdf-who-v2 .eyebrow::before{background:#5B8CFF;box-shadow:0 0 0 4px rgba(91,140,255,.18)}
+.mdf-ftp.mdf-who-v2 .mh2 span{color:#fff}
+.mdf-ftp.mdf-who-v2 .mh2 .sky{background:linear-gradient(90deg,#5B8CFF,#9DB7FF 40%,#5B8CFF 80%,#5B8CFF);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.mdf-ftp.mdf-who-v2 .lead{color:#CBD5E1}
+.mdf-ftp.mdf-who-v2 .wrail button{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1);box-shadow:none}
+.mdf-ftp.mdf-who-v2 .wrail button:hover{border-color:rgba(91,140,255,.55);background:rgba(255,255,255,.07);box-shadow:none}
+.mdf-ftp.mdf-who-v2 .wrail .n{color:#5B8CFF}
+.mdf-ftp.mdf-who-v2 .wrail b{color:#fff}
+.mdf-ftp.mdf-who-v2 .wrail em{color:#94A3B8}
+.mdf-ftp.mdf-who-v2 .wrail button.on{background:linear-gradient(160deg,#1254EC,#0B3BB3);border-color:#3B74FF;box-shadow:0 16px 40px rgba(18,84,236,.45)}
+.mdf-ftp.mdf-who-v2 .wrail button.on .n,.mdf-ftp.mdf-who-v2 .wrail button.on em{color:#DBEAFE}
+.mdf-ftp.mdf-who-v2 .wboard{background:linear-gradient(150deg,#0F1A3D,#0A1029);border-color:rgba(255,255,255,.1);box-shadow:0 30px 80px -30px rgba(0,0,0,.6)}
+.mdf-ftp.mdf-who-v2 .wboard::before{background:radial-gradient(420px circle at var(--mx) var(--my),rgba(91,140,255,.2),transparent 70%),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/100% 34px,linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/34px 100%}
+.mdf-ftp.mdf-who-v2 .wt{color:#94A3B8}
+.mdf-ftp.mdf-who-v2 .wt b{color:#5B8CFF}
+.mdf-ftp.mdf-who-v2 .wdesc{color:#fff}
+.mdf-ftp.mdf-who-v2 .wch span{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#E2E8F0}
+.mdf-ftp.mdf-who-v2 .wbig{-webkit-text-stroke-color:rgba(255,255,255,.1);color:transparent}
+.mdf-ftp.mdf-who-v2 .wtimeline::before{background:rgba(255,255,255,.12)}
+.mdf-ftp.mdf-who-v2 .wtimeline::after{background:linear-gradient(180deg,#5B8CFF,#1254EC)}
+.mdf-ftp.mdf-who-v2 .wtimeline .wi{background:rgba(91,140,255,.14);border-color:rgba(91,140,255,.35);color:#9DB7FF}
+.mdf-ftp.mdf-who-v2 .wtimeline small{color:#94A3B8}
+.mdf-ftp.mdf-who-v2 .wtimeline em{color:#fff}
+.mdf-ftp.mdf-who-v2 .wtimeline .wres .wi{background:#1254EC;border-color:#3B74FF;color:#fff;box-shadow:0 8px 24px rgba(18,84,236,.5)}
+.mdf-ftp.mdf-who-v2 .wtimeline .wres em{color:#9DB7FF}
+.mdf-ftp.mdf-who-v2 .btn.g{background:#fff;color:#070B1E;border-color:#fff}
+.mdf-ftp.mdf-who-v2 .btn.g:hover{background:#1254EC;border-color:#1254EC;color:#fff}
