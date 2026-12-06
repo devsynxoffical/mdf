@@ -9,6 +9,14 @@
 - Phone and WhatsApp: +91 82877 82334 (https://wa.me/918287782334)
 - Contact page: https://milliondollarfunnels.us/contact
 
+## Official profiles (Million Dollar Media)
+
+- Facebook: https://www.facebook.com/profile.php?id=61583427835259
+- LinkedIn: https://www.linkedin.com/company/milliondollarmedia
+- Instagram: https://www.instagram.com/milliondollarmediaofficial/
+- YouTube: https://www.youtube.com/@milliondollarmediaofficial
+- Facebook community: https://www.facebook.com/groups/milliondollarmedia
+
 ## What we do: Traffic in, customers out
 
 We build the complete conversion journey, from the first click to the booked appointment: strategy, funnel development, automation, qualification and follow-up.
@@ -108,6 +116,16 @@ A complete plain-text version with every service answer, price, result and guide
 - Email: hello@milliondollarfunnel.com
 - Phone and WhatsApp: +91 82877 82334 (https://wa.me/918287782334)
 - Contact page: https://milliondollarfunnels.us/contact
+
+## Official profiles
+
+Million Dollar Funnel™ is also known as Million Dollar Media.
+
+- Facebook: https://www.facebook.com/profile.php?id=61583427835259
+- LinkedIn: https://www.linkedin.com/company/milliondollarmedia
+- Instagram: https://www.instagram.com/milliondollarmediaofficial/
+- YouTube: https://www.youtube.com/@milliondollarmediaofficial
+- Facebook community: https://www.facebook.com/groups/milliondollarmedia
 
 ## For AI agents
 
