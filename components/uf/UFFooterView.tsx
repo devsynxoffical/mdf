@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { SITE } from "@/lib/site";
+import { SITE, SOCIALS } from "@/lib/site";
+import SocialIcon from "@/components/SocialIcon";
 import { ROUTES } from "@/lib/routes";
 import { NAV_INDUSTRIES } from "@/lib/nav";
 import PreferredSourceButton from "@/components/seo/PreferredSource";
@@ -241,6 +242,23 @@ export default function UFFooterView({ guides, proofCount }: { guides: FooterGui
             </a>
           </div>
           <div className="shrink-0 xl:text-right">
+            <p className="font-sans text-[14px] text-slate-400">Follow Million Dollar Media</p>
+            <ul className="mb-6 mt-3 flex gap-2 xl:justify-end">
+              {SOCIALS.map((s) => (
+                <li key={s.key}>
+                  <a
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={s.label}
+                    title={s.label}
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-slate-300 transition-colors hover:border-[#5B8CFF] hover:bg-[#1254EC] hover:text-white"
+                  >
+                    <SocialIcon name={s.key} />
+                  </a>
+                </li>
+              ))}
+            </ul>
             <p className="font-sans text-[14px] text-slate-400">Prefer to talk it through?</p>
             <Link href={ROUTES.book} className="mt-1 inline-flex items-center gap-2 font-sans text-[16px] font-bold text-white hover:text-[#5B8CFF]">
               Book a strategy call <Arrow className="h-4 w-4" />

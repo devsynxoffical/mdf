@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/components/seo/JsonLd";
 import UFFooter from "@/components/uf/UFFooter";
-import { SITE } from "@/lib/site";
+import { SITE, SOCIALS } from "@/lib/site";
+import SocialIcon from "@/components/SocialIcon";
 import { SITE_URL, absoluteUrl, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -84,6 +85,26 @@ export default function ContactPage() {
               </li>
             ))}
           </ul>
+
+          <div className="mt-12 rounded-[24px] border border-slate-200 bg-white p-7">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-slate-500">Follow us</p>
+            <p className="mt-2 font-sans text-[15px] text-slate-600">Our profiles run under the name Million Dollar Media.</p>
+            <ul className="mt-5 flex flex-wrap gap-3">
+              {SOCIALS.map((s) => (
+                <li key={s.key}>
+                  <a
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-slate-200 px-5 py-2.5 font-sans text-[14px] font-bold text-[#070B1E] transition-colors hover:border-[#1254EC] hover:text-[#1254EC]"
+                  >
+                    <SocialIcon name={s.key} className="h-4 w-4" />
+                    {s.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
 
           <div className="mt-12 flex flex-wrap gap-x-6 gap-y-2 font-sans text-[15px] text-slate-600">
             <span>More about us:</span>

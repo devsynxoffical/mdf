@@ -7,7 +7,7 @@ import { SEO, SITE_URL, STATIC_ROUTES, absoluteUrl } from "@/lib/seo";
 import { SERVICE_CATALOG } from "@/lib/serviceCatalog";
 import { SERVICE_LANDINGS } from "@/lib/serviceLandings";
 import { SERVICE_PAGES } from "@/lib/services";
-import { PROCESS_STEPS, SITE } from "@/lib/site";
+import { PROCESS_STEPS, SITE, SOCIALS } from "@/lib/site";
 
 /**
  * Plain data about the business for AI agents: the Markdown homepage (/index.md),
@@ -27,6 +27,7 @@ export const BUSINESS = {
   contactPage: absoluteUrl("/contact"),
   priceRange: SEO.priceRange,
   areaServed: SEO.areaServed,
+  socialProfiles: Object.fromEntries(SOCIALS.map((s) => [s.label, s.href])),
 };
 
 export const SERVICES_LIST = SERVICE_CATALOG.map((s) => ({ name: s.name, description: s.desc, url: absoluteUrl(s.href) }));
@@ -65,6 +66,10 @@ export function homeMarkdown(): string {
     `- Email: ${SITE.email}`,
     `- Phone and WhatsApp: ${SITE.phoneDisplay} (${SITE.whatsapp})`,
     `- Contact page: ${BUSINESS.contactPage}`,
+    "",
+    "## Official profiles (Million Dollar Media)",
+    "",
+    ...SOCIALS.map((s) => `- ${s.label}: ${s.href}`),
     "",
   );
   L.push("## What we do: Traffic in, customers out", "", "We build the complete conversion journey, from the first click to the booked appointment: strategy, funnel development, automation, qualification and follow-up.", "");

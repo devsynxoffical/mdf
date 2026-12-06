@@ -9,6 +9,15 @@ export const SITE = {
   brand: "Million Dollar Funnel™",
 };
 
+/** Official profiles (given by the owner, 6 Dec 2026). "profile" ones go into Organization sameAs. */
+export const SOCIALS = [
+  { key: "facebook", label: "Facebook", href: "https://www.facebook.com/profile.php?id=61583427835259", profile: true },
+  { key: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/company/milliondollarmedia", profile: true },
+  { key: "instagram", label: "Instagram", href: "https://www.instagram.com/milliondollarmediaofficial/", profile: true },
+  { key: "youtube", label: "YouTube", href: "https://www.youtube.com/@milliondollarmediaofficial", profile: true },
+  { key: "community", label: "Facebook community", href: "https://www.facebook.com/groups/milliondollarmedia", profile: false },
+] as const;
+
 export const SITE_FAQ = [
   {
     q: "Who do you help with the Million Dollar Funnel™ System?",
