@@ -166,17 +166,17 @@ export default function UFProcess() {
   };
 
   return (
-    <section ref={sectionRef} id="process" className="relative z-10 overflow-hidden bg-[#F4F7FC] text-[#070B1E]">
+    <section ref={sectionRef} id="process" className="relative z-10 overflow-hidden bg-[#050816] text-white">
       <div className="flex flex-col py-16 md:h-screen md:py-0">
         {/* header */}
         <div className="flex flex-col gap-4 px-4 sm:px-6 md:flex-row md:items-end md:justify-between md:gap-10 md:px-14 md:pt-[clamp(76px,10vh,112px)]">
           <div>
-            <p className="uf-eyebrow tracking-[0.16em] text-cobalt">The Process</p>
+            <p className="uf-eyebrow tracking-[0.16em] text-[#5B8CFF]">The Process</p>
             <h2 className="mt-3 font-sans text-[clamp(36px,4.4vw,64px)] font-extrabold leading-[0.98] tracking-tight">
-              Start To <span className="text-cobalt">Finish.</span>
+              Start To <span className="text-[#5B8CFF]">Finish.</span>
             </h2>
           </div>
-          <p className="max-w-[46ch] font-sans text-[15px] leading-[1.6] text-slate-600 md:text-right">
+          <p className="max-w-[46ch] font-sans text-[15px] leading-[1.6] text-slate-300 md:text-right">
             How we install a Million Dollar Funnel™, from offer clarity to live traffic, so the pages, follow-up,
             and CRM run as one acquisition machine.
           </p>
@@ -201,8 +201,7 @@ export default function UFProcess() {
                   ref={(el) => {
                     cardRefs.current[i] = el;
                   }}
-                  className="pc-card flex w-[86vw] shrink-0 snap-center flex-col overflow-hidden rounded-[28px] md:h-full md:w-[min(76vw,1120px)] md:flex-row"
-                  style={{ background: s.tint }}
+                  className="pc-card flex w-[86vw] shrink-0 snap-center flex-col overflow-hidden rounded-[28px] border border-white/10 bg-gradient-to-br from-[#0F1A3D] to-[#0A1029] md:h-full md:w-[min(76vw,1120px)] md:flex-row"
                 >
                   <div
                     className="pc-stage relative aspect-[5/4] shrink-0 md:aspect-auto md:h-full md:w-[60%]"
@@ -225,18 +224,18 @@ export default function UFProcess() {
                   </div>
 
                   <div className="flex min-h-0 flex-1 flex-col justify-center px-6 pb-8 pt-4 md:px-[clamp(24px,3vw,52px)] md:py-8">
-                    <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#070B1E]/55">
-                      Step {s.num} <span className="text-[#070B1E]/30">/ {TOTAL}</span>
+                    <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-white/60">
+                      Step {s.num} <span className="text-white/35">/ {TOTAL}</span>
                     </p>
                     <h3 className="mt-3 font-sans text-[clamp(28px,3.1vw,50px)] font-extrabold leading-[1.02] tracking-tight">
-                      {s.plain} <span className="text-cobalt">{s.accent}</span>
+                      {s.plain} <span className="text-[#5B8CFF]">{s.accent}</span>
                     </h3>
-                    <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-cobalt">{s.tag}</p>
-                    <p className="mt-4 max-w-[44ch] font-sans text-[15px] leading-[1.6] text-[#070B1E]/75">{s.body}</p>
+                    <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#9DB7FF]">{s.tag}</p>
+                    <p className="mt-4 max-w-[44ch] font-sans text-[15px] leading-[1.6] text-slate-300">{s.body}</p>
                     <ul className="mt-5 grid gap-2">
                       {s.details.map((dt) => (
-                        <li key={dt} className="flex items-start gap-2.5 font-sans text-[13.5px] font-medium leading-snug text-[#070B1E]/80">
-                          <span className="mt-[3px] flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#070B1E] text-[9px] text-white">
+                        <li key={dt} className="flex items-start gap-2.5 font-sans text-[13.5px] font-medium leading-snug text-slate-200">
+                          <span className="mt-[3px] flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#1254EC] text-[9px] text-white">
                             ✓
                           </span>
                           {dt.replace(/ & /g, " and ").replace(/ \/ /g, ", ").replace(/ \+ /g, " and ")}
@@ -248,12 +247,12 @@ export default function UFProcess() {
               );
             })}
 
-            <article className="flex w-[86vw] shrink-0 snap-center flex-col justify-center rounded-[28px] bg-[#070B1E] p-8 text-white md:h-full md:w-[min(44vw,620px)] md:p-[clamp(32px,4vw,64px)]">
-              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#5B8CFF]">Next step</p>
+            <article className="flex w-[86vw] shrink-0 snap-center flex-col justify-center rounded-[28px] bg-gradient-to-br from-[#1254EC] to-[#0B3BB3] p-8 text-white md:h-full md:w-[min(44vw,620px)] md:p-[clamp(32px,4vw,64px)]">
+              <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-white/80">Next step</p>
               <h3 className="mt-3 font-sans text-[clamp(36px,4.4vw,72px)] font-extrabold leading-[0.98] tracking-tight">
-                One Funnel <span className="text-[#5B8CFF]">At A Time.</span>
+                One Funnel <span className="text-[#BFD3FF]">At A Time.</span>
               </h3>
-              <p className="mt-5 max-w-[40ch] font-sans text-[15px] leading-[1.65] text-slate-300">
+              <p className="mt-5 max-w-[40ch] font-sans text-[15px] leading-[1.65] text-white/85">
                 We map your offer, path, and follow-up, then install the Million Dollar Funnel™ stack so traffic turns
                 into booked calls, not leaked leads.
               </p>
@@ -267,8 +266,8 @@ export default function UFProcess() {
 
         {/* step tabs */}
         <nav aria-label="Process steps" className="mt-6 px-4 sm:px-6 md:mb-[clamp(16px,3vh,32px)] md:mt-[2.5vh] md:px-14">
-          <div className="relative h-[2px] w-full rounded bg-[#070B1E]/10">
-            <span ref={barRef} className="absolute inset-y-0 left-0 w-[4%] rounded bg-cobalt" />
+          <div className="relative h-[2px] w-full rounded bg-white/15">
+            <span ref={barRef} className="absolute inset-y-0 left-0 w-[4%] rounded bg-[#5B8CFF]" />
           </div>
           <ol className="mt-3 grid grid-cols-5 gap-2">
             {STEPS.map((s, i) => (
@@ -278,10 +277,10 @@ export default function UFProcess() {
                   onClick={() => goTo(i)}
                   aria-current={active === i ? "step" : undefined}
                   className={`flex w-full items-baseline gap-2 text-left font-sans transition-colors ${
-                    active === i ? "text-[#070B1E]" : "text-[#070B1E]/40 hover:text-[#070B1E]/70"
+                    active === i ? "text-white" : "text-white/40 hover:text-white/70"
                   }`}
                 >
-                  <span className={`text-[12px] font-extrabold ${active === i ? "text-cobalt" : ""}`}>{s.num}</span>
+                  <span className={`text-[12px] font-extrabold ${active === i ? "text-[#5B8CFF]" : ""}`}>{s.num}</span>
                   <span className="hidden text-[14px] font-bold sm:inline">{s.tab}</span>
                 </button>
               </li>

@@ -60,8 +60,9 @@ export default function Home() {
 
       {/* Process & Proof Sections */}
       <UFProcess />
-      <UFOpinions />
+      {/* Pricing (light) sits between two dark bands so the page alternates */}
       <UFPricing />
+      <UFOpinions />
       <MDFFaqSection />
       <LusionAstronautSection />
       <UFSquareMarquee />

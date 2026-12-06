@@ -78,17 +78,17 @@ export const SERVICES: { id: number; title: string; desc: string; category: "bui
   },
 ];
 
-const LOOK: Record<number, { href: string; tint: string; span: string; size: "small" | "wide" | "big" }> = {
-  0: { href: "/services/client-acquisition-system", tint: "mist", span: "", size: "small" },
-  1: { href: "/services/landing-page-design", tint: "ice", span: "md:col-span-2 lg:row-span-2", size: "big" },
-  2: { href: "/services/vsl-funnels", tint: "mist", span: "", size: "small" },
-  3: { href: "/services/low-ticket-funnels", tint: "ice", span: "md:col-span-2", size: "wide" },
-  4: { href: "/services/done-for-you-sales-funnels", tint: "mist", span: "md:col-span-2", size: "wide" },
-  5: { href: "/services/application-funnels", tint: "ice", span: "md:col-span-2", size: "wide" },
-  6: { href: "/services/marketing-automation-agency", tint: "ice", span: "md:col-span-2", size: "wide" },
-  7: { href: "/services/gohighlevel-agency", tint: "mist", span: "", size: "small" },
-  8: { href: "/services/missed-call-text-back", tint: "mist", span: "", size: "small" },
-  9: { href: "/services/ai-appointment-setter", tint: "navy", span: "md:col-span-2", size: "wide" },
+const LOOK: Record<number, { href: string; tint: string }> = {
+  0: { href: "/services/client-acquisition-system", tint: "ice" },
+  1: { href: "/services/landing-page-design", tint: "ice" },
+  2: { href: "/services/vsl-funnels", tint: "ice" },
+  3: { href: "/services/low-ticket-funnels", tint: "ice" },
+  4: { href: "/services/done-for-you-sales-funnels", tint: "ice" },
+  5: { href: "/services/application-funnels", tint: "ice" },
+  6: { href: "/services/marketing-automation-agency", tint: "ice" },
+  7: { href: "/services/gohighlevel-agency", tint: "ice" },
+  8: { href: "/services/missed-call-text-back", tint: "ice" },
+  9: { href: "/services/ai-appointment-setter", tint: "navy" },
 };
 /** Stage backgrounds: brand blues only, with a faint dot grid and a cobalt glow. */
 const DOTS = "radial-gradient(rgba(18,84,236,0.13) 1px, transparent 1.4px)";
@@ -112,56 +112,40 @@ function untilt(e: React.PointerEvent<HTMLDivElement>) {
   e.currentTarget.style.setProperty("--ry", "0deg");
 }
 
+/** Every card is the same size: a stage on top, then number, title and one line of copy. */
 function ServiceCard({ id }: { id: number }) {
   const svc = SERVICES[id];
   const look = LOOK[id];
   const Scene = SERVICE_SCENES[id];
-  const dark = id === 9;
   return (
     <Link
       href={look.href}
-      className={`pc-card group flex flex-col rounded-[28px] border p-2 transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 ${
-        dark
-          ? "border-[#070B1E] bg-[#070B1E] text-white hover:shadow-[0_24px_60px_-20px_rgba(18,84,236,0.55)]"
-          : "border-slate-200 bg-white text-[#070B1E] hover:border-[#1254EC]/30 hover:shadow-[0_24px_60px_-24px_rgba(7,11,30,0.28)]"
-      } ${look.span}`}
+      className="pc-card group flex flex-col rounded-[26px] border border-slate-200 bg-white p-2 text-[#070B1E] shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-[#1254EC]/40 hover:shadow-[0_24px_60px_-24px_rgba(18,84,236,0.35)]"
     >
       <div
-        className={`pc-stage relative overflow-hidden rounded-[22px] ring-1 ring-inset ${dark ? "ring-white/10" : "ring-[#1254EC]/10"} ${look.size === "big" ? "min-h-[300px] flex-1" : "h-[200px] sm:h-[220px]"}`}
+        className="pc-stage relative h-[190px] overflow-hidden rounded-[20px] ring-1 ring-inset ring-[#1254EC]/10 sm:h-[220px]"
         style={STAGE[look.tint]}
         onPointerMove={tilt}
         onPointerLeave={untilt}
       >
-        <div className="pc-tilt absolute inset-3">
+        <div className={`pc-tilt absolute ${id === 1 ? "inset-0" : "inset-3"}`}>
           <ClientOnly>
             <Scene />
           </ClientOnly>
         </div>
       </div>
-      <div className="flex flex-col px-4 pb-5 pt-4">
-        <div className="flex items-center justify-between">
-          <span
-            className={`rounded-full px-2.5 py-1 font-mono text-[11px] font-bold ${
-              dark ? "bg-white/10 text-[#9DB7FF]" : "bg-[#EEF3FF] text-cobalt"
-            }`}
-          >
-            {svc.badge}
-          </span>
-          <span
-            aria-hidden
-            className={`flex h-10 w-10 items-center justify-center rounded-full border text-[16px] transition-all duration-300 group-hover:rotate-45 ${
-              dark
-                ? "border-white/20 text-white group-hover:border-[#5B8CFF] group-hover:bg-[#5B8CFF]"
-                : "border-slate-200 text-[#070B1E] group-hover:border-cobalt group-hover:bg-cobalt group-hover:text-white"
-            }`}
-          >
-            &#8599;
-          </span>
+      <div className="flex flex-1 items-start gap-4 px-4 pb-5 pt-5">
+        <span className="mt-1 font-mono text-[12px] font-bold text-cobalt">{svc.badge}</span>
+        <div className="min-w-0 flex-1">
+          <h3 className="font-sans text-[21px] font-extrabold leading-tight tracking-tight">{svc.title.replace(" & ", " and ")}</h3>
+          <p className="mt-1.5 font-sans text-[14.5px] leading-[1.55] text-slate-600">{svc.desc}</p>
         </div>
-        <h3 className={`mt-3 font-sans font-extrabold leading-tight tracking-tight ${look.size === "big" ? "text-[clamp(26px,2.4vw,36px)]" : "text-[21px]"}`}>
-          {svc.title.replace(" & ", " and ")}
-        </h3>
-        <p className={`mt-2 max-w-[58ch] font-sans text-[14.5px] leading-[1.55] ${dark ? "text-slate-300" : "text-slate-600"}`}>{svc.desc}</p>
+        <span
+          aria-hidden
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-slate-200 text-[16px] transition-all duration-300 group-hover:rotate-45 group-hover:border-cobalt group-hover:bg-cobalt group-hover:text-white"
+        >
+          &#8599;
+        </span>
       </div>
     </Link>
   );
@@ -306,26 +290,26 @@ export default function MDFServicesSection() {
 
         <div className="mt-16">
           <GroupHead chip="Build" title="Funnel and page builds" count={`${String(BUILD_ORDER.length).padStart(2, "0")} formats`} />
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-4 md:grid-cols-2">
             {BUILD_ORDER.map((id) => (
               <ServiceCard key={id} id={id} />
             ))}
           </div>
 
           <GroupHead chip="Automate" title="Automation and follow-up" count={`${String(AUTO_ORDER.length).padStart(2, "0")} systems`} />
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-4 md:grid-cols-2">
             {AUTO_ORDER.map((id) => (
               <ServiceCard key={id} id={id} />
             ))}
             <Link
               href="/book"
-              className="group relative flex min-h-[260px] flex-col justify-between overflow-hidden rounded-[28px] bg-gradient-to-br from-[#1254EC] to-[#0B3BB3] p-7 text-white transition-transform duration-300 hover:-translate-y-1 md:col-span-2"
+              className="group relative flex min-h-[220px] flex-col justify-between gap-8 overflow-hidden rounded-[26px] bg-gradient-to-br from-[#070B1E] via-[#0B1D4D] to-[#1254EC] p-7 text-white transition-transform duration-300 hover:-translate-y-1 md:col-span-2 md:p-10"
             >
               <span aria-hidden className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full border-[28px] border-white/10 transition-transform duration-700 group-hover:scale-110" />
               <span aria-hidden className="pointer-events-none absolute -bottom-24 right-24 h-48 w-48 rounded-full bg-white/10 blur-2xl" />
               <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-white/80">Not sure where to start?</p>
               <div>
-                <h3 className="max-w-[16ch] font-sans text-[clamp(28px,3vw,44px)] font-extrabold leading-[1.02] tracking-tight">
+                <h3 className="max-w-[22ch] font-sans text-[clamp(28px,3vw,44px)] font-extrabold leading-[1.02] tracking-tight">
                   We will map the right funnel with you.
                 </h3>
                 <span className="mt-6 inline-flex items-center gap-3 rounded-full bg-white px-6 py-3 font-sans text-[15px] font-bold text-cobalt transition-colors group-hover:bg-[#070B1E] group-hover:text-white">
