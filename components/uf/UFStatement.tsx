@@ -161,8 +161,8 @@ export default function UFStatement() {
       <div className="relative mx-auto max-w-[1320px] px-4 sm:px-6 md:px-12">
         {/* 1. SHOWREEL / VIDEO SECTION */}
         <div className="mx-auto w-full max-w-[1200px]">
-          <div className="relative rounded-[28px] border border-[#E2E8F0] bg-white p-3 shadow-[0_1px_2px_rgba(15,23,42,0.04),0_24px_60px_rgba(15,23,42,0.10)] sm:rounded-[36px] sm:p-5 md:p-7">
-            <div className="group relative flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-[20px] border border-[#E2E8F0] bg-[#020926] sm:rounded-[26px]">
+          <div className="relative rounded-[28px] border border-[#070B1E] bg-[#070B1E] p-3 shadow-[0_30px_70px_-20px_rgba(7,11,30,0.55)] sm:rounded-[36px] sm:p-5 md:p-7">
+            <div className="group relative flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-[20px] border border-white/10 bg-[#020926] sm:rounded-[26px]">
               <video
                 ref={videoRef}
                 src="/video/testimonials/million_dollar_funnels_brand_demo_45s.mp4"
@@ -233,12 +233,12 @@ export default function UFStatement() {
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
             <div className="relative flex h-20 w-20 items-center justify-center text-[#1254EC]">
               <svg viewBox="0 0 64 64" fill="none" className="h-full w-full">
-                <circle cx="32" cy="32" r="28" stroke="rgba(18,84,236,0.35)" strokeWidth="1.5" strokeDasharray="3 3" />
-                <circle cx="32" cy="32" r="22" stroke="#1254EC" strokeWidth="2" />
-                <path d="M22 32l7 7 13-13" stroke="#1254EC" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                <circle cx="32" cy="32" r="28" stroke="rgba(7,11,30,0.35)" strokeWidth="1.5" strokeDasharray="3 3" />
+                <circle cx="32" cy="32" r="22" fill="#070B1E" />
+                <path d="M22 32l7 7 13-13" stroke="#5B8CFF" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </div>
-            <p className="mt-3 font-sans text-[12px] font-semibold leading-tight text-slate-500">
+            <p className="mt-3 font-sans text-[12px] font-bold leading-tight text-[#070B1E]">
               Crafted by Humans.<br />
               Accelerated by AI.
             </p>
@@ -257,7 +257,7 @@ export default function UFStatement() {
                     ref={(el) => {
                       wordElsRef.current[i] = el;
                     }}
-                    className="inline-flex items-center gap-1.5 align-middle rounded-lg bg-[#EEF4FF] px-2.5 py-1 text-[0.8em] font-medium text-[#1254EC] mx-1 opacity-25 transition-[opacity,filter,transform] duration-150 ease-out will-change-[opacity,transform]"
+                    className="inline-flex items-center gap-1.5 align-middle rounded-xl bg-[#070B1E] px-3 py-1 text-[0.8em] font-semibold text-white mx-1 opacity-25 transition-[opacity,filter,transform] duration-150 ease-out will-change-[opacity,transform]"
                   >
                     {token.text}
                   </span>
@@ -281,19 +281,28 @@ export default function UFStatement() {
 
         {/* 4. 2X2 STAT CARDS GRID */}
         <div className="mx-auto mt-16 grid max-w-[1180px] grid-cols-1 gap-5 sm:grid-cols-2">
-          {STATS.map((s) => (
-            <div
-              key={s.label}
-              className="flex items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] px-5 py-5 text-[#070B1E] shadow-[0_1px_2px_rgba(15,23,42,0.04),0_8px_24px_rgba(15,23,42,0.06)] transition-all duration-300 hover:border-[#1254EC40] hover:shadow-[0_2px_4px_rgba(15,23,42,0.05),0_14px_36px_rgba(15,23,42,0.09)] sm:px-8 sm:py-7"
-            >
-              <p className="max-w-[18ch] font-sans text-[12px] font-medium leading-snug text-slate-500 sm:max-w-[22ch] sm:text-[13px]">
-                {s.label}
-              </p>
-              <span className="shrink-0 font-serif font-extrabold text-[34px] tracking-tight text-[#070B1E] sm:text-[50px]">
-                {s.value}
-              </span>
-            </div>
-          ))}
+          {STATS.map((s, i) => {
+            const blue = i === 1 || i === 2;
+            return (
+              <div
+                key={s.label}
+                className={`relative flex items-center justify-between gap-4 overflow-hidden rounded-[24px] px-6 py-6 text-white transition-transform duration-300 hover:-translate-y-1 sm:px-9 sm:py-9 ${
+                  blue
+                    ? "bg-gradient-to-br from-[#1A5CF5] to-[#0B3BB3] shadow-[0_24px_50px_-24px_rgba(18,84,236,0.7)]"
+                    : "bg-[#070B1E] shadow-[0_24px_50px_-24px_rgba(7,11,30,0.6)]"
+                }`}
+              >
+                <span
+                  aria-hidden
+                  className={`pointer-events-none absolute -right-16 -top-20 h-52 w-52 rounded-full blur-3xl ${blue ? "bg-white/20" : "bg-[#1254EC]/45"}`}
+                />
+                <p className={`relative max-w-[18ch] font-sans text-[13px] font-medium leading-snug sm:max-w-[22ch] sm:text-[14.5px] ${blue ? "text-white/85" : "text-slate-300"}`}>
+                  {s.label}
+                </p>
+                <span className="relative shrink-0 font-sans text-[36px] font-extrabold tracking-tight sm:text-[56px]">{s.value}</span>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
