@@ -1,6 +1,6 @@
 import { SERVICE_CATALOG } from "@/lib/serviceCatalog";
 import type { Metadata } from "next";
-import { SITE } from "@/lib/site";
+import { SITE, SOCIALS } from "@/lib/site";
 
 /** Canonical origin used for metadata, sitemap, robots and structured data. */
 export const SITE_URL = "https://milliondollarfunnels.us";
@@ -121,7 +121,8 @@ export function siteJsonLd() {
         "@type": ["Organization", "ProfessionalService"],
         "@id": ORG_ID,
         name: SEO.name,
-        alternateName: [SEO.shortName, "Million Dollar Funnels", "MDF", "milliondollarfunnels.us"],
+        alternateName: [SEO.shortName, "Million Dollar Funnels", "Million Dollar Media", "MDF", "milliondollarfunnels.us"],
+        sameAs: SOCIALS.filter((s) => s.profile).map((s) => s.href),
         foundingDate: "2024",
         founder: { "@type": "Person", name: "Vaishali Kapoor", jobTitle: "Founder", url: `${SITE_URL}/about` },
         url: SITE_URL,
