@@ -22,7 +22,7 @@ type Props = { params: { slug: string } };
 
 const caseNo = (i: number) => `Case #${String(i).padStart(3, "0")}`;
 
-function shortTitle(text: string, max = 62): string {
+function shortTitle(text: string, max = 42): string {
   const t = text.replace(/[.!?:,\s]+$/, "");
   if (t.length <= max) return t;
   return t
@@ -43,7 +43,7 @@ export function generateMetadata({ params }: Props): Metadata {
   const description = `${c.nic} case study. ${body || head}`.slice(0, 158).replace(/\s+\S*$/, "") + "...";
   const meta = pageMetadata({
     path: ecomHref(c),
-    title: `${shortTitle(head)} | eCommerce Case Study`,
+    title: `${shortTitle(head)} | Ecom Case | MDF™`,
     description,
   });
   return ecomIndexable(c) ? meta : { ...meta, robots: { index: false, follow: true } };
