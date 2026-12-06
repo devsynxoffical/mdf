@@ -79,16 +79,23 @@ export const SERVICES: { id: number; title: string; desc: string; category: "bui
 ];
 
 const LOOK: Record<number, { href: string; tint: string; span: string; size: "small" | "wide" | "big" }> = {
-  0: { href: "/services/client-acquisition-system", tint: "#E7E2FF", span: "", size: "small" },
-  1: { href: "/services/landing-page-design", tint: "#DCEBFF", span: "md:col-span-2 lg:row-span-2", size: "big" },
-  2: { href: "/services/vsl-funnels", tint: "#E6F5C4", span: "", size: "small" },
-  3: { href: "/services/low-ticket-funnels", tint: "#FFE6D2", span: "md:col-span-2", size: "wide" },
-  4: { href: "/services/done-for-you-sales-funnels", tint: "#FFE0EB", span: "md:col-span-2", size: "wide" },
-  5: { href: "/services/application-funnels", tint: "#E7E2FF", span: "md:col-span-2", size: "wide" },
-  6: { href: "/services/marketing-automation-agency", tint: "#DCEBFF", span: "md:col-span-2", size: "wide" },
-  7: { href: "/services/gohighlevel-agency", tint: "#E6F5C4", span: "", size: "small" },
-  8: { href: "/services/missed-call-text-back", tint: "#FFE6D2", span: "", size: "small" },
-  9: { href: "/services/ai-appointment-setter", tint: "#121A3A", span: "md:col-span-2", size: "wide" },
+  0: { href: "/services/client-acquisition-system", tint: "mist", span: "", size: "small" },
+  1: { href: "/services/landing-page-design", tint: "ice", span: "md:col-span-2 lg:row-span-2", size: "big" },
+  2: { href: "/services/vsl-funnels", tint: "mist", span: "", size: "small" },
+  3: { href: "/services/low-ticket-funnels", tint: "ice", span: "md:col-span-2", size: "wide" },
+  4: { href: "/services/done-for-you-sales-funnels", tint: "mist", span: "md:col-span-2", size: "wide" },
+  5: { href: "/services/application-funnels", tint: "ice", span: "md:col-span-2", size: "wide" },
+  6: { href: "/services/marketing-automation-agency", tint: "ice", span: "md:col-span-2", size: "wide" },
+  7: { href: "/services/gohighlevel-agency", tint: "mist", span: "", size: "small" },
+  8: { href: "/services/missed-call-text-back", tint: "mist", span: "", size: "small" },
+  9: { href: "/services/ai-appointment-setter", tint: "navy", span: "md:col-span-2", size: "wide" },
+};
+/** Stage backgrounds: brand blues only, with a faint dot grid and a cobalt glow. */
+const DOTS = "radial-gradient(rgba(18,84,236,0.13) 1px, transparent 1.4px)";
+const STAGE: Record<string, React.CSSProperties> = {
+  ice: { backgroundImage: `radial-gradient(90% 80% at 100% 0%, rgba(18,84,236,0.16), transparent 62%), ${DOTS}, linear-gradient(160deg, #F1F5FF 0%, #E3ECFF 100%)`, backgroundSize: "auto, 18px 18px, auto" },
+  mist: { backgroundImage: `radial-gradient(90% 80% at 0% 100%, rgba(91,140,255,0.16), transparent 62%), ${DOTS}, linear-gradient(160deg, #FAFBFF 0%, #EEF3FF 100%)`, backgroundSize: "auto, 18px 18px, auto" },
+  navy: { backgroundImage: `radial-gradient(90% 90% at 100% 0%, rgba(18,84,236,0.55), transparent 60%), radial-gradient(rgba(255,255,255,0.08) 1px, transparent 1.4px), linear-gradient(160deg, #0B1D4D 0%, #070B1E 100%)`, backgroundSize: "auto, 18px 18px, auto" },
 };
 const BUILD_ORDER = [1, 0, 2, 3, 4, 5];
 const AUTO_ORDER = [6, 7, 8, 9];
@@ -120,8 +127,8 @@ function ServiceCard({ id }: { id: number }) {
       } ${look.span}`}
     >
       <div
-        className={`pc-stage relative overflow-hidden rounded-[22px] ${look.size === "big" ? "min-h-[300px] flex-1" : "h-[200px] sm:h-[220px]"}`}
-        style={{ background: look.tint }}
+        className={`pc-stage relative overflow-hidden rounded-[22px] ring-1 ring-inset ${dark ? "ring-white/10" : "ring-[#1254EC]/10"} ${look.size === "big" ? "min-h-[300px] flex-1" : "h-[200px] sm:h-[220px]"}`}
+        style={STAGE[look.tint]}
         onPointerMove={tilt}
         onPointerLeave={untilt}
       >
@@ -163,7 +170,7 @@ function ServiceCard({ id }: { id: number }) {
 function GroupHead({ chip, title, count }: { chip: string; title: string; count: string }) {
   return (
     <div className="mb-5 mt-14 flex items-center gap-4 first:mt-0">
-      <span className="rounded-full bg-[#070B1E] px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-white">{chip}</span>
+      <span className="rounded-full bg-[#1254EC] px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-white">{chip}</span>
       <h3 className="font-sans text-[clamp(20px,2vw,28px)] font-extrabold tracking-tight text-[#070B1E]">{title}</h3>
       <span className="hidden h-px flex-1 bg-slate-200 sm:block" />
       <span className="ml-auto whitespace-nowrap font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-slate-500 max-sm:hidden">{count}</span>
@@ -182,7 +189,7 @@ function JourneyBand() {
     { x: 795, t: "Follow-up" },
   ];
   return (
-    <div className="pc-card relative mt-12 aspect-[1200/220] overflow-hidden rounded-[28px] max-md:aspect-auto max-md:h-[120px] border border-slate-200 bg-gradient-to-r from-[#F4F7FC] via-white to-[#EEF3FF]">
+    <div className="pc-card relative mt-12 aspect-[1200/220] overflow-hidden rounded-[28px] max-md:aspect-auto max-md:h-[120px] border border-[#1254EC]/10 bg-gradient-to-r from-[#F1F5FF] via-white to-[#E3ECFF]">
       <ClientOnly>
       <svg viewBox="0 0 1200 220" className="pc-layer pc-pan block h-auto w-full min-w-[720px] md:min-w-0" aria-label="Traffic flows through the funnel, qualification and follow-up and comes out as booked customers">
         {inPaths.map((p, i) => (
@@ -271,7 +278,7 @@ export default function MDFServicesSection() {
             <h2 className="mt-4 font-sans text-[clamp(44px,5.8vw,92px)] font-extrabold leading-[0.95] tracking-[-0.04em]">
               Traffic In.
               <br />
-              <span className="whitespace-nowrap bg-gradient-to-r from-[#1254EC] to-[#0EA5E9] bg-clip-text text-transparent">Customers Out.</span>
+              <span className="whitespace-nowrap bg-gradient-to-r from-[#1254EC] to-[#5B8CFF] bg-clip-text text-transparent">Customers Out.</span>
             </h2>
           </div>
           <div>
@@ -312,7 +319,7 @@ export default function MDFServicesSection() {
             ))}
             <Link
               href="/book"
-              className="group relative flex min-h-[260px] flex-col justify-between overflow-hidden rounded-[28px] bg-gradient-to-br from-[#1254EC] to-[#0EA5E9] p-7 text-white transition-transform duration-300 hover:-translate-y-1 md:col-span-2"
+              className="group relative flex min-h-[260px] flex-col justify-between overflow-hidden rounded-[28px] bg-gradient-to-br from-[#1254EC] to-[#0B3BB3] p-7 text-white transition-transform duration-300 hover:-translate-y-1 md:col-span-2"
             >
               <span aria-hidden className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full border-[28px] border-white/10 transition-transform duration-700 group-hover:scale-110" />
               <span aria-hidden className="pointer-events-none absolute -bottom-24 right-24 h-48 w-48 rounded-full bg-white/10 blur-2xl" />

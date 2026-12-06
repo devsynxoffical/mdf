@@ -82,7 +82,7 @@ function LandingScene() {
         <rect x={70} y={50} width={660} height={460} rx={24} fill="#fff" />
         <rect x={70} y={50} width={660} height={46} rx={24} fill="#F4F7FC" />
         <rect x={70} y={76} width={660} height={20} fill="#F4F7FC" />
-        {["#FF6B6B", "#FFC14D", "#3DDC84"].map((c, i) => (
+        {["#1254EC", "#5B8CFF", "#C9D8FF"].map((c, i) => (
           <circle key={c} cx={98 + i * 20} cy={73} r={6} fill={c} />
         ))}
         <rect x={290} y={60} width={220} height={26} rx={13} fill="#fff" />
@@ -203,7 +203,7 @@ function BridgeScene() {
         <path d={path} pathLength={1} fill="none" stroke={COBALT} strokeWidth={4} strokeLinecap="round" className="pc-draw" />
         <path id="svc-bridge" d={path} fill="none" stroke="none" />
         {[0, 1.5].map((b) => (
-          <circle key={b} r={8} fill="#FF7A3D" stroke="#fff" strokeWidth={3}>
+          <circle key={b} r={8} fill={SKY} stroke="#fff" strokeWidth={3}>
             <animateMotion dur="3s" begin={`${b}s`} repeatCount="indefinite">
               <mpath href="#svc-bridge" />
             </animateMotion>

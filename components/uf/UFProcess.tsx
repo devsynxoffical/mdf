@@ -12,11 +12,11 @@ if (typeof window !== "undefined") {
 }
 
 const META = [
-  { plain: "Map The", accent: "Offer", tag: "Offer to conversion", tab: "Offer", tint: "#E7E2FF", deep: "#D6CEFF" },
-  { plain: "Architect The", accent: "Path", tag: "Funnel blueprint", tab: "Path", tint: "#E6F5C4", deep: "#D3EC9F" },
-  { plain: "Build The", accent: "Pages", tag: "Landing, VSL, application", tab: "Pages", tint: "#FFE0EB", deep: "#FFC9DB" },
-  { plain: "Wire The", accent: "Follow-Up", tag: "SMS, email, CRM", tab: "Follow-up", tint: "#DCEBFF", deep: "#C4DCFF" },
-  { plain: "Launch &", accent: "Compound", tag: "Traffic to booked calls", tab: "Launch", tint: "#FFE6D2", deep: "#FFD3B0" },
+  { plain: "Map The", accent: "Offer", tag: "Offer to conversion", tab: "Offer", tint: "#F4F7FC", deep: "#E8EFFE" },
+  { plain: "Architect The", accent: "Path", tag: "Funnel blueprint", tab: "Path", tint: "#EEF3FF", deep: "#DFE8FF" },
+  { plain: "Build The", accent: "Pages", tag: "Landing, VSL, application", tab: "Pages", tint: "#E8EFFE", deep: "#D6E2FF" },
+  { plain: "Wire The", accent: "Follow-Up", tag: "SMS, email, CRM", tab: "Follow-up", tint: "#E1EAFF", deep: "#CCDBFF" },
+  { plain: "Launch &", accent: "Compound", tag: "Traffic to booked calls", tab: "Launch", tint: "#DAE5FF", deep: "#C2D4FF" },
 ] as const;
 
 const STEPS = META.map((m, i) => ({ ...m, num: PROCESS_STEPS[i].num, body: PROCESS_STEPS[i].body, details: PROCESS_STEPS[i].details }));

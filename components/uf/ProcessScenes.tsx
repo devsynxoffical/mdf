@@ -154,7 +154,7 @@ function BuildScene() {
         <rect x={60} y={70} width={520} height={44} rx={22} fill="#F4F7FC" />
         <rect x={60} y={96} width={520} height={18} fill="#F4F7FC" />
         {[86, 106, 126].map((cx, i) => (
-          <circle key={cx} cx={cx} cy={92} r={6} fill={["#FF6B6B", "#FFC14D", "#3DDC84"][i]} />
+          <circle key={cx} cx={cx} cy={92} r={6} fill={["#1254EC", "#5B8CFF", "#C9D8FF"][i]} />
         ))}
         <rect x={200} y={80} width={240} height={24} rx={12} fill="#fff" />
         <text x={320} y={97} fontSize={12} fontWeight={600} fill="#64748B" textAnchor="middle">
