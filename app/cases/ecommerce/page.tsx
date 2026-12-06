@@ -3,7 +3,7 @@ import Link from "next/link";
 import JsonLd from "@/components/seo/JsonLd";
 import EcomCaseLibrary from "@/components/cases/EcomCaseLibrary";
 import UFFooter from "@/components/uf/UFFooter";
-import { ECOM_CASES as CASES } from "@/lib/caseSlugs";
+import { ECOM_CASES as CASES, ecomHeadline, ecomHref, ecomIndexable } from "@/lib/caseSlugs";
 import { SITE_URL, absoluteUrl, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 const PATH = "/cases/ecommerce";
@@ -56,6 +56,22 @@ export default function EcommerceCasesPage() {
         </div>
       </section>
       <EcomCaseLibrary />
+      <section className="mx-auto max-w-[1280px] px-5 pb-16 sm:px-8">
+        <details className="rounded-2xl border border-[#070B1E]/10 bg-white p-5 sm:p-7">
+          <summary className="cursor-pointer text-[15px] font-semibold text-[#070B1E]">
+            Browse every eCommerce case study by title
+          </summary>
+          <ul className="mt-5 grid gap-x-8 gap-y-2 text-[14px] leading-snug sm:grid-cols-2 lg:grid-cols-3">
+            {CASES.filter(ecomIndexable).map((c) => (
+              <li key={c.id}>
+                <Link href={ecomHref(c)} className="text-slate-700 hover:text-[#1254EC] hover:underline">
+                  {ecomHeadline(c)}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </section>
       <UFFooter />
     </main>
   );
