@@ -15,7 +15,6 @@ import UFProcess from "@/components/uf/UFProcess";
 import MDFFaqSection from "@/components/ftp/MDFFaqSection";
 import UFCrystal from "@/components/uf/UFCrystal";
 import LusionAstronautSection from "@/components/uf/LusionAstronautSection";
-import UFSquareMarquee from "@/components/uf/UFSquareMarquee";
 import UFFooter from "@/components/uf/UFFooter";
 
 const baseMeta = pageMetadata({
@@ -65,7 +64,6 @@ export default function Home() {
       <UFOpinions />
       <MDFFaqSection />
       <LusionAstronautSection />
-      <UFSquareMarquee />
       <UFFooter />
     </div>
   );
