@@ -867,3 +867,15 @@ body {
   .pc-pan { animation: pc-pan 9s ease-in-out infinite alternate; }
   @keyframes pc-pan { 0%, 15% { transform: translateX(0); } 85%, 100% { transform: translateX(calc(100vw - 34px - 100%)); } }
 }
+
+/* Header menus follow the header theme */
+.mnav[data-theme="dark"] .mnav-panel{background:#060A1C;border-color:rgba(255,255,255,.08);box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.mnav[data-theme="dark"] .mnav-panel .text-\[\#070B1E\]{color:#fff}
+.mnav[data-theme="dark"] .mnav-panel .text-slate-500,.mnav[data-theme="dark"] .mnav-panel .text-slate-600{color:rgba(255,255,255,.6)}
+.mnav[data-theme="dark"] .mnav-panel .text-\[\#1254EC\]{color:#9DB7FF}
+.mnav[data-theme="dark"] .mnav-panel .bg-\[\#F4F7FC\],.mnav[data-theme="dark"] .mnav-panel .bg-\[\#EEF4FF\]{background:rgba(255,255,255,.05)}
+.mnav[data-theme="dark"] .mnav-panel .border-slate-200{border-color:rgba(255,255,255,.1)}
+.mnav[data-theme="dark"] .mnav-panel a:hover{background:rgba(91,140,255,.14)}
+.mnav[data-theme="dark"] .mnav-panel button{color:#fff}
+.mnav[data-theme="dark"] .mnav-panel button:hover{background:rgba(255,255,255,.06)}
+.mnav[data-theme="dark"] .mnav-panel .bg-\[\#1254EC\]{color:#fff}
