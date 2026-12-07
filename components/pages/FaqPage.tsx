@@ -125,7 +125,7 @@ export default function FaqPage() {
   return (
     <div className="bg-white text-[#070B1E]">
       {/* ─── 1. HERO SECTION ─── */}
-      <section className="relative overflow-hidden border-b border-slate-200 bg-[#F4F7FC] pt-32 pb-20 md:pt-40 md:pb-28">
+      <section className="inv inv-hero relative overflow-hidden border-b border-slate-200 bg-[#F4F7FC] pt-32 pb-20 md:pt-40 md:pb-28">
         <ContourBG tone="light" />
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(18,84,236,0.07),transparent_65%)]" />
 

@@ -22,7 +22,7 @@ export default function EcommerceCasesPage() {
     { name: "eCommerce and DTC", path: PATH },
   ];
   return (
-    <main className="min-h-screen bg-[#F4F7FC] pt-16 text-[#070B1E]">
+    <main className="min-h-screen bg-[#F4F7FC] text-[#070B1E]">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -35,7 +35,7 @@ export default function EcommerceCasesPage() {
         }}
       />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
-      <section className="mdf-case-hub !min-h-0 !pb-0">
+      <section className="mdf-case-hub inv inv-hero !min-h-0 !pb-14 !pt-28">
         <nav aria-label="Breadcrumb" className="mx-auto mb-6 max-w-[1280px] font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">
           <Link href="/" className="hover:text-[#1254EC]">Home</Link> <span className="text-slate-400">/</span>{" "}
           <Link href="/cases" className="hover:text-[#1254EC]">Case Studies</Link> <span className="text-slate-400">/</span>{" "}

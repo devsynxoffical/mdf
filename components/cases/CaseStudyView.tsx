@@ -27,7 +27,7 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
   return (
     <div className={`bg-white text-[#070B1E] selection:bg-[#1254EC] selection:text-white ${showSticky ? "pb-20" : ""}`}>
       {/* ─── 1. HERO VSL ─── */}
-      <section className="relative overflow-hidden bg-white pt-24 pb-16 sm:pt-28 sm:pb-20 md:pt-32 md:pb-24">
+      <section className="inv inv-hero relative overflow-hidden bg-white pt-24 pb-16 sm:pt-28 sm:pb-20 md:pt-32 md:pb-24">
         {/* Subtle blue tint */}
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(18,84,236,0.07),transparent_60%)]" />
 
@@ -216,6 +216,8 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
         </div>
       </section>
 
+      <UFProof />
+
       {/* ─── 3. BEFORE / AFTER (Dark Bento Comparison) ─── */}
       <section className="relative overflow-hidden border-t border-slate-200 bg-white py-20 md:py-28 text-[#070B1E]">
 
@@ -316,7 +318,6 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
       </section>
 
       {/* ─── 4. SHARED SYSTEM ARCHITECTURE & PROOF ─── */}
-      <UFProof />
       <UFOpinions />
 
       {/* ─── 5. FAQ (Dark Luxury Glassmorphic Accordion) ─── */}
@@ -425,7 +426,7 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
       </section>
 
       {/* ─── 6. FINAL BOOKING CALLOUT ─── */}
-      <section className="relative overflow-hidden border-t border-slate-200 bg-white py-20 md:py-28">
+      <section className="inv relative overflow-hidden border-t border-slate-200 bg-white py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(18,84,236,0.07),transparent_60%)]" />
         <div className="relative mx-auto flex max-w-[1140px] flex-col items-center text-center px-4 sm:px-6 md:px-12">
           <span className="rounded-full bg-[#EEF4FF] px-4 py-1.5 font-mono text-[11.5px] font-bold text-[#1254EC] uppercase tracking-widest">

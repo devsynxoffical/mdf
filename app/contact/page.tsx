@@ -52,7 +52,8 @@ export default function ContactPage() {
         }}
       />
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }])} />
-      <main className="bg-gradient-to-b from-[#F4F7FC] to-white px-5 pb-24 pt-36 text-[#070B1E] sm:px-8">
+      <main className="bg-white text-[#070B1E]">
+        <section className="inv inv-hero px-5 pb-20 pt-36 sm:px-8">
         <div className="mx-auto max-w-[1100px]">
           <p className="font-sans text-[13px] font-bold uppercase tracking-[0.12em] text-[#1254EC]">Contact</p>
           <h1 className="mt-4 max-w-[18ch] font-sans text-[clamp(40px,6vw,76px)] font-extrabold leading-[1.0] tracking-[-0.035em]">
@@ -85,7 +86,10 @@ export default function ContactPage() {
               </li>
             ))}
           </ul>
-
+        </div>
+        </section>
+        <section className="bg-[#F4F7FC] px-5 pb-24 pt-4 sm:px-8">
+        <div className="mx-auto max-w-[1100px]">
           <div className="mt-12 rounded-[24px] border border-slate-200 bg-white p-7">
             <p className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-slate-500">Follow us</p>
             <p className="mt-2 font-sans text-[15px] text-slate-600">Our profiles run under the name Million Dollar Media.</p>
@@ -114,6 +118,7 @@ export default function ContactPage() {
             <Link href="/privacy" className="font-semibold text-[#070B1E] underline decoration-slate-300 underline-offset-4 hover:text-[#1254EC]">Privacy</Link>
           </div>
         </div>
+        </section>
       </main>
       <UFFooter />
     </>

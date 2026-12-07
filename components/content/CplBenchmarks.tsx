@@ -12,7 +12,7 @@ export default function CplBenchmarks() {
   const homeFinance = cplRange(/mortgage|solar|wealth|pressure/i);
 
   return (
-    <section id="benchmarks" className="relative border-b border-slate-200 bg-[#F4F7FC] py-16 text-[#070B1E] sm:py-24">
+    <section id="benchmarks" className="inv relative border-b border-slate-200 bg-[#F4F7FC] py-16 text-[#070B1E] sm:py-24">
       <JsonLd
         data={{
           "@context": "https://schema.org",

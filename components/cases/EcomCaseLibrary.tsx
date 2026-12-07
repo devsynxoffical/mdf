@@ -69,7 +69,7 @@ export default function EcomCaseLibrary() {
 
 
   return (
-    <section className="mdf-case-hub !pt-0" id="ecommerce-cases">
+    <section className="mdf-case-hub !pt-12" id="ecommerce-cases">
       {/* Filter and Search Bar */}
       <div className="mdf-cfil">
         <div className="mdf-cchips">

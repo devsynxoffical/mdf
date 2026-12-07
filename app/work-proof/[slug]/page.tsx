@@ -115,7 +115,7 @@ export default function WorkProofCasePage({ params }: Props) {
   const name = `${d.displayName}: ${plain(d.metric)} ${plain(d.metricLabel)}`;
 
   return (
-    <main className="min-h-screen bg-white pt-24 text-[#070B1E]">
+    <main className="min-h-screen overflow-x-clip bg-white text-[#070B1E]">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -139,6 +139,7 @@ export default function WorkProofCasePage({ params }: Props) {
       />
 
       <article className="mx-auto max-w-[1180px] px-4 pb-20 sm:px-6">
+        <div className="inv inv-hero inv-bleed pb-14 pt-28 md:pb-16 md:pt-32">
         <nav aria-label="Breadcrumb" className="mb-8 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">
           <Link href="/" className="hover:text-[#1254EC]">Home</Link> <span className="text-slate-400">/</span>{" "}
           <Link href="/work-proof" className="hover:text-[#1254EC]">Work Proof</Link> <span className="text-slate-400">/</span>{" "}
@@ -206,6 +207,7 @@ export default function WorkProofCasePage({ params }: Props) {
               Book a call about a funnel like this <i>&#8599;</i>
             </Link>
           </aside>
+        </div>
         </div>
 
         <section className="mt-16 grid gap-10 lg:grid-cols-2">

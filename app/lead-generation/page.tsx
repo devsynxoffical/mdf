@@ -92,20 +92,22 @@ export default function LeadGenerationHub() {
       <JsonLd data={faqJsonLd(FAQ)} />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
 
-      <div className="bg-white text-[#070B1E]">
+      <div className="rl2 bg-white text-[#070B1E]">
         <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
-          <ContourBG tone="light" />
+          <ContourBG tone="dark" />
           <div aria-hidden className="lt-hero-tint" />
+          <div aria-hidden className="rl2-orb rl2-orb-1" />
+          <div aria-hidden className="rl2-orb rl2-orb-2" />
           <div className="ind-wrap relative grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-14">
             <div>
               <nav aria-label="Breadcrumb" className="lt-crumbs mb-7">
                 <Link href="/">Home</Link> <span className="sep">/</span> <span aria-current="page">Lead Generation</span>
               </nav>
-              <p className="uf-eyebrow text-[#1254EC]">Lead generation funnels</p>
-              <h1 className="mt-5 font-sans text-[clamp(34px,4.6vw,60px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-[#070B1E]">
+              <p className="uf-eyebrow text-[#9DB7FF]">Lead generation funnels</p>
+              <h1 className="mt-5 font-sans text-[clamp(34px,4.6vw,60px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-white">
                 Lead Generation Funnels Built for Your Industry
               </h1>
-              <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-slate-600 md:text-[18.5px]">
+              <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-white/75 md:text-[18.5px]">
                 A lead generation funnel is Meta Ads, a qualifying funnel and automated follow-up working as one system, run in your accounts so every lead is exclusive. Pick your industry to see real receipts and how it works.
               </p>
               <dl className="lt-stats mt-10 grid-cols-3">
@@ -155,9 +157,9 @@ export default function LeadGenerationHub() {
           </div>
         </section>
 
-        <Band id="industries" eyebrow="Choose your industry" title="Lead generation by industry">
+        <Band id="industries" tone="d" eyebrow="Choose your industry" title="Lead generation by industry">
           <p className="ind-intro !mt-0 mb-10">
-            <strong className="text-[#070B1E]">How to create a lead generation funnel:</strong> Pick one audience and one offer. Build a{" "}
+            <strong>How to create a lead generation funnel:</strong> Pick one audience and one offer. Build a{" "}
             <Link href="/services/landing-page-design" className="rt-link">page that explains the offer</Link> in one screen. Ask only the questions you need. Send an instant text and email. Book calls automatically. Then send traffic and improve the step where most people drop off. See how it works for{" "}
             <Link href="/lead-generation/hvac" className="rt-link">HVAC lead generation</Link> and{" "}
             <Link href="/lead-generation/chiropractic" className="rt-link">chiropractic marketing</Link>.
@@ -180,15 +182,15 @@ export default function LeadGenerationHub() {
           </div>
         </Band>
 
-        <Band id="how" tone="b" eyebrow="How it works" title="What a lead generation funnel is" intro="A lead generation funnel is the path that turns a stranger into a lead: an ad or search result, a [landing page](/services/landing-page-design) with one offer, a short form, a thank-you step and automated follow-up. Each step is measured and improved. For the full definition, stages and examples, read our guide: [what is a lead generation funnel](/blog/what-is-a-lead-generation-funnel).">
+        <Band id="how" tone="a" eyebrow="How it works" title="What a lead generation funnel is" intro="A lead generation funnel is the path that turns a stranger into a lead: an ad or search result, a [landing page](/services/landing-page-design) with one offer, a short form, a thank-you step and automated follow-up. Each step is measured and improved. For the full definition, stages and examples, read our guide: [what is a lead generation funnel](/blog/what-is-a-lead-generation-funnel).">
           <ProcessTabs steps={STEPS} />
         </Band>
 
-        <Band id="own" eyebrow="Ownership" title="What you own when we build it">
+        <Band id="own" tone="d" eyebrow="Ownership" title="What you own when we build it">
           <ProblemCards items={OWN} />
         </Band>
 
-        <Band id="results" tone="b" eyebrow="Receipts" title="Results by industry, from client accounts" intro="Each row comes from a dated ad-account or CRM screenshot. Open the industry page to inspect the full receipt.">
+        <Band id="results" tone="a" eyebrow="Receipts" title="Results by industry, from client accounts" intro="Each row comes from a dated ad-account or CRM screenshot. Open the industry page to inspect the full receipt.">
           <div className="content-table">
             <table>
               <thead>
@@ -219,7 +221,7 @@ export default function LeadGenerationHub() {
           </div>
         </Band>
 
-        <Band id="more" eyebrow="Other industries" title="Also running in these niches" intro="Smaller sets of receipts. Full screenshots are on the work proof page.">
+        <Band id="more" tone="d" eyebrow="Other industries" title="Also running in these niches" intro="Smaller sets of receipts. Full screenshots are on the work proof page.">
           <div className="pcards">
             {MORE.map((m) => (
               <Link key={m.niche} href="/work-proof" className="pcard group">
@@ -234,14 +236,14 @@ export default function LeadGenerationHub() {
           </div>
         </Band>
 
-        <Band id="calculator" tone="b" eyebrow="Interactive" title="Estimate your monthly pipeline" intro="Move the sliders to match your business. Results are calculated only from your inputs.">
+        <Band id="calculator" tone="a" eyebrow="Interactive" title="Estimate your monthly pipeline" intro="Move the sliders to match your business. Results are calculated only from your inputs.">
           <LeadCalculator
             defaults={{ budget: 3000, cpl: 13.5, book: 25, close: 15, value: 3000 }}
             note="Cost per lead defaults to the $13.50 median of our published receipts. The other values are example inputs, so replace them with yours."
           />
         </Band>
 
-        <Band id="faq-band" eyebrow="FAQ" title="Lead generation questions">
+        <Band id="faq-band" tone="d" eyebrow="FAQ" title="Lead generation questions">
           <div className="content-prose max-w-[880px]">
             <ContentFaq items={FAQ} bare />
           </div>

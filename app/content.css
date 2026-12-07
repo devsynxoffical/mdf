@@ -399,3 +399,10 @@
 .ind-band-d .feature-check{background:linear-gradient(135deg,#1A5CF5,#5B8CFF)}
 .rl2 .feature-grid li{transition:transform .3s,border-color .3s,box-shadow .3s}
 .rl2 .feature-grid li:hover{transform:translateY(-3px)}
+.ind-band-d .icard{border-color:rgba(255,255,255,.1);background:linear-gradient(160deg,#0F1A3D 0%,#0A1029 100%);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.ind-band-d .icard:hover{border-color:rgba(91,140,255,.55);box-shadow:0 24px 60px rgba(18,84,236,.25)}
+.ind-band-d .icard-img{border-color:rgba(255,255,255,.1)}
+.ind-band-d .icard-title{color:#fff}
+.ind-band-d .icard-body :is(p,span):not(.icard-figure):not(.icard-title){color:rgba(255,255,255,.72)}
+.ind-band-d .icard-figure{background:linear-gradient(90deg,#5B8CFF,#B9CCFF);-webkit-background-clip:text;background-clip:text}
+.ind-band-d .ind-intro strong{color:#fff}

@@ -37,7 +37,7 @@ export default function AboutPage() {
   return (
     <div className="bg-white text-[#070B1E]">
       {/* Hero */}
-      <section className="relative overflow-hidden bg-white pt-28 pb-20 md:pt-36 md:pb-24">
+      <section className="inv inv-hero relative overflow-hidden bg-white pt-28 pb-20 md:pt-36 md:pb-24">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_30%_0%,rgba(18,84,236,0.07),transparent_55%)]" />
         <ContourBG tone="light" />
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
@@ -176,7 +176,7 @@ export default function AboutPage() {
       </section>
 
       {/* Culture gallery */}
-      <section className="relative overflow-hidden border-y border-slate-200 bg-white py-16 md:py-20">
+      <section className="inv relative overflow-hidden border-y border-slate-200 bg-white py-16 md:py-20">
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 md:px-14">
           <p className="uf-eyebrow text-cobalt">In the frame</p>
           <h2 className="mt-4 max-w-[18ch] font-sans text-[clamp(26px,3.2vw,40px)] font-extrabold tracking-tight text-[#070B1E]">

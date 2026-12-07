@@ -144,7 +144,7 @@ export default function BookCallPage() {
   return (
     <div className="bg-white text-[#070B1E]">
       {/* ─── 1. TOP SECTION: BOOKING INFO & FORM ─── */}
-      <section className="relative overflow-hidden border-b border-slate-200 bg-[#F4F7FC] pt-28 pb-20 md:pt-36 md:pb-28">
+      <section className="inv inv-hero relative overflow-hidden border-b border-slate-200 bg-[#F4F7FC] pt-28 pb-20 md:pt-36 md:pb-28">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(18,84,236,0.07),transparent_65%)]" />
         <ContourBG tone="light" />
 

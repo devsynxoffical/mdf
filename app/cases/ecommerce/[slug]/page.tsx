@@ -68,7 +68,7 @@ export default function EcomCasePage({ params }: Props) {
     .slice(0, 3);
 
   return (
-    <main className="min-h-screen bg-white pt-24 text-[#070B1E]">
+    <main className="min-h-screen overflow-x-clip bg-white text-[#070B1E]">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -93,6 +93,7 @@ export default function EcomCasePage({ params }: Props) {
       />
 
       <article className="mx-auto max-w-[1180px] px-4 pb-20 sm:px-6">
+        <div className="inv inv-hero inv-bleed pb-14 pt-28 md:pb-16 md:pt-32">
         <nav aria-label="Breadcrumb" className="mb-8 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">
           <Link href="/" className="hover:text-[#1254EC]">Home</Link> <span className="text-slate-400">/</span>{" "}
           <Link href="/cases" className="hover:text-[#1254EC]">Case Studies</Link> <span className="text-slate-400">/</span>{" "}
@@ -187,6 +188,7 @@ export default function EcomCasePage({ params }: Props) {
               </div>
             </section>
           </div>
+        </div>
         </div>
 
         {related.length > 0 && (
