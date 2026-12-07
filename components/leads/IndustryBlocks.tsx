@@ -4,16 +4,18 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 /** Section wrapper with eyebrow + heading, used on industry pages. */
-export function Band({ id, eyebrow, title, intro, children, tone = "a" }: { id: string; eyebrow: string; title: string; intro?: string; children: ReactNode; tone?: "a" | "b" }) {
+export function Band({ id, eyebrow, title, intro, children, tone = "a" }: { id: string; eyebrow: string; title: string; intro?: string; children: ReactNode; tone?: "a" | "b" | "d" }) {
   return (
     <section id={id} className={`ind-band ind-band-${tone}`} aria-labelledby={`${id}-h`}>
       <div className="ind-wrap">
-        <p className="uf-eyebrow text-[#1254EC]">{eyebrow}</p>
-        <h2 id={`${id}-h`} className="ind-h2">
-          {title}
-        </h2>
-        {intro && <p className="ind-intro"><RichText text={intro} /></p>}
-        <div className="mt-10">{children}</div>
+        <div data-rv>
+          <p className="uf-eyebrow text-[#1254EC]">{eyebrow}</p>
+          <h2 id={`${id}-h`} className="ind-h2">
+            {title}
+          </h2>
+          {intro && <p className="ind-intro"><RichText text={intro} /></p>}
+        </div>
+        <div className="mt-10" data-rv>{children}</div>
       </div>
     </section>
   );

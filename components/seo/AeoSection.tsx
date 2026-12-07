@@ -47,7 +47,7 @@ export default function AeoSection({ path, variant = "band" }: { path: string; v
   return (
     <section className="ind-band ind-band-b" aria-labelledby="answer">
       <div className="ind-wrap">
-        <div className="max-w-[900px]">{inner}</div>
+        <div className="max-w-[900px]" data-rv>{inner}</div>
       </div>
     </section>
   );

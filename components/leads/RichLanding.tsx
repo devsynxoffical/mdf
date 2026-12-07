@@ -5,7 +5,9 @@ import ContourBG from "@/components/uf/ContourBG";
 import LeadForm from "@/components/leads/LeadForm";
 import LeadCalculator from "@/components/leads/LeadCalculator";
 import ProcessTabs from "@/components/leads/ProcessTabs";
-import ReceiptGallery from "@/components/leads/ReceiptGallery";
+import ReceiptGallery, { type Receipt } from "@/components/leads/ReceiptGallery";
+import LandingFx from "@/components/leads/LandingFx";
+import { WORK_PROOF } from "@/lib/workproof";
 import { Band, CompareTable, ProblemCards, Showcase, StickyLeadBar } from "@/components/leads/IndustryBlocks";
 import { ContentFaq, LinkCards } from "@/components/content/ContentShell";
 import RichText from "@/components/content/RichText";
@@ -35,6 +37,14 @@ export default function RichLanding({
 }) {
   const crumbs = [{ name: "Home", path: "/" }, parent, { name: d.name, path }];
   const label = serviceName.toLowerCase();
+  // Every page shows receipts: its own, or three from the published work proof.
+  const ownReceipts = d.receipts && d.receipts.length > 0;
+  const receipts: Receipt[] = ownReceipts
+    ? (d.receipts as Receipt[])
+    : WORK_PROOF.slice(0, 3).map((w) => ({ id: w.id, src: w.src, figure: w.metric, label: w.niche, detail: w.note, period: w.metricLabel, tag: w.tag }));
+  // Bands alternate dark and light after the dark hero and the light answer block.
+  let n = 0;
+  const tone = (): "a" | "d" => (n++ % 2 === 0 ? "d" : "a");
   return (
     <>
       <JsonLd
@@ -52,10 +62,13 @@ export default function RichLanding({
       <JsonLd data={faqJsonLd(d.faq)} />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
 
-      <div className="bg-white text-[#070B1E]">
+      <div className="rl2 bg-white text-[#070B1E]">
+        <LandingFx />
         <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
-          <ContourBG tone="light" />
+          <ContourBG tone="dark" />
           <div aria-hidden className="lt-hero-tint" />
+          <div aria-hidden className="rl2-orb rl2-orb-1" />
+          <div aria-hidden className="rl2-orb rl2-orb-2" />
           <div className="ind-wrap relative grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-14">
             <div>
               <nav aria-label="Breadcrumb" className="lt-crumbs mb-7">
@@ -71,16 +84,16 @@ export default function RichLanding({
                   <li aria-current="page">{d.name}</li>
                 </ol>
               </nav>
-              <p className="uf-eyebrow text-[#1254EC]">{d.eyebrow}</p>
-              <h1 className="mt-5 font-sans text-[clamp(34px,4.6vw,60px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-[#070B1E]">{d.h1}</h1>
-              <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-slate-600 md:text-[18.5px]">{d.intro}</p>
+              <p className="uf-eyebrow text-[#9DB7FF]">{d.eyebrow}</p>
+              <h1 className="mt-5 font-sans text-[clamp(34px,4.6vw,60px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-white">{d.h1}</h1>
+              <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-white/75 md:text-[18.5px]">{d.intro}</p>
               {d.introMore && (
-                <p className="mt-4 max-w-[620px] font-sans text-[17px] leading-[1.7] text-slate-600 md:text-[18.5px]">
-                  <strong className="text-[#070B1E]">{d.introMore.q}</strong> <RichText text={d.introMore.a} />
+                <p className="mt-4 max-w-[620px] font-sans text-[17px] leading-[1.7] text-white/75 md:text-[18.5px]">
+                  <strong className="text-white">{d.introMore.q}</strong> <RichText text={d.introMore.a} />
                 </p>
               )}
               <div className="mt-8 flex flex-wrap gap-3">
-                {d.receipts && d.receipts.length > 0 && <a href="#proof" className="mdf-ghost-btn">See the receipts ↓</a>}
+                <a href="#proof" className="mdf-ghost-btn">See the receipts ↓</a>
                 <a href="#system" className="mdf-ghost-btn">How it works ↓</a>
               </div>
               <dl className="lt-stats mt-10 grid-cols-2 sm:grid-cols-4">
@@ -99,15 +112,19 @@ export default function RichLanding({
 
         <AeoSection path={path} />
 
-        {d.receipts && d.receipts.length > 0 && (
-          <Band id="proof" eyebrow="Verified receipts" title={`Real results from client accounts`} intro={d.receiptsIntro}>
-            <ReceiptGallery receipts={d.receipts} />
-          </Band>
-        )}
+        <Band
+          id="proof"
+          tone={tone()}
+          eyebrow="Verified receipts"
+          title="Real results from client accounts"
+          intro={ownReceipts ? d.receiptsIntro : "Screenshots from client ad accounts and CRMs. Click any card to inspect it, or see all of them on the [work proof](/work-proof) page."}
+        >
+          <ReceiptGallery receipts={receipts} />
+        </Band>
 
         {d.caseResult && (
-          <section className="ind-band ind-band-a" aria-labelledby="case-h">
-            <div className="ind-wrap">
+          <section className={`ind-band ind-band-${tone()}`} aria-labelledby="case-h">
+            <div className="ind-wrap" data-rv>
               <div className="case-result">
                 <div>
                   <p className="uf-eyebrow text-[#1254EC]">{d.caseResult.eyebrow}</p>
@@ -132,11 +149,11 @@ export default function RichLanding({
           </section>
         )}
 
-        <Band id="problems" tone="b" eyebrow="Why it usually fails" title={d.problemsTitle ?? `Why most ${d.keyword} disappoints`}>
+        <Band id="problems" tone={tone()} eyebrow="Why it usually fails" title={d.problemsTitle ?? `Why most ${d.keyword} disappoints`}>
           <ProblemCards items={d.problems} />
         </Band>
 
-        <Band id="system" eyebrow="The system" title={`How we deliver ${label}`} intro="Built and run as one system. Click through each step.">
+        <Band id="system" tone={tone()} eyebrow="The system" title={`How we deliver ${label}`} intro="Built and run as one system. Click through each step.">
           <ProcessTabs steps={d.steps} />
           {d.extra && (
             <div className="content-prose mt-12 max-w-[880px]">
@@ -153,28 +170,28 @@ export default function RichLanding({
         </Band>
 
         {d.showcase && (
-          <Band id="funnel" tone="b" eyebrow="Built by us" title="What it looks like">
+          <Band id="funnel" tone={tone()} eyebrow="Built by us" title="What it looks like">
             <Showcase {...d.showcase} />
           </Band>
         )}
 
-        <Band id="calculator" eyebrow="Interactive" title="Estimate your monthly pipeline" intro="Move the sliders to match your business. Every result is calculated from your inputs.">
+        <Band id="calculator" tone={tone()} eyebrow="Interactive" title="Estimate your monthly pipeline" intro="Move the sliders to match your business. Every result is calculated from your inputs.">
           <LeadCalculator {...d.calculator} />
         </Band>
 
         {d.comparison && (
-          <Band id="compare" tone="b" eyebrow="Compare" title={d.comparison.heading} intro={d.comparison.intro}>
+          <Band id="compare" tone={tone()} eyebrow="Compare" title={d.comparison.heading} intro={d.comparison.intro}>
             <CompareTable columns={d.comparison.columns} rows={d.comparison.rows} />
           </Band>
         )}
 
-        <Band id="faq-band" eyebrow="FAQ" title={`${serviceName} questions`}>
+        <Band id="faq-band" tone={tone()} eyebrow="FAQ" title={`${serviceName} questions`}>
           <div className="content-prose max-w-[880px]">
             <ContentFaq items={d.faq} id="faq" bare />
           </div>
         </Band>
 
-        <Band id="related-band" tone="b" eyebrow="Keep exploring" title="Related services, industries and proof">
+        <Band id="related-band" tone={tone()} eyebrow="Keep exploring" title="Related services, industries and proof">
           <div className="content-prose">
             <LinkCards items={related.map((h) => pageCard(h))} />
           </div>
