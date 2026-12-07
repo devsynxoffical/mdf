@@ -31,7 +31,7 @@ export default function CasesPage() {
       <MDFCaseStudiesHub standalone />
 
       {/* Full case-study breakdowns */}
-      <section className="bg-white">
+      <section className="inv bg-white">
         <div className="mx-auto max-w-[1100px] px-4 py-20 sm:px-6 md:px-14 md:py-24">
         <p className="uf-eyebrow text-[#1254EC]">Full case studies</p>
         <h2 className="mt-4 font-sans text-[clamp(26px,3.4vw,40px)] font-extrabold tracking-tight text-[#070B1E]">

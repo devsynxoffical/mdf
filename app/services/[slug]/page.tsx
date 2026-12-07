@@ -4,7 +4,6 @@ import Link from "next/link";
 import { ContentFaq, FeatureGrid, LinkCards } from "@/components/content/ContentShell";
 import ContourBG from "@/components/uf/ContourBG";
 import LeadForm from "@/components/leads/LeadForm";
-import LandingFx from "@/components/leads/LandingFx";
 import ReceiptGallery, { type Receipt } from "@/components/leads/ReceiptGallery";
 import { Band, CompareTable, StickyLeadBar } from "@/components/leads/IndustryBlocks";
 import { WORK_PROOF } from "@/lib/workproof";
@@ -70,7 +69,6 @@ export default function ServicePage({ params }: Props) {
       <JsonLd data={faqJsonLd(s.faq)} />
       <JsonLd data={breadcrumbJsonLd(crumbs.map((c) => ({ name: c.name, path: c.href })))} />
       <div className="rl2 bg-white text-[#070B1E]">
-        <LandingFx />
         <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
           <ContourBG tone="dark" />
           <div aria-hidden className="lt-hero-tint" />

@@ -879,3 +879,38 @@ body {
 .mnav[data-theme="dark"] .mnav-panel button{color:#fff}
 .mnav[data-theme="dark"] .mnav-panel button:hover{background:rgba(255,255,255,.06)}
 .mnav[data-theme="dark"] .mnav-panel .bg-\[\#1254EC\]{color:#fff}
+
+/* ==========================================================================
+   .inv: turns a light Tailwind section into a dark brand band.
+   Anything inside .lite keeps its light styling (forms, screenshots).
+   ========================================================================== */
+.inv{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(90% 70% at 100% 0%,rgba(18,84,236,.24),transparent 60%),#050816 !important;color:#fff;border-color:rgba(255,255,255,.08) !important}
+.inv::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(520px circle at var(--mx,-999px) var(--my,-999px),rgba(91,140,255,.14),transparent 60%)}
+.inv.inv-hero{background:radial-gradient(120% 90% at 85% 0%,#12307F 0%,rgba(18,48,127,0) 55%),linear-gradient(180deg,#050816 0%,#070B1E 100%) !important}
+.inv.inv-hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 30% 20%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse at 30% 20%,#000 0%,transparent 70%)}
+.inv :is(.text-\[\#070B1E\],.text-slate-900,.text-slate-800,.text-black,.text-\[\#1E293B\],.text-\[\#334155\]):not(.lite,.lite *){color:#fff}
+.inv .text-slate-700:not(.lite,.lite *){color:rgba(255,255,255,.86)}
+.inv :is(.text-slate-600,.text-slate-500):not(.lite,.lite *){color:rgba(255,255,255,.7)}
+.inv :is(.text-slate-400,.text-slate-300):not(.lite,.lite *){color:rgba(255,255,255,.5)}
+.inv :is(.text-\[\#1254EC\],.text-\[\#0B3BB3\]):not(.lite,.lite *){color:#9DB7FF}
+.inv :is(.bg-white,.bg-\[\#F8FAFC\],.bg-\[\#F4F7FC\],.bg-\[\#F3F7FF\],.bg-\[\#F3F7FD\],.bg-\[\#F1F5F9\]):not(.lite,.lite *){background:linear-gradient(160deg,#0F1A3D 0%,#0A1029 100%)}
+.inv .bg-\[\#EEF4FF\]:not(.lite,.lite *){background:rgba(91,140,255,.14)}
+.inv :is(.border-slate-200,.border-slate-100,.border-slate-300):not(.lite,.lite *){border-color:rgba(255,255,255,.1)}
+.inv :is(.border-\[\#1254EC40\],.border-\[\#1254EC33\],.border-\[\#1254EC26\],.border-\[\#1254EC59\]):not(.lite,.lite *){border-color:rgba(91,140,255,.4)}
+.inv .bg-\[\#1254EC\]:not(.lite,.lite *){color:#fff}
+.inv .mdf-ghost-btn:not(.lite *){border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;box-shadow:none}
+.inv .mdf-ghost-btn:not(.lite *):hover{border-color:#5B8CFF;background:rgba(91,140,255,.16);color:#fff}
+.inv .uf-eyebrow:not(.lite *){color:#9DB7FF !important}
+.inv .rt-link:not(.lite *){color:#9DB7FF}
+.inv .lite{color:#070B1E}
+.inv :is(.hover\:bg-white,.hover\:bg-\[\#F4F7FC\],.hover\:bg-\[\#F8FAFC\]):not(.lite,.lite *):hover{background:linear-gradient(160deg,#13225A 0%,#0A1029 100%)}
+.inv .bg-clip-text.text-transparent:not(.lite *){background-image:linear-gradient(90deg,#5B8CFF,#B9CCFF)}
+.inv.inv-bleed{overflow:visible;background:#060A1C !important;box-shadow:0 0 0 100vmax #060A1C;clip-path:inset(0 -100vmax)}
+.inv.inv-bleed::after{display:none}
+.inv :is(.text-cobalt,.text-emerald-700):not(.lite *){color:#9DB7FF}
+.inv .mdf-btn-primary{box-shadow:0 12px 30px rgba(18,84,236,.45)}
+.inv .mdf-case-title{color:#fff}
+.inv .mdf-case-title .it{color:#9DB7FF}
+.inv .mdf-case-desc{color:rgba(255,255,255,.72)}
+.inv .mdf-case-tag{color:#9DB7FF;background:rgba(91,140,255,.14)}
+.inv .mdf-case-header{margin-bottom:0}

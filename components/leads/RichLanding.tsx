@@ -6,7 +6,6 @@ import LeadForm from "@/components/leads/LeadForm";
 import LeadCalculator from "@/components/leads/LeadCalculator";
 import ProcessTabs from "@/components/leads/ProcessTabs";
 import ReceiptGallery, { type Receipt } from "@/components/leads/ReceiptGallery";
-import LandingFx from "@/components/leads/LandingFx";
 import { WORK_PROOF } from "@/lib/workproof";
 import { Band, CompareTable, ProblemCards, Showcase, StickyLeadBar } from "@/components/leads/IndustryBlocks";
 import { ContentFaq, LinkCards } from "@/components/content/ContentShell";
@@ -63,7 +62,6 @@ export default function RichLanding({
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
 
       <div className="rl2 bg-white text-[#070B1E]">
-        <LandingFx />
         <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
           <ContourBG tone="dark" />
           <div aria-hidden className="lt-hero-tint" />

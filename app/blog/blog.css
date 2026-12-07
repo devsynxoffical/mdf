@@ -106,3 +106,9 @@
   .blog-light .content-prose{font-size:17px}
   .blog-light .answer-box{font-size:17px}
 }
+
+/* dark hero (site-wide header style) */
+.blog-light .lt-hero h1,.blog-light .lt-hero .text-white:not(a){color:#fff}
+.blog-light .lt-hero nav[aria-label="Breadcrumb"]{color:rgba(255,255,255,.55)}
+.blog-light .lt-hero nav[aria-label="Breadcrumb"] a:hover{color:#fff}
+.blog-light .lt-hero nav[aria-label="Breadcrumb"] [aria-current="page"]{color:rgba(255,255,255,.8)}

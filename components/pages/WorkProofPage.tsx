@@ -321,7 +321,7 @@ export default function WorkProofPage() {
   return (
     <div className="bg-white text-[#070B1E]">
       {/* ─── 1. HERO SECTION ─── */}
-      <section className="relative overflow-hidden bg-white pt-32 pb-20 md:pt-40 md:pb-28 border-b border-slate-200">
+      <section className="inv inv-hero relative overflow-hidden bg-white pt-32 pb-20 md:pt-40 md:pb-28 border-b border-slate-200">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(18,84,236,0.07),transparent_65%)]" />
 
         <div className="relative mx-auto max-w-[1240px] px-4 sm:px-6 md:px-10 lg:px-14">
@@ -566,7 +566,7 @@ export default function WorkProofPage() {
       </section>
 
       {/* ─── 3. SECTION 2: TESTIMONIALS NEXT (HOMEPAGE BENTO STYLE) ─── */}
-      <section id="testimonials" className="relative bg-white py-16 sm:py-24 border-b border-slate-200">
+      <section id="testimonials" className="inv relative bg-white py-16 sm:py-24 border-b border-slate-200">
         <div className="relative mx-auto max-w-[1280px] px-4 sm:px-6 md:px-10 lg:px-12">
           {/* Section Header */}
           <div className="max-w-[760px]">

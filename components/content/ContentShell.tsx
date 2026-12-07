@@ -33,12 +33,14 @@ export default function ContentShell({
   children: ReactNode;
 }) {
   return (
-    <div className="bg-white text-[#070B1E]">
+    <div className="rl2 bg-white text-[#070B1E]">
       {/* Hero */}
       <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
-        <ContourBG tone="light" />
+        <ContourBG tone="dark" />
         <div aria-hidden className="lt-hero-tint" />
-        <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 md:px-10">
+        <div aria-hidden className="rl2-orb rl2-orb-1" />
+        <div aria-hidden className="rl2-orb rl2-orb-2" />
+        <div className="relative z-[1] mx-auto max-w-[1200px] px-4 sm:px-6 md:px-10">
           <nav aria-label="Breadcrumb" className="lt-crumbs mb-7">
             <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
               {crumbs.map((c, i) => (
@@ -57,13 +59,13 @@ export default function ContentShell({
               ))}
             </ol>
           </nav>
-          <p className="uf-eyebrow text-[#1254EC]">{eyebrow}</p>
-          <h1 className="mt-5 max-w-[920px] font-sans text-[clamp(34px,5vw,64px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-[#070B1E]">
+          <p className="uf-eyebrow text-[#9DB7FF]">{eyebrow}</p>
+          <h1 className="mt-5 max-w-[920px] font-sans text-[clamp(34px,5vw,64px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-white">
             {title}
           </h1>
-          {meta && <div className="mt-5 font-sans text-[13.5px] text-slate-500">{meta}</div>}
+          {meta && <div className="mt-5 font-sans text-[13.5px] text-white/60">{meta}</div>}
           {intro && (
-            <div className="mt-6 max-w-[760px] font-sans text-[17px] leading-[1.7] text-slate-600 md:text-[19px]">{intro}</div>
+            <div className="mt-6 max-w-[760px] font-sans text-[17px] leading-[1.7] text-white/75 md:text-[19px]">{intro}</div>
           )}
           {actions && <div className="mt-9 flex flex-wrap items-center gap-3">{actions}</div>}
           {stats && stats.length > 0 && (

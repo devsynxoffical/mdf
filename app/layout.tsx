@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import ScrollProvider from "@/components/providers/ScrollProvider";
 import MinimalNav from "@/components/MinimalNav";
+import LandingFx from "@/components/leads/LandingFx";
 import Grain from "@/components/uf/Grain";
 import SoundToggle from "@/components/audio/SoundToggle";
 import JsonLd from "@/components/seo/JsonLd";
@@ -149,6 +150,7 @@ export default function RootLayout({
         <ScrollProvider>
           <Grain />
           <MinimalNav />
+          <LandingFx />
           <main className="relative">{children}</main>
           <SoundToggle />
         </ScrollProvider>
