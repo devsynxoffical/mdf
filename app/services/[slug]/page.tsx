@@ -1,14 +1,19 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ContentShell, { Callout, ContentFaq, FeatureGrid, HeroActions, LinkCards, SectionHeading } from "@/components/content/ContentShell";
+import Link from "next/link";
+import { ContentFaq, FeatureGrid, LinkCards } from "@/components/content/ContentShell";
+import ContourBG from "@/components/uf/ContourBG";
+import LeadForm from "@/components/leads/LeadForm";
+import LandingFx from "@/components/leads/LandingFx";
+import ReceiptGallery, { type Receipt } from "@/components/leads/ReceiptGallery";
+import { Band, CompareTable, StickyLeadBar } from "@/components/leads/IndustryBlocks";
+import { WORK_PROOF } from "@/lib/workproof";
 import RichText, { slugId } from "@/components/content/RichText";
 import AeoSection from "@/components/seo/AeoSection";
-import { AEO } from "@/lib/aeo";
 import JsonLd from "@/components/seo/JsonLd";
 import UFFooter from "@/components/uf/UFFooter";
 import { SERVICE_PAGES, getServiceBySlug } from "@/lib/services";
 import { pageCard } from "@/lib/pageCards";
-import LeadSection from "@/components/leads/LeadSection";
 import RichLanding from "@/components/leads/RichLanding";
 import { SERVICE_LANDINGS, getServiceLanding } from "@/lib/serviceLandings";
 import { SITE_URL, absoluteUrl, breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
@@ -42,13 +47,9 @@ export default function ServicePage({ params }: Props) {
     { name: "Services", href: "/services" },
     { name: s.name, href: path },
   ];
-  const toc = [
-    ...(AEO[path] ? [{ id: "answer", label: "Short answer" }] : []),
-    ...s.sections.map((sec) => ({ id: slugId(sec.heading), label: sec.heading })),
-    ...(s.comparison ? [{ id: slugId(s.comparison.heading), label: s.comparison.heading }] : []),
-    { id: "faq", label: "FAQ" },
-    { id: "related", label: "Related" },
-  ];
+  const receipts: Receipt[] = WORK_PROOF.slice(0, 3).map((w) => ({ id: w.id, src: w.src, figure: w.metric, label: w.niche, detail: w.note, period: w.metricLabel, tag: w.tag }));
+  let n = 0;
+  const tone = (): "a" | "d" => (n++ % 2 === 0 ? "d" : "a");
   const otherServices = [...SERVICE_LANDINGS.map((o) => ({ slug: o.slug })), ...SERVICE_PAGES].filter((o) => o.slug !== s.slug).map((o) => `/services/${o.slug}`);
   const relatedHrefs = Array.from(new Set([...s.related.map((r) => r.href), ...otherServices])).slice(0, 6);
 
@@ -68,87 +69,109 @@ export default function ServicePage({ params }: Props) {
       />
       <JsonLd data={faqJsonLd(s.faq)} />
       <JsonLd data={breadcrumbJsonLd(crumbs.map((c) => ({ name: c.name, path: c.href })))} />
-      <ContentShell
-        eyebrow={s.eyebrow}
-        title={s.h1}
-        intro={s.intro}
-        crumbs={crumbs}
-        stats={s.stats}
-        toc={toc}
-        actions={<HeroActions secondaryHref="/work-proof" secondaryLabel="See verified results" />}
-      >
-        <AeoSection path={path} variant="prose" />
-
-        {s.sections.map((sec) => {
-          const id = slugId(sec.heading);
-          const body = sec.body.map((p) => (
-            <p key={p.slice(0, 40)}>
-              <RichText text={p} />
-            </p>
-          ));
-          return (
-            <section key={sec.heading}>
-              <SectionHeading id={id}>{sec.heading}</SectionHeading>
-              {sec.kind === "proof" ? (
-                <Callout label="Proof from real client accounts">
-                  {body}
-                  {sec.bullets && (
-                    <ul>
-                      {sec.bullets.map((b) => (
-                        <li key={b}>{b}</li>
-                      ))}
-                    </ul>
-                  )}
-                </Callout>
-              ) : (
-                <>
-                  {body}
-                  {sec.bullets && <FeatureGrid items={sec.bullets} />}
-                </>
+      <div className="rl2 bg-white text-[#070B1E]">
+        <LandingFx />
+        <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
+          <ContourBG tone="dark" />
+          <div aria-hidden className="lt-hero-tint" />
+          <div aria-hidden className="rl2-orb rl2-orb-1" />
+          <div aria-hidden className="rl2-orb rl2-orb-2" />
+          <div className="ind-wrap relative grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-14">
+            <div>
+              <nav aria-label="Breadcrumb" className="lt-crumbs mb-7">
+                <ol className="flex flex-wrap items-center gap-2">
+                  <li><Link href="/">Home</Link></li>
+                  <li className="sep">/</li>
+                  <li><Link href="/services">Services</Link></li>
+                  <li className="sep">/</li>
+                  <li aria-current="page">{s.name}</li>
+                </ol>
+              </nav>
+              <p className="uf-eyebrow text-[#9DB7FF]">{s.eyebrow}</p>
+              <h1 className="mt-5 font-sans text-[clamp(34px,4.6vw,60px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-white">{s.h1}</h1>
+              <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-white/75 md:text-[18.5px]">{s.intro}</p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="#proof" className="mdf-ghost-btn">See the receipts ↓</a>
+                <a href={`#${slugId(s.sections[0].heading)}`} className="mdf-ghost-btn">How it works ↓</a>
+              </div>
+              {s.stats && s.stats.length > 0 && (
+                <dl className="lt-stats mt-10 grid-cols-2 sm:grid-cols-4">
+                  {s.stats.map((st) => (
+                    <div key={st.label} className="p-4">
+                      <dt className="sr-only">{st.label}</dt>
+                      <dd className="lt-stat-value text-[22px]">{st.value}</dd>
+                      <dd className="lt-stat-label !text-[10px]">{st.label}</dd>
+                    </div>
+                  ))}
+                </dl>
               )}
-            </section>
-          );
-        })}
+            </div>
+            <LeadForm source={path} industry={s.name} heading="Get your free plan" />
+          </div>
+        </header>
+
+        <AeoSection path={path} />
+
+        <Band
+          id="proof"
+          tone={tone()}
+          eyebrow="Verified receipts"
+          title="Real results from client accounts"
+          intro="Screenshots from client ad accounts and CRMs. Click any card to inspect it, or see all of them on the [work proof](/work-proof) page."
+        >
+          <ReceiptGallery receipts={receipts} />
+        </Band>
+
+        {s.sections.map((sec) => (
+          <Band key={sec.heading} id={slugId(sec.heading)} tone={tone()} eyebrow={sec.kind === "proof" ? "Proof from real client accounts" : s.name} title={sec.heading}>
+            <div className="content-prose max-w-[880px]">
+              {sec.body.map((p) => (
+                <p key={p.slice(0, 40)}>
+                  <RichText text={p} />
+                </p>
+              ))}
+            </div>
+            {sec.bullets && (
+              <div className="content-prose mt-6">
+                <FeatureGrid items={sec.bullets} />
+              </div>
+            )}
+          </Band>
+        ))}
 
         {s.comparison && (
-          <section>
-            <SectionHeading id={slugId(s.comparison.heading)}>{s.comparison.heading}</SectionHeading>
-            {s.comparison.intro && <p>{s.comparison.intro}</p>}
-            <div className="content-table">
-              <table>
-                <thead>
-                  <tr>
-                    {s.comparison.columns.map((c, i) => (
-                      <th key={i} scope="col">
-                        {c}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {s.comparison.rows.map((r) => (
-                    <tr key={r[0]}>
-                      <th scope="row">{r[0]}</th>
-                      <td>{r[1]}</td>
-                      <td>{r[2]}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
+          <Band id={slugId(s.comparison.heading)} tone={tone()} eyebrow="Compare" title={s.comparison.heading} intro={s.comparison.intro}>
+            <CompareTable columns={s.comparison.columns} rows={s.comparison.rows} />
+          </Band>
         )}
 
-        <ContentFaq items={s.faq} />
+        <Band id="faq-band" tone={tone()} eyebrow="FAQ" title={`${s.name} questions`}>
+          <div className="content-prose max-w-[880px]">
+            <ContentFaq items={s.faq} id="faq" bare />
+          </div>
+        </Band>
 
-        <LinkCards id="related" heading="Related services, guides and proof" items={relatedHrefs.map((h) => pageCard(h))} />
+        <Band id="related" tone={tone()} eyebrow="Keep exploring" title="Related services, guides and proof">
+          <div className="content-prose">
+            <LinkCards items={relatedHrefs.map((h) => pageCard(h))} />
+          </div>
+        </Band>
 
-        <LeadSection
-          source={path}
-          heading="Ready to have this built for your offer?"
-          body="Send a few details and we will reply with what we would build, how long it takes and what it should cost."
-        />
-      </ContentShell>
+        <section className="ind-band ind-band-final" aria-labelledby="final-h">
+          <div className="ind-wrap grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_440px]">
+            <div>
+              <p className="uf-eyebrow text-[#1254EC]">Next step</p>
+              <h2 id="final-h" className="ind-h2">Ready to have this built for your offer?</h2>
+              <p className="ind-intro">Send a few details and we will reply with what we would build, how long it takes and what it should cost.</p>
+              <p className="mt-5 font-sans text-[14.5px] text-slate-500">
+                Prefer a call? <Link href="/book" className="rt-link">Book a 15 to 20 minute strategy session</Link>.
+              </p>
+            </div>
+            <LeadForm id="lead-bottom" source={`${path}#bottom`} industry={s.name} heading="Get your free plan" compact />
+          </div>
+        </section>
+      </div>
+      <StickyLeadBar label="Get my free plan" />
       <UFFooter />
     </>
   );
