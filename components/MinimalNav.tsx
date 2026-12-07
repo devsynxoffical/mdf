@@ -79,7 +79,7 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
     );
   if (id === "services")
     return (
-      <div className={compact ? "grid gap-4" : "grid gap-6 lg:grid-cols-[1.25fr_1fr_0.8fr]"}>
+      <div className={compact ? "grid gap-4" : "grid gap-6 lg:grid-cols-[1.5fr_1fr]"}>
         {NAV_SERVICES.map((g) => (
           <div key={g.title}>
             <p className="px-3 font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#1254EC]">{g.title}</p>
@@ -95,20 +95,6 @@ function PanelContent({ id, compact = false }: { id: MenuId; compact?: boolean }
             </ul>
           </div>
         ))}
-        <a
-          href="/services#pricing"
-          className="group flex flex-col justify-between rounded-2xl border border-[#1254EC]/20 bg-[#EEF4FF] p-5 transition-all hover:border-[#1254EC]/50 hover:shadow-[0_8px_24px_rgba(18,84,236,0.12)]"
-        >
-          <span>
-            <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#1254EC]">Published pricing</span>
-            <span className="mt-3 block font-sans text-[13px] text-slate-500">Funnel packages from</span>
-            <span className="block font-sans text-[30px] font-extrabold leading-tight tracking-tight text-[#070B1E]">$1,497</span>
-            <span className="mt-1 block font-sans text-[13px] leading-snug text-slate-500">Design, copy, build, integrations and follow-up.</span>
-          </span>
-          <span className="mt-4 inline-flex items-center gap-1.5 font-sans text-[12px] font-semibold text-[#1254EC] group-hover:text-[#0B3BB3]">
-            See all services and prices <Arrow />
-          </span>
-        </a>
       </div>
     );
   if (id === "industries")
@@ -175,6 +161,7 @@ export default function MinimalNav() {
   const [open, setOpen] = useState<MenuId | null>(null);
   const [mobileOpen, setMobileOpen] = useState<MenuId | null>(null);
   const [scrolled, setScrolled] = useState(false);
+  const [dark, setDark] = useState(false);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const headerRef = useRef<HTMLElement>(null);
 
@@ -187,12 +174,55 @@ export default function MinimalNav() {
     closeTimer.current = setTimeout(() => setOpen(null), 140);
   }, []);
 
+  const pathname = usePathname();
+
+  // The header takes the theme of whatever section sits behind it.
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
-    onScroll();
+    const colourOf = (el: Element): [number, number, number] | null => {
+      const cs = getComputedStyle(el);
+      const pick = (str: string) => {
+        const m = str.match(/rgba?\(([^)]+)\)/g);
+        if (!m) return null;
+        for (const c of m) {
+          const v = c.replace(/rgba?\(|\)/g, "").split(/[,\s/]+/).filter(Boolean).map(Number);
+          if ((v[3] ?? 1) >= 0.6) return [v[0], v[1], v[2]] as [number, number, number];
+        }
+        return null;
+      };
+      return pick(cs.backgroundColor) ?? (cs.backgroundImage !== "none" ? pick(cs.backgroundImage) : null);
+    };
+    let raf = 0;
+    const measure = () => {
+      raf = 0;
+      setScrolled(window.scrollY > 12);
+      const h = headerRef.current;
+      if (!h) return;
+      const y = Math.min(window.innerHeight - 1, h.querySelector("div")!.getBoundingClientRect().bottom + 6);
+      let isDark = false;
+      for (const el of document.elementsFromPoint(window.innerWidth / 2, y)) {
+        if (h.contains(el)) continue;
+        const c = colourOf(el);
+        if (c) {
+          isDark = (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) / 255 < 0.4;
+          break;
+        }
+      }
+      setDark(isDark);
+    };
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(measure);
+    };
+    measure();
+    const t = setTimeout(measure, 600);
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+    window.addEventListener("resize", onScroll);
+    return () => {
+      clearTimeout(t);
+      if (raf) cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [pathname]);
 
   // Escape and outside clicks close the desktop menu.
   useEffect(() => {
@@ -225,18 +255,18 @@ export default function MinimalNav() {
     };
   }, [menuOpen]);
 
-  const pathname = usePathname();
-  /** White header everywhere, except over the dark 3D hero at the top of the homepage. */
-  const light = pathname !== "/" || scrolled || open !== null || menuOpen;
+  /** Dark header over dark sections, white over light ones. The homepage starts on its dark 3D hero. */
+  const light = !(dark || (pathname === "/" && !scrolled));
   const linkCls = `${linkBase} ${light ? "text-slate-700 hover:text-[#1254EC]" : "text-slate-200 hover:text-white"}`;
 
   return (
     <header
       ref={headerRef}
-      className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
+      data-theme={light ? "light" : "dark"}
+      className={`mnav fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
         light
           ? "border-slate-200 bg-white/95 shadow-[0_1px_12px_rgba(15,23,42,0.06)] backdrop-blur-xl"
-          : "border-white/[0.06] bg-black/30 backdrop-blur-md"
+          : "border-white/[0.08] bg-[#050816]/80 shadow-[0_1px_20px_rgba(0,0,0,0.35)] backdrop-blur-xl"
       }`}
       onMouseLeave={scheduleClose}
     >
@@ -340,7 +370,7 @@ export default function MinimalNav() {
           key={id}
           id={`menu-${id}`}
           onMouseEnter={() => openMenu(id)}
-          className={`absolute inset-x-0 top-full hidden border-b border-slate-200 bg-white shadow-[0_24px_60px_rgba(15,23,42,0.12)] transition-[opacity,transform,visibility] duration-200 lg:block ${
+          className={`mnav-panel absolute inset-x-0 top-full hidden border-b border-slate-200 bg-white shadow-[0_24px_60px_rgba(15,23,42,0.12)] transition-[opacity,transform,visibility] duration-200 lg:block ${
             open === id ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"
           }`}
         >
@@ -353,7 +383,7 @@ export default function MinimalNav() {
       {/* Mobile drawer */}
       <div
         id="mobile-nav"
-        className={`overflow-y-auto border-t border-slate-200 bg-white transition-[max-height,opacity] duration-300 ease-out lg:hidden ${
+        className={`mnav-panel overflow-y-auto border-t border-slate-200 bg-white transition-[max-height,opacity] duration-300 ease-out lg:hidden ${
           menuOpen ? "max-h-[calc(100vh-72px)] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
