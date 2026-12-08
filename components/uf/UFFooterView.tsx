@@ -1,5 +1,6 @@
 "use client";
 
+import { COUNTRIES } from "@/lib/locations";
 import Link from "next/link";
 import { SITE, SOCIALS } from "@/lib/site";
 import SocialIcon from "@/components/SocialIcon";
@@ -168,6 +169,21 @@ export default function UFFooterView({ guides, proofCount }: { guides: FooterGui
                 </Link>
               </li>
             ))}
+          </ul>
+          <p className={`${colHead} mt-12`}>Locations</p>
+          <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2.5">
+            {COUNTRIES.map((c) => (
+              <li key={c.slug}>
+                <Link href={`/locations/${c.slug}`} className="font-sans text-[14px] text-slate-400 transition-colors hover:text-white">
+                  {c.name}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/locations" className="font-sans text-[14px] text-slate-400 transition-colors hover:text-white">
+                All locations
+              </Link>
+            </li>
           </ul>
         </div>
 
