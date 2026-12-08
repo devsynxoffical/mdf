@@ -18,7 +18,7 @@ export const SEO = {
   logo: "/images/mdf-logo-white-cropped.png",
   email: SITE.email,
   telephone: SITE.phone,
-  areaServed: ["United States", "United Kingdom", "Canada", "Australia"],
+  areaServed: ["United States", "United Kingdom", "Canada", "Australia", "Germany", "United Arab Emirates"],
   keywords: [
     "high-ticket sales funnel",
     "done-for-you funnel agency",
@@ -58,6 +58,7 @@ export const STATIC_ROUTES: { path: string; priority: number; changeFrequency: "
   { path: "/services", priority: 0.9, changeFrequency: "monthly" },
   { path: "/sales-funnel-agency", priority: 0.9, changeFrequency: "monthly" },
   { path: "/lead-generation", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/locations", priority: 0.8, changeFrequency: "monthly" },
   { path: "/work-proof", priority: 0.9, changeFrequency: "weekly" },
   { path: "/cases", priority: 0.9, changeFrequency: "weekly" },
   { path: "/cases/ecommerce", priority: 0.6, changeFrequency: "monthly" },

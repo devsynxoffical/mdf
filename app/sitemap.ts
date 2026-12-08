@@ -5,6 +5,7 @@ import { BLOG_POSTS } from "@/lib/blog";
 import { ACTIVE_INDUSTRIES as INDUSTRIES } from "@/lib/industries";
 import { SERVICE_LANDINGS } from "@/lib/serviceLandings";
 import { STATIC_ROUTES, absoluteUrl } from "@/lib/seo";
+import { COUNTRIES, countryPath, placePath } from "@/lib/locations";
 import { execSync } from "node:child_process";
 import { WORK_PROOF } from "@/lib/workproof";
 import { ECOM_CASES, ecomHref, ecomIndexable, workProofHref } from "@/lib/caseSlugs";
@@ -24,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const services = lastChange(["lib/services.ts"]);
   const landings = lastChange(["lib/serviceLandings.ts"]);
   const industries = lastChange(["lib/industries.ts"]);
+  const locations = lastChange(["lib/locations.ts"]);
   const cases = lastChange(["lib/cases.ts", "lib/caseSlugs.ts", "components/cases"]);
   return [
     ...STATIC_ROUTES.map((r) => ({
@@ -50,6 +52,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
+    ...COUNTRIES.flatMap((c) => [
+      { url: absoluteUrl(countryPath(c)), lastModified: locations, changeFrequency: "monthly" as const, priority: 0.8 },
+      ...c.places.map((p) => ({ url: absoluteUrl(placePath(c, p)), lastModified: locations, changeFrequency: "monthly" as const, priority: 0.7 })),
+    ]),
     ...BLOG_POSTS.map((p) => ({
       url: absoluteUrl(`/blog/${p.slug}`),
       lastModified: new Date(p.updated ?? p.published),

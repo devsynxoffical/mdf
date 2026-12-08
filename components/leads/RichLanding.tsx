@@ -26,6 +26,7 @@ export default function RichLanding({
   related,
   serviceName,
   formHeading,
+  areaServed,
 }: {
   d: Landing;
   path: string;
@@ -33,6 +34,7 @@ export default function RichLanding({
   related: string[];
   serviceName: string;
   formHeading: string;
+  areaServed?: string[];
 }) {
   const crumbs = [{ name: "Home", path: "/" }, parent, { name: d.name, path }];
   const label = serviceName.toLowerCase();
@@ -55,7 +57,7 @@ export default function RichLanding({
           description: d.metaDescription,
           url: absoluteUrl(path),
           provider: { "@id": `${SITE_URL}/#organization` },
-          areaServed: ["United States", "United Kingdom", "Canada", "Australia"],
+          areaServed: areaServed ?? ["United States", "United Kingdom", "Canada", "Australia"],
         }}
       />
       <JsonLd data={faqJsonLd(d.faq)} />
