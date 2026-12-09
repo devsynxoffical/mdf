@@ -40,12 +40,15 @@ export const NAV_SERVICES: { title: string; links: NavLink[] }[] = [
       { label: "Low Ticket Funnels", href: "/services/low-ticket-funnels", desc: "Offers that help pay for ads" },
       { label: "Sales Funnels for Coaches", href: "/services/sales-funnels-for-coaches", desc: "Webinar, VSL and application" },
       { label: "Landing Page Design", href: "/services/landing-page-design", desc: "Pages built for paid traffic" },
+      { label: "ClickFunnels Alternative", href: "/clickfunnels-alternative", desc: "A funnel built for you" },
     ],
   },
   {
     title: "Follow-up and automation",
     links: [
       { label: "Marketing Automation Agency", href: "/services/marketing-automation-agency", desc: "CRM, email and SMS follow-up" },
+      { label: "SMS Marketing for Small Business", href: "/sms-marketing", desc: "Text follow-up, registration and costs" },
+      { label: "Email Follow Up Automation", href: "/follow-up-automation", desc: "Sequences that book calls" },
       { label: "Missed Call Text Back", href: "/services/missed-call-text-back", desc: "A text within seconds" },
       { label: "AI Follow-Up Inside Your Funnel", href: "/services/ai-appointment-setter", desc: "Qualify and book new leads" },
       { label: "GoHighLevel Funnel Setup", href: "/services/gohighlevel-agency", desc: "Pipelines and workflows" },

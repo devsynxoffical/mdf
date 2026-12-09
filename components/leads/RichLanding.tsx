@@ -37,7 +37,7 @@ export default function RichLanding({
   areaServed?: string[];
 }) {
   const crumbs = [{ name: "Home", path: "/" }, parent, { name: d.name, path }];
-  const label = serviceName.toLowerCase();
+  const label = serviceName.toLowerCase().replace(/\bsms\b/g, "SMS").replace("clickfunnels", "ClickFunnels");
   // Every page shows receipts: its own, or three from the published work proof.
   const ownReceipts = d.receipts && d.receipts.length > 0;
   const receipts: Receipt[] = ownReceipts
@@ -153,6 +153,12 @@ export default function RichLanding({
           <ProblemCards items={d.problems} />
         </Band>
 
+        {d.regions && d.regions.length > 0 && (
+          <Band id="regions" tone={tone()} eyebrow="Regions and cities" title={`Local markets we build for in ${d.name}`} intro="The offer, the targeting and the follow-up change with the local market. These are the ones we plan for most often.">
+            <ProblemCards items={d.regions} />
+          </Band>
+        )}
+
         <Band id="system" tone={tone()} eyebrow="The system" title={`How we deliver ${label}`} intro="Built and run as one system. Click through each step.">
           <ProcessTabs steps={d.steps} />
           {d.extra && (
@@ -168,6 +174,50 @@ export default function RichLanding({
             </div>
           )}
         </Band>
+
+        {d.sections?.map((sec, i) => (
+          <Band key={sec.title} id={`section-${i + 1}`} tone={tone()} eyebrow={sec.eyebrow} title={sec.title}>
+            <div className="content-prose max-w-[880px]">
+              {sec.body.map((t) => (
+                <p key={t}>
+                  <RichText text={t} />
+                </p>
+              ))}
+              {sec.ordered && (
+                <ol>
+                  {sec.ordered.map((t) => (
+                    <li key={t}>
+                      <RichText text={t} />
+                    </li>
+                  ))}
+                </ol>
+              )}
+              {sec.items && (
+                <ul>
+                  {sec.items.map((t) => (
+                    <li key={t}>
+                      <RichText text={t} />
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+            {sec.table && (
+              <div className="mt-8">
+                <CompareTable columns={sec.table.columns} rows={sec.table.rows} />
+              </div>
+            )}
+            {sec.after && (
+              <div className="content-prose mt-8 max-w-[880px]">
+                {sec.after.map((t) => (
+                  <p key={t}>
+                    <RichText text={t} />
+                  </p>
+                ))}
+              </div>
+            )}
+          </Band>
+        ))}
 
         {d.showcase && (
           <Band id="funnel" tone={tone()} eyebrow="Built by us" title="What it looks like">

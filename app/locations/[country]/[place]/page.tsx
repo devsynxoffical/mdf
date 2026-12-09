@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import RichLanding from "@/components/leads/RichLanding";
-import { COUNTRIES, countryPath, getCountry, locationLanding, placePath } from "@/lib/locations";
+import { COUNTRIES, countryPath, getCountry, keepsOwnPage, locationLanding, placePath } from "@/lib/locations";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: { country: string; place: string } };
 
 export function generateStaticParams() {
-  return COUNTRIES.flatMap((c) => c.places.map((p) => ({ country: c.slug, place: p.slug })));
+  return COUNTRIES.flatMap((c) => c.places.filter(keepsOwnPage).map((p) => ({ country: c.slug, place: p.slug })));
 }
 
 const find = ({ country, place }: Props["params"]) => {
   const c = getCountry(country);
   const p = c?.places.find((x) => x.slug === place);
-  return c && p ? { c, p } : null;
+  return c && p && keepsOwnPage(p) ? { c, p } : null;
 };
 
 export function generateMetadata({ params }: Props): Metadata {
@@ -28,7 +28,7 @@ export default function PlacePage({ params }: Props) {
   if (!hit) notFound();
   const { c, p } = hit;
   const d = locationLanding(c, p);
-  const siblings = c.places.filter((x) => x.slug !== p.slug).slice(0, 3).map((x) => placePath(c, x));
+  const siblings = c.places.filter((x) => x.slug !== p.slug && keepsOwnPage(x)).slice(0, 3).map((x) => placePath(c, x));
   const related = [countryPath(c), ...siblings, "/locations", "/work-proof"];
   return (
     <RichLanding

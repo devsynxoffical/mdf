@@ -227,7 +227,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "Do you need 10DLC registration for a lead generation funnel?" },
       {
         type: "p",
-        text: "Yes, if the funnel texts leads in the US from a local number. Instant text replies, reminders and [missed call text back](/services/missed-call-text-back) all count as business texting. Register before launch, because a [lead generation funnel](/blog/what-is-a-lead-generation-funnel) that cannot text loses most of its speed advantage.",
+        text: "Yes, if the funnel texts leads in the US from a local number. Instant text replies, reminders and [missed call text back](/services/missed-call-text-back) all count as business texting, as does any [SMS marketing for small business](/sms-marketing). Register before launch, because a [lead generation funnel](/blog/what-is-a-lead-generation-funnel) that cannot text loses most of its speed advantage.",
       },
       { type: "h2", text: "A2P registration in GoHighLevel and other CRMs" },
       {
@@ -307,7 +307,7 @@ export const BLOG_POSTS: BlogPost[] = [
         items: [
           "Measure it: record the time of each enquiry and the time of first contact in your CRM.",
           "Send every lead source into one CRM so nothing waits in an inbox.",
-          "Trigger an instant SMS that starts a real conversation, not just an acknowledgement.",
+          "Trigger an instant SMS that starts a real conversation, not just an acknowledgement. Our [SMS marketing for small business](/sms-marketing) page covers registration, templates and costs.",
           "Use missed-call text back so a call you could not answer becomes a text conversation within seconds.",
           "Alert the right person immediately and set a target response time.",
           "Use an [AI appointment setter](/services/ai-appointment-setter) to qualify and book leads that arrive when nobody is available.",
@@ -506,7 +506,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "That is what our [done-for-you sales funnels](/services/done-for-you-sales-funnels) include, usually built in GoHighLevel or ClickFunnels.",
+        text: "That is what our [done-for-you sales funnels](/services/done-for-you-sales-funnels) include, usually built in GoHighLevel or ClickFunnels. If you are comparing tools, see our [ClickFunnels alternative](/clickfunnels-alternative) page.",
       },
       { type: "h2", text: "Funnel builder software vs. a funnel agency" },
       {
@@ -849,7 +849,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "One offer for one audience, explained on the first screen.",
           "One action per page: buy, book or apply.",
           "Proof placed where the buyer hesitates.",
-          "Follow-up within seconds by text and email.",
+          "Follow-up within seconds by text and email, built as [email follow up automation](/follow-up-automation).",
           "Tracking on every step, so the weakest step gets fixed first.",
         ],
       },

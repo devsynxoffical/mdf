@@ -5,10 +5,8 @@ import { BLOG_POSTS } from "@/lib/blog";
 import { ACTIVE_INDUSTRIES as INDUSTRIES } from "@/lib/industries";
 import { SERVICE_LANDINGS } from "@/lib/serviceLandings";
 import { STATIC_ROUTES, absoluteUrl } from "@/lib/seo";
-import { COUNTRIES, countryPath, placePath } from "@/lib/locations";
+import { COUNTRIES, countryPath, keepsOwnPage, placePath } from "@/lib/locations";
 import { execSync } from "node:child_process";
-import { WORK_PROOF } from "@/lib/workproof";
-import { ECOM_CASES, ecomHref, ecomIndexable, workProofHref } from "@/lib/caseSlugs";
 
 /** Last real change of the page's source files (git), so lastmod is honest instead of the build time. */
 function lastChange(files: string[]): Date {
@@ -54,7 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...COUNTRIES.flatMap((c) => [
       { url: absoluteUrl(countryPath(c)), lastModified: locations, changeFrequency: "monthly" as const, priority: 0.8 },
-      ...c.places.map((p) => ({ url: absoluteUrl(placePath(c, p)), lastModified: locations, changeFrequency: "monthly" as const, priority: 0.7 })),
+      ...c.places.filter(keepsOwnPage).map((p) => ({ url: absoluteUrl(placePath(c, p)), lastModified: locations, changeFrequency: "monthly" as const, priority: 0.7 })),
     ]),
     ...BLOG_POSTS.map((p) => ({
       url: absoluteUrl(`/blog/${p.slug}`),
@@ -67,18 +65,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: cases,
       changeFrequency: "monthly" as const,
       priority: 0.8,
-    })),
-    ...WORK_PROOF.map((w) => ({
-      url: absoluteUrl(workProofHref(w)),
-      lastModified: cases,
-      changeFrequency: "yearly" as const,
-      priority: 0.6,
-    })),
-    ...ECOM_CASES.filter(ecomIndexable).map((c) => ({
-      url: absoluteUrl(ecomHref(c)),
-      lastModified: cases,
-      changeFrequency: "yearly" as const,
-      priority: 0.5,
     })),
   ];
 }

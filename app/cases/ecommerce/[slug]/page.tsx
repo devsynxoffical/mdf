@@ -37,16 +37,17 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: Props): Metadata {
   const c = getEcomBySlug(params.slug);
-  if (!c) return { title: "eCommerce Case Study | MDF™" };
+  if (!c) return { title: "eCommerce Case Study | MDF" };
   const head = ecomHeadline(c);
   const body = ecomBody(c).join(" ");
   const description = `${c.nic} case study. ${body || head}`.slice(0, 158).replace(/\s+\S*$/, "") + "...";
   const meta = pageMetadata({
     path: ecomHref(c),
-    title: `${shortTitle(head)} | Ecom Case | MDF™`,
+    title: `${shortTitle(head)} | Ecom Case | MDF`,
     description,
   });
-  return ecomIndexable(c) ? meta : { ...meta, robots: { index: false, follow: true } };
+  // Single posts are short and similar: they stay for visitors, the library page is the one in search (SEO fix plan, 9 Dec 2026).
+  return { ...meta, robots: { index: false, follow: true } };
 }
 
 export default function EcomCasePage({ params }: Props) {

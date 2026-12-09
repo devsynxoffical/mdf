@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Page not found | MDF™",
+  title: "Page not found | MDF",
   robots: { index: false, follow: true },
 };
 

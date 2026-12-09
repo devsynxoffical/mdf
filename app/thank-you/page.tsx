@@ -8,7 +8,7 @@ import UFFooter from "@/components/uf/UFFooter";
 export const metadata: Metadata = {
   ...pageMetadata({
     path: "/thank-you",
-    title: "Thank You | Million Dollar Funnel™",
+    title: "Thank You | Million Dollar Funnel",
     description: "Thanks for getting in touch with Million Dollar Funnel™. We will reply by email, usually within one business day.",
   }),
   robots: { index: false, follow: true },

@@ -58,6 +58,9 @@ export const STATIC_ROUTES: { path: string; priority: number; changeFrequency: "
   { path: "/services", priority: 0.9, changeFrequency: "monthly" },
   { path: "/sales-funnel-agency", priority: 0.9, changeFrequency: "monthly" },
   { path: "/lead-generation", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/sms-marketing", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/follow-up-automation", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/clickfunnels-alternative", priority: 0.8, changeFrequency: "monthly" },
   { path: "/locations", priority: 0.8, changeFrequency: "monthly" },
   { path: "/work-proof", priority: 0.9, changeFrequency: "weekly" },
   { path: "/cases", priority: 0.9, changeFrequency: "weekly" },
@@ -86,6 +89,8 @@ export function pageMetadata({
   title: string;
   description?: string;
 }): Metadata {
+  // No trademark sign in titles: it can render badly in search results (SEO fix plan, 9 Dec 2026).
+  title = title.replace(/\s*™/g, "").replace(/\| MDF$/, "| MDF");
   const desc = description ?? SEO.description;
   return {
     title,

@@ -6,7 +6,7 @@ import ContourBG from "@/components/uf/ContourBG";
 import LeadForm from "@/components/leads/LeadForm";
 import { Band, StickyLeadBar } from "@/components/leads/IndustryBlocks";
 import { ContentFaq, LinkCards } from "@/components/content/ContentShell";
-import { COUNTRIES, countryPath, placePath } from "@/lib/locations";
+import { COUNTRIES, countryPath, keepsOwnPage, placePath } from "@/lib/locations";
 import { pageCard } from "@/lib/pageCards";
 import { absoluteUrl, breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
 
@@ -31,7 +31,7 @@ export default function LocationsHub() {
     { name: "Home", path: "/" },
     { name: "Locations", path: PATH },
   ];
-  const places = COUNTRIES.reduce((n, c) => n + c.places.length, 0);
+  const places = COUNTRIES.reduce((n, c) => n + c.places.length, 0); // markets described, on the country pages
   return (
     <>
       <JsonLd
@@ -84,7 +84,7 @@ export default function LocationsHub() {
 
         {COUNTRIES.map((c, i) => (
           <Band key={c.slug} id={c.slug} tone={i % 2 === 0 ? "a" : "d"} eyebrow={i === 0 ? "Primary market" : "International"} title={c.name} intro={c.intro}>
-            <LinkCards items={[pageCard(countryPath(c)), ...c.places.map((p) => pageCard(placePath(c, p)))]} />
+            <LinkCards items={[pageCard(countryPath(c)), ...c.places.filter(keepsOwnPage).map((p) => pageCard(placePath(c, p)))]} />
           </Band>
         ))}
 

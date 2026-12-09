@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import RichLanding from "@/components/leads/RichLanding";
-import { COUNTRIES, countryPath, getCountry, locationLanding, placePath } from "@/lib/locations";
+import { COUNTRIES, countryPath, getCountry, keepsOwnPage, locationLanding, placePath } from "@/lib/locations";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: { country: string } };
@@ -21,7 +21,7 @@ export default function CountryPage({ params }: Props) {
   const c = getCountry(params.country);
   if (!c) notFound();
   const d = locationLanding(c);
-  const related = [...c.places.map((p) => placePath(c, p)), "/locations", ...d.related.slice(0, 2)];
+  const related = [...c.places.filter(keepsOwnPage).map((p) => placePath(c, p)), "/locations", ...d.related.slice(0, 2)];
   return (
     <RichLanding
       d={d}
