@@ -53,7 +53,7 @@ RewriteRule ^thank-you-page-page/?$ /thank-you [L,R=301]
 RewriteRule ^work-proof/.+$ /work-proof [L,R=301]
 RewriteRule ^locations/united-states/(houston|dallas)/?$ /locations/united-states/texas [L,R=301]
 RewriteRule ^locations/united-states/miami/?$ /locations/united-states/florida [L,R=301]
-RewriteCond %{REQUEST_URI} !^/locations/united-states/(texas|florida)/?$
+RewriteCond %{REQUEST_URI} !^/locations/united-states/(texas|florida)(\.html)?/?$
 RewriteRule ^locations/([a-z-]+)/.+$ /locations/$1 [L,R=301]
 # Unknown URLs inside a section go to that section instead of a 404
 RewriteCond %{REQUEST_FILENAME} !-f
