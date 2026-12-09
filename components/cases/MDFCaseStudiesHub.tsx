@@ -110,7 +110,7 @@ export default function MDFCaseStudiesHub({ standalone = false }: { standalone?:
         <div>
           <p className="hub2-eyebrow">Case studies</p>
           <Heading className="hub2-title">
-            Real Funnels. <span>Real Numbers.</span>
+            {standalone ? <>Sales Funnel Case Studies <span>With Real Client Numbers</span></> : <>Real Funnels. <span>Real Numbers.</span></>}
           </Heading>
         </div>
         <p className="hub2-lead">Two libraries of real client results. Pick the one that matches your business.</p>

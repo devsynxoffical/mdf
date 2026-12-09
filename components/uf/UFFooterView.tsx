@@ -31,6 +31,10 @@ const SERVICE_LINKS = [
   { label: "Marketing Automation", href: "/services/marketing-automation-agency" },
   { label: "GoHighLevel Setup", href: "/services/gohighlevel-agency" },
   { label: "Missed Call Text Back", href: "/services/missed-call-text-back" },
+  { label: "SMS Marketing", href: "/sms-marketing" },
+  { label: "Follow-Up Automation", href: "/follow-up-automation" },
+  { label: "ClickFunnels Alternative", href: "/clickfunnels-alternative" },
+  { label: "Lead Generation Funnels", href: "/lead-generation" },
 ];
 
 const COMPANY_LINKS = [

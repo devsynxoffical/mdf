@@ -37,6 +37,10 @@ export type Industry = {
   introMore?: { q: string; a: string };
   /** Extra list shown under the process steps (content file, 23 Nov 2026). */
   extra?: { title: string; items: string[] };
+  /** Extra content bands after the process (SEO fix plan, 9 Dec 2026). */
+  sections?: { eyebrow: string; title: string; body: string[]; ordered?: string[]; items?: string[]; table?: { columns: [string, string, string]; rows: [string, string, string][] }; after?: string[] }[];
+  /** Regions and cities covered on a country page (SEO fix plan, 9 Dec 2026). */
+  regions?: { title: string; body: string }[];
   /** Hub-card override when the first receipt is not from this industry. */
   hubCard?: { figure: string; detail: string };
 };

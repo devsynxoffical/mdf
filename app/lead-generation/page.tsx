@@ -60,6 +60,7 @@ const FAQ = [
   { q: "What is a lead generation funnel?", a: "It is a series of steps that turns visitors into leads: an ad, a landing page with one offer, a short form and automated follow-up." },
   { q: "How do I create a lead generation funnel?", a: "Choose one offer, build a focused landing page, add a short form, set up instant follow-up and booking, then drive traffic and test." },
   { q: "Is lead generation top of the funnel?", a: "Lead generation spans the top and middle of the funnel. It starts with attracting attention and ends when a visitor becomes a contact you can follow up with." },
+  { q: "What is a lead magnet funnel?", a: "A lead magnet funnel offers something useful for free, such as a guide, a checklist, a quote or a calculator, in return for contact details. The page delivers the lead magnet, and email and text follow-up move the new lead toward a call or a purchase." },
   { q: "What makes a good lead funnel?", a: "A clear offer, a fast mobile page, a short form, proof, a strong call to action and follow-up within minutes." },
   { q: "Which industries do lead generation funnels work for?", a: "Mortgage, home services, healthcare, coaching, legal and B2B services all use them, with offers and questions adapted to each industry." },
 ];
@@ -160,7 +161,9 @@ export default function LeadGenerationHub() {
         <Band id="industries" tone="d" eyebrow="Choose your industry" title="Lead generation by industry">
           <p className="ind-intro !mt-0 mb-10">
             <strong>How to create a lead generation funnel:</strong> Pick one audience and one offer. Build a{" "}
-            <Link href="/services/landing-page-design" className="rt-link">page that explains the offer</Link> in one screen. Ask only the questions you need. Send an instant text and email. Book calls automatically. Then send traffic and improve the step where most people drop off. See how it works for{" "}
+            <Link href="/services/landing-page-design" className="rt-link">page that explains the offer</Link> in one screen. Ask only the questions you need. Send an instant text and email. Book calls automatically. Then send traffic and improve the step where most people drop off. A <strong>lead magnet funnel</strong> follows the same steps with a free guide, checklist or quote as the offer, followed by{" "}
+            <Link href="/follow-up-automation" className="rt-link">email follow up automation</Link> and{" "}
+            <Link href="/sms-marketing" className="rt-link">SMS follow-up</Link>. See how it works for{" "}
             <Link href="/lead-generation/hvac" className="rt-link">HVAC lead generation</Link> and{" "}
             <Link href="/lead-generation/chiropractic" className="rt-link">chiropractic marketing</Link>.
           </p>

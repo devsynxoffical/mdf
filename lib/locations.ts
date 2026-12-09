@@ -475,6 +475,9 @@ const CASE: NonNullable<Landing["caseResult"]> = {
 
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n)));
 
+/** A place keeps its own page only when a published receipt comes from that market (SEO fix plan, 9 Dec 2026). */
+export const keepsOwnPage = (p: Place) => Boolean(p.receipts?.length);
+
 /** Builds the landing page data for a country, or for a place inside it. */
 export function locationLanding(c: Country, p?: Place): Landing {
   const where = p ? p.name : c.name;
@@ -486,7 +489,7 @@ export function locationLanding(c: Country, p?: Place): Landing {
     slug: p ? p.slug : c.slug,
     name: where,
     keyword: `sales funnel agency in ${inWhere}`,
-    metaTitle: `${title.length > 36 ? `Sales Funnel Agency ${p ? p.name : c.short.replace(/^the /, "")}` : title}: Lead Generation | MDF™`,
+    metaTitle: `${title.length > 36 ? `Sales Funnel Agency ${p ? p.name : c.short.replace(/^the /, "")}` : title}: Lead Generation | MDF`,
     metaDescription: clip(
       p
         ? `Sales funnels, lead generation and follow-up automation for ${p.name} businesses. Built for local rules and channels. Funnel packages from $1,497.`
@@ -511,6 +514,7 @@ export function locationLanding(c: Country, p?: Place): Landing {
           { value: "$1,497", label: "Funnel packages from" },
         ],
     receipts,
+    regions: p ? undefined : c.places.filter((x) => !keepsOwnPage(x)).map((x) => ({ title: x.name, body: x.market })),
     receiptsIntro: p ? p.receiptsIntro : c.receiptsIntro,
     caseResult: CASE,
     problemsTitle: `What is different about funnels in ${c.short}`,
@@ -531,6 +535,7 @@ export function locationLanding(c: Country, p?: Place): Landing {
     faq: [
       ...(p ? [p.qa] : []),
       ...c.faq,
+      ...(p ? [] : c.places.filter((x) => !keepsOwnPage(x)).map((x) => x.qa)),
       {
         q: `How do we start working together from ${p ? p.name : c.short}?`,
         a: "Send the form on this page or book a strategy call. We review your offer, your current funnel and your follow-up, and reply with what we would build and what it should cost.",

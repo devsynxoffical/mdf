@@ -8,7 +8,7 @@ import UFFooter from "@/components/uf/UFFooter";
 
 export const metadata: Metadata = pageMetadata({
   path: "/cases",
-  title: "Sales Funnel Case Studies: Real Client Results | MDF™",
+  title: "Sales Funnel Case Studies: Real Client Results",
   description:
     "Sales funnel case studies from client accounts: $1.52M for one offer in 19 months and 13,630 low ticket sales at 3.32 ROAS for a coaching offer.",
 });

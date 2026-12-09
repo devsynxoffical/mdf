@@ -8,7 +8,7 @@ import { SITE_URL, absoluteUrl, breadcrumbJsonLd, pageMetadata } from "@/lib/seo
 
 export const metadata: Metadata = pageMetadata({
   path: "/contact",
-  title: "Contact Million Dollar Funnel™: Email, WhatsApp or Book a Call",
+  title: "Contact Million Dollar Funnel™: Email, WhatsApp or a Call",
   description:
     "Contact Million Dollar Funnel™ by email at hello@milliondollarfunnel.com, on WhatsApp at +91 82877 82334, or book a 15 to 20 minute strategy call.",
 });

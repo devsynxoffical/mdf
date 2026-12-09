@@ -258,7 +258,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "How much does a done-for-you sales funnel cost?", a: "Our published funnel packages are $1,497 for Design Only (strategy and design), $2,497 for Design + Copy Build (launch-ready pages and copy) and $4,997 for the Full AC Funnel Suite (full build, integrations, follow-up emails and 30 days of post-launch support). Ad spend and software are paid separately. A focused funnel usually launches in about two to four weeks." },
       { q: "Is a done-for-you funnel worth it?", a: "It is worth it if your offer is proven and you want faster results than building it yourself. The return comes from more leads and sales, not from the pages alone." },
     ],
-    related: ["/services/landing-page-design", "/services/vsl-funnels", "/blog/funnel-builder-vs-agency", "/funnels", "/services/webinar-funnels", "/services/application-funnels"],
+    related: ["/clickfunnels-alternative", "/services/landing-page-design", "/services/vsl-funnels", "/blog/funnel-builder-vs-agency", "/funnels", "/services/webinar-funnels"],
   },
   {
     slug: "missed-call-text-back",
@@ -330,7 +330,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "What is the best missed call text back software?", a: "GoHighLevel, CRM phone systems and many VoIP tools offer it. The best option is the one that connects to your CRM and booking calendar." },
       { q: "How much does missed call text back cost?", a: "It is often included in CRM or phone system plans, with small per-message fees. Setup and automation are the main investment." },
     ],
-    related: ["/blog/speed-to-lead", "/blog/a2p-10dlc-registration", "/services/ai-appointment-setter", "/services/gohighlevel-agency"],
+    related: ["/sms-marketing", "/follow-up-automation", "/blog/speed-to-lead", "/blog/a2p-10dlc-registration", "/services/ai-appointment-setter", "/services/gohighlevel-agency"],
   },
   {
     slug: "landing-page-design",
@@ -601,7 +601,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "Do I need A2P 10DLC registration for SMS automation?", a: "Yes, if you text leads in the US from a local number. Carriers filter unregistered business texts. We handle the registration as part of the setup, so your messages are delivered." },
       { q: "What results can marketing automation bring?", a: "It depends on your offer and traffic. In our published case, replacing manual follow-up with automated email and SMS follow-up and qualification behind a VSL funnel helped one offer reach $1,520,000 in 19 months." },
     ],
-    related: ["/services/missed-call-text-back", "/services/client-acquisition-system", "/services/gohighlevel-agency", "/blog/speed-to-lead", "/services/ai-appointment-setter"],
+    related: ["/follow-up-automation", "/sms-marketing", "/services/missed-call-text-back", "/services/client-acquisition-system", "/services/gohighlevel-agency", "/blog/speed-to-lead"],
   },
 ];
 
