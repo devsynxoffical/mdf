@@ -689,7 +689,8 @@
 
 /* Outer Scroll Wrapper */
 #portwrap {
-  height: 820vh;
+  /* open + six funnels (about 255vh each) + close */
+  height: 1900vh;
   background: #000000;
   position: relative;
 }

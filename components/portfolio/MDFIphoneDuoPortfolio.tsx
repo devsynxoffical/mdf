@@ -12,6 +12,10 @@ const FUNNELS_LIST = [
   { id: 2, name: "Growth Foundry", desc: "Local SEO audit, lead funnel" },
 ];
 
+/** Share of the section's scroll used to show the funnels: starts after the phone opens, ends before it folds shut. */
+const WIN_START = 0.08;
+const WIN_LEN = 0.85;
+
 export default function MDFIphoneDuoPortfolio() {
   const [funnelIndex, setFunnelIndex] = useState(0);
   const [clockTime, setClockTime] = useState("21:05");
@@ -83,13 +87,13 @@ export default function MDFIphoneDuoPortfolio() {
   }, []);
 
   // Smooth scroll trigger to open fold
-  const goOpen = useCallback(() => {
+  const goOpen = useCallback((index = 0) => {
     const pw = document.getElementById("portwrap");
     if (!pw) return;
     const top = Math.round(
       pw.getBoundingClientRect().top +
         window.scrollY +
-        0.24 * (pw.offsetHeight - window.innerHeight)
+        (WIN_START + ((index + 0.02) / FUNNELS_LIST.length) * WIN_LEN) * (pw.offsetHeight - window.innerHeight)
     );
     const from = window.scrollY;
     const inside =
@@ -121,7 +125,7 @@ export default function MDFIphoneDuoPortfolio() {
   const selectFunnel = (i: number) => {
     const nextIdx = (i + FUNNELS_LIST.length) % FUNNELS_LIST.length;
     setFunnelIndex(nextIdx);
-    goOpen();
+    goOpen(nextIdx);
   };
 
   const handleFormSubmit = (e: React.FormEvent<HTMLFormElement>) => {
@@ -187,6 +191,8 @@ export default function MDFIphoneDuoPortfolio() {
     let tick = false;
     let lastE = -1;
     let lastYY = -1;
+    let lastSeg = -1;
+    let preloaded = false;
 
     function updateFold() {
       tick = false;
@@ -197,10 +203,9 @@ export default function MDFIphoneDuoPortfolio() {
 
       if (rt.top < vh && rt.bottom > 0) {
         const p = cl(-rt.top / (ptw.offsetHeight - vh));
-        // Smooth opening between 4% and 20% scroll
-        const op = cl((p - 0.04) / 0.16);
-        // Closing point: smoothly folds back shut between 85% and 96% scroll
-        const cs = cl((p - 0.85) / 0.11);
+        // Opens before the funnels start and folds shut only after the last one has been scrolled through
+        const op = cl((p - 0.02) / (WIN_START - 0.02));
+        const cs = cl((p - (WIN_START + WIN_LEN)) / 0.05);
         const o2 = op * (1 - cs);
         const e = o2 * o2 * (3 - 2 * o2);
         // Always measure width from pr, never from cover which toggles visibility
@@ -252,8 +257,23 @@ export default function MDFIphoneDuoPortfolio() {
         if (sites.length && scr) {
           const visibleSite = pr.querySelector<HTMLElement>(".site") || sites[0];
           const siteMax = Math.max(0, visibleSite.scrollHeight - scr.clientHeight);
-          const sc = cl((p - 0.20) / 0.64);
-          const yy = Math.round(sc * siteMax);
+          // The scroll window is split into one part per funnel: each is scrolled top to bottom, then the next one loads.
+          const n = FUNNELS_LIST.length;
+          const sc = cl((p - WIN_START) / WIN_LEN);
+          const seg = Math.min(n - 1, Math.floor(sc * n));
+          if (seg !== lastSeg) {
+            lastSeg = seg;
+            setFunnelIndex(seg);
+          }
+          if (!preloaded && lastE > 0) {
+            preloaded = true;
+            FUNNELS_LIST.forEach((f) => {
+              const im = new Image();
+              im.src = `/img/funnels/f${f.id}.webp`;
+            });
+          }
+          const local = cl((sc * n - seg - 0.05) / 0.9);
+          const yy = Math.round(local * siteMax);
           if (yy !== lastYY) {
             lastYY = yy;
             sites.forEach((x) => {
@@ -413,7 +433,7 @@ export default function MDFIphoneDuoPortfolio() {
                       <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
                     </svg>
                   </a>
-                  <button type="button" className="unfold-btn" onClick={goOpen}>
+                  <button type="button" className="unfold-btn" onClick={() => goOpen()}>
                     Scroll to unfold
                   </button>
                   <a
