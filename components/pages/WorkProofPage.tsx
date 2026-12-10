@@ -13,6 +13,7 @@ import {
 } from "@/lib/workproof";
 import { ROUTES } from "@/lib/routes";
 import { dims } from "@/lib/imgDims";
+import { workProofHref } from "@/lib/caseSlugs";
 
 /* ─── HOMEPAGE BENTO TESTIMONIALS DATA ─── */
 interface BentoTestimonialItem {
@@ -474,11 +475,9 @@ export default function WorkProofPage() {
           ) : (
             <div className="grid gap-4 sm:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
               {visibleReceipts.map((item, index) => (
-                <a
+                <Link
                   key={item.id}
-                  href={item.src}
-                  target="_blank"
-                  rel="noopener"
+                  href={workProofHref(item)}
                   onClick={() => playTick()}
                   className="group relative flex flex-col overflow-hidden rounded-[20px] border border-slate-200 bg-white p-3.5 shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#1254EC40] hover:shadow-[0_2px_4px_rgba(15,23,42,.05),0_16px_36px_rgba(15,23,42,.1)] cursor-pointer"
                 >
@@ -545,7 +544,7 @@ export default function WorkProofPage() {
                       →
                     </span>
                   </div>
-                </a>
+                </Link>
               ))}
             </div>
           )}

@@ -406,3 +406,56 @@
 .ind-band-d .icard-body :is(p,span):not(.icard-figure):not(.icard-title){color:rgba(255,255,255,.72)}
 .ind-band-d .icard-figure{background:linear-gradient(90deg,#5B8CFF,#B9CCFF);-webkit-background-clip:text;background-clip:text}
 .ind-band-d .ind-intro strong{color:#fff}
+
+/* ---------- Single case study pages (work proof and eCommerce) ---------- */
+.cs-chip{display:inline-flex;align-items:center;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);padding:5px 12px;font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.cs-chip-solid{border-color:#5B8CFF;background:#1254EC;color:#fff}
+.cs-result{display:inline-block;border-radius:20px;border:1px solid rgba(91,140,255,.45);background:linear-gradient(160deg,rgba(18,84,236,.28),rgba(10,16,41,.6));padding:18px 24px}
+.cs-result-k,.cs-label{font-family:'Plus Jakarta Sans',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#64748B}
+.cs-result-k{color:rgba(255,255,255,.6)}
+.cs-result-v{margin-top:6px;font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(34px,4.4vw,52px);font-weight:800;line-height:1;letter-spacing:-.03em;color:#fff}
+.cs-result-l{margin-top:8px;font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:700;color:#9DB7FF}
+.cs-shot{overflow:hidden;border-radius:22px;border:1px solid rgba(255,255,255,.14);background:#0A1029;padding:10px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.cs-shot a{display:block;overflow:hidden;border-radius:14px;background:#fff}
+.cs-shot img,.cs-shot video{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain}
+.cs-shot video{background:#000;border-radius:14px}
+.cs-shot figcaption{padding:12px 6px 4px;font-family:'Plus Jakarta Sans',sans-serif;font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.6)}
+.cs-prose{font-family:'Plus Jakarta Sans',sans-serif;font-size:17px;line-height:1.8;color:#475569}
+.cs-prose p{max-width:70ch}
+.cs-prose p + p{margin-top:1.15em}
+.cs-prose h3{margin-top:1.8em;font-size:19px;font-weight:800;letter-spacing:-.01em;color:#070B1E}
+.cs-prose h3 + p{margin-top:.6em}
+.cs-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cs-facts > div{border-radius:16px;border:1px solid #E2E8F0;background:#fff;padding:14px 16px}
+.cs-facts dt{font-family:'Plus Jakarta Sans',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#64748B}
+.cs-facts dd{margin-top:4px;font-family:'Plus Jakarta Sans',sans-serif;font-size:14.5px;font-weight:700;line-height:1.35;color:#070B1E}
+.cs-tag{border-radius:999px;border:1px solid #E2E8F0;background:#fff;padding:6px 13px;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:600;color:#334155}
+.cs-numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (min-width:768px){.cs-numbers{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cs-numbers > div{border-radius:18px;border:1px solid #E2E8F0;background:#fff;padding:20px 18px;min-width:0}
+.cs-numbers .case-metric-value{font-size:clamp(20px,2.3vw,30px);overflow-wrap:anywhere}
+.cs-numbers .case-metric-label{margin-top:8px;line-height:1.4}
+.cs-points{display:grid;gap:12px}
+.cs-points li{display:flex;gap:14px;border-radius:18px;border:1px solid #E2E8F0;background:#fff;padding:18px}
+.cs-points li > span{flex:none;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:800;letter-spacing:.06em;color:#1254EC}
+.cs-points li p{font-family:'Plus Jakarta Sans',sans-serif;font-size:15.5px;line-height:1.6;color:#334155}
+.cs-quote{border-left:3px solid #1254EC;padding-left:20px}
+.cs-related{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:768px){.cs-related{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cs-related-img{display:flex;height:170px;align-items:center;justify-content:center;overflow:hidden;border-radius:12px;background:#F1F5F9;margin-bottom:12px}
+.cs-related-img img{width:100%;height:100%;object-fit:contain}
+.cs-related-img.cover img{object-fit:cover}
+.cs-pager{margin-top:36px;display:flex;flex-direction:column;gap:12px;border-top:1px solid #E2E8F0;padding-top:22px;font-family:'Plus Jakarta Sans',sans-serif;font-size:14.5px;font-weight:600;color:#475569}
+@media (min-width:640px){.cs-pager{flex-direction:row;justify-content:space-between}}
+.cs-pager a:hover,.cs-pager-all{color:#1254EC}
+.ind-band-d .cs-prose{color:rgba(255,255,255,.76)}
+.ind-band-d .cs-prose h3{color:#fff}
+.ind-band-d .cs-facts > div,.ind-band-d .cs-numbers > div,.ind-band-d .cs-points li{border-color:rgba(255,255,255,.1);background:linear-gradient(160deg,#0F1A3D 0%,#0A1029 100%)}
+.ind-band-d .cs-facts dt,.ind-band-d .cs-label{color:rgba(255,255,255,.55)}
+.ind-band-d .cs-facts dd{color:#fff}
+.ind-band-d .cs-tag{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:rgba(255,255,255,.85)}
+.ind-band-d .cs-points li > span{color:#9DB7FF}
+.ind-band-d .cs-points li p{color:rgba(255,255,255,.8)}
+.ind-band-d .cs-related-img{background:rgba(255,255,255,.06)}
+.ind-band-d .cs-pager{border-color:rgba(255,255,255,.12);color:rgba(255,255,255,.7)}
+.ind-band-d .cs-pager a:hover,.ind-band-d .cs-pager-all{color:#9DB7FF}
