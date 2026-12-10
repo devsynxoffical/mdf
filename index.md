@@ -5,7 +5,7 @@
 ## Contact
 
 - Book a 15 to 20 minute strategy call: https://milliondollarfunnels.us/book
-- Email: hello@milliondollarfunnel.com
+- Email: hello@milliondollarfunnels.us
 - Phone and WhatsApp: +91 82877 82334 (https://wa.me/918287782334)
 - Contact page: https://milliondollarfunnels.us/contact
 
@@ -113,7 +113,7 @@ A complete plain-text version with every service answer, price, result and guide
 ## Contact
 
 - Book a 15 to 20 minute strategy call: https://milliondollarfunnels.us/book
-- Email: hello@milliondollarfunnel.com
+- Email: hello@milliondollarfunnels.us
 - Phone and WhatsApp: +91 82877 82334 (https://wa.me/918287782334)
 - Contact page: https://milliondollarfunnels.us/contact
 
@@ -259,5 +259,5 @@ Most installs are live on real traffic in three to four weeks.
 
 ## Contact
 
-Email: hello@milliondollarfunnel.com
+Email: hello@milliondollarfunnels.us
 Book a strategy call: https://milliondollarfunnels.us/book

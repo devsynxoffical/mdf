@@ -41,7 +41,7 @@ $base = dirname(__DIR__, 2); // folder that contains public_html
 $cfgFile = $base . '/lead-config.php';
 $cfg = is_file($cfgFile) ? (include $cfgFile) : [];
 if (!is_array($cfg)) $cfg = [];
-$notify = $cfg['notify_email'] ?? 'hello@milliondollarfunnel.com';
+$notify = $cfg['notify_email'] ?? 'hello@milliondollarfunnels.us';
 $webhook = $cfg['webhook_url'] ?? '';
 
 // 1) Save (CSV-injection safe)
