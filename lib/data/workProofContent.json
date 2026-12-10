@@ -1,1 +1,2562 @@
-{}
+{
+ "wp-001": {
+  "platform": "Meta Ads Manager, ad set view",
+  "period": "Jun 14, 2026 to Jun 20, 2026 (last 7 days)",
+  "overview": [
+   "This account generates leads for a client in the finance and wealth space in the United States. The ads run on Meta and every result is counted as a lead. The view is the ad set tab in Meta Ads Manager, set to the last 7 days, June 14 to June 20, 2026. It lists 49 ad sets side by side.",
+   "Across that week the account spent $4,408.64 and recorded 233 leads, which the platform reports as $18.92 per lead. Link clicks cost $2.39 on average and 1,000 impressions cost $19.82. Nine of the 49 ad sets are visible in the frame, sorted by lead count from highest to lowest."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$4,408.64"
+   },
+   {
+    "label": "Leads",
+    "value": "233"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$18.92"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$2.39"
+   },
+   {
+    "label": "CPM (cost per 1,000 impressions)",
+    "value": "$19.82"
+   },
+   {
+    "label": "Ad sets",
+    "value": "49"
+   },
+   {
+    "label": "Lowest visible ad set cost per lead",
+    "value": "$7.83"
+   },
+   {
+    "label": "Highest visible ad set cost per lead",
+    "value": "$49.45"
+   }
+  ],
+  "breakdown": {
+   "title": "Nine visible ad sets, from $7.83 to $49.45 per lead",
+   "paragraphs": [
+    "The top ad set by volume brought in 34 leads for $502.47, or $14.78 each. Right behind it, two more ad sets delivered 29 leads at $14.38 and 24 leads at $12.98. Those three rows add up to 87 leads on $1,231.03, which we calculate as about $14.15 per lead, well under the account average of $18.92.",
+    "The cheapest row in view is a small one: 8 leads for $62.61, or $7.83 each. The most expensive is an ad set that spent $494.53 for only 10 leads, a cost of $49.45 per lead. Its click cost of $2.27 was close to the account average, which means fewer of its clicks turned into leads.",
+    "Added together, the nine rows on screen account for 143 leads and $2,264.69 of spend. That is 61 percent of the leads on 51 percent of the budget, by our calculation. The other 40 ad sets sit below the visible part of the table and share the remaining 90 leads and roughly $2,144."
+   ]
+  },
+  "takeaways": [
+   "Eight of the nine visible ad sets came in below the $18.92 account average, with most sitting between $10.32 and $14.78 per lead.",
+   "One ad set spent $494.53 for 10 leads at $49.45 each, more than four times the $10.32 cost of the row above it.",
+   "With 233 leads spread over 49 ad sets in 7 days, the account averaged about 33 leads a day at a $19.82 CPM."
+  ],
+  "faq": [
+   {
+    "q": "What did a finance lead cost on Meta in this account?",
+    "a": "Over the 7 days from June 14 to June 20, 2026, the account average was $18.92 per lead on $4,408.64 of spend. Individual ad sets in view ranged from $7.83 to $49.45, and the three highest volume ad sets each stayed under $15."
+   },
+   {
+    "q": "Why are there 49 ad sets instead of a few?",
+    "a": "The table does not explain the reason, so we will only state what it shows. Results differ a lot by ad set: one produced leads at $7.83 and another at $49.45 in the same week. Listing many ad sets side by side makes that spread easy to see."
+   }
+  ]
+ },
+ "wp-003": {
+  "platform": "Meta Ads Manager, ad sets for 3 campaigns",
+  "period": "Jun 1, 2026 to Jun 7, 2026 (last 7 days)",
+  "overview": [
+   "Three Meta campaigns were running here with one goal: collect leads through lead forms. Each result in the table is labelled Leads (Form). The supplied copy does not name an industry, so we treat this as a general lead generation account for a United States market. The window is the last 7 days, June 1 to June 7, 2026.",
+   "In that week the three campaigns spent $2,527.33 and produced 201 form leads. Meta reports the average cost per lead as $12.57. The average link click cost $2.51 and the CPM was $19.47. The table is the ad set view, sorted by leads, and nine ad sets can be read in the frame."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$2,527.33"
+   },
+   {
+    "label": "Leads (Form)",
+    "value": "201"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$12.57"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$2.51"
+   },
+   {
+    "label": "CPM (cost per 1,000 impressions)",
+    "value": "$19.47"
+   },
+   {
+    "label": "Campaigns",
+    "value": "3"
+   },
+   {
+    "label": "Largest ad set",
+    "value": "98 leads at $15.32"
+   },
+   {
+    "label": "Lowest visible cost per lead",
+    "value": "$2.13"
+   }
+  ],
+  "breakdown": {
+   "title": "Two large ad sets carry the volume, seven small ones set the floor",
+   "paragraphs": [
+    "Two ad sets do most of the work. The first spent $1,501.09 for 98 leads at $15.32 each. The second spent $744.02 for 56 leads at $13.29. Together that is 154 leads on $2,245.11, which we calculate as 77 percent of all leads and 89 percent of all spend for the week.",
+    "Below them sit seven much smaller ad sets, each spending between $10.65 and $16.69. They produced 4 to 6 leads apiece at $2.13 to $3.88 per lead. Summed up, those seven rows spent $100.91 for 34 leads, or about $2.97 per lead by our math. Their link clicks were also cheap, from $0.83 to $1.29.",
+    "The small ad sets paid more for impressions, not less. Their CPMs ran from $24.65 to $47.09, against $17.99 and $19.84 for the two big ones. So the low lead cost on those rows came from more of the people reached clicking and completing the form, at a spend level of roughly $15 each."
+   ]
+  },
+  "takeaways": [
+   "Two ad sets produced 154 of the 201 leads, so the $12.57 average is mostly shaped by their $15.32 and $13.29 costs.",
+   "The lowest cost per lead in view was $2.13, from an ad set that spent only $10.65 and brought in 5 leads.",
+   "Cheap rows were small: seven ad sets at about $2.97 per lead spent $100.91 combined, about 4 percent of the weekly budget."
+  ],
+  "faq": [
+   {
+    "q": "Can I expect every lead to cost $2 to $3?",
+    "a": "No. Leads at $2.13 to $3.88 came from ad sets that spent around $15 each during the week. The two ad sets that carried real volume, 98 and 56 leads, cost $15.32 and $13.29 per lead. The blended figure for all 201 leads was $12.57."
+   },
+   {
+    "q": "How many leads did this budget buy in a week?",
+    "a": "From June 1 to June 7, 2026, a spend of $2,527.33 returned 201 form leads. That works out to about 29 leads a day on roughly $361 of daily spend, both calculated from the totals in the table."
+   }
+  ]
+ },
+ "wp-004": {
+  "platform": "Meta Ads Manager, ad sets for 3 campaigns",
+  "period": "May 1, 2026 to May 31, 2026",
+  "overview": [
+   "A webinar for agency owners needed registrations, and Meta ads were the traffic source. People clicked an ad, landed on the registration page and signed up. Every signup is counted as a lead in the account. The view covers the ad sets inside 3 selected campaigns for the full month of May 2026, May 1 to May 31.",
+   "Results from 21 ad sets are totalled at the bottom of the table. The month closed with 1,018 leads on $4,582.17 of spend, a cost of $4.50 per registration. Ads drew 3,251 link clicks and 3,015 website landing page views. The average link click cost $1.41 and the CPM was $28.73."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$4,582.17"
+   },
+   {
+    "label": "Leads (webinar registrations)",
+    "value": "1,018"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$4.50"
+   },
+   {
+    "label": "Link clicks",
+    "value": "3,251"
+   },
+   {
+    "label": "Website landing page views",
+    "value": "3,015"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$1.41"
+   },
+   {
+    "label": "CPM (cost per 1,000 impressions)",
+    "value": "$28.73"
+   },
+   {
+    "label": "Ad sets",
+    "value": "21"
+   }
+  ],
+  "breakdown": {
+   "title": "One ad set brought 397 of the 1,018 registrations",
+   "paragraphs": [
+    "The largest ad set spent $2,006.70 and delivered 397 leads at $5.05 each. By our calculation that is 39 percent of the month's registrations on 44 percent of the spend. It also drove 1,566 of the 3,251 link clicks, close to half, at a click cost of $1.28, the lowest in view.",
+    "The eight smaller ad sets on screen each spent between $152.38 and $202.39. Their cost per lead ran from $2.96 to $5.25. The cheapest of them turned $159.75 into 54 registrations. The most expensive turned $152.38 into 29. No visible ad set went above $5.25, so the spread around the $4.50 average is narrow.",
+    "Dividing the totals gives two useful ratios. About 93 percent of link clicks became landing page views, 3,015 out of 3,251. And 1,018 leads from 3,015 landing page views means roughly one in three visitors to the page registered, about 34 percent. Both figures are our arithmetic on the totals row."
+   ]
+  },
+  "takeaways": [
+   "Registrations cost $4.50 on average across 21 ad sets, and every ad set visible in the table stayed between $2.96 and $5.25.",
+   "Roughly one in three landing page visitors registered: 1,018 leads from 3,015 landing page views, calculated from the monthly totals.",
+   "A single ad set handled $2,006.70 of the $4,582.17 budget and still held its cost per lead at $5.05."
+  ],
+  "faq": [
+   {
+    "q": "How many webinar signups can about $4,500 buy?",
+    "a": "In this account, $4,582.17 spent between May 1 and May 31, 2026 produced 1,018 registrations. That is about 33 signups a day at $4.50 each, with the daily figure calculated from the monthly total."
+   },
+   {
+    "q": "Does the result depend on one audience?",
+    "a": "Partly. The biggest ad set supplied 397 of the 1,018 leads. The other 20 ad sets supplied the remaining 621, and the eight of them visible in the table cost between $2.96 and $5.25 per lead, so the smaller ones were not weaker on cost."
+   }
+  ]
+ },
+ "wp-005": {
+  "platform": "Meta Ads Manager, ads view (photo of screen with post caption)",
+  "period": "May 9, 2026 to May 15, 2026 (last 7 days) in the table; the caption refers to 15 days",
+  "overview": [
+   "A Florida home service company wanted more enquiries for roofing, gutters and solar. We ran Meta ads that sent people to the website, and each enquiry is logged as a website lead. The post caption attached to this capture gives the campaign summary: 280 qualified leads in 15 days on $3,196 of spend, with a 2.46 percent click-through rate.",
+   "Underneath the caption is a photo of Ads Manager filtered to the last 7 days, May 9 to May 15, 2026. That shorter window shows $2,377.62 spent and 211 website leads at $11.27 each. Link click-through rate for the week was 2.36 percent, CPM was $71.48 and the average link click cost $3.03."
+  ],
+  "numbers": [
+   {
+    "label": "Leads, 15 days (post caption)",
+    "value": "280"
+   },
+   {
+    "label": "Amount spent, 15 days (post caption)",
+    "value": "$3,196"
+   },
+   {
+    "label": "Amount spent, last 7 days",
+    "value": "$2,377.62"
+   },
+   {
+    "label": "Website leads, last 7 days",
+    "value": "211"
+   },
+   {
+    "label": "Cost per lead, last 7 days",
+    "value": "$11.27"
+   },
+   {
+    "label": "CTR (link click-through rate), last 7 days",
+    "value": "2.36%"
+   },
+   {
+    "label": "CPM (cost per 1,000 impressions)",
+    "value": "$71.48"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$3.03"
+   }
+  ],
+  "breakdown": {
+   "title": "Most of the 15-day total landed in the final week",
+   "paragraphs": [
+    "Comparing the two sets of figures tells a clear story. The caption reports 280 leads and $3,196 over 15 days. The table reports 211 leads and $2,377.62 for May 9 to May 15 alone. If both describe the same account, about three quarters of the leads and of the spend fell inside that one week, by our calculation.",
+    "Cost per lead barely moves between the two views. Dividing $3,196 by 280 gives roughly $11.41 for the 15 days, which is our own division and not a reported figure. The platform shows $11.27 for the 7 days. CPM is high at $71.48, yet a 2.36 percent click-through rate kept the average link click at $3.03.",
+    "Four rows with spend are readable. The strongest spent $646.05 for 71 leads at $9.10, with a 2.48 percent click-through rate. Another spent $247.39 for 16 leads at $15.46. A third spent $60.85 for 2 leads at $30.43, and one spent $13.78 without a lead. Several rows show $0.00, and the list continues below the frame."
+   ]
+  },
+  "takeaways": [
+   "The 7-day table shows 211 website leads at $11.27 each, close to the roughly $11.41 we calculate from the 15-day caption figures.",
+   "A $71.48 CPM did not stop the account: a 2.36 percent link click-through rate held click cost at $3.03.",
+   "The best visible row produced 71 leads for $646.05, or $9.10 per lead, about a third of the week's 211."
+  ],
+  "faq": [
+   {
+    "q": "What does a roofing, gutter or solar lead cost in Florida on Meta?",
+    "a": "For this client, the week of May 9 to May 15, 2026 averaged $11.27 per website lead on $2,377.62 of spend. Rows in view ranged from $9.10 to $30.43. The table does not split leads by trade, so we cannot give a figure per service."
+   },
+   {
+    "q": "Why do the caption and the table show different totals?",
+    "a": "They cover different periods. The caption states 280 leads and $3,196 for 15 days. The Ads Manager table is filtered to the last 7 days and totals 211 leads and $2,377.62. The 2.46 percent CTR in the caption also differs from the 2.36 percent in the table."
+   }
+  ]
+ },
+ "wp-006": {
+  "platform": "Meta Ads Manager, campaign table (photo of screen with banner text)",
+  "period": "",
+  "overview": [
+   "Our client here is a pay-per-lead agency that supplies mortgage leads to brokers. We run the Meta ads that generate those leads at source. According to the banner on the capture, the leads cover refinance, investor and first home buyer enquiries, and the campaign produced 266 mortgage leads at $13.63 each.",
+   "The image itself is a photo of an Ads Manager table with no date range in view. Its totals row reads $1,785.98 spent, 459 landing page views and 117 leads at $15.26 per lead. Click-through rate on links was 2.33 percent, CPM was $73.58 and link clicks cost $3.16 on average. Nine active rows can be read."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent (table total)",
+    "value": "$1,785.98"
+   },
+   {
+    "label": "Leads (table total)",
+    "value": "117"
+   },
+   {
+    "label": "Cost per lead (table total)",
+    "value": "$15.26"
+   },
+   {
+    "label": "Landing page views",
+    "value": "459"
+   },
+   {
+    "label": "CTR (link click-through rate)",
+    "value": "2.33%"
+   },
+   {
+    "label": "CPM (cost per 1,000 impressions)",
+    "value": "$73.58"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$3.16"
+   },
+   {
+    "label": "Leads stated in the banner",
+    "value": "266 at $13.63 each"
+   }
+  ],
+  "breakdown": {
+   "title": "The table totals and the banner give two different counts",
+   "paragraphs": [
+    "Start with the mismatch. The banner says 266 leads at $13.63. The totals row says 117 leads at $15.26 on $1,785.98, and those three table figures agree with each other when we divide spend by leads. The table may cover a narrower slice of the account than the banner describes. The capture does not say which.",
+    "Inside the table, one row leads clearly: $274.42 spent, 118 landing page views and 32 leads at $8.56. Two rows with 6 leads each cost $12.28 and $15.43. The cheapest rows are tiny, such as 5 leads for $9.23 at $1.85 each and 3 leads for $7.26 at $2.42 each.",
+    "The nine rows in view add up to 66 leads on $592.05, which we calculate as about $8.97 per lead. That is well below the $15.26 table average, so the rows hidden below the frame must have cost more per lead. CPMs here are high, from $57.52 to $107.66, while link click-through rates run from 1.74 to 5.56 percent."
+   ]
+  },
+  "takeaways": [
+   "The totals row is internally consistent: $1,785.98 divided by 117 leads gives the $15.26 cost per lead that the platform reports.",
+   "The top row generated 32 leads for $274.42 at $8.56 each, more than a quarter of the 117 leads counted.",
+   "CPM averaged $73.58, and leads still arrived at $15.26, with link click-through at 2.33 percent and clicks at $3.16."
+  ],
+  "faq": [
+   {
+    "q": "What does it cost to generate a mortgage lead directly?",
+    "a": "This table shows 117 leads at an average of $15.26 on $1,785.98 of spend. The banner on the same capture states 266 leads at $13.63 each. Single rows in view range from $1.85 to $15.43 per lead, with the largest at $8.56."
+   },
+   {
+    "q": "Which mortgage segments were these leads for?",
+    "a": "The banner names three: refinance, investor and first home buyer leads. The table rows are not labelled by segment in the readable part of the frame, so we cannot say how the 117 leads or the $1,785.98 split between the three."
+   }
+  ]
+ },
+ "wp-007": {
+  "platform": "ClickFunnels, funnel Stats tab",
+  "period": "Apr 1, 2026 to May 4, 2026",
+  "overview": [
+   "This case is about a registration page, not an ad account. A client runs a webinar funnel built on ClickFunnels, and the goal of the first page is simple: get a visitor to register. The capture is the Stats tab of that funnel, filtered from April 1, 2026 to May 4, 2026.",
+   "The Webinar Registration step recorded 7,750 page views in that period, of which 5,610 were unique visitors. It collected 1,515 opt-ins, and ClickFunnels reports the opt-in rate as 27.01 percent. Ten more funnel steps are listed underneath with their own page view counts, each showing zero or no opt-ins."
+  ],
+  "numbers": [
+   {
+    "label": "Opt-ins (webinar registrations)",
+    "value": "1,515"
+   },
+   {
+    "label": "Opt-in rate",
+    "value": "27.01%"
+   },
+   {
+    "label": "Unique page views, registration step",
+    "value": "5,610"
+   },
+   {
+    "label": "All page views, registration step",
+    "value": "7,750"
+   },
+   {
+    "label": "All page views, next step",
+    "value": "1,911"
+   },
+   {
+    "label": "Unique page views, next step",
+    "value": "1,442"
+   },
+   {
+    "label": "Reporting window",
+    "value": "Apr 1, 2026 to May 4, 2026"
+   }
+  ],
+  "breakdown": {
+   "title": "5,610 unique visitors, 1,515 registrations",
+   "paragraphs": [
+    "The 27.01 percent rate is opt-ins divided by unique visitors: 1,515 out of 5,610. In plain terms, a little more than one in four people who reached the page registered. Measured against all 7,750 page views instead, the figure would be about 19.5 percent, which is our own calculation and not a number on the dashboard.",
+    "Page views run higher than uniques by 2,140, so some visitors loaded the registration page more than once. That works out to roughly 1.4 views per unique visitor. The step listed directly below it logged 1,911 views and 1,442 uniques, the second busiest page in the funnel during the same window.",
+    "Traffic thins out quickly after that. The remaining steps show unique visitor counts of 186, 122, 107, 25, 24, 8, 3, 1 and 0. Their names are blurred in the capture, so we do not describe what each page does. The window runs 34 days, which puts the average at about 45 registrations a day."
+   ]
+  },
+  "takeaways": [
+   "A 27.01 percent opt-in rate means 1,515 of 5,610 unique visitors registered, slightly better than one in four.",
+   "Over the 34 days from April 1 to May 4, 2026, registrations averaged about 45 a day, calculated from the 1,515 total.",
+   "The registration page took 7,750 views, more than four times the 1,911 views on the next busiest step in the funnel."
+  ],
+  "faq": [
+   {
+    "q": "Is 27 percent a rate I can check myself?",
+    "a": "Yes. ClickFunnels shows it on the Stats tab of the funnel. Here the Webinar Registration row lists 5,610 unique page views, 1,515 opt-ins and a rate of 27.01 percent. Dividing the second number by the first gives the same result."
+   },
+   {
+    "q": "Does this show how many people attended or bought?",
+    "a": "Not from this view. The dashboard counts page views and opt-ins only. It shows 1,515 registrations between April 1 and May 4, 2026. Attendance, sales and ad spend are not in this view, so we make no claim about them here."
+   }
+  ]
+ },
+ "wp-008": {
+  "platform": "Meta Ads Manager, ads for 8 campaigns",
+  "period": "Apr 1, 2026 to Apr 30, 2026",
+  "overview": [
+   "Mortgage lead generation at volume is the subject of this account. The leads are borrower enquiries of the kind that pay-per-lead agencies resell to brokers. The post attached to the capture puts the resale price at $80 to $100 a lead and the cost to generate one at $8 to $10. The table backs the second figure.",
+   "Shown is the ads tab for 8 campaigns in Meta Ads Manager, for April 1 to April 30, 2026. In those 30 days the campaigns spent $81,984.00 and generated 10,172 leads at $8.06 each. Ads received 19,513 link clicks and 13,797 landing page views, with a link click-through rate of 1.89 percent."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$81,984.00"
+   },
+   {
+    "label": "Leads",
+    "value": "10,172"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$8.06"
+   },
+   {
+    "label": "Link clicks",
+    "value": "19,513"
+   },
+   {
+    "label": "Landing page views",
+    "value": "13,797"
+   },
+   {
+    "label": "CTR (link click-through rate)",
+    "value": "1.89%"
+   },
+   {
+    "label": "Campaigns",
+    "value": "8"
+   },
+   {
+    "label": "Largest ad",
+    "value": "5,194 leads at $3.73"
+   }
+  ],
+  "breakdown": {
+   "title": "One ad produced 5,194 leads at $3.73",
+   "paragraphs": [
+    "A single ad dominates the month. It spent $19,363.08 and produced 5,194 leads at $3.73 each, from 4,368 link clicks. We calculate that as 51 percent of all leads on about 24 percent of the spend. Its lead cost is less than half the $8.06 account average. No other row in view comes close on volume.",
+    "The other eight visible ads are far smaller, spending between $1,506.08 and $3,518.98 each. Their cost per lead ranges from $8.43 to $27.89. Five of them fall between $8.43 and $11.41. The weakest spent $1,506.08 for 54 leads, and the next weakest paid $17.26 per lead for 163 leads on $2,813.42.",
+    "Totals also give a few ratios. Spend divided by link clicks is about $4.20 per click. Leads divided by link clicks is about 52 percent, so roughly one lead for every two clicks. Spread over 30 days, the account averaged close to 339 leads and $2,733 of spend per day. All four figures are our calculations."
+   ]
+  },
+  "takeaways": [
+   "At $8.06 per lead across 10,172 leads, the monthly average sits inside the $8 to $10 generation cost quoted in the post.",
+   "The best ad delivered 5,194 leads for $19,363.08, so more than half the volume came at $3.73 each.",
+   "Cost per lead varied widely by ad, from $3.73 to $27.89 among the nine rows visible for April 2026."
+  ],
+  "faq": [
+   {
+    "q": "Can lead costs stay low at this spend level?",
+    "a": "In this account they did for the month shown. Spend reached $81,984.00 between April 1 and April 30, 2026, and the average cost per lead was $8.06 across 10,172 leads. Individual ads ranged from $3.73 to $27.89."
+   },
+   {
+    "q": "How many mortgage leads a day does this represent?",
+    "a": "Dividing 10,172 leads by the 30 days in the report gives about 339 leads a day. Daily spend averages roughly $2,733 on the same basis. Those are averages we calculated, and the table does not show the day by day split."
+   }
+  ]
+ },
+ "wp-009": {
+  "platform": "Meta Ads Manager, ads for 7 ad sets",
+  "period": "May 1, 2026 (single day)",
+  "overview": [
+   "Here the goal was purchases, not leads. The client sells an offer online, and the post on the capture describes hobbies as the angle used to find buyers. We ran the ads on Meta. The view is the ads tab covering 7 ad sets, filtered to one day: May 1, 2026.",
+   "On that day the account logged 96 checkouts initiated and 54 purchases. Purchase conversion value came to $6,840.00, with an average purchase value of $126.67 and an average purchase ROAS of 3.65. A further 33 completed registrations were tracked. Eight ads recorded sales and one row shows no purchases."
+  ],
+  "numbers": [
+   {
+    "label": "Purchase conversion value",
+    "value": "$6,840.00"
+   },
+   {
+    "label": "Purchases",
+    "value": "54"
+   },
+   {
+    "label": "Purchase ROAS (average)",
+    "value": "3.65"
+   },
+   {
+    "label": "Average purchase value",
+    "value": "$126.67"
+   },
+   {
+    "label": "Checkouts initiated",
+    "value": "96"
+   },
+   {
+    "label": "Registrations completed",
+    "value": "33"
+   },
+   {
+    "label": "Ad sets",
+    "value": "7"
+   },
+   {
+    "label": "Highest ROAS on a single ad",
+    "value": "17.43"
+   }
+  ],
+  "breakdown": {
+   "title": "Two ads brought in $4,456 of the $6,840",
+   "paragraphs": [
+    "Revenue is concentrated. One ad made 9 purchases worth $2,501.00, an average of $277.89 each, at a ROAS of 7.03. Another made 30 purchases worth $1,955.00 at $65.17 each, with a ROAS of 1.80. Together they account for $4,456.00, which is 65 percent of the day's conversion value by our calculation.",
+    "The 17.43 ROAS in the table belongs to an ad with a single purchase of $1,300.00. It is the highest return in view, and it rests on one order. At the other end, an ad with one $37.00 purchase returned 1.37. Ticket size clearly varies, from $37.00 up to $1,300.00 per purchase across the ads.",
+    "Two more ratios come from the totals. 54 purchases from 96 checkouts initiated is about 56 percent. Dividing $6,840.00 by the 3.65 ROAS suggests ad spend of roughly $1,874 for the day. The spend column is outside the frame, so treat that last figure as an estimate from our arithmetic."
+   ]
+  },
+  "takeaways": [
+   "Average ROAS was 3.65 on $6,840.00 of purchase value, which implies about $1,874 of spend by our calculation.",
+   "The highest volume ad sold 30 times at $65.17 but returned 1.80, while a 9 purchase ad at $277.89 returned 7.03.",
+   "The 17.43 ROAS figure comes from one $1,300.00 order, so it should be read as a single sale, not a trend."
+  ],
+  "faq": [
+   {
+    "q": "Is one day enough to judge these ads?",
+    "a": "It is a snapshot. The report covers May 1, 2026 only and shows 54 purchases and a 3.65 average ROAS. Several rows have 1 to 3 purchases, so their individual returns, including the 17.43, are based on very few orders."
+   },
+   {
+    "q": "What was the average order worth?",
+    "a": "Meta reports an average purchase value of $126.67 across the 54 purchases. Individual ads ranged widely, from $37.00 to $1,300.00 per purchase, and the ad with the most sales averaged $65.17."
+   }
+  ]
+ },
+ "wp-010": {
+  "platform": "Meta Ads Manager, ads for 4 ad sets",
+  "period": "Apr 20, 2026 (single day)",
+  "overview": [
+   "One of our agency scaling clients ran this campaign for his own business, as the post on the capture explains. The objective was direct sales. Ads Manager is open on the ads tab for 4 ad sets, and the date filter is set to a single day, April 20, 2026.",
+   "The totals row for that day reads 15 purchases and $4,184.00 in purchase conversion value. Average purchase value is $278.93 and average purchase ROAS is 7.17. There were 23 checkouts initiated and 8 completed registrations. Four ads recorded purchases, and a fifth row shows $0.00 in value."
+  ],
+  "numbers": [
+   {
+    "label": "Purchase conversion value",
+    "value": "$4,184.00"
+   },
+   {
+    "label": "Purchase ROAS (average)",
+    "value": "7.17"
+   },
+   {
+    "label": "Purchases",
+    "value": "15"
+   },
+   {
+    "label": "Average purchase value",
+    "value": "$278.93"
+   },
+   {
+    "label": "Checkouts initiated",
+    "value": "23"
+   },
+   {
+    "label": "Registrations completed",
+    "value": "8"
+   },
+   {
+    "label": "Ad sets",
+    "value": "4"
+   },
+   {
+    "label": "Top ad by value",
+    "value": "$2,501.00 from 9 purchases"
+   }
+  ],
+  "breakdown": {
+   "title": "Four ads, 15 orders, and one $1,300 sale",
+   "paragraphs": [
+    "Most of the money came from one ad: 9 purchases worth $2,501.00 at a ROAS of 7.03. That single row is 60 percent of the day's $4,184.00, calculated from the two figures. Its average purchase of $277.89 is almost the same as the account average, because it holds 9 of the 15 orders.",
+    "The next largest contribution is a lone purchase of $1,300.00, which shows a ROAS of 17.43. After that come 2 purchases worth $228.00 at 3.01 and 3 purchases worth $155.00 at 1.99. So returns per ad run from 1.99 to 17.43, and the two extremes are built on 3 orders and 1 order.",
+    "Working backwards, $4,184.00 divided by 7.17 points to ad spend of about $584 for the day. Split over 15 purchases, that is close to $39 per purchase. The cost per purchase column is partly cut off at the left edge of the frame, with only the digits 8.92 readable, which fits that estimate."
+   ]
+  },
+  "takeaways": [
+   "A 7.17 ROAS on $4,184.00 implies roughly $584 of ad spend for April 20, 2026, by our own division.",
+   "Nine of the 15 purchases and $2,501.00 of the revenue came from one ad running at a 7.03 return.",
+   "With 15 purchases from 23 checkouts initiated, about 65 percent of started checkouts were completed that day."
+  ],
+  "faq": [
+   {
+    "q": "Does one strong day prove the offer works?",
+    "a": "It proves what happened on that day. On April 20, 2026 the account took 15 orders worth $4,184.00 at a 7.17 ROAS. The capture holds no other dates, so it cannot show whether the same return held before or after."
+   },
+   {
+    "q": "How large was a typical order?",
+    "a": "The average purchase value was $278.93. The main ad averaged $277.89 over 9 orders. Smaller ads averaged $51.67 and $114.00, and one order was $1,300.00, which lifts the average for a day with only 15 purchases."
+   }
+  ]
+ },
+ "wp-011": {
+  "platform": "Meta Ads Manager, ads for 16 ad sets",
+  "period": "Apr 1, 2026 to Apr 20, 2026",
+  "overview": [
+   "Twenty days of sales data sit in this table. The campaign sold an offer through a checkout funnel, with Meta ads as the traffic source, and the post on the capture sums it up as $74,865 in 20 days. Ads Manager is filtered to April 1 through April 20, 2026 and shows the ads inside 16 selected ad sets.",
+   "For the period, the totals row lists 754 purchases and $74,865.82 in purchase conversion value. Cost per purchase averaged $33.52 and the average purchase value was $99.29, giving an average purchase ROAS of 2.96. People started 925 checkouts and completed 347 registrations along the way."
+  ],
+  "numbers": [
+   {
+    "label": "Purchase conversion value",
+    "value": "$74,865.82"
+   },
+   {
+    "label": "Purchases",
+    "value": "754"
+   },
+   {
+    "label": "Purchase ROAS (average)",
+    "value": "2.96"
+   },
+   {
+    "label": "Cost per purchase",
+    "value": "$33.52"
+   },
+   {
+    "label": "Average purchase value",
+    "value": "$99.29"
+   },
+   {
+    "label": "Checkouts initiated",
+    "value": "925"
+   },
+   {
+    "label": "Registrations completed",
+    "value": "347"
+   },
+   {
+    "label": "Ad sets",
+    "value": "16"
+   }
+  ],
+  "breakdown": {
+   "title": "Low-ticket volume and high-ticket orders in the same account",
+   "paragraphs": [
+    "Two very different ads sit at the top. The first sold 191 times at an average of $77.45, for $14,793.66 and a ROAS of 2.62. The second sold only 33 times, but at $418.15 on average, for $13,799.00 and a ROAS of 11.71. Nearly the same revenue came from less than a fifth of the orders.",
+    "That pattern repeats further down. An ad with 7 purchases averaging $797.86 returned 16.16, and one with 3 purchases averaging $647.00 returned 9.55. Meanwhile the ads with average purchases between $59.92 and $77.45 returned between 1.92 and 2.62. Cost per purchase stayed in a band of $26.11 to $67.75 across all nine visible rows.",
+    "Multiplying 754 purchases by the $33.52 cost per purchase puts ad spend near $25,270. Over 20 days that is about $3,743 of tracked revenue and 38 purchases a day. The nine rows in view hold $53,709.82 of the $74,865.82, about 72 percent. These are our calculations from the figures shown."
+   ]
+  },
+  "takeaways": [
+   "Revenue of $74,865.82 over 20 days averages about $3,743 a day, at a blended purchase ROAS of 2.96.",
+   "An ad with a $418.15 average purchase returned 11.71, against 2.62 for the volume ad averaging $77.45.",
+   "Buyers paid $99.29 on average while each purchase cost $33.52 to acquire, roughly three dollars back per dollar spent."
+  ],
+  "faq": [
+   {
+    "q": "How much ad spend sat behind the $74,865?",
+    "a": "The spend column is not in the frame. Using the visible numbers, 754 purchases at $33.52 each comes to about $25,270, and $74,865.82 divided by the 2.96 ROAS gives about $25,290. Both estimates point to roughly $25,300."
+   },
+   {
+    "q": "Were all sales the same product price?",
+    "a": "The table suggests not. Average purchase value by ad ranges from $59.92 to $797.86, with an overall average of $99.29. The capture does not list products, so we can only report the spread in order values, not what was bought."
+   }
+  ]
+ },
+ "wp-012": {
+  "platform": "Meta Ads Manager, ad set view, shared in a social post",
+  "period": "",
+  "overview": [
+   "A coaching client was selling a low ticket front end offer with Meta ads. The ad set ran on a $20.00 daily budget and was created on Apr 6, 2026. When this view was captured, the amount spent column read $2.10 and the results column was counting website purchases. The post that carried this image reported $1,850 in cash collected that morning.",
+   "This is a very small sample, and we treat it that way. One ad set, one row, and only about a tenth of a single day's budget used. The supplied copy says the cash came from fast checkouts on the low ticket offer plus higher priced order bumps. Dividing $1,850 by $2.10 gives a calculated return of about 880 times spend."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$2.10"
+   },
+   {
+    "label": "Cash collected (stated in the post)",
+    "value": "$1,850"
+   },
+   {
+    "label": "Return on ad spend (calculated)",
+    "value": "about 880x"
+   },
+   {
+    "label": "Ad set budget",
+    "value": "$20.00 daily"
+   },
+   {
+    "label": "Ad set created",
+    "value": "Apr 6, 2026"
+   },
+   {
+    "label": "Result type",
+    "value": "Website purchases"
+   },
+   {
+    "label": "Share of daily budget spent (calculated)",
+    "value": "10.5%"
+   }
+  ],
+  "breakdown": {
+   "title": "Why $2.10 could return $1,850",
+   "paragraphs": [
+    "The gap between spend and cash is the whole story here. $2.10 went out and $1,850 came back, which works out to roughly $881 collected for every dollar spent. A ratio like that cannot come from a low ticket price alone. According to the supplied copy, order bumps at a higher price were added at checkout, so a few buyers could carry a large total.",
+    "The ad set had used $2.10 of its $20.00 daily budget, about 10.5 percent by our calculation. So the cash arrived early in the day, before most of the budget was delivered. The purchase count sits in the results column, but that column is cut off in the image, so we do not state how many orders were placed.",
+    "We would not present 880 times as a repeatable return. It is a snapshot of one morning on one ad set, and that ad set had been created only days earlier, on Apr 6, 2026. What it does show is that the checkout was built to collect more than the entry price, and that the first clicks of the day reached people ready to buy."
+   ]
+  },
+  "takeaways": [
+   "Spend at the moment of capture was $2.10, so the 880 times return is a morning snapshot, not a monthly average for the account.",
+   "A $20.00 daily budget was enough to test the offer, because the checkout was set up to collect more than the entry price.",
+   "Cash collected of $1,850 is stated in the post, while the ad account view confirms the $2.10 spend and the purchase objective."
+  ],
+  "faq": [
+   {
+    "q": "Can I expect 880 times return on my own low ticket offer?",
+    "a": "No, and we would not promise it. This figure comes from $1,850 collected against $2.10 spent at one moment on one ad set. As the rest of the $20.00 daily budget is used, the ratio changes. It shows what a strong checkout can do early in a day."
+   },
+   {
+    "q": "How does a low ticket offer collect $1,850 from so little spend?",
+    "a": "The supplied copy points to order bumps at a higher price on the checkout page. The ad account view only confirms website purchases as the result type and $2.10 as spend. The number of buyers is cut off in the image, so we cannot give a value per order."
+   }
+  ]
+ },
+ "wp-013": {
+  "platform": "Meta Ads Manager, ad set view for 3 campaigns",
+  "period": "Mar 1, 2026 to Mar 23, 2026",
+  "overview": [
+   "This account sold seats to a webinar, and the seat was not free. Registrants paid $5 upfront to attend, as stated in the post that shared this view. Across three campaigns, the ad sets brought in 800 leads between Mar 1 and Mar 23, 2026. Total spend for those 23 days was $3,472.35, which puts the cost per lead at $4.34.",
+   "Traffic numbers sit beside the lead count. There were 2,402 link clicks and 2,226 landing page views, at a cost per link click of $1.45. The link click through rate for the whole selection was 1.93 percent, and the CPM came to $27.84. Nine ad set rows are visible above the totals line, and more sit outside the frame."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$3,472.35"
+   },
+   {
+    "label": "Leads",
+    "value": "800"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$4.34"
+   },
+   {
+    "label": "Link clicks",
+    "value": "2,402"
+   },
+   {
+    "label": "Website landing page views",
+    "value": "2,226"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$1.45"
+   },
+   {
+    "label": "CPM (cost per 1,000 impressions)",
+    "value": "$27.84"
+   },
+   {
+    "label": "CTR (link click through rate)",
+    "value": "1.93%"
+   }
+  ],
+  "breakdown": {
+   "title": "Small ad sets, steady cost per paid seat",
+   "paragraphs": [
+    "Most visible ad sets spent close to the same amount, between $109.41 and $111.41, with two larger ones at $158.58 and $152.38. Inside that even spend, cost per lead moved from $3.36 at the low end to $6.45 at the high end. The cheapest row produced 33 leads from $110.72. The most expensive one produced 17 leads from $109.67.",
+    "Click costs were tighter than lead costs. Visible CPC ranged from $1.04 to $1.62, and CTR from 1.78 percent to 2.69 percent. The row with the best CTR, 2.69 percent, also had the lowest CPC at $1.04, yet its cost per lead of $4.46 was only average. Cheap clicks did not always mean cheap registrations, which is why we judge ad sets on the lead column.",
+    "Two ratios are calculated from the totals. About 93 of every 100 link clicks became a landing page view (2,226 of 2,402). And 800 leads from 2,226 landing page views is roughly 36 percent, a high rate for a page that asks for payment. If all 800 registrants paid the $5 ticket, that is $4,000 against $3,472.35 in spend."
+   ]
+  },
+  "takeaways": [
+   "800 registrations came in at $4.34 each over 23 days, even with a $5 charge placed in front of the webinar.",
+   "Cost per lead across visible ad sets ran from $3.36 to $6.45, so budget decisions were made on leads, not on clicks.",
+   "Roughly 36 percent of 2,226 landing page views turned into a lead, calculated from the totals row of the account."
+  ],
+  "faq": [
+   {
+    "q": "Does charging for a webinar make leads too expensive?",
+    "a": "Not in this account. With a $5 ticket in place, the totals row shows 800 leads at $4.34 each on $3,472.35 of spend. If every registrant paid, ticket income would be $4,000 by simple multiplication, slightly more than the ad spend for the period."
+   },
+   {
+    "q": "How many ad sets were needed to reach 800 registrations?",
+    "a": "The view covers ad sets across three campaigns. Nine rows are visible and they account for 231 of the 800 leads, so more ad sets sit below the frame. Most visible rows spent about $110 each, with two closer to $155."
+   }
+  ]
+ },
+ "wp-014": {
+  "platform": "Meta Ads Manager, ad set view for 2 campaigns",
+  "period": "Feb 1, 2026 to Mar 18, 2026",
+  "overview": [
+   "We began work with this webinar client on Feb 1, 2026, and this view covers the period from that day to Mar 18. Two campaigns are selected. Together their ad sets generated 835 webinar leads on $3,812.62 of spend, a cost per lead of $4.57. The supplied copy describes the work as a rebuild of targeting and video hooks.",
+   "The table is sorted by leads, highest first. One ad set heads the list with 397 leads, and the next eight visible rows each delivered between 44 and 61. Link click through rate for the selection was 2.05 percent, with 2,759 link clicks and 2,557 landing page views behind the lead total. That is 46 days of delivery by our count."
+  ],
+  "numbers": [
+   {
+    "label": "Leads",
+    "value": "835"
+   },
+   {
+    "label": "Amount spent",
+    "value": "$3,812.62"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$4.57"
+   },
+   {
+    "label": "CTR (link click through rate)",
+    "value": "2.05%"
+   },
+   {
+    "label": "Link clicks",
+    "value": "2,759"
+   },
+   {
+    "label": "Website landing page views",
+    "value": "2,557"
+   },
+   {
+    "label": "Largest ad set",
+    "value": "397 leads at $5.05"
+   },
+   {
+    "label": "Lowest visible cost per lead",
+    "value": "$3.32"
+   }
+  ],
+  "breakdown": {
+   "title": "One large ad set and eight cheaper ones",
+   "paragraphs": [
+    "The top row carries a big share of the account. It spent $2,006.70 and returned 397 leads, which is about 53 percent of spend and 48 percent of leads by our calculation. Its cost per lead was $5.05, the highest of the nine visible rows. Volume came from this ad set, but it was not the cheapest source of webinar leads.",
+    "The eight rows beneath it each spent around $200, from $191.09 to $202.39. Their cost per lead ran from $3.32 to $4.40. Added together they spent $1,584.23 and produced 403 leads, a calculated $3.93 per lead. That is more than a dollar below the top ad set, on roughly equal total lead volume.",
+    "Nine visible rows add up to 800 leads and $3,590.93 in spend. The totals line says 835 and $3,812.62, so the remaining 35 leads and $221.69 came from ad sets below the frame. Spread across 46 days, the account averaged about 18 leads per day at roughly $83 of daily spend."
+   ]
+  },
+  "takeaways": [
+   "835 leads at $4.57 each came from two campaigns in the first 46 days after we took over the account on Feb 1.",
+   "The largest ad set cost $5.05 per lead, while eight smaller ones averaged a calculated $3.93, which guides where extra budget should go.",
+   "A 2.05 percent link CTR and 2,557 landing page views fed the lead total, so the registration page had steady traffic."
+  ],
+  "faq": [
+   {
+    "q": "My webinar is not profitable. Is lead cost the first thing to check?",
+    "a": "It is one of the first. Here the totals line reads $4.57 per lead across 835 leads, and single ad sets ranged from $3.32 to $5.05. Knowing that spread tells you which audiences to fund. Sales from the webinar itself are not in this view."
+   },
+   {
+    "q": "Why keep the $5.05 ad set if others are cheaper?",
+    "a": "Because it delivered 397 of the 835 leads. The cheaper rows produced 44 to 61 leads each on about $200 of spend. Whether they would hold $3.32 to $4.40 at a higher budget is not something this table can answer."
+   }
+  ]
+ },
+ "wp-015": {
+  "platform": "Meta Ads Manager, ad set view for 2 campaigns",
+  "period": "Feb 1, 2026 to Mar 18, 2026",
+  "overview": [
+   "Before anyone registers for a webinar, they have to click an ad and wait for the page to load. This case looks at that first step. Between Feb 1 and Mar 18, 2026, two campaigns sent 2,759 link clicks to the registration page at $1.38 per click. Of those clicks, 2,557 were recorded as landing page views.",
+   "Total spend for the period was $3,812.62, and the overall link click through rate was 2.05 percent. Nine ad set rows can be read in the table, with cost per link click between $1.28 and $1.71. Further right, the same rows report 835 leads at $4.57 each, so the traffic was not empty volume."
+  ],
+  "numbers": [
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$1.38"
+   },
+   {
+    "label": "Website landing page views",
+    "value": "2,557"
+   },
+   {
+    "label": "Link clicks",
+    "value": "2,759"
+   },
+   {
+    "label": "Amount spent",
+    "value": "$3,812.62"
+   },
+   {
+    "label": "CTR (link click through rate)",
+    "value": "2.05%"
+   },
+   {
+    "label": "Leads",
+    "value": "835"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$4.57"
+   },
+   {
+    "label": "Cost per landing page view (calculated)",
+    "value": "$1.49"
+   }
+  ],
+  "breakdown": {
+   "title": "Where the clicks went after the ad",
+   "paragraphs": [
+    "A click only matters if the page opens. In this account 2,557 landing page views were logged against 2,759 link clicks, close to 93 percent by our calculation. That puts the cost of a loaded page at about $1.49, only 11 cents above the click price. Very little paid traffic was lost between the ad and the registration page.",
+    "Click prices stayed in a narrow band across ad sets. The lowest visible CPC was $1.28 and the highest was $1.71, a spread of 43 cents. CTR varied more, from 1.46 percent to 2.33 percent. The ad set with the strongest CTR, 2.33 percent, was also the largest, with 1,566 link clicks and 1,459 landing page views on $2,006.70.",
+    "That one ad set supplied about 57 percent of all landing page views. The other eight visible rows brought between 109 and 135 page views each. One of them logged 121 landing page views from 117 link clicks, a reminder that the two columns are counted differently. In total, 835 of the 2,557 page views became leads, roughly one in three."
+   ]
+  },
+  "takeaways": [
+   "Each link click cost $1.38 on average, and no visible ad set went above $1.71 during the 46 day window.",
+   "2,557 of 2,759 link clicks reached the page, so about 93 percent of paid clicks became real visits.",
+   "A calculated 33 percent of landing page views turned into leads, which is why low cost traffic produced a $4.57 lead cost."
+  ],
+  "faq": [
+   {
+    "q": "Is $1.38 a good cost per click for webinar ads?",
+    "a": "On its own a click price says little. What we can state is that $1.38 clicks led to 2,557 landing page views and 835 leads, at $4.57 per lead. The click cost matters here because the page converted about a third of its visitors."
+   },
+   {
+    "q": "What is the difference between link clicks and landing page views?",
+    "a": "Link clicks count taps on the ad. Landing page views count visits where the page loaded. This account recorded 2,759 of the first and 2,557 of the second. A large gap would point to a slow page, and here the gap is about 7 percent."
+   }
+  ]
+ },
+ "wp-016": {
+  "platform": "Meta Events Manager, event breakdown for server events",
+  "period": "Mar 1, 2026 to Mar 11, 2026",
+  "overview": [
+   "Tracking work rarely gets a case study, but ad results depend on it. For this advertiser we set up the Meta Conversions API so that events are sent from the server as well as the browser. Events Manager reports 1,360 server events received between Mar 1 and Mar 11, 2026. The Event Match Quality score reads 9.3 out of 10.",
+   "Two status boxes sit beside the chart. Event Match Quality has a green check at 9.3/10, and data freshness has a green check with the label Hourly. The line chart plots server events over the eleven days, moving between a low near 1 and a peak near 39 per plotted point. No ad spend or sales figures appear in this view."
+  ],
+  "numbers": [
+   {
+    "label": "Total server events received",
+    "value": "1,360"
+   },
+   {
+    "label": "Event Match Quality",
+    "value": "9.3/10"
+   },
+   {
+    "label": "Data freshness",
+    "value": "Hourly"
+   },
+   {
+    "label": "Chart scale",
+    "value": "1 to 39 events per point"
+   },
+   {
+    "label": "Days in range",
+    "value": "11"
+   },
+   {
+    "label": "Average server events per day (calculated)",
+    "value": "about 124"
+   }
+  ],
+  "breakdown": {
+   "title": "What 9.3 out of 10 means for the ad account",
+   "paragraphs": [
+    "Event Match Quality is Meta's rating of how well the customer details sent with an event can be matched to a person on its platforms. A score of 9.3/10 puts this setup near the top of the scale. In the supplied copy, the purpose of the work is described as recovering signals lost on iOS and removing duplicate browser events.",
+    "Volume was steady across the range. The chart rises and falls several times each day from Mar 1 to Mar 11, with no flat gap where events stopped arriving. Dividing 1,360 events by 11 days gives about 124 per day. An hourly freshness label tells us events were reaching Meta shortly after they happened.",
+    "Events Manager adds its own caution under the chart. Events here are unattributed and may be discarded for deduplication or data policy reasons, so the total can differ from the conversions reported in campaigns. For that reason we read 1,360 as a count of signals received, not as 1,360 sales or leads."
+   ]
+  },
+  "takeaways": [
+   "A 9.3/10 Event Match Quality score shows the server events carried strong matching details for Meta to use.",
+   "1,360 server events arrived in 11 days, about 124 per day, with no visible break in the chart.",
+   "Data freshness was marked Hourly, so conversion signals reached the ad platform soon after each action took place."
+  ],
+  "faq": [
+   {
+    "q": "Will a 9.3 match quality score lower my cost per lead?",
+    "a": "This view cannot prove that, because it holds no cost data. It confirms that 1,360 server events were received in 11 days and matched at 9.3/10. Good matching gives the ad platform cleaner conversion data to work with, which is the reason we set it up."
+   },
+   {
+    "q": "Are the 1,360 events the same as 1,360 conversions?",
+    "a": "No. Events Manager states under the chart that events are unattributed and may be discarded due to deduplication, data policies and more. Totals there can differ from attributed conversions in ad campaigns. The 1,360 figure counts server events received in the date range."
+   }
+  ]
+ },
+ "wp-017": {
+  "platform": "CRM dashboard (opportunity pipeline), photo of a screen",
+  "period": "Feb 1, 2026 to Feb 26, 2026 (end date partly blurred)",
+  "overview": [
+   "An agency that runs ecommerce brands uses this CRM dashboard to follow its own sales pipeline. For the period starting Feb 1, 2026, the opportunity value card reads $503.06K. The status card counts 141 opportunities, and the conversion card reports $50.56K in won revenue. Each card compares itself with the previous 26 days.",
+   "The image is a photo of a laptop screen, so the small labels are soft. Large figures are clear: 141 opportunities, $503.06K in pipeline value, $50.56K won and a 9.22 percent conversion rate. A stage distribution card at the bottom starts with the number 131. The post that shared the photo said $100,000 was on the way for this client."
+  ],
+  "numbers": [
+   {
+    "label": "Opportunity value",
+    "value": "$503.06K"
+   },
+   {
+    "label": "Opportunities",
+    "value": "141"
+   },
+   {
+    "label": "Won revenue",
+    "value": "$50.56K"
+   },
+   {
+    "label": "Conversion rate",
+    "value": "9.22%"
+   },
+   {
+    "label": "Open opportunities",
+    "value": "128"
+   },
+   {
+    "label": "Won opportunities",
+    "value": "13"
+   },
+   {
+    "label": "Stage distribution count",
+    "value": "131"
+   },
+   {
+    "label": "Comparison period",
+    "value": "previous 26 days"
+   }
+  ],
+  "breakdown": {
+   "title": "13 won out of 141, with most value still open",
+   "paragraphs": [
+    "Reading the legend, 128 opportunities were open and 13 were won. Thirteen out of 141 is 9.22 percent, which matches the conversion ring exactly, so we are confident in that reading despite the blur. Won revenue of $50.56K divided by 13 gives a calculated average of about $3,889 per closed deal for this agency.",
+    "Most of the money had not been decided yet. Taking $50.56K away from $503.06K leaves $452.5K in open value, roughly nine tenths of the pipeline. Across all 141 opportunities the average value works out to about $3,568. Closed deals were therefore slightly larger than the average opportunity sitting in the pipeline at that point.",
+    "One detail deserves an honest note. The change badge under won revenue is red, which means won revenue was lower than in the previous 26 days, though the percentage is too blurred to read. The badges under opportunity count and pipeline value are green. So the pipeline was growing while closed revenue for this window trailed the window before."
+   ]
+  },
+  "takeaways": [
+   "$503.06K in opportunity value was tracked in 26 days, with 141 opportunities visible on a single dashboard.",
+   "13 won deals produced $50.56K, a calculated average of about $3,889 per deal for the agency.",
+   "Around $452.5K of the pipeline was still open, so follow up on 128 open opportunities decides the final result."
+  ],
+  "faq": [
+   {
+    "q": "What does a $503K pipeline mean in cash?",
+    "a": "Pipeline value is the total of all opportunities, open and won. In this dashboard only $50.56K of the $503.06K was marked as won. The other $452.5K, by subtraction, belonged to 128 opportunities that were still open when the photo was taken."
+   },
+   {
+    "q": "Is a 9.22 percent conversion rate good for an agency?",
+    "a": "We can only say what it is made of. Thirteen of 141 opportunities were won in the period. The dashboard also marks won revenue as down against the previous 26 days, so we report this as a pipeline in progress, not a finished result."
+   }
+  ]
+ },
+ "wp-018": {
+  "platform": "CRM dashboard, opportunity status, value and conversion cards",
+  "period": "Feb 1, 2026 to Feb 26, 2026",
+  "overview": [
+   "High ticket sales live or die in the pipeline, and this dashboard tracks one. From Feb 1 to Feb 26, 2026, the CRM logged 452 opportunities with a combined value of $1.61M. Forty five of them were marked as won. Won revenue for the 26 days reads $165.76K, up 90.91 percent on the previous 26 days.",
+   "Three cards make up the view. Opportunity status gives the count and the split between open and won. Opportunity value shows $1.61M as total revenue in the pipeline. The conversion card shows a 9.96 percent conversion rate above the won revenue figure. All three carry green change badges, so count, value and won revenue each grew against the prior period."
+  ],
+  "numbers": [
+   {
+    "label": "Won revenue",
+    "value": "$165.76K"
+   },
+   {
+    "label": "Won revenue change",
+    "value": "+90.91% vs previous 26 days"
+   },
+   {
+    "label": "Won opportunities",
+    "value": "45"
+   },
+   {
+    "label": "Total opportunities",
+    "value": "452 (+16.39%)"
+   },
+   {
+    "label": "Opportunity value",
+    "value": "$1.61M (+16.96%)"
+   },
+   {
+    "label": "Open opportunities",
+    "value": "407"
+   },
+   {
+    "label": "Conversion rate",
+    "value": "9.96%"
+   }
+  ],
+  "breakdown": {
+   "title": "Won revenue grew much faster than the pipeline",
+   "paragraphs": [
+    "The three growth figures do not move together. Opportunity count rose 16.39 percent and pipeline value rose 16.96 percent, nearly the same pace. Won revenue rose 90.91 percent. So the jump in closed revenue was more than five times the growth in opportunities. A larger share of pipeline value reached the won stage than in the 26 days before.",
+    "Forty five wins from 452 opportunities is 9.96 percent, the same number printed inside the conversion ring. Dividing $165,760 by 45 gives a calculated average of about $3,684 per won deal. The average across every opportunity, $1.61M over 452, is close to $3,562. Won deals sat a little above the pipeline average.",
+    "There is still a large open balance. With 407 opportunities open, about $1.44M of the $1.61M had not closed by Feb 26, by our subtraction. On a daily view, 45 deals in 26 days is about 1.7 wins per day and roughly $6,375 in won revenue per day, both calculated from the dashboard figures."
+   ]
+  },
+  "takeaways": [
+   "Won revenue reached $165.76K in 26 days, a 90.91 percent rise on the 26 days before it.",
+   "45 of 452 opportunities closed, a 9.96 percent conversion rate, at a calculated average near $3,684 per deal.",
+   "407 opportunities worth about $1.44M were still open, so the period ended with far more pipeline than closed revenue."
+  ],
+  "faq": [
+   {
+    "q": "How can won revenue grow 90.91 percent with only 16 percent more opportunities?",
+    "a": "The dashboard gives the result, not the cause. Opportunity count grew 16.39 percent and pipeline value 16.96 percent, while won revenue grew 90.91 percent. That pattern means a bigger share of pipeline value was closed this period than in the previous 26 days."
+   },
+   {
+    "q": "What is the average deal size in this pipeline?",
+    "a": "It is not printed on the dashboard, so we calculated it. $165,760 in won revenue across 45 won deals is about $3,684 each. Using the full pipeline, $1.61M across 452 opportunities gives about $3,562 per opportunity, open or won."
+   }
+  ]
+ },
+ "wp-019": {
+  "platform": "CRM dashboard, conversion rate and opportunity count cards",
+  "period": "Feb 1, 2026 to Feb 20, 2026",
+  "overview": [
+   "Low ticket offers work on volume, and this client's dashboard is a volume story. In the 20 days from Feb 1 to Feb 20, 2026, the CRM recorded $77.46K in won revenue. The post sharing this view gives the exact figures as $77,460 from 1,650 low ticket sales, driven by Meta ads. Won revenue was up 54.13 percent against the previous 20 days.",
+   "Two cards are on screen. On the left, the conversion rate card reports the won revenue and a ring reading 10.45 percent. On the right, the opportunity count card totals 2.03K, split into 1.65K won and 378 open. Unlike the high ticket pipelines we manage, most records here are already marked as won."
+  ],
+  "numbers": [
+   {
+    "label": "Won revenue",
+    "value": "$77.46K"
+   },
+   {
+    "label": "Change vs previous 20 days",
+    "value": "+54.13%"
+   },
+   {
+    "label": "Won opportunities",
+    "value": "1.65K"
+   },
+   {
+    "label": "Open opportunities",
+    "value": "378"
+   },
+   {
+    "label": "Opportunity count",
+    "value": "2.03K"
+   },
+   {
+    "label": "Conversion rate (as displayed)",
+    "value": "10.45%"
+   },
+   {
+    "label": "Average revenue per won sale (calculated)",
+    "value": "about $46.95"
+   }
+  ],
+  "breakdown": {
+   "title": "1,650 sales at about $47 each",
+   "paragraphs": [
+    "Start with the size of each sale. $77,460 divided by 1,650 buyers is about $46.95 per won record, by our calculation. No single order is large. Revenue of this size from a price point like that needs many checkouts every day. Over 20 days it averages out to about 82.5 buyers and $3,873 of won revenue per day.",
+    "The count card is heavily weighted to won. Of about 2,028 records (1,650 won plus 378 open), around 81 percent were won. That is a different figure from the 10.45 percent on the conversion ring. The pipeline filter on that card is blurred in the image, so the ring may be measuring a different pipeline, and we report both numbers as displayed.",
+    "Growth is the other visible fact. The green badge under won revenue reads 54.13 percent against the previous 20 days. The post text rounds this to 54.3 percent, so we use the dashboard figure. Ad spend is not part of this CRM view, which means return on ad spend cannot be worked out from it."
+   ]
+  },
+  "takeaways": [
+   "1,650 low ticket sales produced $77,460 in 20 days, an average of about $46.95 per buyer by calculation.",
+   "Won revenue rose 54.13 percent compared with the previous 20 days, according to the badge on the dashboard.",
+   "With 1.65K won against 378 open, the client gained a large list of buyers in under three weeks."
+  ],
+  "faq": [
+   {
+    "q": "Is $77K from a low ticket offer profit?",
+    "a": "The dashboard cannot answer that. It reports $77.46K in won revenue and the count of won records. Ad spend, refunds and fees are not in this view. What it confirms is the sales volume: about 1,650 purchases in 20 days."
+   },
+   {
+    "q": "How many sales per day does a result like this take?",
+    "a": "Dividing 1,650 sales by 20 days gives about 82.5 per day. At the calculated average of $46.95 per sale, that is close to $3,873 of won revenue each day. Both figures are our arithmetic on the numbers in the post and the dashboard."
+   }
+  ]
+ },
+ "wp-020": {
+  "platform": "Meta Ads Manager, ad set view for 2 campaigns",
+  "period": "Feb 1, 2026 to Feb 17, 2026",
+  "overview": [
+   "A wedding photographer needed enquiries, and Meta ads were the channel. Over 17 days, from Feb 1 to Feb 17, 2026, the account generated 580 leads on $2,776.25 of spend. Cost per lead for the selection was $4.79. The view lists results from 11 ad sets across two campaigns, with the account's opportunity score at 100.",
+   "Each ad set is a separate audience test. Five of the visible ad sets are switched on and four are switched off. Three of the paused ones stopped after spending about $5 or $6 with no leads recorded. Overall there were 2,058 link clicks, 1,917 landing page views, a $1.35 cost per click and a CPM of $30.25."
+  ],
+  "numbers": [
+   {
+    "label": "Leads",
+    "value": "580"
+   },
+   {
+    "label": "Amount spent",
+    "value": "$2,776.25"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$4.79"
+   },
+   {
+    "label": "Link clicks",
+    "value": "2,058"
+   },
+   {
+    "label": "Website landing page views",
+    "value": "1,917"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$1.35"
+   },
+   {
+    "label": "CPM (cost per 1,000 impressions)",
+    "value": "$30.25"
+   },
+   {
+    "label": "Ad sets in the results",
+    "value": "11"
+   }
+  ],
+  "breakdown": {
+   "title": "Eleven audiences tested, one doing most of the work",
+   "paragraphs": [
+    "One ad set dominates the table. It spent $2,006.70 and delivered 397 leads at $5.05 each. By our calculation that is about 72 percent of the spend and 68 percent of the leads. The remaining 183 leads came from five smaller ad sets that spent between $110.54 and $160.32 apiece over the same 17 days.",
+    "Cost per lead varied a lot between those smaller audiences. The best row brought 54 leads at $2.96, and another brought 49 at $3.27. The weakest result with leads was 18 at $6.14, and that ad set is switched off in the view. So the range runs from $2.96 to $6.14, a little more than double.",
+    "Losing tests were cut early. Three ad sets show spend of $5.08, $5.04 and $6.26 with no leads, and all three are off. Their CPM figures were the highest in the table, between $40.00 and $51.74, against $30.25 for the account. Together they cost $16.38, well under one percent of total spend."
+   ]
+  },
+  "takeaways": [
+   "580 leads in 17 days works out to about 34 enquiries per day at $4.79 each.",
+   "Two smaller audiences delivered leads at $2.96 and $3.27, well below the $5.05 of the largest ad set.",
+   "Three failed tests were stopped after $16.38 of combined spend, which kept waste under one percent of the budget."
+  ],
+  "faq": [
+   {
+    "q": "How much budget does a photographer need to test audiences this way?",
+    "a": "In this account the whole 17 day period cost $2,776.25 across 11 ad sets. Smaller tests ran on $110 to $160 each, and the ones that failed were stopped at about $5 or $6. Most of the money went to a single proven ad set."
+   },
+   {
+    "q": "Are 580 leads the same as 580 bookings?",
+    "a": "They are not. The ad account counts leads, meaning people who submitted their details, at $4.79 each. Bookings, deposits and revenue are not recorded in this view. What happened after the enquiry would need to come from the photographer's own sales records."
+   }
+  ]
+ },
+ "wp-021": {
+  "platform": "CRM dashboard, opportunity status, value and conversion cards",
+  "period": "Jan 15, 2026 to Feb 15, 2026",
+  "overview": [
+   "This service business tracks every inbound lead as an opportunity in its CRM. The dashboard covers Jan 15 to Feb 15, 2026, a window the comparison label counts as 32 days. In that time the lead pipeline held 167 opportunities worth $595.8K. Eighteen were won, and the conversion card reports $73.5K in won revenue.",
+   "Growth badges are green on every card, though by very different amounts. Opportunity count was up 4.38 percent and pipeline value up 4.2 percent against the previous 32 days, so lead flow was almost flat. Won revenue was up 57.05 percent. The conversion ring reads 10.8 percent, and that card is set to all pipelines while the other two are filtered to one lead pipeline."
+  ],
+  "numbers": [
+   {
+    "label": "Won revenue",
+    "value": "$73.5K"
+   },
+   {
+    "label": "Won revenue change",
+    "value": "+57.05% vs previous 32 days"
+   },
+   {
+    "label": "Won opportunities",
+    "value": "18"
+   },
+   {
+    "label": "Total opportunities",
+    "value": "167 (+4.38%)"
+   },
+   {
+    "label": "Opportunity value",
+    "value": "$595.8K (+4.2%)"
+   },
+   {
+    "label": "Open opportunities",
+    "value": "149"
+   },
+   {
+    "label": "Conversion rate",
+    "value": "10.8%"
+   }
+  ],
+  "breakdown": {
+   "title": "Flat lead flow, 57 percent more won revenue",
+   "paragraphs": [
+    "What stands out is the gap between input and output. The number of opportunities grew by only 4.38 percent, about 7 more than the prior period by our estimate. Pipeline value moved in step with the count, at 4.2 percent. Yet won revenue climbed 57.05 percent. The business did not need many more leads to record more won revenue in these 32 days.",
+    "Eighteen wins from 167 opportunities is 10.8 percent, the figure inside the ring. $73,500 spread over 18 deals is a calculated average of about $4,083 per won deal. For the pipeline as a whole, $595.8K over 167 opportunities gives about $3,568. Deals that closed were worth more than the typical opportunity in the list.",
+    "On the open side, 149 opportunities were still in progress on Feb 15. Subtracting won revenue from the pipeline total leaves about $522.3K not yet decided. Put another way, won revenue was about 12 percent of pipeline value while won deals were about 11 percent of the count, so value and volume closed at a similar rate."
+   ]
+  },
+  "takeaways": [
+   "18 won deals brought in $73.5K over 32 days, an average of roughly $4,083 per deal by calculation.",
+   "Won revenue rose 57.05 percent while opportunity count rose only 4.38 percent, so revenue grew far faster than lead volume.",
+   "149 open opportunities, about $522.3K in value, remained in the pipeline at the end of the period."
+  ],
+  "faq": [
+   {
+    "q": "Do I need more leads to grow revenue in a service business?",
+    "a": "Not always, going by this dashboard. Opportunities grew 4.38 percent against the previous 32 days and won revenue grew 57.05 percent. The view does not explain why, but it does show revenue rising sharply on nearly the same number of leads."
+   },
+   {
+    "q": "What close rate does this pipeline run at?",
+    "a": "The conversion card reads 10.8 percent, which equals 18 won out of 167 opportunities. The remaining 149 were still open on the last day of the range, so the final count of wins from these leads was not yet settled."
+   }
+  ]
+ },
+ "wp-022": {
+  "platform": "Funnel builder stats view (page views, opt-ins and sales per step)",
+  "period": "Jan 11, 2026 to Feb 11, 2026",
+  "overview": [
+   "This funnel belongs to a client who runs an agency. Visitors land on a sales page, move to a checkout, then see two one-time offers. A second, smaller path runs from a call confirmation page to another sales page and checkout. The stats tab covers one month, from January 11 to February 11, 2026, and lists views, opt-ins, orders and sales amount for every step.",
+   "Across the three steps that took payment, the funnel recorded 96 orders and $7,686 in sales, a total we calculated by adding the amount column. The main checkout brought in $4,663 from 86 orders. The first one-time offer added $1,173 from 9 orders, and the second checkout added one order worth $1,850."
+  ],
+  "numbers": [
+   {
+    "label": "Total sales, all steps (calculated)",
+    "value": "$7,686"
+   },
+   {
+    "label": "Total orders, all steps (calculated)",
+    "value": "96"
+   },
+   {
+    "label": "Sales page views",
+    "value": "4,449 (3,517 unique)"
+   },
+   {
+    "label": "Sales page opt-ins",
+    "value": "160 (4.55%)"
+   },
+   {
+    "label": "Main checkout orders",
+    "value": "86 (48.31% order rate)"
+   },
+   {
+    "label": "Main checkout sales",
+    "value": "$4,663.00, average cart $54.22"
+   },
+   {
+    "label": "First one-time offer",
+    "value": "9 orders, $1,173.00"
+   },
+   {
+    "label": "Second checkout",
+    "value": "1 order, $1,850.00"
+   }
+  ],
+  "breakdown": {
+   "title": "Where the $7,686 came from, step by step",
+   "paragraphs": [
+    "The sales page had 3,517 unique visitors and 160 opt-ins, a 4.55% rate. The checkout was far tighter: 178 unique visitors, 100 opt-ins and 86 orders. That is a 48.31% order rate, so close to half of the people who reached the checkout paid. Those 86 orders carried 149 units, about 1.73 units per order by our calculation, with an average cart of $54.22.",
+    "The first one-time offer was seen by 122 unique buyers and 9 of them took it, a 7.38% rate. Each of those orders averaged $130.33, more than twice the main cart value. Nine orders is a small count, yet they added $1,173, which is about 15% of all sales in the period. The second one-time offer shows 20 opt-ins at 15.75% and no sales amount.",
+    "The largest single order sits on the second path. Its checkout had 21 unique visitors and one order for $1,850, which the stats view rates at $88.10 earned per unique page view. That one order is about 24% of total sales. The main checkout supplied roughly 61%. Spread over the 32 days in the date range, total sales average about $240 per day."
+   ]
+  },
+  "takeaways": [
+   "A 48.31% order rate on the checkout means the main leak is earlier: only 160 of 3,517 unique sales page visitors opted in.",
+   "The 9 one-time offer orders averaged $130.33 each, so a small share of buyers lifted revenue by $1,173.",
+   "One $1,850 order from 21 unique checkout visitors is a single sale, so that higher priced path needs a larger sample before it is judged."
+  ],
+  "faq": [
+   {
+    "q": "How much of this funnel's revenue came from the front-end offer?",
+    "a": "The main checkout produced $4,663 of the $7,686 total, roughly 61% by our calculation. The first one-time offer added $1,173 and a separate checkout added one $1,850 order. All three figures are read from the amount column for January 11 to February 11, 2026."
+   },
+   {
+    "q": "Is $7,686 a single day of sales?",
+    "a": "No. The date filter on the stats view runs from January 11 to February 11, 2026, so the $7,686 is the sum for that whole range. Divided across 32 days it averages about $240 per day. A daily split is not visible in this view."
+   }
+  ]
+ },
+ "wp-023": {
+  "platform": "CRM dashboard, opportunity and pipeline overview",
+  "period": "Jan 12, 2026 to Feb 11, 2026",
+  "overview": [
+   "A roofing company in Florida uses this CRM to track every job from first contact to signed work. The dashboard is filtered to January 12 through February 11, 2026, a 31 day window. It holds 144 contacts and 142 opportunities, and each widget compares the current window with the 31 days before it.",
+   "Of the 142 opportunities, 26 are marked won and 116 are still open. Total pipeline value reads $511.2K, and won revenue reads $111.2K. The conversion widget reports 21.66%. Every headline figure is up on the prior period: opportunities by 8.4%, pipeline value by 8.81% and won revenue by 49.46%."
+  ],
+  "numbers": [
+   {
+    "label": "Won revenue",
+    "value": "$111.2K"
+   },
+   {
+    "label": "Won opportunities",
+    "value": "26"
+   },
+   {
+    "label": "Total pipeline value",
+    "value": "$511.2K"
+   },
+   {
+    "label": "Opportunities",
+    "value": "142"
+   },
+   {
+    "label": "Open opportunities",
+    "value": "116"
+   },
+   {
+    "label": "Conversion rate shown",
+    "value": "21.66%"
+   },
+   {
+    "label": "Contacts",
+    "value": "144"
+   },
+   {
+    "label": "Won revenue vs previous 31 days",
+    "value": "Up 49.46%"
+   }
+  ],
+  "breakdown": {
+   "title": "26 won jobs, and about $400K still open in the Florida pipeline",
+   "paragraphs": [
+    "Dividing $111.2K by 26 won jobs gives an average of about $4,277 per job. That is our calculation, since the dashboard does not list single job values. Won deals are 18.3% of opportunities by count, again calculated, while the dashboard's own conversion figure is 21.66%, which sits close to won revenue as a share of pipeline value.",
+    "Growth is uneven across the three cards, and that is the useful part. Opportunities rose 8.4% and pipeline value rose 8.81% against the previous 31 days, but won revenue rose 49.46%. So the number of deals entering the pipeline moved a little, while the money closed moved a lot. Closed revenue grew nearly six times faster than opportunity count.",
+    "Subtracting won revenue from total pipeline leaves roughly $400K attached to the 116 open opportunities. If that figure is spread evenly, each open deal carries about $3,448, a calculated average only. None of that open value is revenue yet. It is the work still to be followed up, quoted and closed from the same pipeline."
+   ]
+  },
+  "takeaways": [
+   "Won revenue of $111.2K from 26 jobs works out to about $4,277 per closed roofing job in this 31 day window.",
+   "Won revenue grew 49.46% while opportunities grew 8.4%, so closed money increased much faster than the number of deals coming in.",
+   "About $400K across 116 open opportunities is still undecided, which makes follow up on existing deals the obvious next job."
+  ],
+  "faq": [
+   {
+    "q": "What is the average value of a won roofing job here?",
+    "a": "The dashboard shows $111.2K in won revenue and 26 won opportunities. Dividing one by the other gives about $4,277 per job. This is an average we calculated. Individual job values are not listed on the dashboard, so some jobs will be larger and some smaller."
+   },
+   {
+    "q": "How many of the opportunities in the CRM turned into jobs?",
+    "a": "The status widget counts 142 opportunities, with 26 won and 116 open. By count that is 18.3% won, calculated by us. The conversion card on the same dashboard reads 21.66%. The 116 open deals are not marked lost, they are still being worked."
+   }
+  ]
+ },
+ "wp-024": {
+  "platform": "CRM dashboard, photographed on a laptop screen",
+  "period": "Jan 10, 2026 to Feb 10, 2026",
+  "overview": [
+   "Here the client is a roofing company in Texas. Meta ads send homeowners into a roofing funnel, and booked estimates land in this CRM as opportunities. The photo of the dashboard shows the date filter set from January 10 to February 10, 2026, with each card compared against the previous 32 days.",
+   "The pipeline counts 164 opportunities worth $582.6K in total. Nineteen are won, for $77.1K in won revenue, and 145 remain open. The CRM holds 161 contacts. Conversion reads 11.63%. Won revenue is the figure that moved most, up 94.7% on the prior period, while opportunities and pipeline value each rose by under 2%."
+  ],
+  "numbers": [
+   {
+    "label": "Won revenue",
+    "value": "$77.1K"
+   },
+   {
+    "label": "Won opportunities",
+    "value": "19"
+   },
+   {
+    "label": "Total pipeline value",
+    "value": "$582.6K"
+   },
+   {
+    "label": "Opportunities",
+    "value": "164"
+   },
+   {
+    "label": "Open opportunities",
+    "value": "145"
+   },
+   {
+    "label": "Conversion rate shown",
+    "value": "11.63%"
+   },
+   {
+    "label": "Contacts",
+    "value": "161"
+   },
+   {
+    "label": "Won revenue vs previous 32 days",
+    "value": "Up 94.7%"
+   }
+  ],
+  "breakdown": {
+   "title": "Texas roofing: won revenue up 94.7% on a pipeline that barely grew",
+   "paragraphs": [
+    "Opportunity count grew 1.86% and pipeline value grew 1.36% against the previous 32 days. Those are small moves. Won revenue, on the other hand, rose 94.7% to $77.1K. In plain terms the pipeline stayed about the same size and close to twice as much of it was closed. That gap is the main story on this dashboard.",
+    "Nineteen won jobs for $77.1K gives an average of roughly $4,058 per job, by our own division. The 19 wins are 11.6% of the 164 opportunities, which lines up with the 11.63% on the conversion card. By value, won revenue is about 13.2% of the $582.6K pipeline, so won jobs are slightly larger than the average opportunity.",
+    "What remains is large. Taking $77.1K away from $582.6K leaves about $505.5K sitting with 145 open opportunities. That is more than six times the revenue already won. For a roofer, those open estimates are where the next weeks of sales calls go, and the dashboard makes the size of that backlog easy to see."
+   ]
+  },
+  "takeaways": [
+   "$77.1K won from 19 jobs is about $4,058 per job, a figure calculated from the two dashboard totals.",
+   "A 94.7% rise in won revenue came with only 1.86% more opportunities, which points at closing and not at lead volume.",
+   "With 145 opportunities and about $505.5K still open, most of this Texas pipeline has not been decided yet."
+  ],
+  "faq": [
+   {
+    "q": "Did the pipeline have to grow for revenue to grow?",
+    "a": "Not in this period. Opportunities were up 1.86% and total pipeline value up 1.36% compared with the previous 32 days, yet won revenue was up 94.7%. The dashboard shows the gain came from closing more of a pipeline that stayed roughly the same size."
+   },
+   {
+    "q": "How long did it take to close these 19 jobs?",
+    "a": "The date filter runs from January 10 to February 10, 2026, and the comparison label says 32 days. Within that window the CRM marks 19 opportunities as won for $77.1K. How many days each single job took to close is not visible here."
+   }
+  ]
+ },
+ "wp-025": {
+  "platform": "Meta Ads Manager, ad sets view for 3 campaigns, with a results banner added to the image",
+  "period": "Jan 28, 2026 (table view). The banner states a 28 day total.",
+  "overview": [
+   "A wealth management firm wanted fewer, better leads. Our funnel asks each prospect to confirm a mobile number with a one-time passcode sent by SMS before the form can be submitted. The banner on this image states the 28 day result: $19,190 invested and 1,308 OTP verified leads at $14.67 each.",
+   "Under the banner is the live Ads Manager table for a single day, January 28, 2026, across the ad sets of 3 campaigns. On that day the account spent $1,016.40 and recorded 43 form leads at $23.64 per lead. Link click-through rate was 1.24%, cost per link click was $3.86 and CPM was $47.79."
+  ],
+  "numbers": [
+   {
+    "label": "Amount invested, 28 days (banner)",
+    "value": "$19,190"
+   },
+   {
+    "label": "OTP verified leads, 28 days (banner)",
+    "value": "1,308"
+   },
+   {
+    "label": "Cost per lead, 28 days (banner)",
+    "value": "$14.67"
+   },
+   {
+    "label": "Amount spent on Jan 28, 2026",
+    "value": "$1,016.40"
+   },
+   {
+    "label": "Form leads on Jan 28, 2026",
+    "value": "43"
+   },
+   {
+    "label": "Cost per lead on Jan 28, 2026",
+    "value": "$23.64"
+   },
+   {
+    "label": "CTR (link click-through)",
+    "value": "1.24%"
+   },
+   {
+    "label": "CPM",
+    "value": "$47.79"
+   }
+  ],
+  "breakdown": {
+   "title": "One day inside a 28 day wealth lead campaign",
+   "paragraphs": [
+    "Five ad sets spent money on January 28 and four spent nothing. The two largest, at $369.87 and $313.77, produced 14 and 16 leads. Together that is 30 of the day's 43 leads from about 67% of the day's spend. The second one was cheaper, at $19.61 per lead against $26.42, with a higher click-through rate of 1.38%.",
+    "Cost per lead ranged widely among the smaller ad sets. One delivered 5 leads at $16.11, the lowest cost in the table, on only $80.56. Another spent $62.43 for a single lead and carried a CPM of $124.36, well above the $47.79 average. A third brought 7 leads at $27.11. Daily samples this small swing a lot.",
+    "The single day cost of $23.64 per lead is higher than the $14.67 average stated for the 28 days. Dividing $19,190 by 1,308 confirms the $14.67 figure. Spread evenly, the 28 day totals come to about $685 of spend and roughly 47 leads per day, so January 28 was a heavier spend day with a slightly lower lead count."
+   ]
+  },
+  "takeaways": [
+   "The banner's 1,308 leads for $19,190 equals $14.67 per lead, with a phone passcode check placed before submission.",
+   "On January 28 two ad sets produced 30 of 43 leads, so that day's volume leaned on a narrow part of the account.",
+   "One ad set paid $62.43 for one lead, more than four times the $14.67 average stated for the 28 days."
+  ],
+  "faq": [
+   {
+    "q": "Does phone verification make wealth leads too expensive?",
+    "a": "The stated 28 day figures are $19,190 spent for 1,308 OTP verified leads, which is $14.67 per lead. On the one day visible in the table, form leads cost $23.64. Whether that is affordable depends on what a client is worth to the firm, which is not shown here."
+   },
+   {
+    "q": "Why does one day show a higher cost per lead than the 28 day average?",
+    "a": "Daily results move around. January 28 shows $1,016.40 spent for 43 leads, or $23.64 each, while the 28 day total works out to $14.67. One ad set alone paid $62.43 for a single lead that day, which pulls a one day average up."
+   }
+  ]
+ },
+ "wp-026": {
+  "platform": "Meta Ads Manager, ad sets view for 7 campaigns",
+  "period": "Jan 1, 2026 to Jan 24, 2026",
+  "overview": [
+   "This account advertises a SaaS product, and the goal is paid purchases tracked back to the ads. The view covers the ad sets of 7 selected campaigns from January 1 to January 24, 2026. Columns include purchases, cost per purchase, amount spent, purchase conversion value, purchase ROAS and completed registrations.",
+   "In those 24 days the campaigns spent $25,837.35 and recorded 748 purchases worth $71,934.82. That is a 2.78 purchase ROAS. Each purchase cost $34.54 on average and was worth $96.17 on average. The same ad sets also logged 320 completed registrations. Nine ad set rows are visible, and together they hold 632 of the 748 purchases."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$25,837.35"
+   },
+   {
+    "label": "Purchase conversion value",
+    "value": "$71,934.82"
+   },
+   {
+    "label": "Purchase ROAS",
+    "value": "2.78"
+   },
+   {
+    "label": "Purchases",
+    "value": "748"
+   },
+   {
+    "label": "Cost per purchase",
+    "value": "$34.54"
+   },
+   {
+    "label": "Average purchase value",
+    "value": "$96.17"
+   },
+   {
+    "label": "Registrations completed",
+    "value": "320"
+   },
+   {
+    "label": "Largest ad set",
+    "value": "208 purchases, $15,728.66, 2.60 ROAS"
+   }
+  ],
+  "breakdown": {
+   "title": "Two very different ad sets carried the SaaS revenue",
+   "paragraphs": [
+    "The biggest ad set by spend used $6,051.02 and returned 208 purchases worth $15,728.66, a 2.60 ROAS at $29.09 per purchase. It accounts for about 23% of spend and 28% of all purchases. The second largest spent $3,450.46 for 112 purchases at 2.46 ROAS. Both sold at an average purchase value near $75.60.",
+    "One row behaves differently. It spent $2,189.27 for just 57 purchases, at $38.41 each, which is the highest cost per purchase visible. Yet its average purchase value is $268.02, so it returned $15,277.00 and a 6.98 ROAS. By our calculation that single ad set produced about 21% of total revenue from roughly 8.5% of total spend.",
+    "Cost per purchase stays inside a narrow band, from $28.44 to $38.41 across the visible rows. ROAS does not: it runs from 1.53 to 6.98. The difference comes from order value, which ranges from $47.89 to $268.02. An ad set with 27 purchases at a $122.65 average reached 4.31 ROAS, while one with 87 purchases at $58.55 reached 1.53."
+   ]
+  },
+  "takeaways": [
+   "$25,837.35 in spend returned $71,934.82 in tracked purchase value, a 2.78 ROAS over the 24 days in view.",
+   "The 6.98 ROAS ad set had the highest cost per purchase at $38.41, so the cheapest purchases were not the most valuable ones.",
+   "With cost per purchase between $28.44 and $38.41, average purchase value decided which ad sets returned the most."
+  ],
+  "faq": [
+   {
+    "q": "What does a SaaS purchase cost to acquire from Meta ads here?",
+    "a": "Across the 7 campaigns the average cost per purchase is $34.54, from $25,837.35 in spend and 748 purchases. The average purchase value is $96.17. Visible ad sets range from $28.44 to $38.41 per purchase, so the cost was fairly steady from one ad set to the next."
+   },
+   {
+    "q": "Which matters more in this account, cheap purchases or large ones?",
+    "a": "Large ones. The ad set with the best return, 6.98 ROAS, paid $38.41 per purchase but averaged $268.02 per order. The ad set with 87 purchases at $38.18 each averaged only $58.55 per order and finished at 1.53 ROAS."
+   }
+  ]
+ },
+ "wp-027": {
+  "platform": "Meta Ads Manager, view for 2 campaigns",
+  "period": "Jul 29, 2026 to Aug 4, 2026",
+  "overview": [
+   "A solar client needed homeowner leads quickly. We ran two Meta campaigns and this view covers one week of them, July 29 to August 4, 2026. The table lists amount spent, link clicks, click-through rate, leads and cost per lead for both rows, with totals along the bottom.",
+   "Total spend for the 7 days was $1,301.63. That bought 659 link clicks at a 1.17% click-through rate and 76 leads, which Ads Manager prices at $17.13 per lead. One row spent $790.25 and the other $511.38. It is a small, short run, so each row carries real weight in the average."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$1,301.63"
+   },
+   {
+    "label": "Leads",
+    "value": "76"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$17.13"
+   },
+   {
+    "label": "Link clicks",
+    "value": "659"
+   },
+   {
+    "label": "CTR (link click-through)",
+    "value": "1.17%"
+   },
+   {
+    "label": "Row one",
+    "value": "$790.25, 41 leads, $19.27 per lead"
+   },
+   {
+    "label": "Row two",
+    "value": "$511.38, 35 leads, $14.61 per lead"
+   }
+  ],
+  "breakdown": {
+   "title": "Two rows, 41 and 35 leads, and a $4.66 gap in cost",
+   "paragraphs": [
+    "The larger row spent $790.25 and returned 41 leads at $19.27. The smaller row spent $511.38 and returned 35 leads at $14.61. So the cheaper row delivered leads for $4.66 less each, about 24% lower, while using 39% of the budget and producing 46% of the leads. Both shares are our own calculation from the two rows.",
+    "Clicks tell a different story from leads. The cheaper row drew 452 link clicks, more than double the 207 on the larger row, with a click-through rate of 1.23% against 1.07%. By our calculation a click cost about $1.13 on one row and $3.82 on the other. Yet the expensive clicks converted better: 41 leads from 207 clicks is close to one in five.",
+    "On the high volume row, 35 leads from 452 clicks is about 7.7%. Across both rows, 76 leads from 659 clicks is 11.5%. Neither row wins on every measure. One buys cheap traffic that converts less often, the other buys costly traffic that converts often, and the cost per lead ends up within $5 of each other."
+   ]
+  },
+  "takeaways": [
+   "76 solar leads for $1,301.63 in 7 days works out to $17.13 per lead across the two campaigns.",
+   "The $511.38 row produced 35 leads at $14.61, the lower cost of the two, on 452 link clicks.",
+   "The $790.25 row turned 207 clicks into 41 leads, a click to lead rate near 20% by our calculation."
+  ],
+  "faq": [
+   {
+    "q": "Is 7 days enough to judge a solar campaign?",
+    "a": "Seven days gives an early read, not a final one. Here it produced 76 leads from $1,301.63, with one row at $14.61 per lead and the other at $19.27. Those are small samples of 35 and 41 leads, so the gap between them could narrow or widen."
+   },
+   {
+    "q": "How many clicks did it take to get one solar lead?",
+    "a": "Overall, 659 link clicks produced 76 leads, roughly one lead for every 8.7 clicks. The split was wide: about one in five clicks became a lead on one row and about one in thirteen on the other. These ratios are calculated from the table."
+   }
+  ]
+ },
+ "wp-028": {
+  "platform": "Meta Ads Manager, ads view for 5 ad sets",
+  "period": "Jul 1, 2026 to Jul 31, 2026",
+  "overview": [
+   "A pressure washing business wanted quote requests from its local area. We ran Meta ads through July 2026, and this table lists the ads inside 5 ad sets. Columns cover amount spent, link clicks, landing page views, leads and cost per lead, sorted by leads from highest to lowest.",
+   "For the month, spend came to $2,232.11. The ads drew 1,348 link clicks and 993 landing page views, and 167 people became leads. Ads Manager puts the cost per lead at $13.37. Eight ad rows can be read in the view. They add up to 161 of the 167 leads, so the rest sit lower in the list."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$2,232.11"
+   },
+   {
+    "label": "Leads",
+    "value": "167"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$13.37"
+   },
+   {
+    "label": "Link clicks",
+    "value": "1,348"
+   },
+   {
+    "label": "Landing page views",
+    "value": "993"
+   },
+   {
+    "label": "Top ad by leads",
+    "value": "$516.68, 70 leads, $7.38 per lead"
+   },
+   {
+    "label": "Lowest cost ad",
+    "value": "$161.71, 34 leads, $4.76 per lead"
+   }
+  ],
+  "breakdown": {
+   "title": "Two ads produced 104 of the 167 pressure washing leads",
+   "paragraphs": [
+    "The top ad spent $516.68 and brought 70 leads at $7.38 each. The next spent only $161.71 and brought 34 leads at $4.76, the lowest cost in the table. Added together, these two ads delivered 104 leads for $678.39. That is about 62% of all leads from about 30% of the budget, at a combined cost near $6.52 per lead.",
+    "Below them the cost rises sharply. Three ads spent $483.01, $413.59 and $175.09 and returned 21, 18 and 7 leads, at $23.00, $22.98 and $25.01. Those three used $1,071.69, close to half the month's spend, for 46 leads. Their combined cost is about $23.30 per lead, more than three times the cost of the top two.",
+    "The traffic figures show how the top ad performed further up the funnel. It turned 535 link clicks into 472 landing page views and 70 leads, roughly one lead for every 6.7 page views. Across the account, 993 landing page views led to 167 leads, about one in six. Average cost per link click, calculated from the totals, is about $1.66."
+   ]
+  },
+  "takeaways": [
+   "167 leads on $2,232.11 gives $13.37 per lead, but single ads ranged from $4.76 to $25.01.",
+   "Two ads delivered 104 leads for $678.39, so most of the result came from under a third of the spend.",
+   "Three ads costing $22.98 to $25.01 per lead used about 48% of the budget and returned 46 leads."
+  ],
+  "faq": [
+   {
+    "q": "What did a pressure washing lead cost on Meta in this account?",
+    "a": "This account paid $13.37 per lead on average in July 2026, from $2,232.11 in spend and 167 leads. The best ad came in at $4.76 and the weakest visible one at $25.01. The table does not show the service area or the offer behind those numbers."
+   },
+   {
+    "q": "Were the leads spread evenly across the ads?",
+    "a": "They were not. One ad brought 70 leads and another 34, together 104 of 167. The remaining visible ads brought between 2 and 21 leads each. Most of the monthly volume came from two ads, while several others spent money at a much higher cost per lead."
+   }
+  ]
+ },
+ "wp-029": {
+  "platform": "Meta Ads Manager, campaigns tab",
+  "period": "Jul 27, 2026 to Jul 31, 2026",
+  "overview": [
+   "The client here is a law firm taking motor vehicle accident cases, and the ads were built to bring accident victims into a legal intake funnel. This view covers five days on Meta, July 27 to July 31, 2026. It is sorted by leads and shows spend, link clicks, click-through rate and cost per lead.",
+   "Over those five days the account spent $1,301.63 and collected 76 leads, at $17.13 per lead. Link clicks totalled 659 with a 1.17% click-through rate. Nine rows are visible. Seven of them produced leads, and the top three alone account for 66 of the 76."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$1,301.63"
+   },
+   {
+    "label": "Leads",
+    "value": "76"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$17.13"
+   },
+   {
+    "label": "Link clicks",
+    "value": "659"
+   },
+   {
+    "label": "CTR (link click-through)",
+    "value": "1.17%"
+   },
+   {
+    "label": "Top row by leads",
+    "value": "$382.83, 27 leads, $14.18 per lead"
+   },
+   {
+    "label": "Second row",
+    "value": "$430.96, 24 leads, $17.96 per lead"
+   },
+   {
+    "label": "Third row",
+    "value": "$313.69, 15 leads, $20.91 per lead"
+   }
+  ],
+  "breakdown": {
+   "title": "Three rows carried 66 of the 76 accident leads",
+   "paragraphs": [
+    "Spend was concentrated. The three largest rows used $382.83, $430.96 and $313.69, which adds up to $1,127.48, or about 87% of the five day total. They returned 27, 24 and 15 leads. Their costs per lead were $14.18, $17.96 and $20.91, so even among the main rows there is a $6.73 spread.",
+    "The lowest cost in the table belongs to a small row: $30.79 for 4 leads, or $7.70 each, with a 1.69% click-through rate. Another row with the same 4 leads cost $89.25, which is $22.31 per lead. Two rows produced a single lead each, at $12.41 and $14.83. With counts this small, a row's cost can change with one more lead.",
+    "Click volume varied far more than lead volume. The top row had 347 link clicks for its 27 leads, while the second row had 122 clicks for 24 leads. By our calculation that is about one lead per 13 clicks against one lead per 5 clicks. Over the whole table, 659 clicks produced 76 leads, close to one in nine."
+   ]
+  },
+  "takeaways": [
+   "76 accident leads in five days cost $1,301.63 in total, an average of $17.13 per lead.",
+   "Three rows took about 87% of spend and returned 66 leads, at costs from $14.18 to $20.91.",
+   "A $30.79 row produced 4 leads at $7.70, the cheapest in the table, though on a very small sample."
+  ],
+  "faq": [
+   {
+    "q": "How fast can accident leads start coming in?",
+    "a": "In this account, 76 leads were recorded between July 27 and July 31, 2026, a five day range. That averages about 15 leads per day by our calculation. The table does not break results down by day, so the daily pattern is not visible."
+   },
+   {
+    "q": "What does the table say about lead quality?",
+    "a": "It does not say. Ads Manager shows 76 leads and a $17.13 cost per lead, but nothing about how many became signed cases. Our intake funnel screens for qualification before attorney handoff, and the results of that screening are not part of this view."
+   }
+  ]
+ },
+ "wp-030": {
+  "platform": "Meta Ads Manager, view for 5 campaigns",
+  "period": "Jul 1, 2026 to Jul 21, 2026",
+  "overview": [
+   "This account generates personal injury case inquiries for a law firm, with motor vehicle accident leads named in the post above the table. Five campaigns are selected, and the date range is July 1 to July 21, 2026. Each row lists spend, link clicks, landing page views, leads and cost per lead.",
+   "Across the 21 days the campaigns spent $3,793.86. That produced 1,854 link clicks, 1,398 landing page views and 203 leads at $18.69 per lead. Nine rows are readable, and their results could hardly be further apart: one row delivered 104 leads on its own, and another delivered a single lead."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$3,793.86"
+   },
+   {
+    "label": "Leads",
+    "value": "203"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$18.69"
+   },
+   {
+    "label": "Link clicks",
+    "value": "1,854"
+   },
+   {
+    "label": "Landing page views",
+    "value": "1,398"
+   },
+   {
+    "label": "Best row",
+    "value": "$685.95, 104 leads, $6.60 per lead"
+   },
+   {
+    "label": "Weakest row",
+    "value": "$210.76, 1 lead, $210.76 per lead"
+   }
+  ],
+  "breakdown": {
+   "title": "One row at $6.60 per lead produced over half the volume",
+   "paragraphs": [
+    "The standout row spent $685.95, drew 693 link clicks and 618 landing page views, and returned 104 leads at $6.60. That is about 51% of all 203 leads from about 18% of the spend. A much smaller row also did well: $97.92 for 10 leads, or $9.79 each. These two are the only visible rows under $10 per lead.",
+    "Everything else cost more. Remove the 104 lead row and the remaining 99 leads cost $3,107.91, which is about $31.39 per lead by our calculation. Three mid-sized rows sit between $23.23 and $25.57. Two larger rows spent $515.38 and $621.77 for 8 and 11 leads, at $64.42 and $56.52. One row spent $210.76 and produced one lead.",
+    "Clicks alone did not predict leads. A row with 228 link clicks and 173 landing page views produced 11 leads, while the best row turned 618 landing page views into 104. Account wide, 1,398 landing page views became 203 leads, about 14.5%. On the best row the same ratio is about 16.8%, and on the 173 view row it is about 6.4%."
+   ]
+  },
+  "takeaways": [
+   "The $18.69 average hides a range from $6.60 to $210.76 per lead across the nine visible rows.",
+   "One row delivered 104 of 203 leads using $685.95, roughly 18% of the $3,793.86 total.",
+   "Without that row, the other 99 leads cost about $31.39 each, so where the budget sits matters a great deal."
+  ],
+  "faq": [
+   {
+    "q": "Is $18.69 per injury lead typical for every campaign in the account?",
+    "a": "It is not. That number is the blended figure for $3,793.86 in spend and 203 leads. Individual rows run from $6.60 to $210.76 per lead. The low average depends heavily on one row that produced 104 leads, more than all the other rows put together."
+   },
+   {
+    "q": "How many people who reached the landing page became leads?",
+    "a": "The totals show 1,398 landing page views and 203 leads between July 1 and July 21, 2026. That is roughly one lead for every seven page views, a ratio we calculated. The table does not show what happened to those leads after they came in."
+   }
+  ]
+ },
+ "wp-031": {
+  "platform": "Meta Ads Manager, ads view for 2 ad sets",
+  "period": "Jun 1, 2026 to Jun 30, 2026",
+  "overview": [
+   "An Australian mortgage broker needed home loan inquiries. We ran lead form ads on Meta for the month of June 2026, and this view lists the individual ads inside 2 ad sets, sorted by amount spent. Results are counted as form leads, with cost per result, cost per link click and CPM alongside.",
+   "June closed with $2,245.11 spent and 154 leads, at $14.58 per lead. Average cost per link click was $2.73 and CPM was $18.56. Nine ads can be read in the table. Together they hold 139 leads and $1,892.77 of spend, so a few more ads further down make up the remaining 15 leads."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$2,245.11"
+   },
+   {
+    "label": "Leads (Form)",
+    "value": "154"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$14.58"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$2.73"
+   },
+   {
+    "label": "CPM",
+    "value": "$18.56"
+   },
+   {
+    "label": "Largest ad",
+    "value": "$502.47, 34 leads, $14.78 per lead"
+   },
+   {
+    "label": "Lowest cost ad visible",
+    "value": "$62.61, 8 leads, $7.83 per lead"
+   },
+   {
+    "label": "Highest cost ad visible",
+    "value": "$122.61, 6 leads, $20.43 per lead"
+   }
+  ],
+  "breakdown": {
+   "title": "Nine mortgage ads, most of them within a few dollars of $14",
+   "paragraphs": [
+    "No single ad dominates here. The top three ads by spend brought 34, 29 and 24 leads at $14.78, $14.38 and $12.98. Combined they make 87 leads for $1,231.03, about 56% of leads from about 55% of spend. Their combined cost, $14.15 per lead, is almost the same as the account average.",
+    "The smaller ads show more movement. The cheapest visible one spent $62.61 for 8 leads, which is $7.83 each. Another reached $10.32 per lead on 13 leads. At the other end, one ad paid $20.43 per lead for 6 leads and had the highest CPM in the view, $27.81. Six of the nine visible ads sit between $12.98 and $14.78.",
+    "Delivery costs were steady too. CPM on the visible ads runs from $13.11 to $27.81 against an $18.56 average, and cost per link click from $1.89 to $3.96 against $2.73. The largest ad had both a low CPM, $13.26, and a low click cost, $2.02, and it took the most budget, $502.47, while holding $14.78 per lead."
+   ]
+  },
+  "takeaways": [
+   "154 form leads for $2,245.11 in June 2026 is $14.58 per lead, with a $2.73 average cost per link click.",
+   "The three biggest ads delivered 87 leads at a combined $14.15, so the ads with the most spend stayed near the average cost.",
+   "Visible ads ranged from $7.83 to $20.43 per lead, a spread of $12.60 between the best and the worst."
+  ],
+  "faq": [
+   {
+    "q": "Are these figures in Australian dollars?",
+    "a": "The table shows a dollar sign and no currency code, so the currency cannot be confirmed from this view. What it does show is $2,245.11 spent, 154 form leads and $14.58 per lead for June 1 to June 30, 2026, for a client in Australia."
+   },
+   {
+    "q": "Did one ad carry the whole mortgage campaign?",
+    "a": "Not at all. The largest ad produced 34 of the 154 leads, about 22%. The next two produced 29 and 24. Six of the nine visible ads cost between $12.98 and $14.78 per lead, so results were spread across several ads instead of one winner."
+   }
+  ]
+ },
+ "wp-032": {
+  "platform": "Meta Ads Manager, 7 campaigns selected",
+  "period": "Jun 28, 2026 to Jul 3, 2026",
+  "overview": [
+   "A chiropractic clinic in the United States wanted new patients who pay for their first consultation at the time of booking. We ran Meta ads into an online scheduling funnel that collects the consultation fee upfront, so every result in this account is a paid booking and not just a form fill. The view covers 7 campaigns.",
+   "Between Jun 28 and Jul 3, 2026 the account spent $1,714.17 and recorded 44 purchases worth $6,153.29. Ads Manager reports a 3.59 purchase ROAS and a cost per purchase of $38.96. Visitors started 154 checkouts in the same window, which means a little over one in four checkout starts ended in a paid consult."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$1,714.17"
+   },
+   {
+    "label": "Purchases (prepaid consults)",
+    "value": "44"
+   },
+   {
+    "label": "Purchase conversion value",
+    "value": "$6,153.29"
+   },
+   {
+    "label": "Purchase ROAS",
+    "value": "3.59"
+   },
+   {
+    "label": "Cost per purchase",
+    "value": "$38.96"
+   },
+   {
+    "label": "Checkouts initiated",
+    "value": "154"
+   },
+   {
+    "label": "Lowest cost per purchase in a row",
+    "value": "$16.93"
+   },
+   {
+    "label": "Average value per purchase (calculated)",
+    "value": "$139.85"
+   }
+  ],
+  "breakdown": {
+   "title": "One row produced 30 of the 44 paid consults",
+   "paragraphs": [
+    "The top row is the engine of this account. It spent $631.19 and returned 30 purchases worth $4,261.97, a 6.75 ROAS at $21.04 per purchase. By our calculation that is about 37 percent of the spend producing roughly 68 percent of the bookings and 69 percent of the revenue. It also logged 91 of the 154 checkout starts.",
+    "Smaller rows tell a mixed story. One spent only $33.85 and brought 2 purchases at a 9.71 ROAS, the highest return on the page. Another spent $388.37 for 2 purchases and $178.65 in value, a 0.46 ROAS and $194.19 per purchase. Two rows at $32.50 and $20.25 had no purchases at all.",
+    "Dividing $6,153.29 by 44 gives an average of $139.85 collected per booking, a calculated figure. Against a $38.96 cost per purchase, each prepaid consult brought in about 3.6 times what it cost in ad spend. Some rows are outside the image, since the listed rows add up to fewer than 44 purchases."
+   ]
+  },
+  "takeaways": [
+   "A 3.59 ROAS on $1,714.17 means the consultation fees alone covered the ad spend more than three times over within six days.",
+   "With 30 of 44 purchases coming from one row, budget concentration mattered more than the number of campaigns running.",
+   "The 0.46 ROAS row cost $194.19 per booking, a clear sign of where spend should be cut first."
+  ],
+  "faq": [
+   {
+    "q": "Do prepaid consultation ads pay for themselves before the patient walks in?",
+    "a": "In this account they did. The clinic collected $6,153.29 in purchase value against $1,714.17 in ad spend between Jun 28 and Jul 3, 2026. That is a 3.59 ROAS, measured only on the purchases tracked in Ads Manager."
+   },
+   {
+    "q": "What did one paid chiropractic booking cost?",
+    "a": "The account average was $38.96 per purchase across 44 bookings. The strongest row came in at $16.93 and the largest row at $21.04. The weakest row with sales cost $194.19 per purchase, so the spread inside the account was wide."
+   }
+  ]
+ },
+ "wp-033": {
+  "platform": "Meta Ads Manager, campaign view",
+  "period": "Jun 1, 2026 to Jun 17, 2026",
+  "overview": [
+   "This account belongs to a direct-to-consumer supplement brand selling to shoppers in the United States through paid social. Three campaigns were live, feeding cold traffic to a checkout built around higher-priced bundles. The goal was simple: profitable orders from paid social, tracked as purchases with their conversion value inside Ads Manager.",
+   "From Jun 1 to Jun 17, 2026 the three campaigns spent $11,586.59 in total. They produced 369 purchases with a combined conversion value of $52,211.80, which Ads Manager reports as a 4.51 average purchase ROAS. There were 2,012 checkouts initiated over the same 17 days, so roughly 18 percent of started checkouts became orders."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$11,586.59"
+   },
+   {
+    "label": "Purchases",
+    "value": "369"
+   },
+   {
+    "label": "Purchase conversion value",
+    "value": "$52,211.80"
+   },
+   {
+    "label": "Purchase ROAS",
+    "value": "4.51"
+   },
+   {
+    "label": "Checkouts initiated",
+    "value": "2,012"
+   },
+   {
+    "label": "Best campaign ROAS",
+    "value": "5.89"
+   },
+   {
+    "label": "Cost per purchase (calculated)",
+    "value": "$31.40"
+   },
+   {
+    "label": "Average order value (calculated)",
+    "value": "$141.50"
+   }
+  ],
+  "breakdown": {
+   "title": "Three campaigns, three different jobs",
+   "paragraphs": [
+    "The smallest campaign was the most efficient. It spent $2,431.21, generated 110 purchases and $14,311.36, and closed at a 5.89 ROAS. Its calculated cost per purchase is $22.10. It also converted checkouts best: 110 orders from 338 checkout starts, close to one in three. No other campaign came near that rate.",
+    "Most of the volume sat in the middle row. That campaign spent $5,354.92, almost half of the budget, and delivered 159 purchases worth $24,843.43 at a 4.64 ROAS. Its orders were also the largest, at a calculated $156.25 each, compared with about $130 in the other two campaigns. That makes it the anchor of the account by spend and by revenue.",
+    "The third campaign trailed at a 3.44 ROAS: $3,800.46 spent, 100 purchases, $13,057.01 in value and a calculated $38.00 per purchase. Only 100 of its 715 checkout starts completed, around 14 percent. That is the weakest ratio in the table. Even so, it returned more than three dollars for each dollar spent."
+   ]
+  },
+  "takeaways": [
+   "Every one of the three campaigns finished above a 3.4 ROAS, so the 4.51 average was not carried by a single outlier.",
+   "A calculated average order of $141.50 against a $31.40 cost per purchase left a wide gap between order value and acquisition cost.",
+   "Only about 18 percent of 2,012 checkout starts turned into orders, which makes checkout completion the clearest place to look for more revenue."
+  ],
+  "faq": [
+   {
+    "q": "Is a 4.51 ROAS realistic for supplements on Meta over more than a few days?",
+    "a": "This view covers 17 days, Jun 1 to Jun 17, 2026, not a single good day. Across that window $11,586.59 in spend returned $52,211.80 in purchase value over 369 orders. The individual campaigns ranged from 3.44 to 5.89."
+   },
+   {
+    "q": "How much did each supplement order cost to acquire?",
+    "a": "Ads Manager does not show a cost per purchase column here, so we calculated it: $11,586.59 divided by 369 purchases is about $31.40. By campaign the same sum gives roughly $22.10, $33.68 and $38.00."
+   }
+  ]
+ },
+ "wp-034": {
+  "platform": "Meta Ads Manager, campaign view (4 campaigns)",
+  "period": "Jun 9, 2026 (date selector reads Today)",
+  "overview": [
+   "Here the product is a paid membership program hosted on Skool, sold to a global audience through Meta ads. Four campaigns pushed traffic into a membership funnel, and each purchase tracked in Ads Manager is counted as a member signup. The columns on display are amount spent, purchases, purchase conversion value, purchase ROAS and cost per purchase.",
+   "The date selector is set to Today, Jun 9, 2026. On that setting the four campaigns show $12,862.46 spent, 405 purchases and $58,108.43 in purchase conversion value. Ads Manager averages that out to a 4.52 purchase ROAS and $31.76 per purchase. All four campaigns recorded sales, and none fell below a 3.44 ROAS."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$12,862.46"
+   },
+   {
+    "label": "Purchases",
+    "value": "405"
+   },
+   {
+    "label": "Purchase conversion value",
+    "value": "$58,108.43"
+   },
+   {
+    "label": "Purchase ROAS",
+    "value": "4.52"
+   },
+   {
+    "label": "Cost per purchase",
+    "value": "$31.76"
+   },
+   {
+    "label": "Best campaign ROAS",
+    "value": "5.95"
+   },
+   {
+    "label": "Lowest campaign cost per purchase",
+    "value": "$21.70"
+   },
+   {
+    "label": "Average value per purchase (calculated)",
+    "value": "$143.48"
+   }
+  ],
+  "breakdown": {
+   "title": "Where the 405 signups came from",
+   "paragraphs": [
+    "At the top of the table sits the most efficient campaign: $2,278.13 spent, 105 purchases and $13,554.61 in value. That works out to a 5.95 ROAS and $21.70 per purchase, the lowest cost in the account. It delivered about 26 percent of all purchases on about 18 percent of the spend, by our calculation.",
+    "The biggest spender was the third row at $5,354.92. It brought 159 purchases and $24,843.43, a 4.64 ROAS at $33.68 each. A smaller campaign at $1,428.95 landed almost exactly on the same return, 4.66, with 41 purchases, although its cost per purchase was slightly higher at $34.85. Its buyers spent more each, about $162 by our math.",
+    "Last comes the $3,800.46 campaign with 100 purchases, $13,057.01 and a 3.44 ROAS at $38.00 per purchase. The spread from best to worst cost per purchase is $21.70 to $38.00. Across everything, $58,108.43 divided by 405 gives a calculated $143.48 per signup. That is roughly four and a half times the $31.76 average cost."
+   ]
+  },
+  "takeaways": [
+   "Four campaigns shared 405 purchases, with the largest one contributing 159, so no single campaign held the whole result.",
+   "The 5.95 ROAS campaign bought members at $21.70 each, about $10 under the $31.76 account average.",
+   "Even the weakest campaign returned 3.44 times its spend, which kept the blended ROAS at 4.52."
+  ],
+  "faq": [
+   {
+    "q": "Can paid ads sell community memberships at a profit on ad spend?",
+    "a": "This view shows $58,108.43 in purchase value against $12,862.46 in spend, a 4.52 ROAS over 405 purchases. Each purchase cost $31.76 on average. Those are the tracked purchase figures only. Renewals or later member payments are not visible here."
+   },
+   {
+    "q": "What does it cost to acquire one paying member?",
+    "a": "$31.76 on average across the four campaigns. The cheapest campaign acquired members at $21.70 and the most expensive at $38.00. The middle two sat at $33.68 and $34.85. Value per purchase, calculated from the totals, was about $143.48."
+   }
+  ]
+ },
+ "wp-035": {
+  "platform": "Meta Ads Manager, two account views side by side (ecommerce and lead generation)",
+  "period": "Jun 1, 2026 to Jun 9, 2026",
+  "overview": [
+   "Two account views sit next to each other in this case, both for the first nine days of June 2026. On the left is an ecommerce account measured on purchases and purchase conversion value. On the right is a lead generation account measured on leads and cost per lead. Both were managed by our media buying desk for clients in the United States.",
+   "The ecommerce side spent $52,983.39 and recorded 1,073 purchases worth $134,139.02, at $49.38 per purchase. The lead side spent $12,707.55 and collected 1,890 leads at $6.72 each, with a $1.04 cost per link click. Added together, the two views cover $65,690.94 in ad spend, a figure we calculated from the two totals."
+  ],
+  "numbers": [
+   {
+    "label": "Ecommerce amount spent",
+    "value": "$52,983.39"
+   },
+   {
+    "label": "Ecommerce purchases",
+    "value": "1,073"
+   },
+   {
+    "label": "Ecommerce purchase conversion value",
+    "value": "$134,139.02"
+   },
+   {
+    "label": "Ecommerce cost per purchase",
+    "value": "$49.38"
+   },
+   {
+    "label": "Lead gen amount spent",
+    "value": "$12,707.55"
+   },
+   {
+    "label": "Leads",
+    "value": "1,890"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$6.72"
+   },
+   {
+    "label": "Ecommerce ROAS (calculated)",
+    "value": "2.53"
+   }
+  ],
+  "breakdown": {
+   "title": "Purchases on the left, leads on the right",
+   "paragraphs": [
+    "On the ecommerce side, rows are sorted by conversion value. The leader spent $5,354.92 for 159 purchases and $24,843.43, at $33.68 per purchase. The cheapest purchases came from the second row at $21.66 each, 105 in total. Costs climb further down: $52.77, $58.68 and then $80.16 for a row with 19 purchases.",
+    "The ROAS column is cut off at the edge of the image. Dividing $134,139.02 by $52,983.39 gives about 2.53, and dividing value by purchases gives an average order near $125. The nine visible rows hold 563 of the 1,073 purchases, so the rest of the account sits below the visible area.",
+    "Lead costs were far tighter. The nine lead rows on display range from $4.12 to $7.04, with the top row bringing 438 leads for $1,805.92. Those nine rows add up to 1,790 leads on $8,504.15, a calculated $4.75 each. The account total of $6.72 is higher, so rows outside the image cost more per lead."
+   ]
+  },
+  "takeaways": [
+   "1,073 purchases at $49.38 each and 1,890 leads at $6.72 each ran in the same nine days, under separate accounts and goals.",
+   "Inside the ecommerce account, cost per purchase ran from $21.66 to $80.16 among visible rows, almost a fourfold spread.",
+   "Nine visible lead rows averaged a calculated $4.75 per lead, below the $6.72 account total, so the top rows were the efficient ones."
+  ],
+  "faq": [
+   {
+    "q": "Can one team run ecommerce and lead generation accounts at the same time?",
+    "a": "These two views cover the same dates, Jun 1 to Jun 9, 2026. One reports 1,073 purchases and $134,139.02 in purchase value. The other reports 1,890 leads at $6.72. Each account is judged on its own metric, purchases or leads."
+   },
+   {
+    "q": "What return did the ecommerce spend produce?",
+    "a": "The ROAS column is not fully visible, so we worked it out from the totals. $134,139.02 in purchase conversion value on $52,983.39 spent is roughly 2.53. Cost per purchase is shown directly as $49.38."
+   }
+  ]
+ },
+ "wp-036": {
+  "platform": "Meta Ads Manager, ad view for 2 ad sets",
+  "period": "Jun 1, 2026 to Jun 7, 2026 (Last 7 days)",
+  "overview": [
+   "A personal injury law firm in Texas needed a steady flow of case enquiries. We ran Meta lead ads for the firm, with results counted as Leads (Form), meaning people who submitted the lead form attached to the ad. Our brief for the account was lead quality, with injury questions used to qualify people before they submitted.",
+   "Over the seven days from Jun 1 to Jun 7, 2026, two ads under two ad sets spent $14,270.43 and produced 530 form leads. Cost per lead averaged $26.93. The ads drew 7,931 link clicks at $1.80 per click, and the cost per 1,000 impressions was $16.72."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$14,270.43"
+   },
+   {
+    "label": "Leads (Form)",
+    "value": "530"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$26.93"
+   },
+   {
+    "label": "Link clicks",
+    "value": "7,931"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$1.80"
+   },
+   {
+    "label": "CPM",
+    "value": "$16.72"
+   },
+   {
+    "label": "Leads from the main ad",
+    "value": "527"
+   },
+   {
+    "label": "Click to lead rate (calculated)",
+    "value": "6.7%"
+   }
+  ],
+  "breakdown": {
+   "title": "A single ad carried 527 of the 530 leads",
+   "paragraphs": [
+    "Nearly the whole budget went through one ad. It spent $14,254.66, generated 527 leads at $27.05 each and collected 7,927 link clicks at $1.80. Its CPM was $16.71. That one ad accounts for more than 99 percent of spend and leads in this view, by our calculation. Its numbers and the totals are almost identical.",
+    "The second ad barely ran. It spent $15.77, got 4 link clicks and 3 leads, which gives a $5.26 cost per lead. Its CPM was $103.07 and its CPC $3.94. Three leads is far too small a sample to compare with the main ad, so the low cost should be read with care.",
+    "Dividing 530 leads by 7,931 link clicks gives a click to lead rate of about 6.7 percent. Dividing spend by the $16.72 CPM suggests roughly 853,000 impressions over the week. Both figures are calculated from the totals row and are not columns in the view itself. Daily volume averages near 76 leads."
+   ]
+  },
+  "takeaways": [
+   "530 form leads in seven days works out to about 76 a day, at an average of $26.93 per lead.",
+   "Traffic cost $1.80 per link click and $16.72 per 1,000 impressions, the two inputs behind the $26.93 cost per lead.",
+   "With 527 of 530 leads coming from one ad, the account depends heavily on a single creative staying effective."
+  ],
+  "faq": [
+   {
+    "q": "What does a personal injury lead cost on Meta in Texas?",
+    "a": "For this firm, during Jun 1 to Jun 7, 2026, the average was $26.93 per form lead on $14,270.43 of spend. The main ad came in at $27.05. That is one firm and one week, so treat it as a data point and not a market rate."
+   },
+   {
+    "q": "Are these signed cases or enquiries?",
+    "a": "Ads Manager labels them Leads (Form), which means a person completed the lead form on the ad. The view shows 530 of those. It does not show how many became consultations or signed clients, so that part cannot be read from these numbers."
+   }
+  ]
+ },
+ "wp-037": {
+  "platform": "Meta Ads Manager, ad set view for 10 campaigns",
+  "period": "Jun 1, 2026 to Jun 7, 2026",
+  "overview": [
+   "This is a direct-to-consumer ecommerce account in the United States, set up so that spend is spread across many campaigns instead of one large one. Ten campaigns are selected, and the table lists results from 10 ad sets, all switched on. Each ad set is measured on checkouts initiated, purchases, cost per purchase, conversion value and ROAS.",
+   "During the week of Jun 1 to Jun 7, 2026 those ad sets spent $20,232.68. They generated 568 purchases and $80,227.81 in purchase conversion value, for a 3.97 average ROAS and a $35.62 cost per purchase. Shoppers initiated 2,579 checkouts, so about 22 percent of checkout starts finished as orders."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$20,232.68"
+   },
+   {
+    "label": "Purchases",
+    "value": "568"
+   },
+   {
+    "label": "Purchase conversion value",
+    "value": "$80,227.81"
+   },
+   {
+    "label": "Purchase ROAS",
+    "value": "3.97"
+   },
+   {
+    "label": "Cost per purchase",
+    "value": "$35.62"
+   },
+   {
+    "label": "Checkouts initiated",
+    "value": "2,579"
+   },
+   {
+    "label": "Best ad set ROAS",
+    "value": "5.99"
+   },
+   {
+    "label": "Average order value (calculated)",
+    "value": "$141.25"
+   }
+  ],
+  "breakdown": {
+   "title": "Ten ad sets, with ROAS from 2.00 to 5.99",
+   "paragraphs": [
+    "Returns varied a lot between ad sets. The best one spent $2,251.54 for 104 purchases and $13,491.61, a 5.99 ROAS at $21.65 per purchase. The weakest visible ad set spent $1,451.16 for 27 purchases and $2,909.28, a 2.00 ROAS at $53.75. Six of the nine rows on screen sit above 3.4.",
+    "The largest ad set took $5,354.92, about 26 percent of the weekly budget, and returned 159 purchases worth $24,843.43 at a 4.64 ROAS. Most of the others spent between $935.69 and $1,479.27 each. No ad set on screen spent much more than a quarter of the total, which fits the spread-out structure.",
+    "Nine rows are visible and the tenth is below the fold. Subtracting the visible rows from the totals leaves $3,800.46 in spend and 100 purchases for that last ad set. The account average order, $80,227.81 divided by 568, is a calculated $141.25, almost four times the $35.62 cost per purchase."
+   ]
+  },
+  "takeaways": [
+   "Spend was split so that the largest of 10 ad sets held about 26 percent of $20,232.68, limiting reliance on any one ad set.",
+   "The gap between a 5.99 and a 2.00 ROAS shows which ad sets deserve more budget and which need review.",
+   "568 orders at a $35.62 cost per purchase and a calculated $141.25 average order produced the 3.97 blended ROAS."
+  ],
+  "faq": [
+   {
+    "q": "Why run ten campaigns instead of one big one?",
+    "a": "In this account the structure meant no single ad set carried the week. The biggest held roughly a quarter of the $20,232.68 spend, and nine visible ad sets each produced between 20 and 159 purchases. The blended result was a 3.97 ROAS."
+   },
+   {
+    "q": "Did every ad set make money on ad spend?",
+    "a": "Every visible ad set returned at least twice its spend in purchase value. The range was 2.00 to 5.99 ROAS. Whether a 2.00 ROAS is profitable depends on product margins, which are not shown in Ads Manager."
+   }
+  ]
+ },
+ "wp-038": {
+  "platform": "Meta Ads Manager, ads view for 5 campaigns",
+  "period": "May 23, 2026 to May 29, 2026 (Last 7 days)",
+  "overview": [
+   "A supplement brand with a high average order sells direct to customers in the United States. For this seven-day window we ran five campaigns on Meta, and the view lists the results of the ads inside them. Price point matters in this account: the average order was about $145, well above the cost of winning each purchase.",
+   "From May 23 to May 29, 2026 the account spent $13,803.37 and recorded 427 purchases. Purchase conversion value reached $62,182.03, giving a 4.50 average ROAS at $32.33 per purchase. A total of 2,195 checkouts were initiated, and close to one in five of them ended in a completed order."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$13,803.37"
+   },
+   {
+    "label": "Purchases",
+    "value": "427"
+   },
+   {
+    "label": "Purchase conversion value",
+    "value": "$62,182.03"
+   },
+   {
+    "label": "Purchase ROAS",
+    "value": "4.50"
+   },
+   {
+    "label": "Cost per purchase",
+    "value": "$32.33"
+   },
+   {
+    "label": "Checkouts initiated",
+    "value": "2,195"
+   },
+   {
+    "label": "Average order value (calculated)",
+    "value": "$145.63"
+   },
+   {
+    "label": "Purchase value per day (calculated)",
+    "value": "$8,883"
+   }
+  ],
+  "breakdown": {
+   "title": "Five rows, from 3.44 to 5.98 ROAS",
+   "paragraphs": [
+    "Leading the table is a row that spent $2,068.81 and returned $12,371.62 from 96 purchases. Its 5.98 ROAS and $21.55 cost per purchase are the best figures in the view. Two smaller rows followed with similar returns: 4.66 on $1,428.95 and 4.57 on $1,150.23, with 41 and 31 purchases. Neither cost more than $37.10 per purchase.",
+    "The heaviest spend sat in the fourth row. It used $5,354.92, about 39 percent of the week's budget, and brought 159 purchases and $24,843.43 at a 4.64 ROAS. The last row spent $3,800.46 for 100 purchases at $38.00 each and a 3.44 ROAS, the lowest return of the five. Together these two rows hold 259 purchases.",
+    "Order size differed by row. Calculated from value and purchases, the two small rows averaged about $162 and $170 per order, while the 5.98 ROAS row averaged about $129. Checkout completion also split: the first two rows converted roughly one in three checkout starts, the two biggest spenders about one in six or seven."
+   ]
+  },
+  "takeaways": [
+   "$62,182.03 in seven days is a calculated $8,883 a day in tracked purchase value on about $1,972 a day in spend.",
+   "A $145.63 average order against a $32.33 cost per purchase is what makes a 4.50 ROAS possible at this price point.",
+   "The lowest row still reached 3.44, so all five rows returned more than three times their spend."
+  ],
+  "faq": [
+   {
+    "q": "Does a higher order value make paid acquisition easier for supplements?",
+    "a": "It gives more room. Here the calculated average order was $145.63 and each purchase cost $32.33 in ads. Purchase value was 4.5 times spend across 427 orders. Product margins are not shown, so profit per order cannot be read from this view."
+   },
+   {
+    "q": "Was the week carried by one campaign?",
+    "a": "No. The largest row produced 159 of 427 purchases, about 37 percent. The other four rows added 96, 41, 31 and 100 purchases. Each of the five closed between a 3.44 and a 5.98 ROAS."
+   }
+  ]
+ },
+ "wp-039": {
+  "platform": "Meta Ads Manager, ad view for 4 ad sets",
+  "period": "Apr 10, 2026 to Apr 20, 2026",
+  "overview": [
+   "Solar installers often buy leads from brokers who sell the same contact to several companies. This client wanted its own enquiries instead. We ran Meta lead form ads aimed directly at homeowners in the United States, so every lead came through the client's own form and was not shared with competing installers.",
+   "The view covers Apr 10 to Apr 20, 2026 and lists ads inside 4 ad sets. Total spend was $4,412.03 for 300 leads, a $14.71 cost per lead. The ads received 1,198 link clicks at $3.68 each, and the average CPM was $50.57. Results are labelled Per Lead (Form)."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$4,412.03"
+   },
+   {
+    "label": "Leads",
+    "value": "300"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$14.71"
+   },
+   {
+    "label": "Link clicks",
+    "value": "1,198"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$3.68"
+   },
+   {
+    "label": "CPM",
+    "value": "$50.57"
+   },
+   {
+    "label": "Best ad cost per lead",
+    "value": "$9.58"
+   },
+   {
+    "label": "Click to lead rate (calculated)",
+    "value": "25%"
+   }
+  ],
+  "breakdown": {
+   "title": "Three ads produced 270 of the 300 leads",
+   "paragraphs": [
+    "The cheapest leads came from the second ad by spend. It used $1,312.23 and generated 137 leads at $9.58, with a $39.00 CPM and a $2.53 cost per click. The top spender used $1,530.62 for 91 leads at $16.82. A third ad added 42 leads at $18.69 on $785.04. Its CPM was $50.34.",
+    "Together those three ads account for 270 leads and $3,627.89, which we calculate as 90 percent of leads on about 82 percent of spend. Below them, costs rise quickly. Ads spending under $150 show lead costs of $21.10, $24.41, $38.48 and $48.63, and one ad spent $38.86 without a lead.",
+    "CPM moved a lot between ads, from $38.81 up to $133.74. The ads with the highest CPMs, $128.31 and $133.74, were also the ones with the fewest leads, 1 and 4. Across the account, 300 leads from 1,198 link clicks is a calculated click to lead rate of about 25 percent."
+   ]
+  },
+  "takeaways": [
+   "At $14.71 per lead, the $4,412.03 budget produced 300 form leads in an eleven day window.",
+   "One ad delivered 137 leads at $9.58, roughly 46 percent of all leads on about 30 percent of the spend.",
+   "Ads with CPMs above $120 produced only 5 leads between them, so high delivery cost and weak lead flow went together here."
+  ],
+  "faq": [
+   {
+    "q": "How much should a solar lead from Meta ads cost?",
+    "a": "This account averaged $14.71 per form lead over Apr 10 to Apr 20, 2026. The best ad reached $9.58 and the weakest ads with leads were near $48. It is one account over eleven days, so use it as a reference point only."
+   },
+   {
+    "q": "Do high CPMs make solar ads unworkable?",
+    "a": "The account average CPM was $50.57, and single ads ranged from $38.81 to $133.74. Leads still averaged $14.71 because about one in four link clicks became a lead. The ads with the highest CPMs did perform worst in this view."
+   }
+  ]
+ },
+ "wp-040": {
+  "platform": "Meta Ads Manager, ad view for 6 ad sets",
+  "period": "Apr 1, 2026 to Apr 20, 2026 (This month)",
+  "overview": [
+   "The client sells AI voice agent software and uses Meta ads to bring in paying customers. The account tracks two actions: purchases, with their conversion value, and registrations completed. This view lists the ads running inside 6 ad sets, sorted by registrations, for the month to date. The market is the United States.",
+   "For Apr 1 to Apr 20, 2026, the totals row shows 539 purchases and $54,635.82 in purchase conversion value. Average purchase value was $101.37, cost per purchase $33.29 and purchase ROAS 3.04. The same ads recorded 610 checkouts initiated and 237 completed registrations. The amount spent column is outside the visible area."
+  ],
+  "numbers": [
+   {
+    "label": "Purchases",
+    "value": "539"
+   },
+   {
+    "label": "Purchase conversion value",
+    "value": "$54,635.82"
+   },
+   {
+    "label": "Purchase ROAS",
+    "value": "3.04"
+   },
+   {
+    "label": "Cost per purchase",
+    "value": "$33.29"
+   },
+   {
+    "label": "Average purchase value",
+    "value": "$101.37"
+   },
+   {
+    "label": "Checkouts initiated",
+    "value": "610"
+   },
+   {
+    "label": "Registrations completed",
+    "value": "237"
+   },
+   {
+    "label": "Amount spent (calculated, column not visible)",
+    "value": "about $17,900"
+   }
+  ],
+  "breakdown": {
+   "title": "One high-value ad changed the average",
+   "paragraphs": [
+    "Volume came from the first two ads. The top one produced 191 purchases and $14,793.66 at a 2.62 ROAS and $29.53 per purchase, plus 80 registrations. The second added 112 purchases, $8,474.16 and 58 registrations at a 2.46 ROAS. Their average purchase values were close together, $77.45 and $75.66. Both stayed under $31 per purchase.",
+    "The fourth ad looks very different. It recorded just 33 purchases, yet those were worth $13,799.00, an average of $418.15 each and an 11.71 ROAS. By our calculation that is about 6 percent of purchases producing about 25 percent of total value. It explains why the overall average, $101.37, sits above most rows.",
+    "Further down, returns thin out. Ads with 18 and 19 purchases closed at 1.59 and 1.34 ROAS, and one with 9 purchases reached only 0.83 at $72.15 per purchase. Spend is not shown, but 539 purchases at $33.29 each implies roughly $17,900, a calculated estimate. Purchases equal about 88 percent of the 610 checkouts initiated."
+   ]
+  },
+  "takeaways": [
+   "539 purchases at $33.29 each returned $54,635.82, a 3.04 ROAS over the first 20 days of April.",
+   "A single ad with a $418.15 average purchase value supplied about a quarter of all revenue from only 33 purchases.",
+   "Ads below a 1.6 ROAS, including one at 0.83, mark the first places to trim spend."
+  ],
+  "faq": [
+   {
+    "q": "Can software be sold directly from Meta ads without a sales call?",
+    "a": "This account tracks purchases and their value inside Ads Manager: 539 purchases worth $54,635.82 between Apr 1 and Apr 20, 2026. It also shows 237 completed registrations. How each sale was closed is not visible in the view, only that purchases were tracked."
+   },
+   {
+    "q": "What is a customer worth compared with what it costs to get one?",
+    "a": "Average purchase value was $101.37 and cost per purchase was $33.29, which matches the 3.04 ROAS shown. Most ads sat between $55 and $78 per purchase in value. One ad averaged $418.15 and lifted the overall figure."
+   }
+  ]
+ },
+ "wp-041": {
+  "platform": "Meta Ads Manager, ad set view for 3 campaigns",
+  "period": "Mar 15, 2026 to Apr 6, 2026",
+  "overview": [
+   "Webinar funnels depend on a steady supply of registrations at a low cost. For this client in the United States we ran three Meta campaigns that sent traffic to a webinar landing page and counted each registration as a lead. The table lists the ad sets inside those three campaigns, with click, landing page and lead columns.",
+   "Between Mar 15 and Apr 6, 2026 the ad sets spent $3,584.37 and generated 680 leads at $5.27 each. They drew 2,630 link clicks at $1.36 per click, and 2,444 of those became landing page views. Link click-through rate averaged 1.89 percent and CPM $25.81."
+  ],
+  "numbers": [
+   {
+    "label": "Amount spent",
+    "value": "$3,584.37"
+   },
+   {
+    "label": "Leads",
+    "value": "680"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$5.27"
+   },
+   {
+    "label": "Link clicks",
+    "value": "2,630"
+   },
+   {
+    "label": "Website landing page views",
+    "value": "2,444"
+   },
+   {
+    "label": "CPC (cost per link click)",
+    "value": "$1.36"
+   },
+   {
+    "label": "CTR (link)",
+    "value": "1.89%"
+   },
+   {
+    "label": "CPM",
+    "value": "$25.81"
+   }
+  ],
+  "breakdown": {
+   "title": "Cheap impressions did not mean cheap leads",
+   "paragraphs": [
+    "Lead cost swung widely between ad sets that spent almost the same amount. One ad set spent $60.54 and got 16 leads at $3.78. Two others spent $60.00 and $60.10 and got 3 and 2 leads, at $20.00 and $30.05. All three had similar click costs, between $1.14 and $1.43.",
+    "The difference shows up in CPM and click-through rate. The two expensive ad sets had the lowest CPMs on the page, $6.96 and $7.20, and a 0.50 percent CTR. The strongest ad set by volume paid a $36.00 CPM, earned a 2.46 percent CTR and produced 29 leads at $3.93.",
+    "From the totals, 2,444 of 2,630 link clicks reached the landing page, about 93 percent. Dividing 680 leads by those landing page views gives a calculated registration rate near 28 percent. The visible rows are small, mostly $60 to $114 in spend, so the bulk of the $3,584.37 sits in ad sets further down."
+   ]
+  },
+  "takeaways": [
+   "680 leads for $3,584.37 puts the average registration at $5.27, with the best visible ad sets at $3.78 and $3.93.",
+   "Roughly 28 percent of landing page visitors registered, calculated from 680 leads and 2,444 landing page views.",
+   "Ad sets with a 0.50 percent CTR cost $20.00 and $30.05 per lead, about four to six times the account average."
+  ],
+  "faq": [
+   {
+    "q": "What does a webinar registration cost with Meta ads?",
+    "a": "In this account the average was $5.27 per lead across 680 leads from Mar 15 to Apr 6, 2026. Individual ad sets on screen ranged from $3.78 to $30.05, so the average hides a wide spread between ad sets."
+   },
+   {
+    "q": "Is a low CPM a good sign for a webinar campaign?",
+    "a": "Not in this view. The two ad sets with the lowest CPMs, $6.96 and $7.20, had the highest lead costs at $20.00 and $30.05. Ad sets paying $19 to $36 per 1,000 impressions delivered leads between $3.78 and $10.21."
+   }
+  ]
+ }
+}

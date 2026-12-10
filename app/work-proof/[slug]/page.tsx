@@ -265,7 +265,7 @@ export default function WorkProofCasePage({ params }: Props) {
         ) : null}
 
         {c?.faq?.length ? (
-          <Band id="faq" tone={tone()} eyebrow="Questions" title={`Questions about this ${plain(d.niche).toLowerCase()} result`}>
+          <Band id="faq" tone={tone()} eyebrow="Questions" title={`Questions about the ${d.displayName} result`}>
             <ContentFaq items={c.faq} bare />
           </Band>
         ) : null}

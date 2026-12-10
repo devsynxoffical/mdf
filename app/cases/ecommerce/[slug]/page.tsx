@@ -227,7 +227,7 @@ export default function EcomCasePage({ params }: Props) {
             <div className="cs-related">
               {related.map((r) => (
                 <Link key={r.id} href={ecomHref(r)} className="link-card cs-related-card">
-                  <span className="cs-related-img cover">
+                  <span className="cs-related-img cs-cover">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={`/img/cs2/${r.id}.webp`} {...dims(`/img/cs2/${r.id}.webp`)} alt="" loading="lazy" />
                   </span>
