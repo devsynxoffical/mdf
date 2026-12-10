@@ -19,7 +19,7 @@ Updated: November 2026
 
 ## Cost per lead benchmarks (14 published receipts)
 
-Across 14 Meta Ads receipts published on https://milliondollarfunnels.us/work-proof, cost per lead ranged from $4.34 to $26.93, with a median of $13.50.
+Across 14 Meta Ads receipts published on https://milliondollarfunnels.us/work-proof, cost per lead ranged from $4.34 to $26.93, with a median of $13.97.
 - Paid Webinar: $4.34 per lead (800 paid reg · $4.34 CPL).
 - Webinar Funnel: $4.57 per lead (835 leads · $4.57 CPL).
 - Wedding Photography: $4.79 per lead (580 leads · $4.79 CPL).
@@ -27,10 +27,10 @@ Across 14 Meta Ads receipts published on https://milliondollarfunnels.us/work-pr
 - Mortgage · Enterprise: $8.06 per lead (10,172 leads · $8.06 CPL).
 - Lead Gen Campaign: $12.57 per lead ($12.57 CPL · 201 leads).
 - Pressure Washing: $13.37 per lead (167 leads · $13.37 CPL).
-- Mortgage PPL: $13.63 per lead ($13.63 CPL · 266 leads).
 - Mortgage · Australia: $14.58 per lead (154 leads · $14.58 CPL).
 - Wealth Management: $14.67 per lead (1,308 OTP leads · $14.67 CPL).
 - Solar Acquisition: $14.71 per lead (300 leads · $14.71 CPL).
+- Mortgage PPL: $15.26 per lead ($15.26 CPL · 117 leads).
 - Personal Injury: $18.69 per lead (203 PI leads · $18.69 CPL).
 - Finance & Wealth: $18.92 per lead ($18.92 CPL · 233 leads).
 - Legal · Texas PI: $26.93 per lead (530 PI leads · $26.93 CPL).
@@ -1599,7 +1599,7 @@ Mortgage (US, enterprise) | $8.06 | 10,172 | $81.9K
 Home services (Florida) | $11.27 | 211 | $2,377
 Lead gen campaign (form leads) | $12.57 | 201 | $2,527
 Pressure washing | $13.37 | 167 | $2,232
-Mortgage (pay-per-lead agency) | $13.63 | 266 | $1,785
+Mortgage (pay-per-lead agency) | $15.26 | 117 | $1,785
 Mortgage (Australia) | $14.58 | 154 | $2,245
 Wealth management (phone-verified) | $14.67 | 1,308 | $19,190
 Solar homeowners | $14.71 | 300 | about $4.4K
