@@ -1,8 +1,8 @@
 import Script from "next/script";
 
-/** GA4, enabled only when NEXT_PUBLIC_GA_ID is set in Vercel. */
+/** GA4 for milliondollarfunnels.us (property 568965333). NEXT_PUBLIC_GA_ID can override the ID at build time. */
 export default function Analytics() {
-  const id = process.env.NEXT_PUBLIC_GA_ID;
+  const id = process.env.NEXT_PUBLIC_GA_ID || "G-0R47B3ZG5H";
   if (!id) return null;
   return (
     <>
