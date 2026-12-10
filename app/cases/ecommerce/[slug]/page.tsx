@@ -5,6 +5,10 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import JsonLd from "@/components/seo/JsonLd";
 import UFFooter from "@/components/uf/UFFooter";
+import ContourBG from "@/components/uf/ContourBG";
+import LeadForm from "@/components/leads/LeadForm";
+import { Band } from "@/components/leads/IndustryBlocks";
+import CONTENT from "@/lib/data/ecomContent.json";
 import {
   ECOM_CASES,
   ecomBody,
@@ -19,6 +23,10 @@ import { SITE_URL, absoluteUrl, breadcrumbJsonLd, pageMetadata } from "@/lib/seo
 import { dims } from "@/lib/imgDims";
 
 type Props = { params: { slug: string } };
+
+/** Written per case from its own post: lib/data/ecomContent.json. */
+type CaseContent = { title: string; summary: string[]; points: string[]; lesson: string };
+const contentFor = (id: string) => (CONTENT as unknown as Record<string, CaseContent>)[id];
 
 const caseNo = (i: number) => `Case #${String(i).padStart(3, "0")}`;
 
@@ -67,15 +75,24 @@ export default function EcomCasePage({ params }: Props) {
   const related = ECOM_CASES.filter((x) => x.nic === c.nic && x.id !== c.id)
     .sort((a, b) => Math.abs(a.i - c.i) - Math.abs(b.i - c.i))
     .slice(0, 3);
+  const w = contentFor(c.id);
+  const facts: [string, string][] = [
+    ["Category", c.nic],
+    ["Case", caseNo(c.i)],
+    ["Format", hasVideo ? "Video post" : "Screenshot post"],
+    ...figures.map((f) => [f.label.replace(/^./, (m) => m.toUpperCase()), f.value] as [string, string]),
+  ];
+  let n = 0;
+  const tone = (): "a" | "d" => (n++ % 2 === 0 ? "a" : "d");
 
   return (
-    <main className="min-h-screen overflow-x-clip bg-white text-[#070B1E]">
+    <>
       <JsonLd
         data={{
           "@context": "https://schema.org",
           "@type": "Article",
           headline: shortTitle(head, 110),
-          description: (body[0] ?? head).slice(0, 300),
+          description: (w?.summary?.[0] ?? body[0] ?? head).slice(0, 300),
           url: absoluteUrl(path),
           mainEntityOfPage: absoluteUrl(path),
           image: absoluteUrl(img),
@@ -93,145 +110,158 @@ export default function EcomCasePage({ params }: Props) {
         ])}
       />
 
-      <article className="mx-auto max-w-[1180px] px-4 pb-20 sm:px-6">
-        <div className="inv inv-hero inv-bleed pb-14 pt-28 md:pb-16 md:pt-32">
-        <nav aria-label="Breadcrumb" className="mb-8 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">
-          <Link href="/" className="hover:text-[#1254EC]">Home</Link> <span className="text-slate-400">/</span>{" "}
-          <Link href="/cases" className="hover:text-[#1254EC]">Case Studies</Link> <span className="text-slate-400">/</span>{" "}
-          <Link href="/cases/ecommerce" className="hover:text-[#1254EC]">eCommerce and DTC</Link>{" "}
-          <span className="text-slate-400">/</span> <span className="text-slate-700">{caseNo(c.i)}</span>
-        </nav>
-
-        <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
-          <figure className="overflow-hidden rounded-[22px] border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] lg:sticky lg:top-24">
-            {hasVideo ? (
-              <video
-                src={video}
-                poster={img}
-                controls
-                playsInline
-                preload="none"
-                className="mx-auto block max-h-[78vh] w-full bg-black object-contain"
-              />
-            ) : (
-              /* eslint-disable-next-line @next/next/no-img-element */
-              <img
-                src={img}
-                {...dims(img)}
-                alt={`${c.nic} result: ${shortTitle(head, 90)}`}
-                className="mx-auto block h-auto max-h-[78vh] w-full object-contain"
-              />
-            )}
-            <figcaption className="border-t border-slate-200 px-4 py-3 text-[13px] text-slate-500">
-              {hasVideo ? "Video" : "Screenshot"} from the original client post.
-            </figcaption>
-          </figure>
-
-          <div>
-            <div className="mb-4 flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-[#EEF4FF] px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#1254EC]">
-                {c.nic}
-              </span>
-              <span className="font-mono text-[11px] uppercase tracking-wider text-slate-500">{caseNo(c.i)}</span>
+      <main className="rl2 cs bg-white text-[#070B1E]">
+        <header className="lt-hero pb-14 pt-28 md:pb-20 md:pt-36">
+          <ContourBG tone="dark" />
+          <div aria-hidden className="lt-hero-tint" />
+          <div aria-hidden className="rl2-orb rl2-orb-1" />
+          <div aria-hidden className="rl2-orb rl2-orb-2" />
+          <div className="ind-wrap relative grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] lg:gap-14">
+            <div>
+              <nav aria-label="Breadcrumb" className="lt-crumbs mb-7">
+                <ol className="flex flex-wrap items-center gap-2">
+                  <li><Link href="/">Home</Link></li>
+                  <li className="sep">/</li>
+                  <li><Link href="/cases">Case Studies</Link></li>
+                  <li className="sep">/</li>
+                  <li><Link href="/cases/ecommerce">eCommerce and DTC</Link></li>
+                  <li className="sep">/</li>
+                  <li aria-current="page">{caseNo(c.i)}</li>
+                </ol>
+              </nav>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="cs-chip cs-chip-solid">{c.nic}</span>
+                <span className="cs-chip">{caseNo(c.i)}</span>
+              </div>
+              <p className="uf-eyebrow mt-6 text-[#9DB7FF]">eCommerce case study</p>
+              <h1 className="mt-4 font-sans text-[clamp(28px,3.8vw,48px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-white">{head}</h1>
+              {w?.summary?.[0] && (
+                <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-white/75 md:text-[18.5px]">{w.summary[0]}</p>
+              )}
+              {figures.length > 0 && (
+                <div className="mt-8 flex flex-wrap gap-3">
+                  {figures.map((f) => (
+                    <div key={f.value} className="cs-result">
+                      <p className="cs-result-k">{f.label}</p>
+                      <p className="cs-result-v">{f.value}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="#lead" className="mdf-cta-btn">Scale my store <span aria-hidden>→</span></a>
+                <a href="#story" className="mdf-ghost-btn">Read the case ↓</a>
+              </div>
             </div>
-            <h1 className="font-display text-[clamp(28px,3.8vw,46px)] font-extrabold leading-[1.08] tracking-tight text-[#070B1E]">{head}</h1>
+            <figure className="cs-shot">
+              {hasVideo ? (
+                <video src={video} poster={img} controls playsInline preload="none" />
+              ) : (
+                <a href={img} target="_blank" rel="noopener" aria-label="Open the screenshot at full size">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={img} {...dims(img)} alt={`${c.nic} result: ${shortTitle(head, 90)}`} />
+                </a>
+              )}
+              <figcaption>{hasVideo ? "Video" : "Screenshot"} from the original client post.</figcaption>
+            </figure>
+          </div>
+        </header>
 
-            {figures.length > 0 && (
-              <dl className="mt-7 grid grid-cols-2 gap-3">
-                {figures.map((f) => (
-                  <div key={f.value} className="rounded-2xl border border-[#1254EC33] bg-[#F3F7FF] p-5">
-                    <dt className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-slate-500">{f.label}</dt>
-                    <dd className="mt-1 font-display text-[30px] font-extrabold leading-none text-[#070B1E]">{f.value}</dd>
+        <Band id="story" tone={tone()} eyebrow="The case" title={w?.title || `${caseNo(c.i)}: what happened`}>
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_380px]">
+            <div className="cs-prose">
+              {(w?.summary?.length ? w.summary.slice(1) : []).map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+              {w?.lesson && (
+                <>
+                  <h3>The one idea to take from it</h3>
+                  <p>{w.lesson}</p>
+                </>
+              )}
+              {!w?.summary?.[1] && !w?.lesson && body.slice(0, 2).map((p, i) => <p key={i}>{p}</p>)}
+            </div>
+            <aside>
+              <dl className="cs-facts">
+                {facts.map(([k, v]) => (
+                  <div key={k}>
+                    <dt>{k}</dt>
+                    <dd>{v}</dd>
                   </div>
                 ))}
               </dl>
-            )}
-
-            <dl className="mt-3 grid grid-cols-2 gap-3">
-              <div className="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-4">
-                <dt className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-slate-500">Category</dt>
-                <dd className="mt-1 text-[14px] font-semibold text-[#070B1E]">{c.nic}</dd>
-              </div>
-              <div className="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-4">
-                <dt className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-slate-500">What we ran</dt>
-                <dd className="mt-1 text-[14px] font-semibold text-[#070B1E]">{c.sys}</dd>
-              </div>
-            </dl>
-
-            {body.length > 0 && (
-              <section className="mt-10">
-                <h2 className="font-display text-[24px] font-extrabold tracking-tight text-[#070B1E]">The case, in the client post</h2>
-                <div className="mt-4 space-y-3 text-[16px] leading-relaxed text-slate-600">
-                  {body.map((p, i) => (
-                    <p key={i}>{p}</p>
-                  ))}
-                </div>
-              </section>
-            )}
-
-            <section className="mt-10 rounded-[22px] border border-slate-200 bg-[#F8FAFC] p-6">
-              <h2 className="font-display text-[22px] font-extrabold tracking-tight text-[#070B1E]">How we scale eCommerce brands</h2>
-              <ul className="mt-4 space-y-2 text-[15px] leading-relaxed text-slate-600">
-                <li>Video and image creatives tested every week, with budget moved to the ads that sell.</li>
-                <li>Cold, warm and returning-buyer campaigns run side by side, so each audience gets the right message.</li>
-                <li>Product page and checkout fixed first, because ads only scale when the store converts.</li>
-                <li>Pixel and Conversions API tracking checked against real orders, so ROAS is measured on revenue that landed.</li>
-              </ul>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Link href="/book" className="mdf-btn-primary">
-                  Book a strategy call <i>&#8599;</i>
-                </Link>
-                {c.ig && (
-                  <a href={c.ig} target="_blank" rel="noopener noreferrer nofollow" className="inline-flex h-[52px] items-center gap-2 rounded-full border border-slate-200 bg-white px-6 text-[14.5px] font-bold text-[#070B1E] transition hover:border-[#1254EC40] hover:text-[#1254EC]">
-                    Original post <i>&#8599;</i>
-                  </a>
-                )}
-              </div>
-            </section>
+              {c.ig && (
+                <a href={c.ig} target="_blank" rel="noopener noreferrer nofollow" className="mdf-ghost-btn mt-6">
+                  Original post <span aria-hidden>↗</span>
+                </a>
+              )}
+            </aside>
           </div>
-        </div>
-        </div>
+        </Band>
 
-        {related.length > 0 && (
-          <section className="mt-16">
-            <h2 className="font-display text-[28px] font-extrabold tracking-tight text-[#070B1E]">More {c.nic} cases</h2>
-            <div className="mt-6 grid gap-4 sm:grid-cols-3">
+        {w?.points?.length ? (
+          <Band id="points" tone={tone()} eyebrow="What stands out" title="Key points from this case">
+            <ol className="cs-points md:grid-cols-2">
+              {w.points.map((t, i) => (
+                <li key={i}>
+                  <span aria-hidden>{String(i + 1).padStart(2, "0")}</span>
+                  <p>{t}</p>
+                </li>
+              ))}
+            </ol>
+          </Band>
+        ) : null}
+
+        {body.length > 0 && (
+          <Band id="post" tone={tone()} eyebrow="In the founder's words" title="The original post">
+            <div className="cs-prose cs-quote">
+              {body.map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+            </div>
+          </Band>
+        )}
+
+        <Band id="more" tone={tone()} eyebrow="Keep going" title={related.length > 0 ? `More ${c.nic} cases` : "More eCommerce cases"}>
+          {related.length > 0 && (
+            <div className="cs-related">
               {related.map((r) => (
-                <Link
-                  key={r.id}
-                  href={ecomHref(r)}
-                  className="group overflow-hidden rounded-[18px] border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,23,42,.04),0_8px_24px_rgba(15,23,42,.06)] transition hover:-translate-y-1 hover:border-[#1254EC40] hover:shadow-[0_2px_4px_rgba(15,23,42,.05),0_16px_36px_rgba(15,23,42,.1)]"
-                >
-                  <div className="h-[190px] overflow-hidden border-b border-slate-200 bg-[#F1F5F9]">
+                <Link key={r.id} href={ecomHref(r)} className="link-card cs-related-card">
+                  <span className="cs-related-img cs-cover">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={`/img/cs2/${r.id}.webp`}
-                      {...dims(`/img/cs2/${r.id}.webp`)}
-                      alt=""
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                  </div>
-                  <p className="p-4 text-[14px] font-semibold leading-snug text-[#070B1E]">{shortTitle(ecomHeadline(r), 90)}</p>
+                    <img src={`/img/cs2/${r.id}.webp`} {...dims(`/img/cs2/${r.id}.webp`)} alt="" loading="lazy" />
+                  </span>
+                  <span className="link-card-tag">{caseNo(r.i)}</span>
+                  <span className="link-card-title">{shortTitle(ecomHeadline(r), 90)}</span>
+                  <span className="link-card-go" aria-hidden>Read the case ↗</span>
                 </Link>
               ))}
             </div>
-          </section>
-        )}
+          )}
+          <nav aria-label="More cases" className="cs-pager">
+            <Link href={ecomHref(prev)}>&larr; {caseNo(prev.i)}</Link>
+            <Link href="/cases/ecommerce" className="cs-pager-all">All {ECOM_CASES.length} eCommerce cases</Link>
+            <Link href={ecomHref(next)}>{caseNo(next.i)} &rarr;</Link>
+          </nav>
+        </Band>
 
-        <nav aria-label="More cases" className="mt-14 flex flex-col gap-3 border-t border-slate-200 pt-6 sm:flex-row sm:justify-between">
-          <Link href={ecomHref(prev)} className="text-[14px] text-slate-600 hover:text-[#1254EC]">
-            &larr; {caseNo(prev.i)}
-          </Link>
-          <Link href="/cases/ecommerce" className="text-[14px] font-semibold text-[#1254EC] hover:underline">
-            All {ECOM_CASES.length} eCommerce cases
-          </Link>
-          <Link href={ecomHref(next)} className="text-[14px] text-slate-600 hover:text-[#1254EC]">
-            {caseNo(next.i)} &rarr;
-          </Link>
-        </nav>
-      </article>
+        <section className="ind-band ind-band-final" aria-labelledby="final-h">
+          <div className="ind-wrap grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_440px]">
+            <div>
+              <p className="uf-eyebrow text-[#1254EC]">Next step</p>
+              <h2 id="final-h" className="ind-h2">Want your store to be the next case?</h2>
+              <p className="ind-intro">
+                Send us a few details about your store. We will reply with what we would run first and what it should cost.
+              </p>
+              <p className="mt-5 font-sans text-[14.5px] text-slate-500">
+                Prefer a call? <Link href="/book" className="rt-link">Book a 15 to 20 minute strategy session</Link>.
+              </p>
+            </div>
+            <LeadForm source={path} industry={c.nic} heading="Get your free plan" compact />
+          </div>
+        </section>
+      </main>
       <UFFooter />
-    </main>
+    </>
   );
 }

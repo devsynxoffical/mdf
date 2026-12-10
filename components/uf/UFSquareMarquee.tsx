@@ -81,8 +81,8 @@ export default function UFSquareMarquee() {
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,rgba(18,84,236,0.12),transparent_70%)]" />
 
       {/* Left and Right Edge Fade Vignettes */}
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-20 bg-gradient-to-r from-[#020512] via-[#020512]/80 to-transparent sm:w-36 md:w-52" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-20 bg-gradient-to-l from-[#020512] via-[#020512]/80 to-transparent sm:w-36 md:w-52" />
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-8 bg-gradient-to-r from-[#020512] to-transparent sm:w-24 md:w-36" />
+      <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-8 bg-gradient-to-l from-[#020512] to-transparent sm:w-24 md:w-36" />
 
       <div
         className="marquee-track-left flex w-max hover:[animation-play-state:paused]"
@@ -118,11 +118,17 @@ export default function UFSquareMarquee() {
 
                   {/* Image Display Area */}
                   <div className="relative h-[155px] sm:h-[190px] md:h-[225px] w-full overflow-hidden rounded-xl border border-white/10 bg-[#060816]">
+                    {/* Soft blurred copy of the same frame fills the space around it, so no card shows empty bars */}
+                    <div
+                      aria-hidden
+                      className="absolute inset-0 scale-125 bg-cover bg-center opacity-70 blur-xl"
+                      style={{ backgroundImage: `url(${p.src})` }}
+                    />
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={p.src} {...dims(p.src)}
                       alt={copy === 0 ? p.alt : ""}
-                      className="h-full w-full object-contain object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                      className="relative h-full w-full object-contain object-center transition-transform duration-700 ease-out group-hover:scale-105"
                       loading="lazy"
                       decoding="async"
                     />

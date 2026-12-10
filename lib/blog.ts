@@ -1202,7 +1202,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ["Home services (Florida)", "$11.27", "211", "$2,377"],
           ["Lead gen campaign (form leads)", "$12.57", "201", "$2,527"],
           ["Pressure washing", "$13.37", "167", "$2,232"],
-          ["Mortgage (pay-per-lead agency)", "$13.63", "266", "$1,785"],
+          ["Mortgage (pay-per-lead agency)", "$15.26", "117", "$1,785"],
           ["Mortgage (Australia)", "$14.58", "154", "$2,245"],
           ["Wealth management (phone-verified)", "$14.67", "1,308", "$19,190"],
           ["Solar homeowners", "$14.71", "300", "about $4.4K"],

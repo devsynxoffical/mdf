@@ -66,7 +66,7 @@ const PROFANITY: [RegExp, string][] = [
 ];
 /** Sign-offs and calls to DM or comment: they belong to the original post, not to this page. */
 const DROP_LINE =
-  /(\bDM\b|\bDMs\b|link in (my )?bio|\bcomment\b|follow (me|us)|your ecom guy|^see ya|^#|tag a friend|send me a message|spots? (left|open)|apply now|book a call with me)/i;
+  /(\bDM\b|\bDMs\b|link (is )?in (my )?bio|mastermind|for free!|\bcomment\b|follow (me|us)|your ecom guy|^see ya|^#|tag a friend|send me a message|spots? (left|open)|apply now|book a call with me)/i;
 
 /** Plain text of a client post: no emoji, hashtags, handles, profanity, sign-offs or dashes. */
 export function cleanCaption(text: string): string {
@@ -109,12 +109,25 @@ const digits = (s: string) => s.replace(/[^\d.]/g, "");
  * Only figures that the client's own post states. The library's older summary
  * fields were partly estimated, so a figure is shown only when the post contains it.
  */
+/** Posts where the automatic reading picked the wrong number or label; values checked against the post text. */
+const FIGURE_FIX: Record<string, { value: string; label: string }> = {
+  "DDpjtXUo-ZA": { value: "$62,889", label: "from $14,669 in 3 days" },
+  C2hk_plyrcZ: { value: "$64,000", label: "in 24 days" },
+  DZ3yXdciv63: { value: "$52,000", label: "revenue in 17 days" },
+  C0QPPA5hHS4: { value: "$86,272", label: "from $11,886 in November" },
+  "DFDod10oz-k": { value: "$71,788", label: "sales in one day" },
+  "DDL5Tr5hb-g": { value: "$66,168", label: "in one day" },
+  DC_4HWphVxX: { value: "$59,241", label: "in one day" },
+};
+
 export function ecomFigures(c: CaseItem): { value: string; label: string }[] {
   const cap = c.cap.replace(/,/g, "");
   const out: { value: string; label: string }[] = [];
   const rev = digits(c.rev);
   const at = rev ? cap.indexOf(`$${rev}`) : -1;
-  if (at >= 0) {
+  if (FIGURE_FIX[c.id]) {
+    out.push(FIGURE_FIX[c.id]);
+  } else if (at >= 0) {
     const after = cap.slice(at, at + rev.length + 30).toLowerCase();
     const before = cap.slice(Math.max(0, at - 14), at).toLowerCase();
     const days = c.revl.match(/(\d+)\s*days/i);

@@ -50,7 +50,6 @@ RewriteRule ^post/best-web-development-companies-florida/?$ /services/landing-pa
 RewriteRule ^thank-you-page-page/?$ /thank-you [L,R=301]
 
 # Merged pages (SEO fix plan, 9 Dec 2026): single receipts live on /work-proof, city pages on their country page
-RewriteRule ^work-proof/.+$ /work-proof [L,R=301]
 RewriteRule ^locations/united-states/(houston|dallas)/?$ /locations/united-states/texas [L,R=301]
 RewriteRule ^locations/united-states/miami/?$ /locations/united-states/florida [L,R=301]
 RewriteCond %{REQUEST_URI} !^/locations/united-states/(texas|florida)(\.html)?/?$
