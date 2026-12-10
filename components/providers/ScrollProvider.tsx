@@ -10,6 +10,7 @@ import {
   type MutableRefObject,
   type ReactNode,
 } from "react";
+import { usePathname } from "next/navigation";
 import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -56,6 +57,22 @@ export default function ScrollProvider({ children }: { children: ReactNode }) {
   const [reducedMotion, setReducedMotion] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   const [ready, setReady] = useState(false);
+  const pathname = usePathname();
+
+  // Every page opens at the top. Smooth scroll keeps its own position, so it is reset together with the window;
+  // a link to a section (#id) still goes to that section.
+  useEffect(() => {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (window.location.hash) return;
+    const toTop = () => {
+      const lenis = (window as any).lenis;
+      if (lenis && typeof lenis.scrollTo === "function") lenis.scrollTo(0, { immediate: true, force: true });
+      window.scrollTo(0, 0);
+    };
+    toTop();
+    const id = requestAnimationFrame(toTop);
+    return () => cancelAnimationFrame(id);
+  }, [pathname]);
 
   useEffect(() => {
     const mqMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
