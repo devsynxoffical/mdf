@@ -42,7 +42,7 @@ export type Country = {
 };
 
 const R = {
-  txRoof: { id: "loc-tx-roof", src: "/workprof/wp-024.webp", figure: "$77.1K won", label: "Texas roofing company · CRM", detail: "19 closed jobs from 164 homeowner leads in Texas.", period: "30 days", tag: "CRM" as const },
+  txRoof: { id: "loc-tx-roof", src: "/workprof/wp-024.webp", figure: "$77.1K won", label: "Texas roofing company · CRM", detail: "19 closed jobs from 164 homeowner leads in Texas.", period: "32 days", tag: "CRM" as const },
   txPi: { id: "loc-tx-pi", src: "/workprof/wp-036.webp", figure: "530 leads", label: "Texas personal injury firm · Meta Ads", detail: "530 personal injury lead submissions on $14,270 spend, $26.93 per lead.", period: "7 days", tag: "Meta Ads" as const },
   flRoof: { id: "loc-fl-roof", src: "/workprof/wp-023.webp", figure: "$111.2K won", label: "Florida roofing company · CRM", detail: "26 won jobs from a $511.2K pipeline.", period: "31 days", tag: "CRM" as const },
   flHome: { id: "loc-fl-home", src: "/workprof/wp-005.webp", figure: "280 leads", label: "Florida home services · Meta Ads", detail: "280 home service leads across roofing, gutters and solar on $3,196 spend.", period: "15 days", tag: "Meta Ads" as const },
@@ -79,7 +79,7 @@ const BASE_COUNTRIES: Country[] = [
         market:
           "Texas has four large metro areas in Houston, Dallas and Fort Worth, San Antonio and Austin, and a long hail and storm season that drives roofing and restoration demand. It is also one of the busiest states for personal injury advertising, so lead quality checks matter more than lead volume.",
         industries: ["hvac", "personal-injury", "solar", "home-improvement"],
-        qa: { q: "Do you have results from Texas?", a: "Yes. A Texas roofing company closed 19 jobs worth $77.1K in 30 days from 164 homeowner leads, and a Texas personal injury firm received 530 lead submissions in 7 days at $26.93 each. Both screenshots are below." },
+        qa: { q: "Do you have results from Texas?", a: "Yes. A Texas roofing company closed 19 jobs worth $77.1K in 32 days from 164 homeowner leads, and a Texas personal injury firm received 530 lead submissions in 7 days at $26.93 each. Both screenshots are below." },
         receipts: [R.txRoof, R.txPi],
         receiptsIntro: "Two Texas accounts: a roofing CRM and a personal injury campaign. Click a card to inspect the screenshot.",
       },
@@ -146,7 +146,7 @@ const BASE_COUNTRIES: Country[] = [
         market:
           "Houston is one of the largest cities in the US, with a long cooling season, regular storm damage and a large energy sector. Air conditioning, roofing, restoration and personal injury are all high-volume categories here.",
         industries: ["hvac", "personal-injury", "plumbing", "pest-control"],
-        qa: { q: "Do you have proof from the Houston area?", a: "Our published Texas receipts are a roofing company that closed 19 jobs worth $77.1K in 30 days and a personal injury firm that received 530 lead submissions in 7 days. They are shown on the [Texas page](/locations/united-states/texas)." },
+        qa: { q: "Do you have proof from the Houston area?", a: "Our published Texas receipts are a roofing company that closed 19 jobs worth $77.1K in 32 days and a personal injury firm that received 530 lead submissions in 7 days. They are shown on the [Texas page](/locations/united-states/texas)." },
       },
       {
         slug: "dallas",
@@ -155,7 +155,7 @@ const BASE_COUNTRIES: Country[] = [
         market:
           "The Dallas and Fort Worth area is one of the fastest growing metros in the US, with steady new housing and frequent hail. That makes it a strong market for roofing, HVAC, home improvement, mortgage and real estate offers.",
         industries: ["hvac", "home-improvement", "mortgage", "real-estate"],
-        qa: { q: "Do you have proof from the Dallas area?", a: "Our published Texas receipts are a roofing company that closed 19 jobs worth $77.1K in 30 days and a personal injury firm that received 530 lead submissions in 7 days. They are shown on the [Texas page](/locations/united-states/texas)." },
+        qa: { q: "Do you have proof from the Dallas area?", a: "Our published Texas receipts are a roofing company that closed 19 jobs worth $77.1K in 32 days and a personal injury firm that received 530 lead submissions in 7 days. They are shown on the [Texas page](/locations/united-states/texas)." },
       },
       {
         slug: "miami",

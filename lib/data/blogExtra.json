@@ -270,6 +270,980 @@
     "label": "Get a cost per lead estimate for your market",
     "href": "/book"
    }
+  },
+  {
+   "slug": "gohighlevel-pricing",
+   "title": "GoHighLevel Pricing: Plans, Costs and What Is Not Included",
+   "metaTitle": "GoHighLevel Pricing: Plans, Costs and Extras",
+   "metaDescription": "GoHighLevel pricing explained: Starter at $97, Unlimited at $297 and the $497 plan, plus the usage costs the monthly fee does not cover. Checked Dec 2026.",
+   "primaryKeyword": "gohighlevel pricing",
+   "published": "2026-12-11",
+   "readMinutes": 6,
+   "summary": "GoHighLevel pricing has three main plans: Starter at $97 per month, Unlimited at $297 per month and a $497 per month plan now called Founder. Every plan has a 14-day free trial. Phone numbers, text messages, email sending and premium AI are billed on top, based on how much you use.",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "GoHighLevel pricing at a glance"
+    },
+    {
+     "type": "p",
+     "text": "Prices checked on 11 December 2026 against the [HighLevel pricing page](https://www.gohighlevel.com/pricing) and the [HighLevel pricing and billing guide](https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide). HighLevel is the company name and GoHighLevel is the name most people search for. They are the same product. Software prices change often, so confirm the numbers on the vendor page before you buy."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Plan",
+      "Listed monthly price",
+      "Sub-accounts",
+      "What stands out"
+     ],
+     "rows": [
+      [
+       "Starter",
+       "$97 per month",
+       "3, according to the pricing FAQ",
+       "Unlimited contacts and users, workflow builder, 2 way SMS and email"
+      ],
+      [
+       "Unlimited",
+       "$297 per month",
+       "Unlimited",
+       "Rebilling of phone and email to clients with no markup"
+      ],
+      [
+       "Founder (earlier called Agency Pro or SaaS Pro)",
+       "$497 per month",
+       "Unlimited",
+       "SaaS mode and rebilling with a markup"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A sub-account is a separate workspace for one business. An agency gives each client a sub-account. A single business usually needs only one."
+    },
+    {
+     "type": "h2",
+     "text": "Go High Level pricing: what each plan is for"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Starter suits one business, or a small agency with up to three clients. The pricing page lists unlimited contacts and unlimited users on every plan, so you do not pay more as your list or team grows.",
+      "Unlimited is built for agencies. You can add as many client sub-accounts as you like for the same monthly fee, and you can pass phone and email usage costs on to each client at cost.",
+      "Founder is for agencies that want to resell the software under their own brand. HighLevel calls this SaaS mode. This plan also lets you add a markup when you rebill usage to clients."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "If you run one business and do not plan to resell software, Starter is normally the plan to look at first. The higher plans mostly add tools for managing and billing many clients, not more marketing features for a single business."
+    },
+    {
+     "type": "h2",
+     "text": "Is there a free trial?"
+    },
+    {
+     "type": "p",
+     "text": "Yes. The pricing page says there is a free 14-day trial on any plan. You pick a plan when you sign up, and the trial rolls into that plan unless you cancel. Check the [pricing page](https://www.gohighlevel.com/pricing) for the current trial terms and for any seasonal offers. HighLevel also sells annual billing, but we could not confirm the current annual prices from the vendor page on the day we checked, so we have left them out."
+    },
+    {
+     "type": "h2",
+     "text": "What the GoHighLevel price does not include"
+    },
+    {
+     "type": "p",
+     "text": "The monthly fee pays for the software. Several real costs sit outside it. Some are charged by HighLevel and some are simply part of running a funnel."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Usage. HighLevel states that phone numbers, SMS, email sending and premium AI usage are billed separately from the subscription. These charges come out of a prepaid wallet. The [pricing guide](https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide) lists email at $0.675 per 1,000 emails. Text message rates depend on the country, the length of the message and carrier fees, so check the guide for the current rate.",
+      "Text message registration. In the United States, business texting needs carrier registration before messages will deliver. See our guide to [A2P 10DLC registration](/blog/a2p-10dlc-registration).",
+      "Add-ons. Channels such as WhatsApp and the AI products have their own pricing pages in the HighLevel help center. Read those before you turn them on.",
+      "Ad spend. HighLevel does not bring you traffic. Money for Google or Meta ads goes to the ad platforms.",
+      "Setup time. The account arrives empty. Someone has to build the pages, pipelines, calendars, automations and tracking, then test them.",
+      "Copy and design. Templates help with layout. They do not write your offer."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "For most small businesses the usage charges are modest next to the subscription. Setup time is the cost people tend to underestimate."
+    },
+    {
+     "type": "h2",
+     "text": "How to estimate your real monthly cost"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Start with the plan price: $97, $297 or $497.",
+      "Estimate how many texts and emails you will send each month, then price them with the rates in the HighLevel pricing guide.",
+      "Add any paid add-ons you plan to use.",
+      "Add your ad budget.",
+      "Add the cost of building and maintaining the system, in your own hours or as a fee to someone else."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The last line is often the largest one in the first few months. Texting volume matters too if you plan to run [SMS marketing](/sms-marketing) at scale."
+    },
+    {
+     "type": "h2",
+     "text": "When it makes sense to have an agency build it"
+    },
+    {
+     "type": "p",
+     "text": "GoHighLevel can do a lot, and that is also why it takes time to learn. Building it yourself makes sense when you have spare hours, enjoy software and have a simple offer. Having it built makes sense when your time is worth more on sales calls or client work, when leads are already coming in and being missed, or when you need texting, reminders and reporting to work correctly from the first day."
+    },
+    {
+     "type": "p",
+     "text": "That is the work our [GoHighLevel agency service](/services/gohighlevel-agency) covers: the funnel pages, the pipeline, the calendar and the [follow-up automation](/follow-up-automation) that replies to new leads and reminds booked calls. If you are not tied to one tool, our [done-for-you sales funnels](/services/done-for-you-sales-funnels) page explains how we choose the platform to fit the business. For a plain comparison of both routes, read [funnel builder vs agency](/blog/funnel-builder-vs-agency)."
+    },
+    {
+     "type": "h2",
+     "text": "Is GoHighLevel worth the price?"
+    },
+    {
+     "type": "p",
+     "text": "For a business that will use the CRM, the funnel builder, the calendar and the automations together, one $97 plan can replace several separate tools. For a business that only needs one landing page and a form, it is more than you need, and a simpler tool will be quicker to learn. The price only pays off when the system is fully built and someone is watching the numbers."
+    },
+    {
+     "type": "h2",
+     "text": "Related guides"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "[What is GoHighLevel?](/blog/what-is-gohighlevel)",
+      "[ClickFunnels pricing](/blog/clickfunnels-pricing)",
+      "[How much does a sales funnel cost?](/blog/how-much-does-a-sales-funnel-cost)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much does GoHighLevel cost per month?",
+     "a": "On 11 December 2026 the HighLevel pricing page listed Starter at $97 per month and Unlimited at $297 per month, with a higher plan at $497 per month now called Founder. Usage such as texts, calls, emails and premium AI is billed on top of the plan."
+    },
+    {
+     "q": "Is GoHighLevel free?",
+     "a": "No. There is no free plan. The pricing page offers a free 14-day trial on any plan, after which you are charged for the plan you picked unless you cancel. Check the pricing page for the current trial terms."
+    },
+    {
+     "q": "What is the difference between the $97 and $297 GoHighLevel plans?",
+     "a": "The main difference is the number of sub-accounts. Starter is listed with three sub-accounts and Unlimited has no limit. Unlimited also lets an agency rebill phone and email usage to clients with no markup. Both plans list unlimited contacts and users."
+    },
+    {
+     "q": "Are texts and emails included in GoHighLevel pricing?",
+     "a": "No. HighLevel bills phone numbers, SMS, email sending and premium AI separately, based on use, from a prepaid wallet. Its pricing guide lists email at $0.675 per 1,000 emails. Text rates vary, so check the guide for the current figures."
+    }
+   ],
+   "cta": {
+    "label": "See our GoHighLevel agency service",
+    "href": "/services/gohighlevel-agency"
+   }
+  },
+  {
+   "slug": "what-is-gohighlevel",
+   "title": "What Is GoHighLevel? A Plain Guide to What It Does and Costs",
+   "metaTitle": "What Is GoHighLevel? What It Does and What It Costs",
+   "metaDescription": "What is GoHighLevel? A plain guide to the CRM, funnel builder and automation platform, who it suits, what the plans cost and what the price leaves out.",
+   "primaryKeyword": "what is gohighlevel",
+   "published": "2026-12-11",
+   "readMinutes": 6,
+   "summary": "GoHighLevel, also called HighLevel, is a sales and marketing platform that puts a CRM, a funnel and website builder, calendars, two way text and email, and workflow automation in one account. It was built mainly for marketing agencies, who give each client a separate sub-account. Plans are listed from $97 per month.",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "What is GoHighLevel in simple terms?"
+    },
+    {
+     "type": "p",
+     "text": "GoHighLevel is software for getting leads and following up with them. The company is called HighLevel and its website is gohighlevel.com, which is why people use both names. HighLevel describes it as an all in one sales, marketing and automation platform. In practice it replaces a set of separate tools: a landing page builder, a CRM, a booking calendar, an email tool and a texting tool."
+    },
+    {
+     "type": "p",
+     "text": "It was designed for marketing agencies first. An agency has one main account and creates a sub-account for each client. Each sub-account keeps its own contacts and data. A single business can also use it directly with one sub-account."
+    },
+    {
+     "type": "h2",
+     "text": "What is Go High Level used for?"
+    },
+    {
+     "type": "p",
+     "text": "These are the main parts, as HighLevel describes them on its own site and help center."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "CRM and pipelines. Contacts sit in one place, and a pipeline view shows each lead or deal moving through stages from start to finish.",
+      "Funnel and website builder. A drag and drop builder for landing pages, opt-in pages, checkout steps and full funnels, connected to the CRM.",
+      "Conversations. Two way SMS and two way email with leads from one inbox.",
+      "Calendars. Booking pages that connect to Google or Outlook calendars and to workflows for confirmations and reminders.",
+      "Workflows. Automations that run on a trigger, such as a form being submitted, and then take actions, such as sending an email, moving a lead in the pipeline or notifying a rep.",
+      "White label and SaaS mode. Agencies can replace HighLevel branding with their own logo, colours and domain, and resell the platform to clients."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "HighLevel also lists courses and memberships, review requests and a set of AI products. Check its site for the current list, because features are added often."
+    },
+    {
+     "type": "h2",
+     "text": "How a typical setup works"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "A visitor lands on a funnel page and fills in a form or books a call.",
+      "The contact is created in the CRM and placed in a pipeline stage.",
+      "A workflow sends a confirmation by text and email within moments.",
+      "Reminders go out before the appointment, and missed calls get a follow-up.",
+      "The owner sees leads, bookings and sales in one place."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "None of this is switched on by default. Each step has to be built. The speed of that first reply matters a great deal, which we cover in our guide to [speed to lead](/blog/speed-to-lead)."
+    },
+    {
+     "type": "h2",
+     "text": "GoHighLevel plans compared"
+    },
+    {
+     "type": "p",
+     "text": "Prices checked on 11 December 2026 against the [HighLevel pricing page](https://www.gohighlevel.com/pricing). Confirm them there before you buy, because plans and names change."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Plan",
+      "Listed monthly price",
+      "Sub-accounts",
+      "Best fit"
+     ],
+     "rows": [
+      [
+       "Starter",
+       "$97 per month",
+       "3, according to the pricing FAQ",
+       "One business or a very small agency"
+      ],
+      [
+       "Unlimited",
+       "$297 per month",
+       "Unlimited",
+       "Agencies with many clients"
+      ],
+      [
+       "Founder (earlier called Agency Pro or SaaS Pro)",
+       "$497 per month",
+       "Unlimited",
+       "Agencies reselling the software in SaaS mode"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The pricing page lists unlimited contacts and unlimited users on every plan, and a free 14-day trial. For a full breakdown, see our [GoHighLevel pricing](/blog/gohighlevel-pricing) guide."
+    },
+    {
+     "type": "h2",
+     "text": "What the price does not include"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Usage charges. HighLevel bills phone numbers, SMS, email sending and premium AI usage separately from the subscription. The rates are in the [HighLevel pricing and billing guide](https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide).",
+      "Ad spend. The platform captures and follows up leads. It does not create traffic.",
+      "Setup. Pages, pipelines, calendars, workflows and tracking all have to be built and tested.",
+      "Text registration. Business texting in the United States needs carrier registration first. See [A2P 10DLC registration](/blog/a2p-10dlc-registration).",
+      "Copy and offer. The software cannot decide what you sell or how you say it."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Who GoHighLevel suits, and who it does not"
+    },
+    {
+     "type": "p",
+     "text": "It suits businesses that sell through leads and booked calls or appointments: local services, clinics, coaches, consultants and agencies. These businesses gain the most from fast replies and steady follow-up, which is where the platform is strong."
+    },
+    {
+     "type": "p",
+     "text": "It is a weaker fit if you only need a simple website, or if you run an online store with many products. It also has a real learning curve. The same flexibility that lets an agency build almost anything means a new user faces a lot of settings and a blank account."
+    },
+    {
+     "type": "h2",
+     "text": "Common questions before you start"
+    },
+    {
+     "type": "p",
+     "text": "Three questions help you decide whether GoHighLevel is the right tool for your business."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Do you sell through conversations? If most sales start with an enquiry, a quote or a booked call, a CRM with fast follow-up is useful. If people buy from a product page without talking to anyone, it matters less.",
+      "Will you use more than one part? The platform earns its price when the pages, the CRM, the calendar and the automations work together. If you only want one of them, a single purpose tool is simpler.",
+      "Who will look after it? Someone needs to own the account, check that messages are sending and update the pages when the offer changes. Decide who that is before you sign up."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "If you answer yes to the first two and have a name for the third, the platform is likely a good fit. The 14-day trial is enough time to look around, though not usually enough to finish a full build while also running a business."
+    },
+    {
+     "type": "h2",
+     "text": "When it makes sense to have an agency build it"
+    },
+    {
+     "type": "p",
+     "text": "You can learn GoHighLevel yourself, and many owners do. It is worth doing when you have the hours and a simple offer. It is worth handing over when leads are already arriving and going cold, when you need texting and reminders to work correctly from the first day, or when you have started a build and stalled."
+    },
+    {
+     "type": "p",
+     "text": "Our [GoHighLevel agency service](/services/gohighlevel-agency) builds the whole system: funnel, CRM, calendar, [SMS marketing](/sms-marketing) and [follow-up automation](/follow-up-automation). If you have not chosen a platform yet, see our [done-for-you sales funnels](/services/done-for-you-sales-funnels), or compare it with [ClickFunnels and other options](/clickfunnels-alternative). Our guide to [funnel builder vs agency](/blog/funnel-builder-vs-agency) sets out both routes fairly."
+    },
+    {
+     "type": "h2",
+     "text": "Related guides"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "[GoHighLevel pricing](/blog/gohighlevel-pricing)",
+      "[ClickFunnels pricing](/blog/clickfunnels-pricing)",
+      "[What is a lead generation funnel?](/blog/what-is-a-lead-generation-funnel)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is GoHighLevel?",
+     "a": "GoHighLevel, or HighLevel, is a sales and marketing platform that combines a CRM, a funnel and website builder, calendars, two way SMS and email, and workflow automation. It was built mainly for agencies, who manage each client in a separate sub-account."
+    },
+    {
+     "q": "Is GoHighLevel a CRM?",
+     "a": "Yes, a CRM is one part of it. Contacts and pipelines sit at the centre. The funnel builder, calendars, conversations and workflows all connect to those contact records, so it is broader than a CRM on its own."
+    },
+    {
+     "q": "How much does GoHighLevel cost?",
+     "a": "On 11 December 2026 the HighLevel pricing page listed Starter at $97 per month, Unlimited at $297 per month and a $497 per month plan now called Founder. Usage such as texts, emails and premium AI is billed separately."
+    },
+    {
+     "q": "Is GoHighLevel hard to learn?",
+     "a": "It takes time. The platform has many parts, and a new account arrives empty. Most owners can learn the basics, but building pages, pipelines, calendars and automations that work together takes many hours, which is why some businesses have an agency build it."
+    }
+   ],
+   "cta": {
+    "label": "See our GoHighLevel agency service",
+    "href": "/services/gohighlevel-agency"
+   }
+  },
+  {
+   "slug": "clickfunnels-pricing",
+   "title": "ClickFunnels Pricing: Plans, Cost and What Is Not Included",
+   "metaTitle": "ClickFunnels Pricing: Plans, Cost and Limits",
+   "metaDescription": "ClickFunnels pricing explained: Launch at $97, Scale at $197 and Optimize at $297 per month, the limits on each plan and the costs that sit outside the fee.",
+   "primaryKeyword": "clickfunnels pricing",
+   "published": "2026-12-11",
+   "readMinutes": 6,
+   "summary": "ClickFunnels pricing has three main plans: Launch at $97 per month, Scale at $197 per month and Optimize at $297 per month. Paying yearly lowers the monthly rate. The plans differ mainly in workspaces, team members, contacts and monthly emails. Ad spend, setup time and copy are not part of the price.",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "ClickFunnels pricing at a glance"
+    },
+    {
+     "type": "p",
+     "text": "Prices checked on 11 December 2026 against the [ClickFunnels pricing page](https://www.clickfunnels.com/pricing). ClickFunnels has changed its plan names several times, and older articles still mention plans called Basic, Platinum, Startup or Pro. The table below uses the current names. Confirm the numbers on the vendor page before you buy."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Plan",
+      "Monthly billing",
+      "Annual billing (per month)",
+      "Workspaces",
+      "Team members",
+      "Contacts",
+      "Emails per month"
+     ],
+     "rows": [
+      [
+       "Launch",
+       "$97",
+       "$81",
+       "1",
+       "2",
+       "10,000",
+       "50,000"
+      ],
+      [
+       "Scale",
+       "$197",
+       "$164",
+       "5",
+       "5",
+       "75,000",
+       "300,000"
+      ],
+      [
+       "Optimize",
+       "$297",
+       "$248",
+       "10",
+       "10",
+       "150,000",
+       "750,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ClickFunnels support also lists a plan called Dominate at $5,997 per year, sold on annual billing only. The number of funnels allowed on each plan was not clear on the day we checked, so look at the pricing page for the current funnel limits."
+    },
+    {
+     "type": "h2",
+     "text": "What does ClickFunnels cost in practice?"
+    },
+    {
+     "type": "p",
+     "text": "The ClickFunnels cost you pay depends on three things: the plan, whether you pay monthly or yearly, and how fast your list grows. Each plan has a cap on contacts and on emails sent per month. A business that builds a large email list can outgrow Launch even if it only runs one funnel."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Launch fits one business with one brand and a small team. You get one workspace and two team members.",
+      "Scale fits a business with several brands or a growing list. You get five workspaces and five team members.",
+      "Optimize fits larger teams and lists, with ten workspaces and ten team members."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A workspace is a separate area for one business or brand. Most single businesses need only one."
+    },
+    {
+     "type": "h2",
+     "text": "Monthly or annual billing?"
+    },
+    {
+     "type": "p",
+     "text": "Annual billing lowers the rate. On the day we checked, Launch was $81 per month on annual billing compared with $97 on monthly billing. Paying yearly only makes sense once you know you will keep using the tool. If you are still testing your offer, monthly billing costs a little more and keeps you free to leave."
+    },
+    {
+     "type": "h2",
+     "text": "Is there a ClickFunnels free trial?"
+    },
+    {
+     "type": "p",
+     "text": "ClickFunnels has offered free trials for a long time, but its own pages showed different trial lengths on the day we checked. We have left the number out. Check the [pricing page](https://www.clickfunnels.com/pricing) for the current trial and refund terms before you enter a card."
+    },
+    {
+     "type": "h2",
+     "text": "What the ClickFunnels price does not include"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Ad spend. Click funnels do not come with traffic. You still pay Google, Meta or another platform for visitors.",
+      "Payment processing. Whichever payment processor you connect charges its own fee on each sale.",
+      "Setup time. A new account has templates but no finished funnel. Someone must build the pages, connect the domain, set up the emails and test the checkout.",
+      "Copy, video and design. Templates give you a layout. The offer, the words and the video are yours to produce.",
+      "Texting and phone. If you want to text leads or run call reminders, check what your plan covers and whether you need another tool.",
+      "Higher limits. If you pass the contact or email cap on your plan, you will need to move up a plan."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The software fee is usually the small part. Traffic and the time to build and test the funnel cost more. Our guide on [how much a sales funnel costs](/blog/how-much-does-a-sales-funnel-cost) breaks this down."
+    },
+    {
+     "type": "h2",
+     "text": "How ClickFunnels compares on price"
+    },
+    {
+     "type": "p",
+     "text": "ClickFunnels and GoHighLevel both list an entry plan at $97 per month. They are built for different jobs. ClickFunnels is centred on sales funnels, checkout and email for people who sell products, courses and offers online. GoHighLevel is centred on a CRM with texting, calendars and automation for businesses that sell through leads and booked calls. See [GoHighLevel pricing](/blog/gohighlevel-pricing) for that side."
+    },
+    {
+     "type": "p",
+     "text": "If you only need a landing page and a form, a simpler tool costs less. See [Leadpages pricing](/blog/leadpages-pricing). If you mainly need a checkout page, see [SamCart vs ThriveCart](/blog/samcart-vs-thrivecart)."
+    },
+    {
+     "type": "h2",
+     "text": "How to choose a ClickFunnels plan"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Count your brands. One brand needs one workspace, which every plan includes.",
+      "Count the people who need a login. Launch is listed with two team members, Scale with five and Optimize with ten.",
+      "Check your list size today and where you expect it to be in a year. Compare that with the contact limit on each plan.",
+      "Estimate how many emails you send each month. A list of 10,000 contacts that gets five emails a month already uses the 50,000 email allowance on Launch.",
+      "Start on the lowest plan that fits, on monthly billing. Move to annual billing once the funnel is live and paying for itself."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Most new users are better off starting small. It is easy to move up a plan when you reach a limit. It is harder to get back the money spent on a plan you never filled. Also look at what happens to your pages and contacts if you cancel, and export your list on a regular basis."
+    },
+    {
+     "type": "h2",
+     "text": "When it makes sense to have an agency build it"
+    },
+    {
+     "type": "p",
+     "text": "Building your own funnel in ClickFunnels makes sense when you have a proven offer, some copywriting skill and the time to learn the editor. It makes less sense when you have paid for months and the funnel is still not live, or when the funnel is live and does not convert and you cannot see why."
+    },
+    {
+     "type": "p",
+     "text": "An agency build costs more up front and removes the learning time. We build [done-for-you sales funnels](/services/done-for-you-sales-funnels) on ClickFunnels, GoHighLevel and other platforms, including the copy, tracking and [follow-up automation](/follow-up-automation). If you are weighing other tools, our [ClickFunnels alternative](/clickfunnels-alternative) page compares the options. For an honest look at both routes, read [funnel builder vs agency](/blog/funnel-builder-vs-agency)."
+    },
+    {
+     "type": "h2",
+     "text": "Related guides"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "[GoHighLevel pricing](/blog/gohighlevel-pricing)",
+      "[Leadpages pricing](/blog/leadpages-pricing)",
+      "[Sales funnel examples](/blog/sales-funnel-examples)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much does ClickFunnels cost per month?",
+     "a": "On 11 December 2026 the ClickFunnels pricing page listed Launch at $97, Scale at $197 and Optimize at $297 per month on monthly billing. On annual billing the rates were $81, $164 and $248 per month."
+    },
+    {
+     "q": "What is the cheapest ClickFunnels plan?",
+     "a": "Launch is the lowest listed plan, at $97 per month or $81 per month on annual billing. It is listed with one workspace, two team members, 10,000 contacts and 50,000 emails per month."
+    },
+    {
+     "q": "Does ClickFunnels have a free trial?",
+     "a": "ClickFunnels has offered free trials, but its pages showed different trial lengths when we checked on 11 December 2026. Look at the ClickFunnels pricing page for the current trial and refund terms before you sign up."
+    },
+    {
+     "q": "What costs are not included in ClickFunnels pricing?",
+     "a": "Ad spend, payment processing fees from your processor, the time to build and test the funnel, and the copy, video and design are all outside the plan price. You may also need a higher plan if you pass the contact or email limits."
+    }
+   ],
+   "cta": {
+    "label": "Compare ClickFunnels alternatives",
+    "href": "/clickfunnels-alternative"
+   }
+  },
+  {
+   "slug": "leadpages-pricing",
+   "title": "Leadpages Pricing: Plans, Limits and Alternatives",
+   "metaTitle": "Leadpages Pricing: Plans, Limits and Alternatives",
+   "metaDescription": "Leadpages pricing explained: publishing plans from $10 to $49 per month and optimization plans from $99, with plan limits, extra costs and alternatives.",
+   "primaryKeyword": "leadpages pricing",
+   "published": "2026-12-11",
+   "readMinutes": 6,
+   "summary": "Leadpages pricing is split into two groups. Publishing plans are Starter at $10, Pro at $29 and Business at $49 per month. Optimization plans are Grow at $99, Optimize at $199 and Enterprise from $399 per month. Plans differ in pages, custom domains and AI credits. Annual billing costs less per month.",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "Leadpages pricing at a glance"
+    },
+    {
+     "type": "p",
+     "text": "Prices checked on 11 December 2026 against the [Leadpages pricing page](https://leadpages.com/pricing). Leadpages changed its plans during the past year. Older articles still quote plans called Standard and Pro at different prices, and those no longer match the vendor page. Leadpages also runs frequent promotions, so the price you see may be lower than the list price below. Confirm on the vendor page before you buy."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Plan",
+      "Group",
+      "Listed monthly price",
+      "Pages",
+      "Custom domains",
+      "AI credits per month"
+     ],
+     "rows": [
+      [
+       "Starter",
+       "Publishing",
+       "$10",
+       "Check pricing page",
+       "Check pricing page",
+       "Check pricing page"
+      ],
+      [
+       "Pro",
+       "Publishing",
+       "$29",
+       "25",
+       "1",
+       "12,000"
+      ],
+      [
+       "Business",
+       "Publishing",
+       "$49",
+       "50",
+       "2",
+       "20,000"
+      ],
+      [
+       "Grow",
+       "Optimization",
+       "$99",
+       "Unlimited",
+       "4",
+       "40,000"
+      ],
+      [
+       "Optimize",
+       "Optimization",
+       "$199",
+       "Unlimited",
+       "6",
+       "80,000"
+      ],
+      [
+       "Enterprise",
+       "Optimization",
+       "From $399",
+       "Unlimited",
+       "10",
+       "160,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The limits above come from the comparison table on the Leadpages pricing page. We could not confirm the limits for the Starter plan, so check the page for those. Some Leadpages pages call the top plan Scale."
+    },
+    {
+     "type": "h2",
+     "text": "Publishing plans and optimization plans"
+    },
+    {
+     "type": "p",
+     "text": "The two groups do different jobs. Publishing plans cover building and publishing pages and sites on your own domain. Leadpages lists blogs and API access from the Pro plan upward. Optimization plans start at $99 per month and add the tools for improving results, and they remove the cap on the number of pages."
+    },
+    {
+     "type": "p",
+     "text": "If you want one or two landing pages for a campaign, a publishing plan is usually enough. If you plan to run many pages and test them against each other, look at the optimization plans."
+    },
+    {
+     "type": "h2",
+     "text": "Monthly or annual billing, and the free trial"
+    },
+    {
+     "type": "p",
+     "text": "Annual billing lowers the monthly rate. On the day we checked, Leadpages listed Pro at $23 per month and Business at $39 per month on annual billing. Leadpages also offers a 7-day free trial on paid plans, and a card is needed to start it. Check the [pricing page](https://leadpages.com/pricing) for the current terms."
+    },
+    {
+     "type": "h2",
+     "text": "What the Leadpages price does not include"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Ad spend. A landing page needs visitors. Ads are paid to the ad platform.",
+      "A CRM and follow-up. Leadpages builds and hosts pages and collects leads. Sending those leads texts, emails and reminders over time normally needs another tool connected to it.",
+      "Email and texting tools. Budget for the email platform or CRM your leads are sent to.",
+      "Your domain. You buy and renew the domain name yourself.",
+      "Setup time. Someone has to write the page, build it, connect the form and test it.",
+      "More capacity. If you need more pages, domains or AI credits than your plan allows, you move up a plan."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Leadpages is one of the lower cost ways to get a page online. The total cost of getting leads from that page is mostly traffic and follow-up, not the page builder."
+    },
+    {
+     "type": "h2",
+     "text": "Leadpages alternatives"
+    },
+    {
+     "type": "p",
+     "text": "The right alternative depends on what you need the tool to do. Here are the common choices and when each one fits."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ClickFunnels. A better fit when you need a full funnel with checkout and email, not a single page. Plans are listed from $97 per month. See [ClickFunnels pricing](/blog/clickfunnels-pricing).",
+      "GoHighLevel. A better fit when you need a CRM, calendars, texting and automation with your pages. Plans are listed from $97 per month. See [GoHighLevel pricing](/blog/gohighlevel-pricing).",
+      "SamCart or ThriveCart. A better fit when the main job is a checkout page for a digital product. See [SamCart vs ThriveCart](/blog/samcart-vs-thrivecart).",
+      "A website builder you already use. Many site builders can publish a simple landing page at no extra cost. This works for a basic page with a form.",
+      "An agency build. A better fit when you want the page, the tracking and the follow-up built as one system."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Leadpages itself is a sound choice when the job is simple: a clean page, a form and a fast launch at a low monthly cost."
+    },
+    {
+     "type": "h2",
+     "text": "How to choose a Leadpages plan"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Count the pages you need live at the same time. Pro is listed with 25 pages and Business with 50.",
+      "Count your domains. Each brand or campaign site on its own domain uses one of the custom domains on your plan.",
+      "Decide whether you will test pages against each other. If yes, look at the optimization plans from $99 per month.",
+      "Start on monthly billing while you test your offer. Switch to annual billing when you know you will keep the pages running."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Most small businesses with one offer can start on a publishing plan. Agencies and businesses with many campaigns tend to need the higher domain limits. Whichever plan you pick, check where the leads go after the form. A page that collects leads into a list nobody contacts is wasted ad spend, however little the page builder costs."
+    },
+    {
+     "type": "h2",
+     "text": "When it makes sense to have an agency build it"
+    },
+    {
+     "type": "p",
+     "text": "A landing page is one part of a funnel. On its own it captures a name and an email. What happens next decides whether the lead becomes a customer: how fast you reply, whether you remind people about their call, and whether you follow up with those who did not book."
+    },
+    {
+     "type": "p",
+     "text": "If you have the time and only need a page, build it yourself. If you need the whole path to work, from ad to page to booked call, it can cost less overall to have it built once. Our [done-for-you sales funnels](/services/done-for-you-sales-funnels) include the pages, the tracking, [SMS marketing](/sms-marketing) and [follow-up automation](/follow-up-automation). Many of these builds run on GoHighLevel, which our [GoHighLevel agency service](/services/gohighlevel-agency) covers. To compare the two routes, read [funnel builder vs agency](/blog/funnel-builder-vs-agency)."
+    },
+    {
+     "type": "h2",
+     "text": "Related guides"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "[ClickFunnels pricing](/blog/clickfunnels-pricing)",
+      "[What is a lead generation funnel?](/blog/what-is-a-lead-generation-funnel)",
+      "[How to create a lead generation funnel](/blog/how-to-create-a-lead-generation-funnel)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much does Leadpages cost?",
+     "a": "On 11 December 2026 the Leadpages pricing page listed publishing plans at $10, $29 and $49 per month, and optimization plans at $99, $199 and from $399 per month. Annual billing and promotions can lower these rates."
+    },
+    {
+     "q": "Does Leadpages have a free trial?",
+     "a": "Yes. Leadpages lists a 7-day free trial on paid plans, and a card is needed to start it. Check the Leadpages pricing page for current terms, because trial offers change."
+    },
+    {
+     "q": "What are the best Leadpages alternatives?",
+     "a": "It depends on the job. ClickFunnels suits full funnels with checkout. GoHighLevel suits businesses that need a CRM, texting and automation. SamCart and ThriveCart suit checkout pages. A done-for-you build suits owners who want the whole system set up for them."
+    },
+    {
+     "q": "What is not included in Leadpages pricing?",
+     "a": "Ad spend, your domain name, the email tool or CRM your leads go to, and the time to write and build the page are all outside the plan price. If you need more pages, domains or AI credits, you move to a higher plan."
+    }
+   ],
+   "cta": {
+    "label": "See done-for-you sales funnels",
+    "href": "/services/done-for-you-sales-funnels"
+   }
+  },
+  {
+   "slug": "samcart-vs-thrivecart",
+   "title": "SamCart vs ThriveCart: Pricing, Plans and Which One Fits",
+   "metaTitle": "SamCart vs ThriveCart: Pricing and Plans Compared",
+   "metaDescription": "SamCart vs ThriveCart compared on price and plans: SamCart from $79 per month, ThriveCart from $47 per month or a one-time payment, and what each leaves out.",
+   "primaryKeyword": "samcart vs thrivecart",
+   "published": "2026-12-11",
+   "readMinutes": 6,
+   "summary": "SamCart and ThriveCart are both checkout tools for selling digital products, courses and subscriptions. SamCart lists Core at $79 and Pro at $199 per month. ThriveCart lists Standard at $47 and Pro+ at $87 per month, and still sells a Standard lifetime licence for a one-time $495. The better choice depends on which features you need.",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "SamCart vs ThriveCart at a glance"
+    },
+    {
+     "type": "p",
+     "text": "Prices checked on 11 December 2026 against the [SamCart pricing page](https://www.samcart.com/pricing), the [SamCart plan guide](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), the [ThriveCart website](https://thrivecart.com/) and the [ThriveCart plan and subscription page](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/). Both companies changed their pricing in the past year, so older comparisons are often out of date. Confirm on the vendor pages before you buy."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "",
+      "SamCart",
+      "ThriveCart"
+     ],
+     "rows": [
+      [
+       "Entry plan",
+       "Core, $79 per month",
+       "Standard, $47 per month"
+      ],
+      [
+       "Higher plan",
+       "Pro, $199 per month",
+       "Pro+, $87 per month"
+      ],
+      [
+       "Annual billing",
+       "Core $710 per year, Pro $1,790 per year",
+       "Standard $444 per year, Pro+ $804 per year"
+      ],
+      [
+       "One-time payment option",
+       "None listed",
+       "Standard lifetime, $495 one time"
+      ],
+      [
+       "Top tier",
+       "Enterprise, custom price",
+       "Check vendor page"
+      ],
+      [
+       "Free trial",
+       "7 days on every plan",
+       "Check vendor page"
+      ]
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "SamCart pricing and plans"
+    },
+    {
+     "type": "p",
+     "text": "SamCart has two main plans and an Enterprise tier with a custom quote. Every plan starts with a 7-day free trial, and annual billing is listed at 25 percent less than paying monthly."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Core, $79 per month. Unlimited products, checkout pages, courses, coupons and AI design tools, with one team seat.",
+      "Pro, $199 per month. Adds one click upsells, order bumps, A/B testing, the customer portal, advanced analytics and API access, with ten team seats.",
+      "Enterprise, custom price. Adds unlimited team seats and a dedicated customer success manager."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Payment processing is separate. SamCart lists its own processor, SamPay, and Stripe at 2.9 percent plus 30 cents per transaction on Core and Pro. The key point for most buyers is that upsells and order bumps sit on Pro, not Core. If those matter to you, compare ThriveCart against SamCart Pro."
+    },
+    {
+     "type": "h2",
+     "text": "ThriveCart pricing and plans"
+    },
+    {
+     "type": "p",
+     "text": "ThriveCart was known for years as a one-time payment tool. It now sells monthly and annual subscriptions as well."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Standard, $47 per month or $444 per year. This is the core checkout product and includes the starter level of ThriveCart Academy, its course platform.",
+      "Pro+, $87 per month or $804 per year. Includes everything in Standard and the Growth level of Academy.",
+      "Standard lifetime, $495 one time. ThriveCart says this is available for a limited time and that the price may rise. It also says some features, such as video hosting and AI functions, need an ongoing subscription."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ThriveCart applies some fees to certain automated features, and these differ by plan. Its pages were not fully consistent on the day we checked, so we have left the figures out. Read the fee table on the [ThriveCart plan page](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/) before you choose."
+    },
+    {
+     "type": "h2",
+     "text": "What the price does not include"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Payment processing. Your processor takes a fee on each sale with either tool.",
+      "Traffic. Neither tool brings buyers. Ad spend or content is a separate cost.",
+      "The funnel in front of the checkout. Both tools are strongest at the checkout step. Landing pages, a sales video, email follow-up and a CRM may need other tools.",
+      "Features on higher plans. On SamCart, upsells and order bumps need Pro. On ThriveCart, check which features need Pro+ or a subscription.",
+      "Setup time. Products, pages, payment connections, emails and tests all take hours.",
+      "Sales tax handling. Both vendors list charges related to tax automation. Check each plan page."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "SamCart or ThriveCart: which one fits?"
+    },
+    {
+     "type": "p",
+     "text": "Both tools do the main job well: take a payment for a digital product, course or subscription on a clean checkout page. The choice comes down to cost and the features you need."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Pick SamCart if you want one hosted platform with checkout, pages and courses, a free trial to test it, and you are happy to pay monthly. Budget for Pro if you plan to use upsells and order bumps.",
+      "Pick ThriveCart if a lower monthly price or a one-time payment matters most to you, and its feature set covers what you sell.",
+      "Pick neither if you sell through booked calls, not a checkout page. A CRM with calendars and follow-up will serve you better."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Over three years, the difference in software cost between the two can be large. Still, the tool is rarely what decides sales. The offer, the page and the follow-up matter more. A [tripwire offer](/blog/what-is-a-tripwire-offer) with an order bump can work on either one."
+    },
+    {
+     "type": "h2",
+     "text": "Questions to ask before you choose"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Do you need upsells and order bumps from the first day? If yes, price SamCart Pro, not Core, and check which ThriveCart plan includes the same features.",
+      "How many people need a login? SamCart lists one seat on Core and ten on Pro.",
+      "Do you want to test before you pay? SamCart lists a 7-day trial on every plan.",
+      "How long will you use the tool? A one-time payment only saves money if you stay for years and do not need the features that require a subscription.",
+      "Which payment processors do you use? Confirm that each tool supports them on the plan you want."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Write down your answers before you look at feature lists. It is easy to pay for a higher plan because of features you will not use in the first year."
+    },
+    {
+     "type": "h2",
+     "text": "When it makes sense to have an agency build it"
+    },
+    {
+     "type": "p",
+     "text": "A checkout tool is one step in a funnel. If you already have traffic and a sales page that converts, setting up SamCart or ThriveCart yourself is a reasonable weekend job. If you have no funnel yet, the checkout is the easy part. The harder work is the offer, the pages, the tracking and the follow-up for people who do not buy the first time."
+    },
+    {
+     "type": "p",
+     "text": "That is what our [done-for-you sales funnels](/services/done-for-you-sales-funnels) cover, including [follow-up automation](/follow-up-automation) for abandoned checkouts and new buyers. If you are also comparing full funnel platforms, see our [ClickFunnels alternative](/clickfunnels-alternative) page and our guide to [funnel builder vs agency](/blog/funnel-builder-vs-agency)."
+    },
+    {
+     "type": "h2",
+     "text": "Related guides"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "[ClickFunnels pricing](/blog/clickfunnels-pricing)",
+      "[Leadpages pricing](/blog/leadpages-pricing)",
+      "[How much does a sales funnel cost?](/blog/how-much-does-a-sales-funnel-cost)"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is ThriveCart cheaper than SamCart?",
+     "a": "On list price, yes. On 11 December 2026 ThriveCart listed Standard at $47 and Pro+ at $87 per month. SamCart listed Core at $79 and Pro at $199 per month. Compare the features on each plan, because the cheaper plan may not include what you need."
+    },
+    {
+     "q": "Does ThriveCart still have a lifetime deal?",
+     "a": "ThriveCart's plan page listed a Standard lifetime licence at a one-time $495 when we checked on 11 December 2026. It says the offer is for a limited time, the price may rise, and some features need an ongoing subscription."
+    },
+    {
+     "q": "How much does SamCart cost?",
+     "a": "SamCart listed Core at $79 per month and Pro at $199 per month on 11 December 2026, with annual billing at $710 and $1,790 per year. Enterprise is priced by quote. Every plan has a 7-day free trial."
+    },
+    {
+     "q": "Do SamCart and ThriveCart charge transaction fees?",
+     "a": "Payment processing is charged on each sale. SamCart lists SamPay and Stripe at 2.9 percent plus 30 cents on Core and Pro. ThriveCart lists fees on some automated features that differ by plan, so check its plan page for current figures."
+    }
+   ],
+   "cta": {
+    "label": "See done-for-you sales funnels",
+    "href": "/services/done-for-you-sales-funnels"
+   }
   }
  ]
 }
