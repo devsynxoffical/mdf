@@ -24,7 +24,7 @@ import { dims } from "@/lib/imgDims";
 
 type Props = { params: { slug: string } };
 
-/** Written per case from its own post: lib/data/ecomContent.json. */
+/** Written per case: lib/data/ecomContent.json. */
 type CaseContent = { title: string; summary: string[]; points: string[]; lesson: string };
 const contentFor = (id: string) => (CONTENT as unknown as Record<string, CaseContent>)[id];
 
@@ -48,7 +48,7 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!c) return { title: "eCommerce Case Study | MDF" };
   const head = ecomHeadline(c);
   const body = ecomBody(c).join(" ");
-  const description = `${c.nic} case study. ${body || head}`.slice(0, 158).replace(/\s+\S*$/, "") + "...";
+  const description = `${c.nic} case study. ${contentFor(c.id)?.summary?.[0] || head}`.slice(0, 158).replace(/\s+\S*$/, "") + "...";
   const meta = pageMetadata({
     path: ecomHref(c),
     title: `${shortTitle(head)} | Ecom Case | MDF`,
@@ -79,7 +79,7 @@ export default function EcomCasePage({ params }: Props) {
   const facts: [string, string][] = [
     ["Category", c.nic],
     ["Case", caseNo(c.i)],
-    ["Format", hasVideo ? "Video post" : "Screenshot post"],
+    ["Format", hasVideo ? "Video" : "Screenshot"],
     ...figures.map((f) => [f.label.replace(/^./, (m) => m.toUpperCase()), f.value] as [string, string]),
   ];
   let n = 0;
@@ -92,7 +92,7 @@ export default function EcomCasePage({ params }: Props) {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: shortTitle(head, 110),
-          description: (w?.summary?.[0] ?? body[0] ?? head).slice(0, 300),
+          description: (w?.summary?.[0] ?? head).slice(0, 300),
           url: absoluteUrl(path),
           mainEntityOfPage: absoluteUrl(path),
           image: absoluteUrl(img),
@@ -135,7 +135,7 @@ export default function EcomCasePage({ params }: Props) {
               </div>
               <p className="uf-eyebrow mt-6 text-[#9DB7FF]">eCommerce case study</p>
               <h1 className="mt-4 font-sans text-[clamp(28px,3.8vw,48px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-white">{head}</h1>
-              {w?.summary?.[0] && (
+              {w && w.summary.length > 1 && (
                 <p className="mt-6 max-w-[620px] font-sans text-[17px] leading-[1.7] text-white/75 md:text-[18.5px]">{w.summary[0]}</p>
               )}
               {figures.length > 0 && (
@@ -162,7 +162,7 @@ export default function EcomCasePage({ params }: Props) {
                   <img src={img} {...dims(img)} alt={`${c.nic} result: ${shortTitle(head, 90)}`} />
                 </a>
               )}
-              <figcaption>{hasVideo ? "Video" : "Screenshot"} from the original client post.</figcaption>
+              <figcaption>{hasVideo ? "Video" : "Screenshot"} of the client result.</figcaption>
             </figure>
           </div>
         </header>
@@ -170,7 +170,7 @@ export default function EcomCasePage({ params }: Props) {
         <Band id="story" tone={tone()} eyebrow="The case" title={w?.title || `${caseNo(c.i)}: what happened`}>
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_380px]">
             <div className="cs-prose">
-              {(w?.summary?.length ? w.summary.slice(1) : []).map((p, i) => (
+              {(w ? (w.summary.length > 1 ? w.summary.slice(1) : w.summary) : []).map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
               {w?.lesson && (
@@ -179,7 +179,6 @@ export default function EcomCasePage({ params }: Props) {
                   <p>{w.lesson}</p>
                 </>
               )}
-              {!w?.summary?.[1] && !w?.lesson && body.slice(0, 2).map((p, i) => <p key={i}>{p}</p>)}
             </div>
             <aside>
               <dl className="cs-facts">
@@ -190,11 +189,6 @@ export default function EcomCasePage({ params }: Props) {
                   </div>
                 ))}
               </dl>
-              {c.ig && (
-                <a href={c.ig} target="_blank" rel="noopener noreferrer nofollow" className="mdf-ghost-btn mt-6">
-                  Original post <span aria-hidden>↗</span>
-                </a>
-              )}
             </aside>
           </div>
         </Band>
@@ -211,16 +205,6 @@ export default function EcomCasePage({ params }: Props) {
             </ol>
           </Band>
         ) : null}
-
-        {body.length > 0 && (
-          <Band id="post" tone={tone()} eyebrow="In the founder's words" title="The original post">
-            <div className="cs-prose cs-quote">
-              {body.map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-            </div>
-          </Band>
-        )}
 
         <Band id="more" tone={tone()} eyebrow="Keep going" title={related.length > 0 ? `More ${c.nic} cases` : "More eCommerce cases"}>
           {related.length > 0 && (

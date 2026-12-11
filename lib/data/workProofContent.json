@@ -195,19 +195,19 @@
   ]
  },
  "wp-005": {
-  "platform": "Meta Ads Manager, ads view (photo of screen with post caption)",
-  "period": "May 9, 2026 to May 15, 2026 (last 7 days) in the table; the caption refers to 15 days",
+  "platform": "Meta Ads Manager, ads view (photo of screen with a summary note)",
+  "period": "May 9, 2026 to May 15, 2026 (last 7 days) in the table; the summary note refers to 15 days",
   "overview": [
-   "A Florida home service company wanted more enquiries for roofing, gutters and solar. We ran Meta ads that sent people to the website, and each enquiry is logged as a website lead. The post caption attached to this capture gives the campaign summary: 280 qualified leads in 15 days on $3,196 of spend, with a 2.46 percent click-through rate.",
-   "Underneath the caption is a photo of Ads Manager filtered to the last 7 days, May 9 to May 15, 2026. That shorter window shows $2,377.62 spent and 211 website leads at $11.27 each. Link click-through rate for the week was 2.36 percent, CPM was $71.48 and the average link click cost $3.03."
+   "A Florida home service company wanted more enquiries for roofing, gutters and solar. We ran Meta ads that sent people to the website, and each enquiry is logged as a website lead. The summary note attached to this capture gives the campaign summary: 280 qualified leads in 15 days on $3,196 of spend, with a 2.46 percent click-through rate.",
+   "Underneath it is a photo of Ads Manager filtered to the last 7 days, May 9 to May 15, 2026. That shorter window shows $2,377.62 spent and 211 website leads at $11.27 each. Link click-through rate for the week was 2.36 percent, CPM was $71.48 and the average link click cost $3.03."
   ],
   "numbers": [
    {
-    "label": "Leads, 15 days (post caption)",
+    "label": "Leads, 15 days (summary note)",
     "value": "280"
    },
    {
-    "label": "Amount spent, 15 days (post caption)",
+    "label": "Amount spent, 15 days (summary note)",
     "value": "$3,196"
    },
    {
@@ -238,13 +238,13 @@
   "breakdown": {
    "title": "Most of the 15-day total landed in the final week",
    "paragraphs": [
-    "Comparing the two sets of figures tells a clear story. The caption reports 280 leads and $3,196 over 15 days. The table reports 211 leads and $2,377.62 for May 9 to May 15 alone. If both describe the same account, about three quarters of the leads and of the spend fell inside that one week, by our calculation.",
+    "Comparing the two sets of figures tells a clear story. The summary note reports 280 leads and $3,196 over 15 days. The table reports 211 leads and $2,377.62 for May 9 to May 15 alone. If both describe the same account, about three quarters of the leads and of the spend fell inside that one week, by our calculation.",
     "Cost per lead barely moves between the two views. Dividing $3,196 by 280 gives roughly $11.41 for the 15 days, which is our own division and not a reported figure. The platform shows $11.27 for the 7 days. CPM is high at $71.48, yet a 2.36 percent click-through rate kept the average link click at $3.03.",
     "Four rows with spend are readable. The strongest spent $646.05 for 71 leads at $9.10, with a 2.48 percent click-through rate. Another spent $247.39 for 16 leads at $15.46. A third spent $60.85 for 2 leads at $30.43, and one spent $13.78 without a lead. Several rows show $0.00, and the list continues below the frame."
    ]
   },
   "takeaways": [
-   "The 7-day table shows 211 website leads at $11.27 each, close to the roughly $11.41 we calculate from the 15-day caption figures.",
+   "The 7-day table shows 211 website leads at $11.27 each, close to the roughly $11.41 we calculate from the 15-day summary figures.",
    "A $71.48 CPM did not stop the account: a 2.36 percent link click-through rate held click cost at $3.03.",
    "The best visible row produced 71 leads for $646.05, or $9.10 per lead, about a third of the week's 211."
   ],
@@ -254,8 +254,8 @@
     "a": "For this client, the week of May 9 to May 15, 2026 averaged $11.27 per website lead on $2,377.62 of spend. Rows in view ranged from $9.10 to $30.43. The table does not split leads by trade, so we cannot give a figure per service."
    },
    {
-    "q": "Why do the caption and the table show different totals?",
-    "a": "They cover different periods. The caption states 280 leads and $3,196 for 15 days. The Ads Manager table is filtered to the last 7 days and totals 211 leads and $2,377.62. The 2.46 percent CTR in the caption also differs from the 2.36 percent in the table."
+    "q": "Why do the summary note and the table show different totals?",
+    "a": "They cover different periods. The summary note states 280 leads and $3,196 for 15 days. The Ads Manager table is filtered to the last 7 days and totals 211 leads and $2,377.62. The 2.46 percent CTR in the summary note also differs from the 2.36 percent in the table."
    }
   ]
  },
@@ -389,7 +389,7 @@
   "platform": "Meta Ads Manager, ads for 8 campaigns",
   "period": "Apr 1, 2026 to Apr 30, 2026",
   "overview": [
-   "Mortgage lead generation at volume is the subject of this account. The leads are borrower enquiries of the kind that pay-per-lead agencies resell to brokers. The post attached to the capture puts the resale price at $80 to $100 a lead and the cost to generate one at $8 to $10. The table backs the second figure.",
+   "Mortgage lead generation at volume is the subject of this account. The leads are borrower enquiries of the kind that pay-per-lead agencies resell to brokers. The note attached to the capture puts the resale price at $80 to $100 a lead and the cost to generate one at $8 to $10. The table backs the second figure.",
    "Shown is the ads tab for 8 campaigns in Meta Ads Manager, for April 1 to April 30, 2026. In those 30 days the campaigns spent $81,984.00 and generated 10,172 leads at $8.06 each. Ads received 19,513 link clicks and 13,797 landing page views, with a link click-through rate of 1.89 percent."
   ],
   "numbers": [
@@ -435,7 +435,7 @@
    ]
   },
   "takeaways": [
-   "At $8.06 per lead across 10,172 leads, the monthly average sits inside the $8 to $10 generation cost quoted in the post.",
+   "At $8.06 per lead across 10,172 leads, the monthly average sits inside the $8 to $10 generation cost quoted in that note.",
    "The best ad delivered 5,194 leads for $19,363.08, so more than half the volume came at $3.73 each.",
    "Cost per lead varied widely by ad, from $3.73 to $27.89 among the nine rows visible for April 2026."
   ],
@@ -454,7 +454,7 @@
   "platform": "Meta Ads Manager, ads for 7 ad sets",
   "period": "May 1, 2026 (single day)",
   "overview": [
-   "Here the goal was purchases, not leads. The client sells an offer online, and the post on the capture describes hobbies as the angle used to find buyers. We ran the ads on Meta. The view is the ads tab covering 7 ad sets, filtered to one day: May 1, 2026.",
+   "Here the goal was purchases, not leads. The client sells an offer online, and the note on the capture describes hobbies as the angle used to find buyers. We ran the ads on Meta. The view is the ads tab covering 7 ad sets, filtered to one day: May 1, 2026.",
    "On that day the account logged 96 checkouts initiated and 54 purchases. Purchase conversion value came to $6,840.00, with an average purchase value of $126.67 and an average purchase ROAS of 3.65. A further 33 completed registrations were tracked. Eight ads recorded sales and one row shows no purchases."
   ],
   "numbers": [
@@ -519,7 +519,7 @@
   "platform": "Meta Ads Manager, ads for 4 ad sets",
   "period": "Apr 20, 2026 (single day)",
   "overview": [
-   "One of our agency scaling clients ran this campaign for his own business, as the post on the capture explains. The objective was direct sales. Ads Manager is open on the ads tab for 4 ad sets, and the date filter is set to a single day, April 20, 2026.",
+   "One of our agency scaling clients ran this campaign for his own business, as the note on the capture explains. The objective was direct sales. Ads Manager is open on the ads tab for 4 ad sets, and the date filter is set to a single day, April 20, 2026.",
    "The totals row for that day reads 15 purchases and $4,184.00 in purchase conversion value. Average purchase value is $278.93 and average purchase ROAS is 7.17. There were 23 checkouts initiated and 8 completed registrations. Four ads recorded purchases, and a fifth row shows $0.00 in value."
   ],
   "numbers": [
@@ -584,7 +584,7 @@
   "platform": "Meta Ads Manager, ads for 16 ad sets",
   "period": "Apr 1, 2026 to Apr 20, 2026",
   "overview": [
-   "Twenty days of sales data sit in this table. The campaign sold an offer through a checkout funnel, with Meta ads as the traffic source, and the post on the capture sums it up as $74,865 in 20 days. Ads Manager is filtered to April 1 through April 20, 2026 and shows the ads inside 16 selected ad sets.",
+   "Twenty days of sales data sit in this table. The campaign sold an offer through a checkout funnel, with Meta ads as the traffic source, and the note on the capture sums it up as $74,865 in 20 days. Ads Manager is filtered to April 1 through April 20, 2026 and shows the ads inside 16 selected ad sets.",
    "For the period, the totals row lists 754 purchases and $74,865.82 in purchase conversion value. Cost per purchase averaged $33.52 and the average purchase value was $99.29, giving an average purchase ROAS of 2.96. People started 925 checkouts and completed 347 registrations along the way."
   ],
   "numbers": [
@@ -646,10 +646,10 @@
   ]
  },
  "wp-012": {
-  "platform": "Meta Ads Manager, ad set view, shared in a social post",
+  "platform": "Meta Ads Manager, ad set view, shared as a screenshot",
   "period": "",
   "overview": [
-   "A coaching client was selling a low ticket front end offer with Meta ads. The ad set ran on a $20.00 daily budget and was created on Apr 6, 2026. When this view was captured, the amount spent column read $2.10 and the results column was counting website purchases. The post that carried this image reported $1,850 in cash collected that morning.",
+   "A coaching client was selling a low ticket front end offer with Meta ads. The ad set ran on a $20.00 daily budget and was created on Apr 6, 2026. When this view was captured, the amount spent column read $2.10 and the results column was counting website purchases. The note with this image reported $1,850 in cash collected that morning.",
    "This is a very small sample, and we treat it that way. One ad set, one row, and only about a tenth of a single day's budget used. The supplied copy says the cash came from fast checkouts on the low ticket offer plus higher priced order bumps. Dividing $1,850 by $2.10 gives a calculated return of about 880 times spend."
   ],
   "numbers": [
@@ -658,7 +658,7 @@
     "value": "$2.10"
    },
    {
-    "label": "Cash collected (stated in the post)",
+    "label": "Cash collected (stated in the note)",
     "value": "$1,850"
    },
    {
@@ -693,7 +693,7 @@
   "takeaways": [
    "Spend at the moment of capture was $2.10, so the 880 times return is a morning snapshot, not a monthly average for the account.",
    "A $20.00 daily budget was enough to test the offer, because the checkout was set up to collect more than the entry price.",
-   "Cash collected of $1,850 is stated in the post, while the ad account view confirms the $2.10 spend and the purchase objective."
+   "Cash collected of $1,850 is stated in the note, while the ad account view confirms the $2.10 spend and the purchase objective."
   ],
   "faq": [
    {
@@ -710,7 +710,7 @@
   "platform": "Meta Ads Manager, ad set view for 3 campaigns",
   "period": "Mar 1, 2026 to Mar 23, 2026",
   "overview": [
-   "This account sold seats to a webinar, and the seat was not free. Registrants paid $5 upfront to attend, as stated in the post that shared this view. Across three campaigns, the ad sets brought in 800 leads between Mar 1 and Mar 23, 2026. Total spend for those 23 days was $3,472.35, which puts the cost per lead at $4.34.",
+   "This account sold seats to a webinar, and the seat was not free. Registrants paid $5 upfront to attend, as stated in the note with this view. Across three campaigns, the ad sets brought in 800 leads between Mar 1 and Mar 23, 2026. Total spend for those 23 days was $3,472.35, which puts the cost per lead at $4.34.",
    "Traffic numbers sit beside the lead count. There were 2,402 link clicks and 2,226 landing page views, at a cost per link click of $1.45. The link click through rate for the whole selection was 1.93 percent, and the CPM came to $27.84. Nine ad set rows are visible above the totals line, and more sit outside the frame."
   ],
   "numbers": [
@@ -963,7 +963,7 @@
   "period": "Feb 1, 2026 to Feb 26, 2026 (end date partly blurred)",
   "overview": [
    "An agency that runs ecommerce brands uses this CRM dashboard to follow its own sales pipeline. For the period starting Feb 1, 2026, the opportunity value card reads $503.06K. The status card counts 141 opportunities, and the conversion card reports $50.56K in won revenue. Each card compares itself with the previous 26 days.",
-   "The image is a photo of a laptop screen, so the small labels are soft. Large figures are clear: 141 opportunities, $503.06K in pipeline value, $50.56K won and a 9.22 percent conversion rate. A stage distribution card at the bottom starts with the number 131. The post that shared the photo said $100,000 was on the way for this client."
+   "The image is a photo of a laptop screen, so the small labels are soft. Large figures are clear: 141 opportunities, $503.06K in pipeline value, $50.56K won and a 9.22 percent conversion rate. A stage distribution card at the bottom starts with the number 131. The note with the photo said $100,000 was on the way for this client."
   ],
   "numbers": [
    {
@@ -1088,7 +1088,7 @@
   "platform": "CRM dashboard, conversion rate and opportunity count cards",
   "period": "Feb 1, 2026 to Feb 20, 2026",
   "overview": [
-   "Low ticket offers work on volume, and this client's dashboard is a volume story. In the 20 days from Feb 1 to Feb 20, 2026, the CRM recorded $77.46K in won revenue. The post sharing this view gives the exact figures as $77,460 from 1,650 low ticket sales, driven by Meta ads. Won revenue was up 54.13 percent against the previous 20 days.",
+   "Low ticket offers work on volume, and this client's dashboard is a volume story. In the 20 days from Feb 1 to Feb 20, 2026, the CRM recorded $77.46K in won revenue. The note with this view gives the exact figures as $77,460 from 1,650 low ticket sales, driven by Meta ads. Won revenue was up 54.13 percent against the previous 20 days.",
    "Two cards are on screen. On the left, the conversion rate card reports the won revenue and a ring reading 10.45 percent. On the right, the opportunity count card totals 2.03K, split into 1.65K won and 378 open. Unlike the high ticket pipelines we manage, most records here are already marked as won."
   ],
   "numbers": [
@@ -1126,7 +1126,7 @@
    "paragraphs": [
     "Start with the size of each sale. $77,460 divided by 1,650 buyers is about $46.95 per won record, by our calculation. No single order is large. Revenue of this size from a price point like that needs many checkouts every day. Over 20 days it averages out to about 82.5 buyers and $3,873 of won revenue per day.",
     "The count card is heavily weighted to won. Of about 2,028 records (1,650 won plus 378 open), around 81 percent were won. That is a different figure from the 10.45 percent on the conversion ring. The pipeline filter on that card is blurred in the image, so the ring may be measuring a different pipeline, and we report both numbers as displayed.",
-    "Growth is the other visible fact. The green badge under won revenue reads 54.13 percent against the previous 20 days. The post text rounds this to 54.3 percent, so we use the dashboard figure. Ad spend is not part of this CRM view, which means return on ad spend cannot be worked out from it."
+    "Growth is the other visible fact. The green badge under won revenue reads 54.13 percent against the previous 20 days. The note rounds this to 54.3 percent, so we use the dashboard figure. Ad spend is not part of this CRM view, which means return on ad spend cannot be worked out from it."
    ]
   },
   "takeaways": [
@@ -1141,7 +1141,7 @@
    },
    {
     "q": "How many sales per day does a result like this take?",
-    "a": "Dividing 1,650 sales by 20 days gives about 82.5 per day. At the calculated average of $46.95 per sale, that is close to $3,873 of won revenue each day. Both figures are our arithmetic on the numbers in the post and the dashboard."
+    "a": "Dividing 1,650 sales by 20 days gives about 82.5 per day. At the calculated average of $46.95 per sale, that is close to $3,873 of won revenue each day. Both figures are our arithmetic on the numbers in the note and the dashboard."
    }
   ]
  },
@@ -1787,7 +1787,7 @@
   "platform": "Meta Ads Manager, view for 5 campaigns",
   "period": "Jul 1, 2026 to Jul 21, 2026",
   "overview": [
-   "This account generates personal injury case inquiries for a law firm, with motor vehicle accident leads named in the post above the table. Five campaigns are selected, and the date range is July 1 to July 21, 2026. Each row lists spend, link clicks, landing page views, leads and cost per lead.",
+   "This account generates personal injury case inquiries for a law firm, with motor vehicle accident leads named in the note above the table. Five campaigns are selected, and the date range is July 1 to July 21, 2026. Each row lists spend, link clicks, landing page views, leads and cost per lead.",
    "Across the 21 days the campaigns spent $3,793.86. That produced 1,854 link clicks, 1,398 landing page views and 203 leads at $18.69 per lead. Nine rows are readable, and their results could hardly be further apart: one row delivered 104 leads on its own, and another delivered a single lead."
   ],
   "numbers": [
