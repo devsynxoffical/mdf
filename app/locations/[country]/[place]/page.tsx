@@ -28,7 +28,10 @@ export default function PlacePage({ params }: Props) {
   if (!hit) notFound();
   const { c, p } = hit;
   const d = locationLanding(c, p);
-  const siblings = c.places.filter((x) => x.slug !== p.slug && keepsOwnPage(x)).slice(0, 3).map((x) => placePath(c, x));
+  // The next three places after this one, so every place page gets links from its neighbours.
+  const own = c.places.filter(keepsOwnPage);
+  const at = own.findIndex((x) => x.slug === p.slug);
+  const siblings = [1, 2, 3].map((k) => own[(at + k) % own.length]).filter((x, i, a) => x && x.slug !== p.slug && a.indexOf(x) === i).map((x) => placePath(c, x));
   const related = [countryPath(c), ...siblings, "/locations", "/work-proof"];
   return (
     <RichLanding

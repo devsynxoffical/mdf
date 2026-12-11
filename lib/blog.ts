@@ -29,7 +29,9 @@ export type BlogPost = {
   cta: { label: string; href: string };
 };
 
-export const BLOG_POSTS: BlogPost[] = [
+import EXTRA from "@/lib/data/blogExtra.json";
+
+const BASE_POSTS: BlogPost[] = [
   {
     slug: "what-is-a-vsl",
     title: "VSL Funnel: How a Video Sales Letter Funnel Works",
@@ -363,13 +365,13 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "sales-funnel-stages",
-    title: "Sales Funnel Stages: Top, Middle and Bottom of the Funnel Explained",
-    metaTitle: "Sales Funnel Stages: TOFU vs MOFU vs BOFU, With Examples",
+    title: "Marketing Funnel Stages: Top of Funnel, Middle and Bottom Explained",
+    metaTitle: "Marketing Funnel Stages: Top, Middle and Bottom of Funnel",
     metaDescription:
-      "The stages of a sales funnel (awareness, consideration, decision, retention) and how top and bottom of funnel content, offers and metrics differ.",
-    primaryKeyword: "sales funnel stages",
+      "The stages of a marketing funnel (awareness, consideration, decision, retention) and how top of funnel and bottom of funnel content and metrics differ.",
+    primaryKeyword: "marketing funnel",
     published: "2026-11-18",
-    updated: "2026-11-26",
+    updated: "2026-12-11",
     readMinutes: 8,
     summary:
       "A sales funnel has four main stages: awareness (top of funnel), consideration (middle of funnel), decision (bottom of funnel) and retention. Top-of-funnel work attracts people who have never heard of you; bottom-of-funnel work converts people who are ready to buy.",
@@ -470,13 +472,13 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "funnel-builder-vs-agency",
-    title: "Funnel Builder vs. Funnel Agency: Which Do You Need?",
-    metaTitle: "Funnel Builder vs. Funnel Agency: Software or Done-for-You?",
+    title: "Sales Funnel Software vs. a Funnel Agency: Which Do You Need?",
+    metaTitle: "Sales Funnel Software vs. Funnel Agency: Which to Use",
     metaDescription:
-      "A funnel builder is software for building sales funnels yourself; a funnel agency builds them for you. Compare cost, time, skills and results.",
-    primaryKeyword: "funnel builder",
+      "Sales funnel software lets you build funnels yourself; a funnel agency builds them for you. Compare cost, time, skills and results before you choose.",
+    primaryKeyword: "sales funnel software",
     published: "2026-11-23",
-    updated: "2026-11-29",
+    updated: "2026-12-11",
     readMinutes: 7,
     summary:
       "A funnel builder is software, such as GoHighLevel, ClickFunnels or Systeme.io, that lets you create landing pages, checkouts and follow-up yourself. A funnel agency (or freelance funnel builder) uses that software to plan, write, build and launch the funnel for you. Choose software if you have the time and skills to write, design and connect everything; choose an agency if your time is better spent selling and you need it working fast.",
@@ -2433,5 +2435,8 @@ export const BLOG_POSTS: BlogPost[] = [
     cta: { label: "See application funnels", href: "/services/application-funnels" },
   },
 ];
+
+/** Posts kept as data: the cost per lead benchmark and the software guides (lib/data/blogExtra.json). */
+export const BLOG_POSTS: BlogPost[] = [...BASE_POSTS, ...(EXTRA.posts as unknown as BlogPost[])];
 
 export const getPostBySlug = (slug: string) => BLOG_POSTS.find((p) => p.slug === slug);

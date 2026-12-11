@@ -21,7 +21,7 @@ export default function CountryPage({ params }: Props) {
   const c = getCountry(params.country);
   if (!c) notFound();
   const d = locationLanding(c);
-  const related = [...c.places.filter(keepsOwnPage).map((p) => placePath(c, p)), "/locations", ...d.related.slice(0, 2)];
+  const related = [...c.places.filter(keepsOwnPage).slice(0, 3).map((p) => placePath(c, p)), "/locations", ...d.related.slice(0, 2)];
   return (
     <RichLanding
       d={d}

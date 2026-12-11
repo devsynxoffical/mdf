@@ -11,7 +11,7 @@ const PATH = "/sales-funnel-agency";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
-  title: "Sales Funnel Agency and Funnel Building Services",
+  title: "Sales Funnel Agency: Your Done-for-You Funnel Builder",
   description:
     "Sales funnel agency for service businesses: strategy, copy, design, build and follow-up. Packages from $1,497. One funnel we built sold 13,630 times.",
 });
@@ -95,7 +95,7 @@ export default function SalesFunnelAgencyPage() {
       <JsonLd data={breadcrumbJsonLd(crumbs.map((c) => ({ name: c.name, path: c.href })))} />
       <ContentShell
         eyebrow="Sales funnel agency"
-        title="Sales Funnel Agency: Funnels Built, Launched and Improved for You"
+        title="Sales Funnel Agency: A Funnel Builder Team That Builds, Launches and Improves It for You"
         crumbs={crumbs}
         toc={TOC}
         intro={<p>Strategy, copy, design, build, follow-up and tracking from one team, in your own accounts.</p>}

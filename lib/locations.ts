@@ -1,5 +1,6 @@
 import type { Landing } from "@/lib/industries";
 import { INDUSTRIES } from "@/lib/industries";
+import DETAIL from "@/lib/data/locationDetail.json";
 
 /**
  * Country and city pages (global SEO plan, 8 Dec 2026).
@@ -20,6 +21,9 @@ export type Place = {
   /** Real receipts from this exact market, if any are published. */
   receipts?: Landing["receipts"];
   receiptsIntro?: string;
+  /** Detailed sections and questions written for this place alone (lib/data/locationDetail.json). */
+  sections?: Landing["sections"];
+  faq?: { q: string; a: string }[];
 };
 
 export type Country = {
@@ -38,14 +42,14 @@ export type Country = {
 };
 
 const R = {
-  txRoof: { id: "loc-tx-roof", src: "/workprof/wp-024.webp", figure: "$77.1K won", label: "Texas roofing company · CRM", detail: "19 closed jobs from 164 homeowner leads in Texas.", period: "30 days", tag: "CRM" as const },
+  txRoof: { id: "loc-tx-roof", src: "/workprof/wp-024.webp", figure: "$77.1K won", label: "Texas roofing company · CRM", detail: "19 closed jobs from 164 homeowner leads in Texas.", period: "32 days", tag: "CRM" as const },
   txPi: { id: "loc-tx-pi", src: "/workprof/wp-036.webp", figure: "530 leads", label: "Texas personal injury firm · Meta Ads", detail: "530 personal injury lead submissions on $14,270 spend, $26.93 per lead.", period: "7 days", tag: "Meta Ads" as const },
   flRoof: { id: "loc-fl-roof", src: "/workprof/wp-023.webp", figure: "$111.2K won", label: "Florida roofing company · CRM", detail: "26 won jobs from a $511.2K pipeline.", period: "31 days", tag: "CRM" as const },
   flHome: { id: "loc-fl-home", src: "/workprof/wp-005.webp", figure: "280 leads", label: "Florida home services · Meta Ads", detail: "280 home service leads across roofing, gutters and solar on $3,196 spend.", period: "15 days", tag: "Meta Ads" as const },
   auMortgage: { id: "loc-au-mortgage", src: "/workprof/wp-031.webp", figure: "154 leads", label: "Australian mortgage broker · Meta Ads", detail: "154 exclusive Australian mortgage leads on $2,245 spend, $14.58 per lead.", period: "Meta Ads account", tag: "Meta Ads" as const },
 };
 
-export const COUNTRIES: Country[] = [
+const BASE_COUNTRIES: Country[] = [
   {
     slug: "united-states",
     name: "United States",
@@ -75,7 +79,7 @@ export const COUNTRIES: Country[] = [
         market:
           "Texas has four large metro areas in Houston, Dallas and Fort Worth, San Antonio and Austin, and a long hail and storm season that drives roofing and restoration demand. It is also one of the busiest states for personal injury advertising, so lead quality checks matter more than lead volume.",
         industries: ["hvac", "personal-injury", "solar", "home-improvement"],
-        qa: { q: "Do you have results from Texas?", a: "Yes. A Texas roofing company closed 19 jobs worth $77.1K in 30 days from 164 homeowner leads, and a Texas personal injury firm received 530 lead submissions in 7 days at $26.93 each. Both screenshots are below." },
+        qa: { q: "Do you have results from Texas?", a: "Yes. A Texas roofing company closed 19 jobs worth $77.1K in 32 days from 164 homeowner leads, and a Texas personal injury firm received 530 lead submissions in 7 days at $26.93 each. Both screenshots are below." },
         receipts: [R.txRoof, R.txPi],
         receiptsIntro: "Two Texas accounts: a roofing CRM and a personal injury campaign. Click a card to inspect the screenshot.",
       },
@@ -142,7 +146,7 @@ export const COUNTRIES: Country[] = [
         market:
           "Houston is one of the largest cities in the US, with a long cooling season, regular storm damage and a large energy sector. Air conditioning, roofing, restoration and personal injury are all high-volume categories here.",
         industries: ["hvac", "personal-injury", "plumbing", "pest-control"],
-        qa: { q: "Do you have proof from the Houston area?", a: "Our published Texas receipts are a roofing company that closed 19 jobs worth $77.1K in 30 days and a personal injury firm that received 530 lead submissions in 7 days. They are shown on the [Texas page](/locations/united-states/texas)." },
+        qa: { q: "Do you have proof from the Houston area?", a: "Our published Texas receipts are a roofing company that closed 19 jobs worth $77.1K in 32 days and a personal injury firm that received 530 lead submissions in 7 days. They are shown on the [Texas page](/locations/united-states/texas)." },
       },
       {
         slug: "dallas",
@@ -151,7 +155,7 @@ export const COUNTRIES: Country[] = [
         market:
           "The Dallas and Fort Worth area is one of the fastest growing metros in the US, with steady new housing and frequent hail. That makes it a strong market for roofing, HVAC, home improvement, mortgage and real estate offers.",
         industries: ["hvac", "home-improvement", "mortgage", "real-estate"],
-        qa: { q: "Do you have proof from the Dallas area?", a: "Our published Texas receipts are a roofing company that closed 19 jobs worth $77.1K in 30 days and a personal injury firm that received 530 lead submissions in 7 days. They are shown on the [Texas page](/locations/united-states/texas)." },
+        qa: { q: "Do you have proof from the Dallas area?", a: "Our published Texas receipts are a roofing company that closed 19 jobs worth $77.1K in 32 days and a personal injury firm that received 530 lead submissions in 7 days. They are shown on the [Texas page](/locations/united-states/texas)." },
       },
       {
         slug: "miami",
@@ -457,6 +461,24 @@ const STEPS: Landing["steps"] = [
   { title: "Launch and improve", body: "The funnel goes live on real traffic. We read the numbers step by step and fix the weakest step first.", points: ["Live on real traffic", "Numbers per step", "Weakest step fixed first"] },
 ];
 
+type PlaceDetail = Pick<Place, "name" | "kind" | "market" | "industries" | "qa"> & { sections: NonNullable<Landing["sections"]>; faq: { q: string; a: string }[] };
+const PLACE_DETAIL = DETAIL as unknown as Record<string, PlaceDetail>;
+
+/** Base places plus the places that exist only in the detail file, each with its own sections and questions. */
+export const COUNTRIES: Country[] = BASE_COUNTRIES.map((c) => {
+  const known = new Set(c.places.map((p) => p.slug));
+  const added: Place[] = Object.entries(PLACE_DETAIL)
+    .filter(([key]) => key.startsWith(`${c.slug}/`) && !known.has(key.split("/")[1]))
+    .map(([key, d]) => ({ slug: key.split("/")[1], name: d.name, kind: d.kind, market: d.market, industries: d.industries, qa: d.qa }));
+  return {
+    ...c,
+    places: [...c.places, ...added].map((p) => {
+      const d = PLACE_DETAIL[`${c.slug}/${p.slug}`];
+      return d ? { ...p, sections: d.sections, faq: d.faq } : p;
+    }),
+  };
+});
+
 const industryName = (slug: string) => INDUSTRIES.find((i) => i.slug === slug)?.name ?? slug;
 
 const CASE: NonNullable<Landing["caseResult"]> = {
@@ -475,8 +497,8 @@ const CASE: NonNullable<Landing["caseResult"]> = {
 
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n)));
 
-/** A place keeps its own page only when a published receipt comes from that market (SEO fix plan, 9 Dec 2026). */
-export const keepsOwnPage = (p: Place) => Boolean(p.receipts?.length);
+/** A place has its own page when it has a published receipt from that market or its own detailed content. */
+export const keepsOwnPage = (p: Place) => Boolean(p.receipts?.length || p.sections?.length);
 
 /** Builds the landing page data for a country, or for a place inside it. */
 export function locationLanding(c: Country, p?: Place): Landing {
@@ -514,8 +536,9 @@ export function locationLanding(c: Country, p?: Place): Landing {
           { value: "$1,497", label: "Funnel packages from" },
         ],
     receipts,
-    regions: p ? undefined : c.places.filter((x) => !keepsOwnPage(x)).map((x) => ({ title: x.name, body: x.market })),
+    regions: p ? undefined : c.places.map((x) => ({ title: x.name, body: keepsOwnPage(x) ? `${x.market} [Funnels for ${x.name} businesses](/locations/${c.slug}/${x.slug}).` : x.market })),
     receiptsIntro: p ? p.receiptsIntro : c.receiptsIntro,
+    sections: p?.sections,
     caseResult: CASE,
     problemsTitle: `What is different about funnels in ${c.short}`,
     problems: c.problems,
@@ -533,8 +556,8 @@ export function locationLanding(c: Country, p?: Place): Landing {
       valueLabel: "Average customer value",
     },
     faq: [
-      ...(p ? [p.qa] : []),
-      ...c.faq,
+      ...(p ? [p.qa, ...(p.faq ?? [])] : []),
+      ...(p?.faq?.length ? c.faq.slice(0, 2) : c.faq),
       ...(p ? [] : c.places.filter((x) => !keepsOwnPage(x)).map((x) => x.qa)),
       {
         q: `How do we start working together from ${p ? p.name : c.short}?`,

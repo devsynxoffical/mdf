@@ -119,11 +119,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "gohighlevel-agency",
     name: "GoHighLevel Agency",
     primaryKeyword: "gohighlevel agency",
-    metaTitle: "GoHighLevel Funnel Setup: Funnels, Pipelines and Workflows",
+    metaTitle: "GoHighLevel CRM Setup: Funnels, Pipelines and Workflows",
     metaDescription:
-      "GoHighLevel funnel setup done for you: pages, forms, pipelines, workflows, A2P registration and follow-up built inside your HighLevel account.",
+      "GoHighLevel CRM setup done for you: pages, forms, pipelines, workflows, A2P registration and follow-up built inside your Go High Level account.",
     eyebrow: "GoHighLevel",
-    h1: "GoHighLevel Funnel Setup: Funnels, Pipelines and Workflows Built for You",
+    h1: "GoHighLevel CRM and Funnel Setup: Pipelines and Workflows Built for You",
     stats: [
       { value: "<60s", label: "AI first response" },
       { value: "3 to 4 wks", label: "Typical time to launch" },
