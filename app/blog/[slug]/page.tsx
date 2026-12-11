@@ -73,7 +73,7 @@ function Block({ b }: { b: BlogBlock }) {
                 <tr key={r[0]}>
                   <th scope="row">{r[0]}</th>
                   {r.slice(1).map((c, i) => (
-                    <td key={i}>{c}</td>
+                    <td key={i}><RichText text={c} /></td>
                   ))}
                 </tr>
               ))}

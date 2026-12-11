@@ -186,11 +186,11 @@ export const INDUSTRIES: Industry[] = [
     slug: "mortgage",
     name: "Mortgage",
     keyword: "mortgage lead generation",
-    metaTitle: "Funnels for Mortgage Brokers and Loan Officers",
+    metaTitle: "Mortgage Marketing: Mortgage Leads for Brokers",
     metaDescription:
       "Mortgage funnels for brokers and loan officers: Meta Ads, a qualifying funnel and instant follow-up. One funnel: 10,172 leads in a month at $8.06 each.",
     eyebrow: "Funnels for mortgage brokers",
-    h1: "Funnels for Mortgage Brokers: Exclusive Leads at Your Own Cost per Lead",
+    h1: "Mortgage Marketing for Brokers: Exclusive Mortgage Leads at Your Own Cost per Lead",
     intro:
       "Stop renting pay-per-lead lists. We build your own mortgage lead machine with Meta Ads, a compliant funnel and automated follow-up, so refinance, purchase and investor leads come to you and only you.",
     stats: [
@@ -307,11 +307,11 @@ export const INDUSTRIES: Industry[] = [
     slug: "solar",
     name: "Solar",
     keyword: "solar lead generation",
-    metaTitle: "Funnels for Solar Companies: Homeowner Lead Funnels",
+    metaTitle: "Solar Leads: Homeowner Lead Funnels for Installers",
     metaDescription:
       "Solar funnels for installers: Meta Ads, a homeowner qualifying funnel and fast follow-up in your own accounts. Real receipt: 300 leads at $14.71 each.",
     eyebrow: "Funnels for solar companies",
-    h1: "Funnels for Solar Companies That Keep Cost per Lead Under Control",
+    h1: "Solar Leads From Your Own Funnel, With Cost per Lead Under Control",
     intro:
       "Exclusive homeowner solar leads from your own ad account, a funnel that filters out renters and tire-kickers, and follow-up that books consultations fast.",
     stats: [
@@ -788,7 +788,7 @@ export const INDUSTRIES: Industry[] = [
     slug: "home-improvement",
     name: "Home Improvement",
     keyword: "home improvement lead generation",
-    metaTitle: "Home Improvement Marketing and Lead Generation",
+    metaTitle: "Home Improvement Leads and Lead Generation",
     metaDescription:
       "Home improvement marketing and lead generation for remodelers and contractors: Meta Ads, photo quote funnels and fast follow-up. 211 leads in 7 days.",
     eyebrow: "Home improvement lead generation",

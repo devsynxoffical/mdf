@@ -117,7 +117,7 @@ export const SERVICE_LANDINGS: Landing[] = [
     metaDescription:
       "A done-for-you client acquisition system: Meta Ads, funnel, CRM and automated follow-up as one. One offer reached $1.52M in 19 months with it.",
     eyebrow: "Client acquisition system",
-    h1: "A Client Acquisition System That Runs Without You Chasing Leads",
+    h1: "Client Acquisition System That Runs Without You Chasing Leads",
     intro:
       "Ads bring the right people in, the funnel qualifies them, follow-up books them and the CRM shows what every dollar produced. We build the whole system and hand you the keys.",
     stats: [
