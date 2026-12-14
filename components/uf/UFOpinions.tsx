@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import ContourBG from "./ContourBG";
 import Reveal from "./Reveal";
 
-interface BentoTestimonialItem {
+export interface BentoTestimonialItem {
   id: string;
   name: string;
   role: string;
@@ -14,7 +14,7 @@ interface BentoTestimonialItem {
   length: string;
 }
 
-const BENTO_TESTIMONIALS: BentoTestimonialItem[] = [
+export const BENTO_TESTIMONIALS: BentoTestimonialItem[] = [
   { id: "mohanded-smma", name: "Mohanded", role: "Marketing agency, Germany", headline: "Massive ROAS growth across eCommerce, skincare, supplements and more", videoUrl: "/testimonials/portrait-1.mp4", badge: "Massive ROAS scale", length: "1:22" },
   { id: "giulia-mva", name: "Giulia", role: "MVA marketing agency founder", headline: "From 1 lead in 3 months to 2 verified MVA leads in under 24 hours", videoUrl: "/testimonials/landscape-3.mp4", badge: "2 leads in 24h", length: "0:18" },
   { id: "edgar-portrait", name: "Edgar", role: "Agency owner", headline: "Landed a $4,500 high-ticket client at just $7 per lead", videoUrl: "/testimonials/portrait-2.mp4", badge: "$4,500 retainer won", length: "1:56" },
@@ -23,7 +23,7 @@ const BENTO_TESTIMONIALS: BentoTestimonialItem[] = [
   { id: "muhammad-ghattas", name: "Muhammad Ghattas", role: "Roofing marketing agency", headline: "Cut cost per lead by 50% for his roofing clients", videoUrl: "/testimonials/landscape-2.mp4", badge: "50% lower CPL", length: "2:09" },
 ];
 
-const poster = (t: BentoTestimonialItem) => `${t.videoUrl}.jpg`;
+export const poster = (t: BentoTestimonialItem) => `${t.videoUrl}.jpg`;
 
 function Stage({
   item,
