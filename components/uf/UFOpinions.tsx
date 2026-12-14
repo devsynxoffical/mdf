@@ -173,28 +173,28 @@ export default function UFOpinions() {
   return (
     <section
       id="opinions"
-      className="uf-dark relative overflow-hidden bg-[#020926] py-[14vh] text-white select-none"
+      className="op-light relative overflow-hidden bg-[#F4F7FF] py-[14vh] text-[#070B1E] select-none"
     >
-      <ContourBG tone="dark" />
+      <ContourBG tone="light" />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_70%_0%,rgba(18,84,236,0.18),transparent_50%),radial-gradient(ellipse_at_20%_80%,rgba(18,84,236,0.12),transparent_50%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_70%_0%,rgba(18,84,236,0.10),transparent_50%),radial-gradient(ellipse_at_20%_80%,rgba(18,84,236,0.07),transparent_50%)]"
       />
 
       <div className="relative mx-auto max-w-[1280px] px-4 sm:px-6 md:px-10 lg:px-12">
         {/* Section Header */}
         <div className="max-w-[740px]">
-          <p className="uf-eyebrow tracking-[0.16em] text-[#5B8CFF]">
+          <p className="uf-eyebrow tracking-[0.16em] text-[#1254EC]">
             Client results
           </p>
           <h2 className="mt-4">
             <Reveal as="span">
-              <span className="block font-sans text-[clamp(34px,5.2vw,56px)] font-extrabold leading-[1.05] tracking-[-0.03em] text-white">
+              <span className="block font-sans text-[clamp(34px,5.2vw,56px)] font-extrabold leading-[1.05] tracking-[-0.03em] text-[#070B1E]">
                 Enough from us.
               </span>
             </Reveal>
             <Reveal as="span" delay={80}>
-              <span className="mt-1 block font-sans text-[clamp(34px,5.2vw,56px)] font-extrabold leading-[1.05] tracking-[-0.03em] text-[#5B8CFF]">
+              <span className="mt-1 block font-sans text-[clamp(34px,5.2vw,56px)] font-extrabold leading-[1.05] tracking-[-0.03em] text-[#1254EC]">
                 In their own words.
               </span>
             </Reveal>
