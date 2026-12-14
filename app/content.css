@@ -555,3 +555,16 @@
 .ov-d-line{font-size:14.5px;line-height:1.5;color:#2A3352}
 .ov-d-who{margin-top:6px;padding-top:14px;border-top:1px solid #E3E9F8;font-size:13px;color:#5A6588}
 .ov-d-who b{color:#070B1E}
+
+/* Testimonials, light section: dark player, white story rows */
+.op-light .op-stage{box-shadow:0 40px 80px -40px rgba(7,11,30,.55);border-color:rgba(7,11,30,.08)}
+.op-light .op-row{background:#fff;border-color:#DCE4F7;box-shadow:0 14px 30px -24px rgba(7,11,30,.35)}
+.op-light .op-row:hover{background:#fff;border-color:#1254EC}
+.op-light .op-row-result{color:#070B1E}
+.op-light .op-row-name{color:#5A6588}
+.op-light .op-row-len{color:#8A94B4}
+.op-light .op-row.is-on{background:#1254EC;border-color:#1254EC;box-shadow:0 24px 44px -24px rgba(18,84,236,.75)}
+.op-light .op-row.is-on .op-row-result{color:#fff}
+.op-light .op-row.is-on .op-row-name{color:rgba(255,255,255,.8)}
+.op-light .op-row.is-on .op-row-len{color:#fff}
+.op-light .op-row.is-on .op-row-bar{background:#fff}
