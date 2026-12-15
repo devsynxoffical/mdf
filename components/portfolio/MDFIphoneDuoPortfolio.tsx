@@ -5,9 +5,14 @@ import { dims } from "@/lib/imgDims";
 
 const FUNNELS_LIST = [
   { id: 8, name: "Mortgage AI System", desc: "Webinar funnel, mortgage leads" },
+  { id: 9, name: "Closing Babes", desc: "Remote closer training, free training funnel" },
+  { id: 10, name: "We Know Padel", desc: "Padel court builder, lead funnel" },
   { id: 7, name: "Rowan Security", desc: "Executive protection, high-ticket application" },
+  { id: 11, name: "Arctic Air Pure Chill", desc: "eCommerce product sales page" },
   { id: 6, name: "Inventiv", desc: "Invention showcase, lead funnel" },
+  { id: 12, name: "Business Class", desc: "Online course sales page" },
   { id: 5, name: "Pluto CRM", desc: "Insurance CRM, free trial funnel" },
+  { id: 13, name: "Shine Armor", desc: "Advertorial funnel, car care product" },
   { id: 4, name: "Bio-Optimization Made Easy", desc: "Long-form VSL sales letter" },
   { id: 2, name: "Growth Foundry", desc: "Local SEO audit, lead funnel" },
 ];
@@ -587,7 +592,7 @@ export default function MDFIphoneDuoPortfolio() {
                 &larr;
               </button>
               <span>
-                <b id="fnum">{`0${funnelIndex + 1} / 0${FUNNELS_LIST.length}`}</b>
+                <b id="fnum">{`${String(funnelIndex + 1).padStart(2, "0")} / ${String(FUNNELS_LIST.length).padStart(2, "0")}`}</b>
                 <em id="fname">{currentFunnel.name}</em>
               </span>
               <button
@@ -608,7 +613,7 @@ export default function MDFIphoneDuoPortfolio() {
               key={f.name}
               type="button"
               role="tab"
-              data-n={`0${i + 1}`}
+              data-n={String(i + 1).padStart(2, "0")}
               aria-label={f.name}
               title={f.name}
               className={funnelIndex === i ? "on" : ""}
