@@ -690,7 +690,7 @@
 /* Outer Scroll Wrapper */
 #portwrap {
   /* open + six funnels (about 255vh each) + close */
-  height: 1900vh;
+  height: 2900vh;
   background: #000000;
   position: relative;
 }
@@ -1450,13 +1450,13 @@
     bottom: auto;
     left: auto;
     translate: none;
-    gap: 4px;
+    gap: 3px;
     padding: 4px;
     margin-top: 8px;
   }
   .fsel button {
-    width: 32px;                                    /* Slightly smaller thumbnails */
-    height: 32px;
+    width: 27px;                                    /* Eleven thumbnails fit a 360px screen */
+    height: 27px;
   }
   .flab {
     left: 100%;                                     /* fold is shifted by -P/2, so 100% = phone centre */
