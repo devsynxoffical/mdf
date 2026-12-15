@@ -274,7 +274,7 @@ export default function MDFIphoneDuoPortfolio() {
             preloaded = true;
             FUNNELS_LIST.forEach((f) => {
               const im = new Image();
-              im.src = `/img/funnels/f${f.id}.webp`;
+              im.src = `/img/funnels/f${f.id}.webp?v=3`;
             });
           }
           const local = cl((sc * n - seg - 0.05) / 0.9);
@@ -356,7 +356,7 @@ export default function MDFIphoneDuoPortfolio() {
                   <img
                     className="fimg"
                     id="fimg2"
-                    src={`/img/funnels/f${currentFunnel.id}.webp`} {...dims(`/img/funnels/f${currentFunnel.id}.webp`)}
+                    src={`/img/funnels/f${currentFunnel.id}.webp?v=3`} {...dims(`/img/funnels/f${currentFunnel.id}.webp`)}
                     alt=""
                     loading="lazy"
                     decoding="async"
@@ -376,7 +376,7 @@ export default function MDFIphoneDuoPortfolio() {
                   <img
                     className="fimg"
                     id="fimg"
-                    src={`/img/funnels/f${currentFunnel.id}.webp`} {...dims(`/img/funnels/f${currentFunnel.id}.webp`)}
+                    src={`/img/funnels/f${currentFunnel.id}.webp?v=3`} {...dims(`/img/funnels/f${currentFunnel.id}.webp`)}
                     alt={`${currentFunnel.name} funnel`}
                     loading="lazy"
                     decoding="async"
@@ -621,7 +621,7 @@ export default function MDFIphoneDuoPortfolio() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={`/img/funnels/f${f.id}-t.webp`} {...dims(`/img/funnels/f${f.id}-t.webp`)}
+                src={`/img/funnels/f${f.id}-t.webp?v=3`} {...dims(`/img/funnels/f${f.id}-t.webp`)}
                 alt={`${f.name} funnel thumbnail`}
                 loading="lazy"
               />
