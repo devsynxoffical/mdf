@@ -1,5 +1,6 @@
 "use client";
 
+import { dims } from "@/lib/imgDims";
 import { useEffect, useRef, useState } from "react";
 import ContourBG from "./ContourBG";
 import Reveal from "./Reveal";
@@ -91,7 +92,7 @@ function Stage({
     <div ref={wrapRef} className="op-stage">
       <div className="op-screen" onClick={toggle}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={poster(item)} alt="" aria-hidden className="op-backdrop" />
+        <img src={poster(item)} alt="" aria-hidden className="op-backdrop" loading="lazy" decoding="async" />
         <video
           key={item.id}
           ref={videoRef}
@@ -223,7 +224,7 @@ export default function UFOpinions() {
                   >
                     <span className="op-thumb">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={poster(t)} alt="" loading="lazy" />
+                      <img src={poster(t)} {...dims(poster(t))} alt={`${t.name} video testimonial`} loading="lazy" decoding="async" />
                     </span>
                     <span className="op-row-text">
                       <span className="op-row-result">{t.badge}</span>

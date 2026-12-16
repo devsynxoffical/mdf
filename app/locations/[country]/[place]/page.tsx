@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import RichLanding from "@/components/leads/RichLanding";
-import { COUNTRIES, countryPath, getCountry, keepsOwnPage, locationLanding, placePath } from "@/lib/locations";
+import { COUNTRIES, countryPath, getCountry, keepsOwnPage, indexablePlace, locationLanding, placePath } from "@/lib/locations";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: { country: string; place: string } };
@@ -20,7 +20,8 @@ export function generateMetadata({ params }: Props): Metadata {
   const hit = find(params);
   if (!hit) return {};
   const d = locationLanding(hit.c, hit.p);
-  return pageMetadata({ path: placePath(hit.c, hit.p), title: d.metaTitle, description: d.metaDescription });
+  const meta = pageMetadata({ path: placePath(hit.c, hit.p), title: d.metaTitle, description: d.metaDescription });
+  return indexablePlace(hit.p) ? meta : { ...meta, robots: { index: false, follow: true } };
 }
 
 export default function PlacePage({ params }: Props) {

@@ -83,7 +83,9 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: Props): Metadata {
   const d = detail(params.slug);
   if (!d) return { title: "Work Proof | MDF" };
-  const title = `${d.displayName}: ${plain(d.metric)} ${plain(d.metricLabel)} | MDF`;
+  const base = `${d.displayName}: ${plain(d.metric)} ${plain(d.metricLabel)}`;
+  // Keep titles within what Google shows: the brand suffix is dropped when it would push past 60 characters.
+  const title = base.length + 6 > 60 ? base : `${base} | MDF`;
   const description = `${plain(d.headline)} ${plain(d.body)}`.slice(0, 158).replace(/\s+\S*$/, "") + ".";
   return pageMetadata({ path: workProofHref(d), title, description });
 }

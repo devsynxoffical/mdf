@@ -14,7 +14,7 @@ import { breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   path: "/services",
-  title: "Sales Funnel Agency Services: Funnels, CRM & AI Follow-Up",
+  title: "Done-For-You Funnel Services: Funnels, CRM & AI Follow-Up",
   description:
     "30 done-for-you services: sales funnels, Meta Ads, industry lead generation, GoHighLevel CRM, SMS and email automation and AI appointment setting.",
 });
@@ -80,7 +80,7 @@ export default function ServicesPage() {
       <JsonLd data={faqJsonLd(FAQ)} />
       <ContentShell
         eyebrow="What we build"
-        title="Sales Funnel Agency Services for High-Ticket Businesses"
+        title="Done-For-You Funnel Services for High-Ticket Businesses"
         intro="We are a done-for-you sales funnel agency. We build the whole client acquisition system (the funnel, the follow-up and the CRM), then launch it on real traffic and keep improving it. You never touch the tech."
         crumbs={crumbs}
         toc={toc}

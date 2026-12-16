@@ -1,0 +1,4 @@
+# Download bundles are not search pages (SEO audit, 16 Dec 2026)
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

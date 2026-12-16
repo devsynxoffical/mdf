@@ -533,11 +533,11 @@ export const INDUSTRIES: Industry[] = [
     slug: "chiropractic",
     name: "Chiropractic",
     keyword: "chiropractic marketing",
-    metaTitle: "Chiropractic Marketing and Lead Generation | MDF™",
+    metaTitle: "Chiropractor Lead Generation Agency: New Patient Funnels",
     metaDescription:
       "Chiropractic marketing funnels that bring new patients and prepaid consults. One practice booked 44 prepaid consults in six days. See how it works.",
     eyebrow: "Chiropractic marketing",
-    h1: "Chiropractic Marketing That Fills Your Schedule With New Patients",
+    h1: "Chiropractor Lead Generation That Fills Your Schedule With New Patients",
     intro:
       "Chiropractic marketing built around a new-patient offer people pay for up front, Meta Ads that reach people in your area, and reminders that get them through the door. Prepaid consults show up far more reliably than free ones.",
     stats: [

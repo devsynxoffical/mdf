@@ -5,7 +5,7 @@ import { BLOG_POSTS } from "@/lib/blog";
 import { ACTIVE_INDUSTRIES as INDUSTRIES } from "@/lib/industries";
 import { SERVICE_LANDINGS } from "@/lib/serviceLandings";
 import { STATIC_ROUTES, absoluteUrl } from "@/lib/seo";
-import { COUNTRIES, countryPath, keepsOwnPage, placePath } from "@/lib/locations";
+import { COUNTRIES, countryPath, indexablePlace, placePath } from "@/lib/locations";
 import { WORK_PROOF } from "@/lib/workproof";
 import { workProofHref } from "@/lib/caseSlugs";
 import { execSync } from "node:child_process";
@@ -54,7 +54,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...COUNTRIES.flatMap((c) => [
       { url: absoluteUrl(countryPath(c)), lastModified: locations, changeFrequency: "monthly" as const, priority: 0.8 },
-      ...c.places.filter(keepsOwnPage).map((p) => ({ url: absoluteUrl(placePath(c, p)), lastModified: locations, changeFrequency: "monthly" as const, priority: 0.7 })),
+      ...c.places.filter(indexablePlace).map((p) => ({ url: absoluteUrl(placePath(c, p)), lastModified: locations, changeFrequency: "monthly" as const, priority: 0.7 })),
     ]),
     ...WORK_PROOF.map((w) => ({
       url: absoluteUrl(workProofHref(w)),

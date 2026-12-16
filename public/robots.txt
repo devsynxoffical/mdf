@@ -26,5 +26,4 @@ User-agent: CCBot
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-Host: https://milliondollarfunnels.us
 Sitemap: https://milliondollarfunnels.us/sitemap.xml
