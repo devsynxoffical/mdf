@@ -8,7 +8,7 @@ import UFFooter from "@/components/uf/UFFooter";
 
 export const metadata: Metadata = pageMetadata({
   path: "/funnels",
-  title: "Sales Funnel Examples: 11 Client Funnel Designs We Built",
+  title: "Funnel Designs: 11 Client Funnels We Built | MDF™",
   description:
     "Eleven funnel designs we built for mortgage, coaching, online course, eCommerce, security, B2B and event offers, with the strategy and tech stack behind each.",
 });
