@@ -1,3 +1,6 @@
+"use client";
+
+import { track } from "@/lib/track";
 import { SITE } from "@/lib/site";
 
 const ITEMS = [
@@ -36,6 +39,7 @@ export default function FloatingContact() {
           aria-label={it.label}
           title={it.label}
           data-contact={it.key}
+          onClick={() => track("contact_click", { method: it.key, placement: "floating" })}
           {...(it.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
         >
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
