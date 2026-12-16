@@ -24,6 +24,13 @@ ErrorDocument 410 /404.html
   AddCharset utf-8 .txt .md
 </IfModule>
 
+# Embedded 3D scene and download bundles are not search pages (SEO audit, 16 Dec 2026)
+<IfModule mod_headers.c>
+  <FilesMatch "^lusion_standalone\.html$">
+    Header set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
+</IfModule>
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
@@ -50,11 +57,7 @@ RewriteRule ^post/best-web-development-companies-florida/?$ /services/landing-pa
 RewriteRule ^thank-you-page-page/?$ /thank-you [L,R=301]
 
 # Merged pages (SEO fix plan, 9 Dec 2026): single receipts live on /work-proof, city pages on their country page
-# Unknown URLs inside a section go to that section instead of a 404
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_URI} !^/blog/(tag|category|author)
-RewriteCond %{DOCUMENT_ROOT}/$1/$2.html !-f
-RewriteRule ^(services|blog|cases|lead-generation|locations)/(.+?)/?$ /$1 [L,R=301]
+# Unknown URLs inside a section return a real 404 (SEO audit, 16 Dec 2026): a blanket redirect to the hub is read by Google as a soft 404
 RewriteRule ^post/.+$ /blog [L,R=301]
 
 # Old portfolio, tag, category, author and preview URLs are gone for good: 410

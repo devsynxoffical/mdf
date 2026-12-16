@@ -212,7 +212,7 @@ function LogoRow({
                   src={`${src}?v=5`} {...dims(`${src}?v=5`)}
                   alt={`Client logo ${offset + i}`}
                   className={`h-full w-auto max-w-[7.5rem] object-contain sm:max-w-[11rem] ${filter}`}
-                  loading="eager"
+                  loading="lazy"
                   decoding="async"
                 />
               </div>

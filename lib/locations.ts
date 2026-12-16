@@ -500,26 +500,33 @@ const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, s.lastInd
 /** A place has its own page when it has a published receipt from that market or its own detailed content. */
 export const keepsOwnPage = (p: Place) => Boolean(p.receipts?.length || p.sections?.length);
 
+/**
+ * Only places with a published receipt from that market are offered to search engines (SEO audit, 16 Dec 2026).
+ * The other place pages stay live for visitors and links, but carry noindex and are left out of the sitemap,
+ * because Google treated them as duplicates of their country page.
+ */
+export const indexablePlace = (p: Place) => Boolean(p.receipts?.length);
+
 /** Builds the landing page data for a country, or for a place inside it. */
 export function locationLanding(c: Country, p?: Place): Landing {
   const where = p ? p.name : c.name;
   const inWhere = p ? p.name : c.short.replace(/^the /, "the ");
   const industries = p ? p.industries : Array.from(new Set(c.places.flatMap((x) => x.industries))).slice(0, 6);
-  const title = `Sales Funnel Agency ${where}`;
+  const shortName = p ? p.name : c.short;
   const receipts = p ? p.receipts : c.receipts;
   return {
     slug: p ? p.slug : c.slug,
     name: where,
-    keyword: `sales funnel agency in ${inWhere}`,
-    metaTitle: `${title.length > 36 ? `Sales Funnel Agency ${p ? p.name : c.short.replace(/^the /, "")}` : title}: Lead Generation | MDF`,
+    keyword: `sales funnels in ${inWhere}`,
+    metaTitle: `Sales Funnels in ${shortName}: Lead Generation | MDF`,
     metaDescription: clip(
       p
         ? `Sales funnels, lead generation and follow-up automation for ${p.name} businesses. Built for local rules and channels. Funnel packages from $1,497.`
         : `Sales funnels, lead generation and follow-up automation for businesses in ${c.short}. Built for local consent rules. Funnel packages from $1,497.`,
       158,
     ),
-    eyebrow: `Sales funnel agency · ${where}`,
-    h1: p ? `Sales Funnel Agency for ${p.name} Businesses` : `Sales Funnel Agency for Businesses in ${c.short.replace(/^the /, "the ")}`,
+    eyebrow: `Sales funnels · ${where}`,
+    h1: p ? `Sales Funnels and Lead Generation for ${p.name} Businesses` : `Sales Funnels and Lead Generation for Businesses in ${c.short.replace(/^the /, "the ")}`,
     intro: p ? `${p.market}` : c.intro,
     introMore: p ? p.qa : c.introMore,
     stats: receipts?.length

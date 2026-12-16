@@ -171,7 +171,7 @@ export default function LeadGenerationHub() {
             {INDUSTRIES.map((ind) => (
               <Link key={ind.slug} href={`${PATH}/${ind.slug}`} className="icard">
                 <span className="icard-img">
-                  <Image src={ind.receipts![0].src} alt={ind.hubCard ? `${ind.name} lead generation: home-service receipt` : `${ind.name} lead generation receipt: ${ind.receipts![0].figure}`} fill sizes="(max-width: 768px) 100vw, 560px" className="object-cover object-top" />
+                  <Image src={ind.receipts![0].src} alt={ind.hubCard ? `Client receipt: ${ind.receipts![0].label}, ${ind.receipts![0].figure}` : `${ind.name} lead generation receipt: ${ind.receipts![0].figure}`} fill sizes="(max-width: 768px) 100vw, 560px" className="object-cover object-top" />
                 </span>
                 <span className="icard-body">
                   <span className="link-card-tag">{ind.name}</span>
