@@ -186,13 +186,13 @@ export const INDUSTRIES: Industry[] = [
     slug: "mortgage",
     name: "Mortgage",
     keyword: "mortgage lead generation",
-    metaTitle: "Mortgage Marketing: Mortgage Leads for Brokers",
+    metaTitle: "Mortgage Lead Funnel for Brokers: Exclusive Mortgage Leads",
     metaDescription:
       "Mortgage funnels for brokers and loan officers: Meta Ads, a qualifying funnel and instant follow-up. One funnel: 10,172 leads in a month at $8.06 each.",
     eyebrow: "Funnels for mortgage brokers",
-    h1: "Mortgage Marketing for Brokers: Exclusive Mortgage Leads at Your Own Cost per Lead",
+    h1: "Mortgage Lead Funnel for Brokers: Exclusive Mortgage Leads at Your Own Cost per Lead",
     intro:
-      "Stop renting pay-per-lead lists. We build your own mortgage lead machine with Meta Ads, a compliant funnel and automated follow-up, so refinance, purchase and investor leads come to you and only you.",
+      "Stop renting pay-per-lead lists. We build your own mortgage lead funnel with Meta Ads, a compliant mortgage sales funnel and automated follow-up, so refinance, purchase and investor leads come to you and only you.",
     stats: [
       { value: "10,172", label: "Mortgage leads · one month" },
       { value: "$8.06", label: "Cost per lead · Apr 2026" },
@@ -1185,13 +1185,13 @@ export const INDUSTRIES: Industry[] = [
     name: "Construction",
     keyword: "construction marketing",
     hubCard: { figure: "New", detail: "The project lead system we run for home-service companies, built for builders and contractors." },
-    metaTitle: "Construction Marketing That Brings Project Leads | MDF™",
+    metaTitle: "Sales Funnel for Construction Companies: Project Leads",
     metaDescription:
-      "Construction marketing for builders and contractors: project-specific ads, a quote funnel with photos and fast follow-up that books site visits.",
+      "A sales funnel for construction companies, builders and contractors: project-specific ads, a quote funnel with photos and fast follow-up that books site visits.",
     eyebrow: "Construction marketing",
     h1: "Construction Marketing That Brings Qualified Project Leads",
     intro:
-      "Construction marketing for builders and contractors who want more of the right projects: ads for the work you do best, a quote funnel that asks the scope, budget and timeline, and follow-up that books a site visit while the owner is still choosing.",
+      "Construction marketing for builders and contractors who want more of the right projects. We build a sales funnel for your construction company: ads for the work you do best, a quote funnel that asks the scope, budget and timeline, and follow-up that books a site visit while the owner is still choosing.",
     stats: [
       { value: "211", label: "Leads · home-services receipt" },
       { value: "$11.27", label: "Cost per lead · same receipt" },
