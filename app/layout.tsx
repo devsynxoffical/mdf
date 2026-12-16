@@ -5,6 +5,7 @@ import MinimalNav from "@/components/MinimalNav";
 import LandingFx from "@/components/leads/LandingFx";
 import Grain from "@/components/uf/Grain";
 import SoundToggle from "@/components/audio/SoundToggle";
+import FloatingContact from "@/components/FloatingContact";
 import JsonLd from "@/components/seo/JsonLd";
 import Analytics from "@/components/seo/Analytics";
 import { SEO, SITE_URL, siteJsonLd } from "@/lib/seo";
@@ -153,6 +154,7 @@ export default function RootLayout({
           <LandingFx />
           <main className="relative">{children}</main>
           <SoundToggle />
+          <FloatingContact />
         </ScrollProvider>
         <Analytics />
       </body>
