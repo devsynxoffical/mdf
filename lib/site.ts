@@ -9,6 +9,17 @@ export const SITE = {
   brand: "Million Dollar Funnel™",
 };
 
+/** Parent company and its Google Business Profile (given by the owner, 17 Dec 2026). */
+export const PARENT = {
+  name: "Vaishali Media Productions LLC",
+  shortName: "VMPL",
+  locality: "Rajouri Garden",
+  city: "New Delhi",
+  region: "Delhi",
+  country: "IN",
+  googleProfile: "https://share.google/mzNtE3dN27B7hNJGo",
+};
+
 /** Official profiles (given by the owner, 6 Dec 2026). "profile" ones go into Organization sameAs. */
 export const SOCIALS = [
   { key: "facebook", label: "Facebook", href: "https://www.facebook.com/profile.php?id=61583427835259", profile: true },

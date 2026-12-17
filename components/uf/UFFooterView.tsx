@@ -2,7 +2,7 @@
 
 import { COUNTRIES } from "@/lib/locations";
 import Link from "next/link";
-import { SITE, SOCIALS } from "@/lib/site";
+import { SITE, SOCIALS, PARENT } from "@/lib/site";
 import SocialIcon from "@/components/SocialIcon";
 import { ROUTES } from "@/lib/routes";
 import { NAV_INDUSTRIES } from "@/lib/nav";
@@ -128,6 +128,12 @@ export default function UFFooterView({ guides, proofCount }: { guides: FooterGui
             </p>
             <p className="mt-6 font-sans text-[13px] text-white/75">
               © {year} {SITE.brand}. All rights reserved.
+            </p>
+            <p className="mt-2 font-sans text-[13px] text-white/75">
+              A {PARENT.name} ({PARENT.shortName}) company, {PARENT.locality}, {PARENT.city}.{" "}
+              <a href={PARENT.googleProfile} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-white">
+                View on Google
+              </a>
             </p>
           </div>
         </div>
