@@ -301,7 +301,7 @@ export const INDUSTRIES: Industry[] = [
         a: "Usually yes. We build in GoHighLevel by default and can forward leads to most CRMs with a webhook or integration.",
       },
     ],
-    related: ["/services/vsl-funnels", "/services/gohighlevel-agency", "/lead-generation/solar", "/work-proof"],
+    related: ["/services/vsl-funnels", "/services/gohighlevel-agency", "/blog/exclusive-vs-shared-leads", "/blog/cost-per-lead-by-industry", "/lead-generation/solar", "/work-proof"],
   },
   {
     slug: "solar",
@@ -602,7 +602,7 @@ export const INDUSTRIES: Industry[] = [
       { q: "What are good chiropractic marketing ideas?", a: "A prepaid or low-cost new-patient offer, local Facebook and Instagram ads about back pain, neck pain and sciatica, a short video from the doctor, a strong Google Business Profile with fresh reviews, reminder texts before every first visit, and fast replies to every inquiry. The prepaid offer is what brought one US practice 44 prepaid consults in six days." },
       { q: "What should I look for in a chiropractic marketing company?", a: "Real results from practices, reporting on attended consults rather than leads, follow-up support and clear pricing." },
     ],
-    related: ["/lead-generation/pressure-washing", "/services/landing-page-design", "/services/missed-call-text-back", "/work-proof"],
+    related: ["/lead-generation/pressure-washing", "/services/landing-page-design", "/blog/chiropractic-marketing-ideas", "/services/missed-call-text-back", "/work-proof"],
   },
   {
     slug: "pressure-washing",
@@ -782,7 +782,7 @@ export const INDUSTRIES: Industry[] = [
       { q: "How much do HVAC leads cost?", a: "Costs depend on the market, season and offer. Shared leads are cheaper per lead but close less often. Track cost per installed system to compare sources." },
       { q: "What is HVAC lead generation?", a: "It is the process of attracting homeowners who need heating or cooling work and turning them into booked appointments, using ads, landing pages and follow-up." },
     ],
-    related: ["/lead-generation/chiropractic", "/lead-generation/pressure-washing", "/services/missed-call-text-back", "/services/landing-page-design", "/lead-generation/home-improvement", "/work-proof"],
+    related: ["/lead-generation/chiropractic", "/lead-generation/pressure-washing", "/blog/hvac-marketing-ideas", "/services/missed-call-text-back", "/services/landing-page-design", "/lead-generation/home-improvement", "/work-proof"],
   },
   {
     slug: "home-improvement",
@@ -842,7 +842,7 @@ export const INDUSTRIES: Industry[] = [
       { q: "Can you filter out small jobs and low budgets?", a: "Yes. The quote funnel asks project type, size and budget range, and routes leads below your minimum to a different follow-up instead of your estimator's calendar." },
       { q: "Can homeowners ask about financing?", a: "The funnel can ask whether they want financing, so your team knows before the visit and can bring the right options." },
     ],
-    related: ["/lead-generation/pressure-washing", "/lead-generation/hvac", "/services/missed-call-text-back", "/work-proof"],
+    related: ["/lead-generation/pressure-washing", "/lead-generation/hvac", "/blog/how-to-get-home-improvement-leads", "/services/missed-call-text-back", "/work-proof"],
   },
   {
     slug: "pest-control",

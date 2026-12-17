@@ -7,7 +7,7 @@ import PreferredSourceButton from "@/components/seo/PreferredSource";
 import RichText, { plainText, slugId } from "@/components/content/RichText";
 import JsonLd from "@/components/seo/JsonLd";
 import UFFooter from "@/components/uf/UFFooter";
-import { BLOG_POSTS, getPostBySlug, type BlogBlock } from "@/lib/blog";
+import { BLOG_POSTS, getPostBySlug, relatedPosts, type BlogBlock } from "@/lib/blog";
 import { pageCard } from "@/lib/pageCards";
 import { SEO, SITE_URL, absoluteUrl, breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
 import "../blog.css";
@@ -104,7 +104,7 @@ export default function BlogPostPage({ params }: Props) {
     { id: "faq", label: "FAQ" },
   ];
   const date = new Date(p.published + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
-  const readNext = [...BLOG_POSTS.filter((o) => o.slug !== p.slug).map((o) => `/blog/${o.slug}`), p.cta.href].slice(0, 4);
+  const readNext = [...relatedPosts(p, 3).map((o) => `/blog/${o.slug}`), p.cta.href];
 
   return (
     <>

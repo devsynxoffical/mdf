@@ -109,6 +109,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
     ],
     related: [
+      { label: "VSL funnel vs webinar funnel", href: "/blog/vsl-funnel-vs-webinar-funnel" },
       { label: "What is a VSL? Our complete guide", href: "/blog/what-is-a-vsl" },
       { label: "$1.52M in 19 months case study", href: "/cases/1-52m-case-study" },
       { label: "See live funnels we built", href: "/funnels" },
@@ -185,6 +186,8 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
     ],
     related: [
+      { label: "What is GoHighLevel? A plain guide", href: "/blog/what-is-gohighlevel" },
+      { label: "GoHighLevel pricing explained", href: "/blog/gohighlevel-pricing" },
       { label: "A2P 10DLC registration guide", href: "/blog/a2p-10dlc-registration" },
       { label: "AI appointment setter service", href: "/services/ai-appointment-setter" },
       { label: "Verified ad and CRM receipts", href: "/work-proof" },
@@ -352,6 +355,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
     ],
     related: [
+      { label: "VSL funnel vs webinar funnel", href: "/blog/vsl-funnel-vs-webinar-funnel" },
       { label: "See the webinar receipts and cost-per-lead benchmarks", href: "/work-proof#benchmarks" },
       { label: "VSL funnel service", href: "/services/vsl-funnels" },
       { label: "Speed to lead guide", href: "/blog/speed-to-lead" },
@@ -438,6 +442,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
     ],
     related: [
+      { label: "What is a tripwire offer?", href: "/blog/what-is-a-tripwire-offer" },
       { label: "Coaching low-ticket case study: 13,630 sales", href: "/cases/coaching-lto" },
       { label: "Verified receipts", href: "/work-proof" },
       { label: "VSL funnel service", href: "/services/vsl-funnels" },

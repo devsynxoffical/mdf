@@ -145,11 +145,11 @@ export default function FaqPage() {
             <div>
               <h1 className="font-sans text-[clamp(40px,5.8vw,68px)] font-extrabold leading-[1.04] tracking-[-0.035em] text-[#070B1E]">
                 <Reveal as="span">
-                  <span className="block">Everything You Need to Know</span>
+                  <span className="block">Sales Funnel Agency FAQ:</span>
                 </Reveal>
                 <Reveal as="span" delay={90}>
                   <span className="block bg-gradient-to-r from-[#1254EC] to-[#0EA5E9] bg-clip-text text-transparent">
-                    Before Booking.
+                    What to Know Before Booking.
                   </span>
                 </Reveal>
               </h1>
