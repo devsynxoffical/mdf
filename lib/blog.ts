@@ -2440,3 +2440,31 @@ const BASE_POSTS: BlogPost[] = [
 export const BLOG_POSTS: BlogPost[] = [...BASE_POSTS, ...(EXTRA.posts as unknown as BlogPost[])];
 
 export const getPostBySlug = (slug: string) => BLOG_POSTS.find((p) => p.slug === slug);
+
+const RELATED_STOP = new Set(["how", "what", "the", "and", "for", "with", "does", "your", "real", "ways", "from", "that", "you", "its", "are", "can"]);
+const relatedTokens = (p: BlogPost) =>
+  new Set((`${p.primaryKeyword} ${p.title}`.toLowerCase().match(/[a-z0-9]+/g) ?? []).filter((w) => w.length > 2 && !RELATED_STOP.has(w)));
+
+/**
+ * Guides to link from the end of a post: the closest by topic, plus the next post in the list,
+ * so every guide receives links from other guides instead of the same few collecting all of them.
+ */
+export function relatedPosts(p: BlogPost, count = 4): BlogPost[] {
+  const n = BLOG_POSTS.length;
+  const at = BLOG_POSTS.indexOf(p);
+  const mine = relatedTokens(p);
+  const next = BLOG_POSTS[(at + 1) % n];
+  const byTopic = BLOG_POSTS.filter((o) => o !== p && o !== next)
+    .map((o) => {
+      // Rare shared words (vsl, hvac, gohighlevel) count for more than common ones (funnel, sales).
+      let shared = 0;
+      relatedTokens(o).forEach((w) => {
+        if (mine.has(w)) shared += 1 / BLOG_POSTS.filter((x) => relatedTokens(x).has(w)).length;
+      });
+      return { o, shared, dist: (BLOG_POSTS.indexOf(o) - at + n) % n };
+    })
+    .sort((a, b) => b.shared - a.shared || a.dist - b.dist)
+    .slice(0, count - 1)
+    .map((x) => x.o);
+  return [...byTopic, next];
+}

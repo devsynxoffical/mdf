@@ -358,7 +358,7 @@ export const CLICKFUNNELS_ALTERNATIVE: Landing = {
     { q: "Do I still need funnel software if you build the funnel?", a: "Yes. The funnel has to be hosted somewhere, so you keep a subscription to the platform it is built on. The difference is that the funnel on it is finished and running." },
     { q: "Are you affiliated with ClickFunnels?", a: "No. ClickFunnels is a trademark of its owner. We are an independent agency and mention it here only to compare a funnel builder with a done-for-you service." },
   ],
-  related: ["/services/done-for-you-sales-funnels", "/sales-funnel-agency", "/blog/funnel-builder-vs-agency", "/blog/sales-funnel-examples", "/blog/how-much-does-a-sales-funnel-cost", "/cases/coaching-lto"],
+  related: ["/services/done-for-you-sales-funnels", "/sales-funnel-agency", "/blog/clickfunnels-pricing", "/blog/samcart-vs-thrivecart", "/blog/funnel-builder-vs-agency", "/blog/sales-funnel-examples", "/blog/how-much-does-a-sales-funnel-cost", "/cases/coaching-lto"],
 };
 
 export const MONEY_PAGES: Landing[] = [SMS_MARKETING, FOLLOW_UP_AUTOMATION, CLICKFUNNELS_ALTERNATIVE];

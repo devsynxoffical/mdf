@@ -258,7 +258,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "How much does a done-for-you sales funnel cost?", a: "Our published funnel packages are $1,497 for Design Only (strategy and design), $2,497 for Design + Copy Build (launch-ready pages and copy) and $4,997 for the Full AC Funnel Suite (full build, integrations, follow-up emails and 30 days of post-launch support). Ad spend and software are paid separately. A focused funnel usually launches in about two to four weeks." },
       { q: "Is a done-for-you funnel worth it?", a: "It is worth it if your offer is proven and you want faster results than building it yourself. The return comes from more leads and sales, not from the pages alone." },
     ],
-    related: ["/clickfunnels-alternative", "/services/landing-page-design", "/services/vsl-funnels", "/blog/funnel-builder-vs-agency", "/funnels", "/services/webinar-funnels"],
+    related: ["/clickfunnels-alternative", "/services/landing-page-design", "/blog/how-much-does-a-sales-funnel-cost", "/blog/how-long-does-it-take-to-build-a-sales-funnel", "/services/vsl-funnels", "/blog/funnel-builder-vs-agency", "/funnels", "/services/webinar-funnels"],
   },
   {
     slug: "missed-call-text-back",
@@ -409,7 +409,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "Do you write the copy?", a: "Yes. Copy, design, build, integrations and tracking are all included." },
       { q: "How is this different from a sales funnel?", a: "A landing page is one step. A funnel connects several steps, such as landing page, application, booking and follow-up. We build both." },
     ],
-    related: ["/services/done-for-you-sales-funnels", "/services/application-funnels", "/funnels", "/services/meta-ads-management"],
+    related: ["/services/done-for-you-sales-funnels", "/services/application-funnels", "/blog/thank-you-page", "/blog/leadpages-pricing", "/funnels", "/services/meta-ads-management"],
   },
   {
     slug: "sales-funnels-for-coaches",
@@ -474,7 +474,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "Can you work with my course platform?", a: "Usually yes. We build in GoHighLevel by default and connect Kajabi, Teachable, Thinkific or Stripe where needed." },
       { q: "Do you have coaching results?", a: "Yes. Our coaching case study shows 13,630 low-ticket sales and $847,307 in revenue at a 3.32 ROAS." },
     ],
-    related: ["/cases/coaching-lto", "/services/webinar-funnels", "/services/low-ticket-funnels", "/services/application-funnels"],
+    related: ["/cases/coaching-lto", "/services/webinar-funnels", "/blog/coaching-business", "/services/low-ticket-funnels", "/services/application-funnels"],
   },
   {
     slug: "application-funnels",
@@ -535,7 +535,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "What questions should an application ask?", a: "Questions about the situation, goal, timeline and budget that your closers would otherwise ask on the call. We set them with your team." },
       { q: "Can unqualified applicants still buy something?", a: "Yes. They can be routed to a lower-priced offer, a free resource or a nurture sequence." },
     ],
-    related: ["/cases/1-52m-case-study", "/services/vsl-funnels", "/services/sales-funnels-for-coaches", "/services/client-acquisition-system"],
+    related: ["/cases/1-52m-case-study", "/services/vsl-funnels", "/blog/discovery-call", "/blog/high-ticket-sales", "/services/sales-funnels-for-coaches", "/services/client-acquisition-system"],
   },
   {
     slug: "marketing-automation-agency",
