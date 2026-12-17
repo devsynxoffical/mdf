@@ -1,6 +1,6 @@
 import { SERVICE_CATALOG } from "@/lib/serviceCatalog";
 import type { Metadata } from "next";
-import { SITE, SOCIALS } from "@/lib/site";
+import { PARENT, SITE, SOCIALS } from "@/lib/site";
 
 /** Canonical origin used for metadata, sitemap, robots and structured data. */
 export const SITE_URL = "https://milliondollarfunnels.us";
@@ -118,6 +118,7 @@ export function pageMetadata({
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const SITE_ID = `${SITE_URL}/#website`;
+const PARENT_ID = `${SITE_URL}/#parent-organization`;
 
 export function siteJsonLd() {
   return {
@@ -131,6 +132,7 @@ export function siteJsonLd() {
         sameAs: SOCIALS.filter((s) => s.profile).map((s) => s.href),
         foundingDate: "2024",
         founder: { "@type": "Person", name: "Vaishali Kapoor", jobTitle: "Founder", url: `${SITE_URL}/about` },
+        parentOrganization: { "@id": PARENT_ID },
         url: SITE_URL,
         logo: absoluteUrl(SEO.logo),
         image: absoluteUrl(SEO.ogImage),
@@ -157,6 +159,21 @@ export function siteJsonLd() {
           url: absoluteUrl("/contact"),
           availableLanguage: ["English"],
         },
+      },
+      {
+        "@type": "Organization",
+        "@id": PARENT_ID,
+        name: PARENT.name,
+        alternateName: PARENT.shortName,
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: `${PARENT.locality}, ${PARENT.city}`,
+          addressRegion: PARENT.region,
+          addressCountry: PARENT.country,
+        },
+        sameAs: [PARENT.googleProfile],
+        hasMap: PARENT.googleProfile,
+        subOrganization: { "@id": ORG_ID },
       },
       {
         "@type": "WebSite",
