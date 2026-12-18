@@ -27,6 +27,8 @@ export type BlogPost = {
   blocks: BlogBlock[];
   faq: { q: string; a: string }[];
   cta: { label: string; href: string };
+  /** "We build this for you" box shown under the short answer (keyword plan, 18 Dec 2026). */
+  service?: { heading: string; text: string; proof: string[]; href: string; label: string };
 };
 
 import EXTRA from "@/lib/data/blogExtra.json";
@@ -40,7 +42,7 @@ const BASE_POSTS: BlogPost[] = [
       "A VSL funnel puts a video sales letter at the center of the path from ad to booked call or sale. See the steps, page structure and metrics that matter.",
     primaryKeyword: "vsl funnel",
     published: "2026-11-16",
-    updated: "2026-11-29",
+    updated: "2026-12-18",
     readMinutes: 8,
     summary:
       "A VSL, or video sales letter, is a sales video that does the job of a written sales page: it grabs attention, explains the problem, presents a solution and makes an offer with a clear call to action. It is usually placed on its own page at the centre of a sales funnel.",
@@ -130,6 +132,13 @@ const BASE_POSTS: BlogPost[] = [
         a: "Yes, when the offer needs explaining. They work best as one part of a funnel with follow-up, not as a standalone video.",
       },
     ],
+    service: {
+      heading: "Want a VSL funnel built for you?",
+      text: "We are a VSL agency: we map the offer, structure the script, build the video page, the application or checkout, and the email and SMS follow-up, then track every step.",
+      proof: ["$1,520,000 from one VSL-led offer in 19 months", "Typical launch in 3 to 4 weeks", "Script structure to follow-up, one team"],
+      href: "/services/vsl-funnels",
+      label: "See our done-for-you VSL funnels",
+    },
     cta: { label: "See our done-for-you VSL funnels", href: "/services/vsl-funnels" },
   },
   {
@@ -478,7 +487,7 @@ const BASE_POSTS: BlogPost[] = [
       "Sales funnel software lets you build funnels yourself; a funnel agency builds them for you. Compare cost, time, skills and results before you choose.",
     primaryKeyword: "sales funnel software",
     published: "2026-11-23",
-    updated: "2026-12-11",
+    updated: "2026-12-18",
     readMinutes: 7,
     summary:
       "A funnel builder is software, such as GoHighLevel, ClickFunnels or Systeme.io, that lets you create landing pages, checkouts and follow-up yourself. A funnel agency (or freelance funnel builder) uses that software to plan, write, build and launch the funnel for you. Choose software if you have the time and skills to write, design and connect everything; choose an agency if your time is better spent selling and you need it working fast.",
@@ -492,10 +501,10 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "The software gives you the tools. It does not give you the offer, the copy, the design decisions, the tracking setup or the follow-up strategy. Those still have to come from someone.",
       },
-      { type: "h2", text: "What a funnel agency does" },
+      { type: "h2", text: "What is a funnel agency?" },
       {
         type: "p",
-        text: "The phrase \"funnel builder\" is also used for people: freelancers and agencies who build funnels for clients inside that software. A done-for-you funnel agency usually covers the full job:",
+        text: "A funnel agency (also called a funnel building agency) is a team that plans, writes, builds and launches sales funnels for clients inside funnel software. The phrase \"funnel builder\" is also used for these people, freelancers and agencies alike. A done-for-you funnel agency usually covers the full job:",
       },
       {
         type: "ul",
@@ -586,6 +595,13 @@ const BASE_POSTS: BlogPost[] = [
         a: "A single landing page can be quick; a full funnel with copy, checkout or booking, CRM, follow-up and tracking takes longer. The bigger factor is usually how clear the offer is before the build starts.",
       },
     ],
+    service: {
+      heading: "Looking for a funnel agency?",
+      text: "We are a done-for-you funnel agency: strategy, copy, design, checkout or booking, CRM, email and SMS follow-up, and tracking on every step, usually built in GoHighLevel or ClickFunnels.",
+      proof: ["One done-for-you funnel sold 13,630 times", "Packages from $1,497, published on our site", "Focused funnels launch in about 2 to 4 weeks"],
+      href: "/services/done-for-you-sales-funnels",
+      label: "Have your funnel built for you",
+    },
     cta: { label: "Have your funnel built for you", href: "/services/done-for-you-sales-funnels" },
   },
   {
@@ -596,6 +612,7 @@ const BASE_POSTS: BlogPost[] = [
       "A lead generation funnel turns ad clicks into booked appointments: offer, ads, a qualifying page, instant follow-up and CRM. Stages and real costs.",
     primaryKeyword: "what is a lead generation funnel",
     published: "2026-11-23",
+    updated: "2026-12-18",
     readMinutes: 7,
     summary:
       "A lead generation funnel is the connected path that turns strangers into booked appointments: an offer promoted with ads, a short page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM that tracks each lead back to the ad that produced it. It is built to produce enquiries for a service, not to sell a product online.",
@@ -665,6 +682,11 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "Start with the offer and the qualification questions, then build the page, then the follow-up, then the tracking, and only then turn on ads. You can build it yourself in a funnel builder, or have it built for you: our [done-for-you sales funnels](/services/done-for-you-sales-funnels) and [landing page design](/services/landing-page-design) services cover each part.",
       },
+      { type: "h2", text: "Done-for-you lead generation funnels" },
+      {
+        type: "p",
+        text: "If you would rather have the lead generation funnel built for you, our team plans the offer and qualifying questions, builds the page and form, connects instant text and email follow-up and a CRM pipeline, and sets up tracking from ad to booked appointment. The receipts in the table above all came from funnels built this way. See the [lead generation funnels by industry](/lead-generation) or [book a strategy call](/book).",
+      },
     ],
     faq: [
       {
@@ -684,6 +706,13 @@ const BASE_POSTS: BlogPost[] = [
         a: "Businesses that sell through a call, estimate or appointment: home services, clinics, mortgage brokers, solar installers, coaches and consultants.",
       },
     ],
+    service: {
+      heading: "Want a lead generation funnel built for you?",
+      text: "We build the whole lead generation funnel: offer, ads, qualifying page, instant text and email follow-up, CRM and tracking from ad to booked appointment.",
+      proof: ["10,172 mortgage leads in one month at $8.06 each", "300 solar homeowner leads at $14.71 each", "44 prepaid chiropractic consults in six days"],
+      href: "/lead-generation",
+      label: "See lead generation funnels by industry",
+    },
     cta: { label: "See lead generation funnels by industry", href: "/lead-generation" },
   },
   {
@@ -993,6 +1022,7 @@ const BASE_POSTS: BlogPost[] = [
       "What a sales funnel costs to build: published package prices from $1,497 to $4,997, what each includes, what changes the price and the costs to plan.",
     primaryKeyword: "how much does a sales funnel cost",
     published: "2026-11-26",
+    updated: "2026-12-18",
     readMinutes: 6,
     summary:
       "A done-for-you sales funnel from our team costs $1,497 for design only, $2,497 for design plus copy and $4,997 for the full build with integrations, follow-up emails and 30 days of support. Ad spend and software are paid separately. The price depends mostly on the number of pages, who writes the copy and how much automation is connected.",
@@ -1073,6 +1103,13 @@ const BASE_POSTS: BlogPost[] = [
         a: "No. Ad spend and software subscriptions are paid directly to the platforms, so the accounts and data stay in your name.",
       },
     ],
+    service: {
+      heading: "Want a price for your funnel?",
+      text: "Our done-for-you funnel packages are published: $1,497 for design only, $2,497 for design plus copy and $4,997 for the full build with integrations, follow-up emails and 30 days of support.",
+      proof: ["One done-for-you funnel sold 13,630 times", "Focused funnels launch in about 2 to 4 weeks", "Ad spend and software are paid separately"],
+      href: "/services/done-for-you-sales-funnels",
+      label: "See done-for-you sales funnels",
+    },
     cta: { label: "See the sales funnel agency page", href: "/sales-funnel-agency" },
   },
   {

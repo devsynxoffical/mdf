@@ -66,6 +66,23 @@ export const SERVICE_PAGES: ServicePage[] = [
         ],
       },
       {
+        heading: "What goes on a VSL landing page",
+        body: ["The VSL landing page is the step most funnels get wrong. On a done-for-you VSL funnel we build it to keep the viewer watching and make the next step obvious:"],
+        bullets: [
+          "A headline that names the outcome and who it is for, above the video",
+          "The video first on mobile, with captions on and no distracting links",
+          "The call to action revealed when the video reaches the offer, then repeated below it",
+          "Proof under the video: results, receipts or testimonials that answer the main doubt",
+          "A short FAQ for the questions people ask before they apply or buy",
+        ],
+      },
+      {
+        heading: "VSL marketing: getting traffic to the video",
+        body: [
+          "VSL marketing usually runs on paid ads: short ads that tease the problem and send people to the video page, plus retargeting for viewers who watched part of the video. We set up the pixel events so each ad is judged by booked calls or sales, not just clicks. If you already run ads, see our [Meta ads management](/services/meta-ads-management) and [application funnel](/services/application-funnels) pages, or [book a call](/book) to plan your VSL funnel.",
+        ],
+      },
+      {
         heading: "Who a VSL funnel is right for",
         body: [
           "VSL funnels work best when the buyer needs to understand something before they will buy: a coaching programme, a consulting engagement, a done-for-you service or a product with a new mechanism. If your best sales calls all start with you explaining the same thing, a VSL can do that explaining before the call. If your audience prefers a scheduled event, a [webinar funnel](/services/webinar-funnels) does the same job live.",

@@ -157,6 +157,29 @@ export default function BlogPostPage({ params }: Props) {
           <RichText text={p.summary} />
         </div>
 
+        {p.service ? (
+          <aside className="not-prose my-8 rounded-2xl bg-[#070B1E] p-6 text-white sm:p-7" aria-label="Done-for-you service">
+            <p className="!m-0 text-[12px] font-bold uppercase tracking-[0.14em] !text-[#7FB2FF]">Done for you</p>
+            <p className="!mt-2 !mb-0 text-[21px] font-extrabold leading-snug !text-white">{p.service.heading}</p>
+            <p className="!mt-2 !mb-0 text-[15.5px] leading-relaxed !text-slate-300">{p.service.text}</p>
+            <ul className="!mt-4 !mb-0 grid list-none gap-2 !pl-0 sm:grid-cols-3">
+              {p.service.proof.map((x) => (
+                <li key={x} className="!m-0 rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-[14px] font-semibold leading-snug !text-white">
+                  {x}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <Link href={p.service.href} className="inline-flex items-center rounded-full bg-[#1254EC] px-5 py-2.5 text-[15px] font-bold !text-white no-underline hover:bg-[#0E46C8]">
+                {p.service.label}
+              </Link>
+              <Link href="/book" className="inline-flex items-center rounded-full border border-white/30 px-5 py-2.5 text-[15px] font-bold !text-white no-underline hover:bg-white/10">
+                Book a strategy call
+              </Link>
+            </div>
+          </aside>
+        ) : null}
+
         {p.blocks.map((b, i) => (
           <Block key={i} b={b} />
         ))}
