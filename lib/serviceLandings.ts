@@ -474,7 +474,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "Can you work with my course platform?", a: "Usually yes. We build in GoHighLevel by default and connect Kajabi, Teachable, Thinkific or Stripe where needed." },
       { q: "Do you have coaching results?", a: "Yes. Our coaching case study shows 13,630 low-ticket sales and $847,307 in revenue at a 3.32 ROAS." },
     ],
-    related: ["/cases/coaching-lto", "/services/webinar-funnels", "/blog/coaching-business", "/services/low-ticket-funnels", "/services/application-funnels"],
+    related: ["/services/skool-community-funnels", "/cases/coaching-lto", "/services/webinar-funnels", "/blog/coaching-business", "/services/low-ticket-funnels", "/services/application-funnels"],
   },
   {
     slug: "application-funnels",
@@ -536,6 +536,93 @@ export const SERVICE_LANDINGS: Landing[] = [
       { q: "Can unqualified applicants still buy something?", a: "Yes. They can be routed to a lower-priced offer, a free resource or a nurture sequence." },
     ],
     related: ["/cases/1-52m-case-study", "/services/vsl-funnels", "/blog/discovery-call", "/blog/high-ticket-sales", "/services/sales-funnels-for-coaches", "/services/client-acquisition-system"],
+  },
+  {
+    slug: "skool-community-funnels",
+    name: "Skool Community Funnels",
+    keyword: "skool community funnel",
+    metaTitle: "Skool Community Funnels: Sell Paid Memberships With Ads",
+    metaDescription:
+      "Skool community funnels built for you: Meta ads, a membership sales page, checkout and follow-up. One Skool client: 405 members and $58,108 in sales.",
+    eyebrow: "Skool community funnels",
+    h1: "Skool Community Funnels That Turn Ad Traffic Into Paying Members",
+    intro:
+      "A Skool community funnel is the path from an ad to a paid membership: an ad that names the problem your community solves, a sales page or short video, checkout, and follow-up for everyone who looked but did not join. We build and run the whole path for you, so new members arrive every day instead of only when you post.",
+    introMore: {
+      q: "Who is this for?",
+      a: "Creators, coaches and educators who sell a paid community on Skool, or want to, and need members from outside their existing audience. If your community is free, the same funnel can feed a paid upsell or a high-ticket offer instead.",
+    },
+    stats: [
+      { value: "405", label: "Skool members · one client" },
+      { value: "$58,108", label: "Membership sales · same receipt" },
+      { value: "4.52", label: "Purchase ROAS · same receipt" },
+      { value: "$21.70", label: "Lowest cost per member" },
+    ],
+    receiptsIntro: "Real ad and CRM screenshots from membership, low-ticket and paid-event offers. Click any receipt to inspect it.",
+    receipts: [
+      { id: "skool-034", src: "/workprof/wp-034.webp", figure: "$58,108 in sales", label: "Skool community · Meta Ads", detail: "405 paid member sign-ups on $12,862 spend across 4 campaigns, 4.52 purchase ROAS. Best campaign: 5.95 ROAS at $21.70 per member.", period: "Ads Manager view dated Jun 9, 2026" },
+      { id: "skool-019", src: "/workprof/wp-019.webp", figure: "$77,460 won", label: "Low-ticket offer · CRM", detail: "1,650 low-ticket buyers in 20 days, up 54.13% on the previous 20 days.", period: "Feb 1 to Feb 20, 2026" },
+      { id: "skool-013", src: "/workprof/wp-013.webp", figure: "800 paid sign-ups", label: "Paid event · Meta Ads", detail: "800 people paid an upfront ticket to register, at $4.34 each on $3,472 spend.", period: "Mar 1 to Mar 23, 2026" },
+    ],
+    problemsTitle: "Why most Skool communities stop growing",
+    problems: [
+      { title: "Growth depends on your posting", body: "New members arrive when you post or go live, and stop when you take a week off. There is no steady source of new people." },
+      { title: "The about page does the selling", body: "Sending cold traffic straight to a Skool about page rarely works. Strangers need the problem, the outcome and proof before they pay a monthly fee." },
+      { title: "Nobody follows up", body: "Most people who look at the community do not join the first time. Without email or text follow-up, they never come back." },
+    ],
+    steps: [
+      { title: "Offer and price", body: "We agree who the community is for, the result it promises, the monthly or yearly price and any free trial or entry offer.", points: ["Clear promise", "Price and trial", "Upsell to a higher offer"] },
+      { title: "Ads", body: "Meta ads in your own ad account that speak to one problem at a time, tested in small budgets before anything is scaled.", points: ["Problem-led hooks", "Creator video and proof", "Budget moved to winners"] },
+      { title: "Sales page and checkout", body: "A page or short video that explains the community, shows inside the classroom and members' wins, and leads to checkout or your Skool join page.", points: ["Proof from members", "Simple checkout", "Purchase tracking"] },
+      { title: "Follow-up and retention", body: "Email and text for visitors who did not join, onboarding for new members and reminders that bring quiet members back.", points: ["Abandoned join follow-up", "Welcome sequence", "Cost per member tracked"] },
+    ],
+    sections: [
+      {
+        eyebrow: "What the numbers looked like",
+        title: "One Skool client: 405 members from 4 campaigns",
+        body: [
+          "This client sells a paid membership hosted on Skool to a global audience. Four Meta campaigns sent traffic into a membership funnel, and each purchase tracked in Ads Manager is one new member.",
+          "In the view on the receipt, the campaigns spent $12,862.46 and recorded 405 purchases worth $58,108.43, a 4.52 purchase ROAS and $31.76 per purchase. All four campaigns were profitable on that view, and none fell below a 3.44 ROAS. The best campaign spent $2,278.13 for 105 members, at $21.70 each and a 5.95 ROAS.",
+        ],
+        after: ["Results depend on the offer, the price and the audience. These are one client's numbers, not a promise."],
+      },
+      {
+        eyebrow: "Skool funnel vs organic only",
+        title: "What a funnel adds to a Skool community",
+        body: ["Organic posting still matters. A funnel adds a steady source of members you can measure and scale."],
+        table: {
+          columns: ["", "Organic only", "Skool community funnel"],
+          rows: [
+            ["New members", "When you post or go live", "Every day the ads run"],
+            ["Cost per member", "Unknown", "Tracked in Ads Manager"],
+            ["Visitors who did not join", "Lost", "Followed up by email and text"],
+            ["Scaling", "More content", "More budget on proven ads"],
+          ],
+        },
+      },
+    ],
+    showcase: {
+      src: "/images/funnels/funnel-08.webp",
+      height: 8916,
+      title: "A funnel we built and run",
+      body: "Offer, proof and a single next step, wired to tracking and follow-up. Skool funnels use the same structure with a membership checkout.",
+      href: "/funnels",
+      alt: "Funnel built by Million Dollar Funnel",
+    },
+    calculator: {
+      defaults: { budget: 3000, cpl: 4.34, book: 20, close: 35, value: 143 },
+      note: "Cost per lead uses the $4.34 paid-registration receipt, and value uses the $143.48 average purchase from the Skool receipt. Read 'leads that book' as visitors who start checkout and 'close' as those who join. These two rates are example inputs, so replace them with your own.",
+      valueLabel: "Average first payment per member",
+    },
+    faq: [
+      { q: "What is a Skool community funnel?", a: "It is the path that turns a stranger into a paying Skool member: an ad, a sales page or short video, checkout, and follow-up for people who did not join the first time. It gives the community a steady source of members instead of relying on your posts." },
+      { q: "Can you run ads straight to a Skool group?", a: "You can, but cold traffic usually needs more than the Skool about page before paying a monthly fee. A sales page or video that explains the result, shows proof and tracks purchases tends to work better, and it lets you follow up with people who left." },
+      { q: "How much does it cost to get a Skool member with ads?", a: "It depends on your price, offer and audience. On our Skool receipt the average was $31.76 per member and the best campaign reached $21.70, with an average purchase of about $143. Your numbers will differ." },
+      { q: "Do I need a big audience first?", a: "No. The funnel brings people who have never heard of you. An existing audience helps with proof and testimonials, but it is not required to start." },
+      { q: "Do you build the community content too?", a: "No. You run the community and the classroom. We build and run the ads, the sales page, checkout, tracking and follow-up that bring new members in." },
+      { q: "Does this work for a free Skool community?", a: "Yes. The funnel can grow a free community, then sell a paid tier, a course or a high-ticket program to the members it brings in." },
+    ],
+    related: ["/cases/coaching-lto", "/work-proof", "/services/low-ticket-funnels", "/services/sales-funnels-for-coaches", "/services/webinar-funnels", "/services/meta-ads-management"],
   },
   {
     slug: "marketing-automation-agency",
