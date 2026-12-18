@@ -525,6 +525,10 @@ A low-ticket funnel install includes:
 - Delivery, onboarding and ascension sequences by email and SMS
 - Reporting on cost per purchase, average order value and ROAS
 
+Low-ticket subscription funnels for creators and coaches:
+A low-ticket offer does not have to be a one-off product. Many creators, influencers and coaches sell a monthly subscription, such as a paid community or membership, through the same funnel: an ad, a short page or video, a checkout, and email and SMS follow-up for people who did not join yet.
+We built this for a paid Skool community that reached 405 members and $58,108 in sales, and for a low-ticket offer that sold to 1,650 buyers for $77,460 in 20 days. See the verified receipts.
+
 When a low-ticket funnel makes sense:
 When cold traffic is too expensive to send straight to a sales call, when high-ticket sales are inconsistent, or when you want ad spend to pay for itself before scaling. It is less useful for offers that can only be sold through a conversation, where an application or VSL funnel is usually the better front end.
 
@@ -876,7 +880,7 @@ A: Confirm every booking right away, send reminders by text and email before the
 Q: Are the dental leads exclusive?
 A: Yes. Ads run in your own ad account and inquiries go straight to your practice's CRM, so no other office receives them. The pages, automations and data stay with your practice.
 
-### Construction Marketing That Brings Qualified Project Leads
+### Construction Marketing and a Sales Funnel That Bring Qualified Project Leads
 https://milliondollarfunnels.us/lead-generation/construction
 
 Construction marketing for builders and contractors who want more of the right projects. We build a sales funnel for your construction company: ads for the work you do best, a quote funnel that asks the scope, budget and timeline, and follow-up that books a site visit while the owner is still choosing.
