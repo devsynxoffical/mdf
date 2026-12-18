@@ -34,6 +34,7 @@ We build the complete conversion journey, from the first click to the booked app
 - [Low-ticket funnels](https://milliondollarfunnels.us/services/low-ticket-funnels): Tripwires, order bumps and upsells that fund ad spend.
 - [Application funnels](https://milliondollarfunnels.us/services/application-funnels): Qualify high-ticket prospects before the sales call.
 - [Sales funnels for coaches](https://milliondollarfunnels.us/services/sales-funnels-for-coaches): Webinar, VSL, low-ticket and application funnels for coaches and consultants.
+- [Skool community funnels](https://milliondollarfunnels.us/services/skool-community-funnels): Ads, a membership sales page and follow-up that bring paying Skool members.
 - [High-ticket sales funnels](https://milliondollarfunnels.us/): Offer, proof, application and booking for premium services.
 - [Landing page design](https://milliondollarfunnels.us/services/landing-page-design): Fast, focused pages built around one offer and one action.
 - [Sales funnel examples & audits](https://milliondollarfunnels.us/funnels): Eight live funnels to learn from, and audits of yours.

@@ -251,6 +251,31 @@ A: Questions about the situation, goal, timeline and budget that your closers wo
 Q: Can unqualified applicants still buy something?
 A: Yes. They can be routed to a lower-priced offer, a free resource or a nurture sequence.
 
+### Skool Community Funnels That Turn Ad Traffic Into Paying Members
+https://milliondollarfunnels.us/services/skool-community-funnels
+
+A Skool community funnel is the path from an ad to a paid membership: an ad that names the problem your community solves, a sales page or short video, checkout, and follow-up for everyone who looked but did not join. We build and run the whole path for you, so new members arrive every day instead of only when you post.
+
+How it works:
+1. Offer and price: We agree who the community is for, the result it promises, the monthly or yearly price and any free trial or entry offer.
+2. Ads: Meta ads in your own ad account that speak to one problem at a time, tested in small budgets before anything is scaled.
+3. Sales page and checkout: A page or short video that explains the community, shows inside the classroom and members' wins, and leads to checkout or your Skool join page.
+4. Follow-up and retention: Email and text for visitors who did not join, onboarding for new members and reminders that bring quiet members back.
+
+FAQ:
+Q: What is a Skool community funnel?
+A: It is the path that turns a stranger into a paying Skool member: an ad, a sales page or short video, checkout, and follow-up for people who did not join the first time. It gives the community a steady source of members instead of relying on your posts.
+Q: Can you run ads straight to a Skool group?
+A: You can, but cold traffic usually needs more than the Skool about page before paying a monthly fee. A sales page or video that explains the result, shows proof and tracks purchases tends to work better, and it lets you follow up with people who left.
+Q: How much does it cost to get a Skool member with ads?
+A: It depends on your price, offer and audience. On our Skool receipt the average was $31.76 per member and the best campaign reached $21.70, with an average purchase of about $143. Your numbers will differ.
+Q: Do I need a big audience first?
+A: No. The funnel brings people who have never heard of you. An existing audience helps with proof and testimonials, but it is not required to start.
+Q: Do you build the community content too?
+A: No. You run the community and the classroom. We build and run the ads, the sales page, checkout, tracking and follow-up that bring new members in.
+Q: Does this work for a free Skool community?
+A: Yes. The funnel can grow a free community, then sell a paid tier, a course or a high-ticket program to the members it brings in.
+
 ### Marketing Automation Agency That Follows Up With Every Lead for You
 https://milliondollarfunnels.us/services/marketing-automation-agency
 
@@ -283,7 +308,7 @@ A: Yes, if you text leads in the US from a local number. Carriers filter unregis
 Q: What results can marketing automation bring?
 A: It depends on your offer and traffic. In our published case, replacing manual follow-up with automated email and SMS follow-up and qualification behind a VSL funnel helped one offer reach $1,520,000 in 19 months.
 
-### Done-For-You VSL Funnels That Turn Watch Time Into Booked Calls
+### VSL Agency: Done-For-You VSL Funnels That Turn Watch Time Into Booked Calls
 https://milliondollarfunnels.us/services/vsl-funnels
 
 A VSL funnel puts one video sales letter at the centre of the journey: the video educates and pre-sells, and every step after it (the application, the calendar or the checkout) is built to catch the people the video convinced. We build the whole path, not just the page.
@@ -331,7 +356,7 @@ A: We build on the platform that fits your stack, most often GoHighLevel or Clic
 Q: How long does a VSL funnel take to launch?
 A: Most installs are live on real traffic in three to four weeks, depending on how clear the offer is and how quickly the video is recorded.
 
-### GoHighLevel CRM and Funnel Setup: Pipelines and Workflows Built for You
+### GoHighLevel Setup Service: Funnels, Pipelines and Workflows Built for You
 https://milliondollarfunnels.us/services/gohighlevel-agency
 
 GoHighLevel can replace half a dozen tools, funnels, CRM, calendars, SMS, email and automations, but only if it is set up properly. We build the account around how you actually sell, connect every step, and keep it running so you never have to learn the software.
@@ -414,7 +439,7 @@ A: Yes. It can engage by SMS, by voice call, or both, depending on what your lea
 Q: What does it connect to?
 A: Your CRM, calendar and lead sources, most often GoHighLevel, so every conversation and booking is recorded against the lead.
 
-### Webinar Funnels That Fill the Room and Book the Calls
+### Webinar Funnel Agency: Funnels That Fill the Room and Book the Calls
 https://milliondollarfunnels.us/services/webinar-funnels
 
 A webinar funnel turns cold traffic into registrants, registrants into live attendees, and attendees into applications or sales. We build every step, the ads, the registration page, the reminders, the replay and the booking flow, so the webinar is not just watched but acted on.
