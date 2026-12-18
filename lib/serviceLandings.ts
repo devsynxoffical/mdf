@@ -179,9 +179,9 @@ export const SERVICE_LANDINGS: Landing[] = [
     slug: "done-for-you-sales-funnels",
     name: "Done-For-You Sales Funnels",
     keyword: "done for you sales funnel",
-    metaTitle: "Done-For-You Sales Funnels From a Funnel Builder Team",
+    metaTitle: "Done-For-You Sales Funnels Built and Launched For You",
     metaDescription:
-      "Done-for-you sales funnels built, launched and optimized by a funnel builder team. One funnel sold 13,630 times. Estimate your pipeline and book a call.",
+      "Done-for-you sales funnels built, launched and optimized for you: VSL, webinar, application and lead funnels from $1,497. One funnel sold 13,630 times.",
     eyebrow: "Done-for-you sales funnels",
     h1: "Done-For-You Sales Funnels From a Funnel Builder Team That Sells",
     intro:
@@ -249,6 +249,34 @@ export const SERVICE_LANDINGS: Landing[] = [
         ["Time to launch", "Weeks of your time", "Built by our team"],
       ],
     },
+    sections: [
+      {
+        eyebrow: "Done-for-you funnels we build",
+        title: "Pick the funnel type, we build the whole thing",
+        body: ["Every done-for-you funnel starts with the offer and the buyer, then we choose the funnel type that fits the price and the sales process. Each one is written, designed, connected and launched by our team."],
+        items: [
+          "[Done-for-you VSL funnel](/services/vsl-funnels): a video sales letter page, then an application, booked call or checkout.",
+          "[Done-for-you webinar funnel](/services/webinar-funnels): registration page, reminders, replay and the offer after the event.",
+          "[Application funnel](/services/application-funnels): qualifying questions before the calendar, so only good fits book.",
+          "[Low-ticket funnel](/services/low-ticket-funnels): checkout with order bump and upsell that pays for the ads.",
+          "[Lead generation funnel](/lead-generation): ad, qualifying form, instant text and email follow-up for service businesses.",
+        ],
+      },
+      {
+        eyebrow: "Packages",
+        title: "What a done-for-you funnel costs",
+        body: ["Our funnel packages are published, so you know the price before the first call. Ad spend and software are paid separately."],
+        table: {
+          columns: ["Package", "Price", "What you get"],
+          rows: [
+            ["Design Only", "$1,497", "Funnel strategy and page design"],
+            ["Design + Copy Build", "$2,497", "Launch-ready pages with copy written for your offer"],
+            ["Full AC Funnel Suite", "$4,997", "Full build, integrations, follow-up emails and 30 days of post-launch support"],
+          ],
+        },
+        after: ["Not sure which you need? Read [how much a sales funnel costs](/blog/how-much-does-a-sales-funnel-cost) or [book a strategy call](/book) and we will recommend one."],
+      },
+    ],
     faq: [
       { q: "What is a funnel builder?", a: "A funnel builder is software, or a specialist, that creates the steps a visitor takes from first click to purchase or booked call: landing page, offer, follow-up and checkout or calendar." },
       { q: "What does a done-for-you sales funnel include?", a: "Strategy, copy, page design, VSL or application pages, booking or checkout, email and SMS follow-up, tracking and ongoing testing." },
