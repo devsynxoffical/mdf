@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef } from "react";
 import { dims } from "@/lib/imgDims";
+import { track } from "@/lib/track";
 
 const FUNNELS_LIST = [
   { id: 8, name: "Mortgage AI System", desc: "Webinar funnel, mortgage leads" },
@@ -133,7 +134,7 @@ export default function MDFIphoneDuoPortfolio() {
     goOpen(nextIdx);
   };
 
-  const handleFormSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = e.currentTarget;
     const formData = new FormData(form);
@@ -152,6 +153,29 @@ export default function MDFIphoneDuoPortfolio() {
     setFormError(bad);
     if (bad) return;
 
+    // 1) Deliver to the lead endpoint (saved, forwarded to the CRM and emailed), like every other form.
+    try {
+      const r = await fetch("/api/lead.php", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          name, email, phone, business, revenue, bottleneck, notes,
+          company_site: (formData.get("company_site") as string) || "",
+          page: window.location.href,
+          referrer: document.referrer,
+        }),
+      });
+      if (r.ok) {
+        track("generate_lead", { method: "portfolio_form", revenue_band: revenue, bottleneck });
+        setFormDone(true);
+        return;
+      }
+    } catch {
+      /* fall through to email */
+    }
+
+    // 2) Fallback only if the endpoint is unreachable: open the visitor's email app.
+    track("lead_email_fallback", { method: "portfolio_form" });
     const body = [
       `Name: ${name}`,
       `Email: ${email}`,
@@ -481,6 +505,7 @@ export default function MDFIphoneDuoPortfolio() {
                         noValidate
                         onSubmit={handleFormSubmit}
                       >
+                        <input type="text" name="company_site" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                         <div className="pg2 grid grid-cols-2 gap-2">
                           <label>
                             <span>Full Name</span>
