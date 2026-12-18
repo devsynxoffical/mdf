@@ -29,6 +29,7 @@ export const SERVICE_CATALOG: CatalogService[] = [
   { group: "Funnels", name: "Low-ticket funnels", desc: "Tripwires, order bumps and upsells that fund ad spend.", keyword: "tripwire funnel", volume: 50, href: "/services/low-ticket-funnels" },
   { group: "Funnels", name: "Application funnels", desc: "Qualify high-ticket prospects before the sales call.", keyword: "application funnel", volume: 40, href: "/services/application-funnels" },
   { group: "Funnels", name: "Sales funnels for coaches", desc: "Webinar, VSL, low-ticket and application funnels for coaches and consultants.", keyword: "sales funnel for coaches", volume: 140, href: "/services/sales-funnels-for-coaches" },
+  { group: "Funnels", name: "Skool community funnels", desc: "Ads, a membership sales page and follow-up that bring paying Skool members.", keyword: "skool community funnel", volume: null, href: "/services/skool-community-funnels" },
   { group: "Funnels", name: "High-ticket sales funnels", desc: "Offer, proof, application and booking for premium services.", keyword: "high ticket sales funnel", volume: 50, href: "/" },
   { group: "Funnels", name: "Landing page design", desc: "Fast, focused pages built around one offer and one action.", keyword: "landing page design agency", volume: 390, href: "/services/landing-page-design" },
   { group: "Funnels", name: "Sales funnel examples & audits", desc: "Eight live funnels to learn from, and audits of yours.", keyword: "sales funnel examples", volume: 480, href: "/funnels" },

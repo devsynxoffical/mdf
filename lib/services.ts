@@ -31,11 +31,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "vsl-funnels",
     name: "VSL Funnels",
     primaryKeyword: "vsl funnel",
-    metaTitle: "VSL Funnels: Done-For-You Video Sales Letter Funnels",
+    metaTitle: "VSL Agency: Done-For-You Video Sales Letter Funnels",
     metaDescription:
-      "VSL funnels scripted, built and launched for you: video page, application or checkout, CRM and follow-up. One VSL funnel offer hit $1.52M in 19 months.",
+      "A VSL agency that scripts, builds and launches your VSL funnel: video page, application or checkout, CRM and follow-up. One VSL offer hit $1.52M in 19 months.",
     eyebrow: "VSL Funnels",
-    h1: "Done-For-You VSL Funnels That Turn Watch Time Into Booked Calls",
+    h1: "VSL Agency: Done-For-You VSL Funnels That Turn Watch Time Into Booked Calls",
     stats: [
       { value: "$1.52M", label: "VSL case study, 19 months" },
       { value: "3 to 4 wks", label: "Typical time to launch" },
@@ -120,11 +120,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "gohighlevel-agency",
     name: "GoHighLevel Agency",
     primaryKeyword: "gohighlevel agency",
-    metaTitle: "GoHighLevel CRM Setup: Funnels, Pipelines and Workflows",
+    metaTitle: "GoHighLevel Setup Service: Funnels, Pipelines, Workflows",
     metaDescription:
-      "GoHighLevel CRM setup done for you: pages, forms, pipelines, workflows, A2P registration and follow-up built inside your Go High Level account.",
+      "GoHighLevel setup service done for you: pages, forms, pipelines, workflows, A2P registration and follow-up built inside your Go High Level account.",
     eyebrow: "GoHighLevel",
-    h1: "GoHighLevel CRM and Funnel Setup: Pipelines and Workflows Built for You",
+    h1: "GoHighLevel Setup Service: Funnels, Pipelines and Workflows Built for You",
     stats: [
       { value: "<60s", label: "AI first response" },
       { value: "3 to 4 wks", label: "Typical time to launch" },
@@ -271,11 +271,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "webinar-funnels",
     name: "Webinar Funnels",
     primaryKeyword: "webinar funnel",
-    metaTitle: "Webinar Funnels That Fill Seats and Sell | MDF™",
+    metaTitle: "Webinar Funnel Agency: Funnels That Fill Seats and Sell",
     metaDescription:
-      "Done-for-you webinar funnels: registration page, ads, reminders, replay and booking. Receipts: 1,515 registrations at a 27.01% opt-in rate, $4.50 each.",
+      "A webinar funnel agency that builds it for you: registration page, ads, reminders, replay and booking. Receipts: 1,515 registrations at $4.50 each.",
     eyebrow: "Webinar Funnels",
-    h1: "Webinar Funnels That Fill the Room and Book the Calls",
+    h1: "Webinar Funnel Agency: Funnels That Fill the Room and Book the Calls",
     stats: [
       { value: "$4.34", label: "Lowest cost per registration" },
       { value: "1,515", label: "Registrations, one funnel" },
@@ -442,6 +442,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
     ],
     related: [
+      { label: "Skool community funnels", href: "/services/skool-community-funnels" },
       { label: "What is a tripwire offer?", href: "/blog/what-is-a-tripwire-offer" },
       { label: "Coaching low-ticket case study: 13,630 sales", href: "/cases/coaching-lto" },
       { label: "Verified receipts", href: "/work-proof" },
