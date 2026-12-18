@@ -186,7 +186,7 @@ export const INDUSTRIES: Industry[] = [
     slug: "mortgage",
     name: "Mortgage",
     keyword: "mortgage lead generation",
-    metaTitle: "Mortgage Lead Funnel for Brokers: Exclusive Mortgage Leads",
+    metaTitle: "Mortgage Sales Funnel and Lead Funnel for Brokers",
     metaDescription:
       "Mortgage funnels for brokers and loan officers: Meta Ads, a qualifying funnel and instant follow-up. One funnel: 10,172 leads in a month at $8.06 each.",
     eyebrow: "Funnels for mortgage brokers",
@@ -279,6 +279,34 @@ export const INDUSTRIES: Industry[] = [
         ["Follow-up", "Not included", "Instant text, email and booking built in"],
       ],
     },
+    sections: [
+      {
+        eyebrow: "Mortgage sales funnel",
+        title: "The mortgage sales funnel, step by step",
+        body: ["A mortgage sales funnel is the path from an ad to a funded loan. This is the mortgage lead system we build for brokers and loan officers:"],
+        ordered: [
+          "Loan-type ads: separate campaigns for purchase, refinance and investor loans, each with its own angle.",
+          "Qualifying page: the borrower picks the loan type and answers a few short questions, such as timeline, price range and credit range.",
+          "Instant follow-up: a text and email within seconds with a link to book a call, plus reminders.",
+          "CRM pipeline: every lead tracked from inquiry to application to funded loan, tied to the campaign that produced it.",
+          "Reporting: cost per lead, cost per application and cost per funded loan, so you raise the spend that closes loans.",
+        ],
+        after: ["Already running ads? The follow-up and pipeline are usually where the most loans are lost. See how [speed to lead](/blog/speed-to-lead) changes contact rates."],
+      },
+      {
+        eyebrow: "Mortgage lead cost",
+        title: "How much do mortgage leads cost?",
+        body: ["Cost per lead depends on loan type, state, offer and creative. These are the mortgage results published on our work proof page:"],
+        table: {
+          columns: ["Account", "Result", "Cost per lead"],
+          rows: [
+            ["Mortgage lead generation, Apr 2026", "10,172 leads from 8 campaigns on $81,984", "$8.06"],
+            ["Mortgage leads for a PPL agency, May 2026", "117 website leads on $1,785.98", "$15.26"],
+          ],
+        },
+        after: ["Because the ads run in your own account, these leads are exclusive: no other broker receives them. Compare with [exclusive vs shared leads](/blog/exclusive-vs-shared-leads)."],
+      },
+    ],
     faq: [
       {
         q: "How much do mortgage leads cost on Meta Ads?",
@@ -788,7 +816,7 @@ export const INDUSTRIES: Industry[] = [
     slug: "home-improvement",
     name: "Home Improvement",
     keyword: "home improvement lead generation",
-    metaTitle: "Home Improvement Leads and Lead Generation",
+    metaTitle: "Home Improvement Lead Generation and Remodeling Leads",
     metaDescription:
       "Home improvement marketing and lead generation for remodelers and contractors: Meta Ads, photo quote funnels and fast follow-up. 211 leads in 7 days.",
     eyebrow: "Home improvement lead generation",
@@ -836,6 +864,22 @@ export const INDUSTRIES: Industry[] = [
       note: "Cost per lead defaults to the $11.27 home-services receipt above. Booking rate, close rate and average project value are example inputs, so replace them with yours.",
       valueLabel: "Average project value",
     },
+    sections: [
+      {
+        eyebrow: "Home remodeling leads",
+        title: "Home service funnels by project type",
+        body: ["Home improvement leads convert best when the ad, the form and the follow-up match one project. This is how we set up each home service funnel:"],
+        table: {
+          columns: ["Project", "What the ad shows", "What the quote form asks"],
+          rows: [
+            ["Kitchen and bath remodeling", "Before-and-after photos of finished rooms", "Room, size, budget range, timeline, financing interest"],
+            ["Exteriors: siding, windows, gutters", "Finished homes in your service area", "Project type, photos, home age, timeline"],
+            ["Decks, patios and additions", "Real projects with rough price ranges", "Size, materials, budget range, permit status"],
+          ],
+        },
+        after: ["Every lead gets an instant text and email, then a follow-up sequence while the homeowner compares estimates. Read [how to get home improvement leads](/blog/how-to-get-home-improvement-leads) for the full playbook, or [book a strategy call](/book)."],
+      },
+    ],
     faq: [
       { q: "What does a home improvement lead cost?", a: "In the receipt above, a Florida home-services company paid $11.27 per website lead over one week. Remodeling leads usually cost more than small exterior jobs because the projects are larger; we report your real number from your own ad account." },
       { q: "Do you work with remodelers and kitchen and bath companies?", a: "Yes. Campaigns are built per project type, so a kitchen and bath company and a siding contractor get different offers, creative and qualifying questions. Roofing is handled by our sister brand RoofingSystems.co." },
@@ -1189,7 +1233,7 @@ export const INDUSTRIES: Industry[] = [
     metaDescription:
       "A sales funnel for construction companies, builders and contractors: project-specific ads, a quote funnel with photos and fast follow-up that books site visits.",
     eyebrow: "Construction marketing",
-    h1: "Construction Marketing That Brings Qualified Project Leads",
+    h1: "Construction Marketing and a Sales Funnel That Bring Qualified Project Leads",
     intro:
       "Construction marketing for builders and contractors who want more of the right projects. We build a sales funnel for your construction company: ads for the work you do best, a quote funnel that asks the scope, budget and timeline, and follow-up that books a site visit while the owner is still choosing.",
     stats: [
@@ -1236,6 +1280,23 @@ export const INDUSTRIES: Industry[] = [
       note: "All values are example inputs, because we have no published construction receipt yet. Replace them with your own numbers.",
       valueLabel: "Average project value",
     },
+    sections: [
+      {
+        eyebrow: "Construction sales funnel",
+        title: "The sales funnel for a construction company",
+        body: ["A sales funnel for a construction company has fewer steps than an online sale, but each one has a job to do and a number to watch:"],
+        table: {
+          columns: ["Stage", "What happens", "What to measure"],
+          rows: [
+            ["Ad", "A real project shown to owners in your service area", "Cost per quote request"],
+            ["Quote form", "Scope, budget range, timeline and location asked up front", "Share of leads that fit"],
+            ["Follow-up", "Instant text and email with a site-visit booking link", "Site visits booked"],
+            ["Site visit and estimate", "Reminders before the visit, estimate sent fast", "Estimates sent"],
+            ["Contract", "Follow-up while the owner compares bids", "Cost per signed project"],
+          ],
+        },
+      },
+    ],
     faq: [
       { q: "What is construction marketing?", a: "Construction marketing is how a builder or contractor attracts property owners with a real project and turns them into site visits and signed contracts. It usually combines project photos, local ads, a quote form that asks scope and budget, fast follow-up and reviews from past clients." },
       { q: "How do construction companies get leads?", a: "Referrals, a strong Google Business Profile, local ads that show real finished projects and a quote form that asks scope, budget and timeline. Fast follow-up and online site-visit booking turn more of those leads into estimates and contracts." },

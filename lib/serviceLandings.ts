@@ -292,7 +292,7 @@ export const SERVICE_LANDINGS: Landing[] = [
     slug: "missed-call-text-back",
     name: "Missed Call Text Back",
     keyword: "missed call text back",
-    metaTitle: "Missed Call Text Back Service and Software Setup",
+    metaTitle: "Missed Call Text Back Software and Service for Small Business",
     metaDescription:
       "Missed call text back sends an instant text when you miss a call, so leads do not call your competitor. See how it works and how we set it up.",
     eyebrow: "Missed call text back",
@@ -350,6 +350,21 @@ export const SERVICE_LANDINGS: Landing[] = [
         ["Tracking", "Phone log", "Lead in your CRM pipeline"],
       ],
     },
+    sections: [
+      {
+        eyebrow: "Missed call text back software",
+        title: "What to look for in missed call text back software",
+        body: ["Most missed call text back software can send a text. What makes it bring in jobs for a small business is what happens after the text:"],
+        items: [
+          "Two-way texting in one inbox, so your team can reply from a phone or computer.",
+          "A booking link in the text that writes straight to your calendar.",
+          "Different messages for business hours and after hours.",
+          "A2P 10DLC registration, so your texts are delivered instead of filtered. See our [A2P 10DLC registration guide](/blog/a2p-10dlc-registration).",
+          "A CRM record for every missed caller, so you can see how many calls turned into jobs.",
+        ],
+        after: ["We set this up as a done-for-you service, usually in [GoHighLevel](/services/gohighlevel-agency), with your number, your wording and your calendar. [Book a call](/book) to get it running."],
+      },
+    ],
     faq: [
       { q: "What is missed call text back?", a: "It is an automation that sends a text message to anyone whose call you miss, so you can continue the conversation by text instead of losing the lead." },
       { q: "How does missed call text back work?", a: "Your phone system detects an unanswered call and sends a preset text within seconds. Replies go to your team inbox or an AI assistant." },
@@ -443,7 +458,7 @@ export const SERVICE_LANDINGS: Landing[] = [
     slug: "sales-funnels-for-coaches",
     name: "Sales Funnels for Coaches",
     keyword: "sales funnel for coaches",
-    metaTitle: "Sales Funnels for Coaches: Webinar, VSL and Application",
+    metaTitle: "Sales Funnels for Coaches and Online Coaches, Done For You",
     metaDescription:
       "Sales funnels for coaches and consultants: webinar, VSL, low-ticket and application funnels. Case study: 13,630 low-ticket sales and $847,307 in revenue.",
     eyebrow: "Sales funnels for coaches",
@@ -496,6 +511,23 @@ export const SERVICE_LANDINGS: Landing[] = [
         ["Tracking", "Hard to measure", "Cost per call and per client"],
       ],
     },
+    sections: [
+      {
+        eyebrow: "Sales funnels for online coaches",
+        title: "Which sales funnel fits your coaching offer",
+        body: ["The right sales funnel for a coach depends on the price of the program and how the client decides. This is how we choose:"],
+        table: {
+          columns: ["Your offer", "Funnel we build", "Proof on this site"],
+          rows: [
+            ["Paid community or membership", "[Skool community funnel](/services/skool-community-funnels)", "405 members, $58,108 in sales"],
+            ["Course or low-priced first offer", "[Low-ticket funnel](/services/low-ticket-funnels)", "13,630 sales, $847,307 revenue"],
+            ["Group program sold live", "[Webinar funnel](/services/webinar-funnels)", "1,018 webinar sign-ups at $4.50 each"],
+            ["High-ticket coaching or consulting", "[VSL funnel](/services/vsl-funnels) with an [application](/services/application-funnels)", "$1.52M from one offer in 19 months"],
+          ],
+        },
+        after: ["Every coaching funnel includes the pages, checkout or booking, email and SMS follow-up and tracking. [Book a strategy call](/book) and we will recommend the funnel for your offer."],
+      },
+    ],
     faq: [
       { q: "What is the best sales funnel for coaches?", a: "It depends on your price point and audience. Webinars and VSLs suit higher-ticket programs; low-ticket funnels work well for building a buyer list first. We recommend one after a short call." },
       { q: "Do you build funnels for consultants too?", a: "Yes. The same funnels work for consultants, course creators and other expert-led businesses." },
