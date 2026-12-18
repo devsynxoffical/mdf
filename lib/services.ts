@@ -423,6 +423,13 @@ export const SERVICE_PAGES: ServicePage[] = [
         ],
       },
       {
+        heading: "Low-ticket subscription funnels for creators and coaches",
+        body: [
+          "A low-ticket offer does not have to be a one-off product. Many creators, influencers and coaches sell a monthly subscription, such as a paid community or membership, through the same funnel: an ad, a short page or video, a checkout, and email and SMS follow-up for people who did not join yet.",
+          "We built this for a paid [Skool community](/services/skool-community-funnels) that reached 405 members and $58,108 in sales, and for a low-ticket offer that sold to 1,650 buyers for $77,460 in 20 days. See the [verified receipts](/work-proof).",
+        ],
+      },
+      {
         heading: "When a low-ticket funnel makes sense",
         body: [
           "When cold traffic is too expensive to send straight to a sales call, when high-ticket sales are inconsistent, or when you want ad spend to pay for itself before scaling. It is less useful for offers that can only be sold through a conversation, where an application or [VSL funnel](/services/vsl-funnels) is usually the better front end.",
