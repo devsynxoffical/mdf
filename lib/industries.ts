@@ -281,6 +281,21 @@ export const INDUSTRIES: Industry[] = [
     },
     sections: [
       {
+        eyebrow: "Google PPC or Meta funnel",
+        title: "PPC for mortgage brokers vs a Meta lead funnel",
+        body: ["Mortgage brokers usually choose between Google search ads (PPC) and a Meta ads funnel. They catch borrowers at different moments, and many brokers use both:"],
+        table: {
+          columns: ["", "Google PPC", "Meta lead funnel"],
+          rows: [
+            ["Who you reach", "Borrowers already searching for a rate or a loan", "Homeowners and buyers before they start searching"],
+            ["Cost per click", "Higher, because mortgage keywords are competitive", "Lower, with more volume per dollar"],
+            ["Best for", "Purchase and refinance borrowers ready now", "Building a steady flow of purchase, refinance and investor leads"],
+            ["What makes it work", "A fast landing page and an instant call or text", "Funnel forms for loan officers with short qualifying questions"],
+          ],
+        },
+        after: ["Either way, the funnel form and the speed of follow-up decide how many leads turn into applications. Our published Meta result: 10,172 leads in one month at $8.06 each."],
+      },
+      {
         eyebrow: "Mortgage sales funnel",
         title: "The mortgage sales funnel, step by step",
         body: ["A mortgage sales funnel is the path from an ad to a funded loan. This is the mortgage lead system we build for brokers and loan officers:"],
@@ -622,6 +637,25 @@ export const INDUSTRIES: Industry[] = [
       note: "Cost per lead defaults to the $38.96 cost per prepaid consult in the receipt above, so the booking rate is set to 100%. Close rate into a care plan and care-plan value are example inputs, so replace them with yours.",
       valueLabel: "Average care-plan value",
     },
+    sections: [
+      {
+        eyebrow: "Choosing a partner",
+        title: "How to choose a chiropractor lead generation company",
+        body: ["Chiropractor lead generation agencies, firms and services all promise new patients. These questions separate the ones that deliver from the ones that sell you a list:"],
+        items: [
+          "Do they report attended consults, or only leads? Leads that never show up do not pay rent.",
+          "Do the ads run in your own ad account, so the leads are exclusive to your practice?",
+          "Is there a booking step with reminders, or do they hand you a spreadsheet of names to call?",
+          "Can they show a real result from a practice, with the dates and the spend?",
+        ],
+      },
+      {
+        eyebrow: "Cost",
+        title: "What chiropractic lead generation costs",
+        body: ["Ad spend, the offer and how fast the office follows up decide the cost. Our published chiropractic result: a US practice spent $1,714.17 on Meta ads and booked 44 prepaid consults in six days, with $6,153.29 in purchases, a 3.59 return on ad spend. Because the consults were prepaid, the ads paid for themselves before the first visit."],
+        after: ["See the [cost per lead by industry](/blog/cost-per-lead-by-industry) guide for other industries, or [book a strategy call](/book) to plan your chiropractor funnel."],
+      },
+    ],
     faq: [
       { q: "How do I get more chiropractic patients?", a: "Use a clear new-patient offer, run local ads to people with back or neck pain, keep your Google Business Profile and reviews strong, and follow up with every inquiry quickly." },
       { q: "What is the best marketing for chiropractors?", a: "A combination of a strong Google Business Profile, reviews, local SEO and paid social ads with a prepaid or low-cost first-visit offer usually brings the steadiest new-patient flow." },
@@ -969,11 +1003,11 @@ export const INDUSTRIES: Industry[] = [
     name: "Plumbing",
     keyword: "plumber marketing",
     hubCard: { figure: "New", detail: "The home-service lead system, built for emergency calls, repairs and water heater installs." },
-    metaTitle: "Plumber Marketing That Books Repair and Install Jobs | MDF™",
+    metaTitle: "Plumbing Lead Generation Services That Book Jobs | MDF™",
     metaDescription:
       "Plumber marketing with local ads, a short job form and instant text follow-up, so emergency calls and water heater installs book with you first.",
     eyebrow: "Plumber marketing",
-    h1: "Plumber Marketing That Books Emergency, Repair and Install Jobs",
+    h1: "Plumber Lead Generation and Marketing That Books Emergency, Repair and Install Jobs",
     intro:
       "Plumber marketing that answers the two kinds of plumbing buyer: the homeowner with a leak right now, and the one planning a water heater or repipe. Local ads in your own account, a short job form and an instant text keep both from calling the next plumber.",
     stats: [
@@ -1164,11 +1198,11 @@ export const INDUSTRIES: Industry[] = [
     name: "Dental",
     keyword: "dental marketing",
     hubCard: { figure: "New", detail: "The new-patient appointment system we run for healthcare clinics, built for dental practices." },
-    metaTitle: "Dental Marketing That Books New Patient Appointments | MDF™",
+    metaTitle: "Dental Lead Generation Services That Book New Patients | MDF™",
     metaDescription:
       "Dental marketing with local ads, a new-patient offer, online booking and reminders, built to fill your schedule with new patients who show up.",
     eyebrow: "Dental marketing",
-    h1: "Dental Marketing That Fills Your Schedule With New Patients",
+    h1: "Dental Lead Generation and Marketing That Fills Your Schedule With New Patients",
     intro:
       "Dental marketing built around new-patient appointments: a clear offer for the treatment you want more of, local ads in your own account, a booking page and reminders before every visit, so more booked patients actually arrive.",
     stats: [
@@ -1376,11 +1410,11 @@ export const INDUSTRIES: Industry[] = [
     name: "Med Spa",
     keyword: "med spa marketing",
     hubCard: { figure: "New", detail: "The prepaid appointment system we run for clinics, built for med spas and aesthetics practices." },
-    metaTitle: "Med Spa Marketing That Books Treatment Consults | MDF™",
+    metaTitle: "Med Spa Marketing and Patient Acquisition Funnel | MDF™",
     metaDescription:
       "Med spa marketing with local ads, a treatment-specific offer, online booking and reminders, built to book consultations that show up.",
     eyebrow: "Med spa marketing",
-    h1: "Med Spa Marketing That Books Consultations That Show Up",
+    h1: "Med Spa Marketing and a Patient Acquisition Funnel That Books Consults That Show Up",
     intro:
       "Med spa marketing built around one treatment at a time: a clear offer, local ads in your own account, a booking page with a small deposit if you use one, and reminders before every visit, so more booked clients arrive.",
     stats: [
