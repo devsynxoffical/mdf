@@ -36,13 +36,13 @@ import EXTRA from "@/lib/data/blogExtra.json";
 const BASE_POSTS: BlogPost[] = [
   {
     slug: "what-is-a-vsl",
-    title: "VSL Funnel: How a Video Sales Letter Funnel Works",
-    metaTitle: "VSL Funnel: How a Video Sales Letter Funnel Works",
+    title: "What Is a VSL? VSL Meaning and How a VSL Funnel Works",
+    metaTitle: "What Is a VSL? Meaning, Structure and VSL Funnel Steps",
     metaDescription:
-      "A VSL funnel puts a video sales letter at the center of the path from ad to booked call or sale. See the steps, page structure and metrics that matter.",
-    primaryKeyword: "vsl funnel",
+      "VSL meaning: a video sales letter is a sales video that replaces a written sales page. See how a VSL is structured, how long it should be and how a VSL funnel works.",
+    primaryKeyword: "what is a vsl",
     published: "2026-11-16",
-    updated: "2026-12-18",
+    updated: "2026-12-20",
     readMinutes: 8,
     summary:
       "A VSL, or video sales letter, is a sales video that does the job of a written sales page: it grabs attention, explains the problem, presents a solution and makes an offer with a clear call to action. It is usually placed on its own page at the centre of a sales funnel.",
@@ -1308,12 +1308,13 @@ const BASE_POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-create-a-lead-generation-funnel",
-    title: "How to Create a Lead Generation Funnel in 7 Steps",
-    metaTitle: "How to Create a Lead Generation Funnel in 7 Steps",
+    title: "How to Create a Sales Funnel That Generates Leads: 7 Steps",
+    metaTitle: "How to Create a Sales Funnel for Leads in 7 Steps",
     metaDescription:
-      "How to create a lead generation funnel step by step: pick the offer, build the page, write the form, set up instant follow-up and track every step.",
-    primaryKeyword: "how to create a lead generation funnel",
+      "How to create a sales funnel that generates leads, step by step: pick the offer, build the page, write the form, set up instant follow-up and track every step.",
+    primaryKeyword: "how to create a sales funnel",
     published: "2026-11-29",
+    updated: "2026-12-20",
     readMinutes: 7,
     summary:
       "To create a lead generation funnel, choose one audience and one offer, build a landing page that explains it in one screen, add a short form, send an instant text and email to every new lead, let them book a call, then drive traffic and fix the step where most people drop off.",

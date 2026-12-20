@@ -50,6 +50,7 @@ const TOC = [
   { id: "what-we-build", label: "What we build" },
   { id: "pricing", label: "Sales funnel prices" },
   { id: "builder-vs-agency", label: "Builder vs agency vs DIY" },
+  { id: "consultant-vs-agency", label: "Consultant vs agency" },
   { id: "process", label: "How we build a funnel" },
   { id: "results", label: "Case studies" },
   { id: "who", label: "Who we work with" },
@@ -198,6 +199,50 @@ export default function SalesFunnelAgencyPage() {
           For a longer comparison, read our guide on{" "}
           <Link href="/blog/funnel-builder-vs-agency" className="rt-link">funnel builder vs funnel agency</Link>, and the difference between a{" "}
           <Link href="/blog/sales-funnel-vs-marketing-funnel" className="rt-link">sales funnel and a marketing funnel</Link>.
+        </p>
+
+        <h2 id="consultant-vs-agency" className="content-h2">Sales funnel consultant, funnel building services or a full agency?</h2>
+        <p>
+          People search for a sales funnel consultant, funnel building services, a sales funnel design agency or a marketing funnel
+          agency. They are different levels of help, and the right one depends on how much your team can do itself:
+        </p>
+        <div className="content-table">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Option</th>
+                <th scope="col">What you get</th>
+                <th scope="col">Best for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Sales funnel consultant</th>
+                <td>Advice and a plan: offer, funnel type and what to fix. Your team builds it.</td>
+                <td>Teams with a builder and a copywriter already</td>
+              </tr>
+              <tr>
+                <th scope="row">Funnel building services</th>
+                <td>Pages built in your software from copy and a plan you supply.</td>
+                <td>Owners who know the offer and have the copy</td>
+              </tr>
+              <tr>
+                <th scope="row">Sales funnel design agency</th>
+                <td>Design and page build, sometimes copy. Follow-up and ads are usually separate.</td>
+                <td>A new look for a funnel that already converts</td>
+              </tr>
+              <tr>
+                <th scope="row">Full sales funnel agency (us)</th>
+                <td>Strategy, copy, design, build, follow-up, CRM and tracking, then testing after launch.</td>
+                <td>Owners who want it working without managing five freelancers</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Not sure which you need? Our <Link href="/services/done-for-you-sales-funnels" className="rt-link">done-for-you sales funnels</Link>{" "}
+          page lists the packages, or <Link href="/book" className="rt-link">book a strategy call</Link> and we will tell you honestly if a
+          consultant or a builder is enough.
         </p>
 
         <h2 id="process" className="content-h2">How we build a sales funnel</h2>
