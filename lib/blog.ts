@@ -149,7 +149,7 @@ const BASE_POSTS: BlogPost[] = [
       "A2P 10DLC registration explained: why carriers filter business texts, what you need to register a brand and campaign, and how to avoid rejection.",
     primaryKeyword: "a2p 10dlc registration",
     published: "2026-11-16",
-    updated: "2026-11-26",
+    updated: "2026-12-20",
     readMinutes: 9,
     summary:
       "A2P 10DLC registration is the process of registering your business (the brand) and your texting use case (the campaign) with US mobile carriers through The Campaign Registry before sending business text messages from a standard 10-digit phone number. Unregistered business texts are filtered or blocked by carriers.",
@@ -219,7 +219,27 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "A2P verification is the review your brand and campaign go through before carriers accept your texts. The registry checks that your business details are real and match each other, and carriers check that your use case, opt-in and sample messages follow their rules. Once both are approved, your numbers can send at the volume your registration allows.",
       },
-      { type: "h2", text: "Common reasons campaigns are rejected" },
+      { type: "h2", text: "Which A2P campaign use case to choose" },
+      {
+        type: "p",
+        text: "When you register a campaign you pick a use case that describes what you will send. Choosing the wrong one is a common reason for rejection. These are the use cases most businesses need:",
+      },
+      {
+        type: "table",
+        columns: ["Use case", "Use it for", "Example"],
+        rows: [
+          ["Marketing", "Promotions, offers and cross-selling to opted-in contacts", "A seasonal offer or a related product to past customers"],
+          ["Mixed or Low Volume Mixed", "A mix of follow-up, reminders and some offers from one number", "Lead follow-up plus appointment reminders"],
+          ["Customer Care", "Replies and support conversations", "Answering questions from customers"],
+          ["Account Notification", "Updates about an account or appointment", "Booking confirmations and reminders"],
+          ["Higher Education", "Messages from colleges, universities and career schools", "Enrollment, admissions and campus updates"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Colleges and career schools usually register under Higher Education, while a lead generation funnel that sends follow-up, reminders and the occasional offer usually fits Mixed. If you plan to cross-sell, say so in the campaign description and sample messages, because promotional content sent under a non-marketing use case can be filtered.",
+      },
+            { type: "h2", text: "Common reasons campaigns are rejected" },
       {
         type: "ul",
         items: [
@@ -272,6 +292,13 @@ const BASE_POSTS: BlogPost[] = [
         a: "Yes. Sole proprietor registration exists for businesses without a tax ID, but it has lower sending limits and fewer numbers than a standard registration.",
       },
     ],
+    service: {
+      heading: "Want your texting registered and set up for you?",
+      text: "Our done-for-you SMS marketing service handles A2P 10DLC registration, writes your messages and connects instant text follow-up to every new lead.",
+      proof: ["Brand and campaign registration handled", "Instant text to every new lead", "Missed call text back included"],
+      href: "/sms-marketing",
+      label: "See our SMS marketing service",
+    },
     cta: { label: "Let our GoHighLevel team handle A2P setup", href: "/services/gohighlevel-agency" },
   },
   {
@@ -717,12 +744,13 @@ const BASE_POSTS: BlogPost[] = [
   },
   {
     slug: "sales-funnel-vs-marketing-funnel",
-    title: "Sales Funnel vs. Marketing Funnel: What Is the Difference?",
-    metaTitle: "Sales Funnel vs. Marketing Funnel: The Difference",
+    title: "Sales Funnel vs. Marketing Funnel: Differences With a Comparison Table",
+    metaTitle: "Sales Funnel vs Marketing Funnel: Differences and Table",
     metaDescription:
       "A marketing funnel turns strangers into leads; a sales funnel turns leads into buyers. Compare goals, owners, steps and metrics in one table.",
     primaryKeyword: "sales funnel vs marketing funnel",
     published: "2026-11-24",
+    updated: "2026-12-20",
     readMinutes: 6,
     summary:
       "A marketing funnel attracts strangers and turns them into leads, using ads, content and a lead magnet or offer. A sales funnel takes those leads and turns them into paying customers, using a sales page, a call or a checkout, and follow-up. The marketing funnel ends where the sales funnel starts: when someone becomes a lead.",
@@ -744,7 +772,20 @@ const BASE_POSTS: BlogPost[] = [
           ["Key metrics", "Cost per lead, opt-in rate", "Booked call rate, close rate, revenue per lead"],
         ],
       },
-      { type: "h2", text: "How the two funnels connect" },
+      { type: "h2", text: "Marketing funnel vs sales funnel at a glance" },
+      {
+        type: "table",
+        columns: ["", "Marketing funnel", "Sales funnel"],
+        rows: [
+          ["Goal", "Attention and leads", "Booked calls and sales"],
+          ["Starts with", "Ads, content, social and search", "A lead who raised a hand"],
+          ["Ends with", "A contact who opted in", "A paying customer"],
+          ["Main steps", "Awareness, interest, opt-in", "Qualify, follow up, call or checkout, close"],
+          ["Owned by", "Marketing", "Sales, or the funnel itself for online offers"],
+          ["Measured by", "Cost per lead", "Cost per sale and revenue"],
+        ],
+      },
+            { type: "h2", text: "How the two funnels connect" },
       {
         type: "ol",
         items: [
@@ -1114,12 +1155,13 @@ const BASE_POSTS: BlogPost[] = [
   },
   {
     slug: "hvac-marketing-ideas",
-    title: "HVAC Marketing Ideas: 10 Ways to Get More Calls and Installs",
-    metaTitle: "HVAC Marketing Ideas: 10 Ways to Get More Calls",
+    title: "HVAC Marketing Ideas: 10 Ways to Get More Customers and Calls",
+    metaTitle: "HVAC Marketing Ideas: 10 Ways to Get More Customers",
     metaDescription:
       "Ten HVAC marketing ideas that bring calls and install jobs: seasonal offers, Facebook ads, financing, reviews, missed call text back and more.",
     primaryKeyword: "hvac marketing ideas",
     published: "2026-11-26",
+    updated: "2026-12-20",
     readMinutes: 7,
     summary:
       "The HVAC marketing ideas that work best combine a clear seasonal or replacement offer, local Facebook and Google visibility, financing for big installs, strong reviews and instant follow-up so no call is lost. Plan campaigns before the first heat wave or cold snap, not during it.",
@@ -1170,7 +1212,26 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "Emergency callers rarely leave a voicemail; they call the next company. [Missed call text back](/services/missed-call-text-back) sends a text within seconds, and an automatic reply to every web form keeps the lead warm until your team calls. Our [speed to lead](/blog/speed-to-lead) guide explains why the first minutes matter.",
       },
-      { type: "h2", text: "10. Measure booked estimates and installs" },
+      { type: "h2", text: "HVAC promotion ideas that work, and sales gimmicks to skip" },
+      {
+        type: "p",
+        text: "Promotions work when they give a homeowner a real reason to call now. Gimmicks that hide the price or pressure people on the phone bring calls that do not book, and reviews that hurt you later.",
+      },
+      {
+        type: "table",
+        columns: ["Works", "Skip"],
+        rows: [
+          ["A tune-up price before the season starts", "\"Free\" inspections that turn into a hard sell"],
+          ["Monthly financing shown next to the install price", "Prices that only appear after the visit"],
+          ["A maintenance plan with priority booking", "Fake countdown timers on the website"],
+          ["A referral reward for past customers", "Discounts so deep every job loses money"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The question behind most of these searches is how to get more customers for an HVAC business. Pair one clear promotion with fast follow-up and a booking step, as in our [HVAC lead generation](/lead-generation/hvac) system.",
+      },
+            { type: "h2", text: "10. Measure booked estimates and installs" },
       {
         type: "p",
         text: "Cheap leads that never book cost more than expensive leads that do. Track cost per booked estimate and per installed system for each campaign, and move budget to what produces installs.",
@@ -1210,6 +1271,13 @@ const BASE_POSTS: BlogPost[] = [
         a: "Before demand peaks. Campaigns, pages and follow-up should be live before the first heat wave or cold snap in your area.",
       },
     ],
+    service: {
+      heading: "Want more HVAC calls without doing it yourself?",
+      text: "We run local ads in your own account, build a short qualifying form and send every lead an instant text, so homeowners book before they call the next company.",
+      proof: ["Home-service receipts from $11.27 per lead", "Missed call text back included", "Every booked estimate tracked"],
+      href: "/lead-generation/hvac",
+      label: "See HVAC lead generation",
+    },
     cta: { label: "See HVAC lead generation", href: "/lead-generation/hvac" },
   },
   {
@@ -2068,12 +2136,13 @@ const BASE_POSTS: BlogPost[] = [
   },
   {
     slug: "high-ticket-sales",
-    title: "High Ticket Sales: What It Is and How to Sell Premium Offers",
-    metaTitle: "High Ticket Sales: What It Is and How It Works",
+    title: "High Ticket Sales: Meaning, Process and the Funnel That Sells",
+    metaTitle: "High Ticket Sales: Meaning, Process and Funnel",
     metaDescription:
       "What high ticket sales are, how the process works from first click to closed deal, the funnel behind it and how to qualify buyers before the call.",
     primaryKeyword: "high ticket sales",
     published: "2026-12-02",
+    updated: "2026-12-20",
     readMinutes: 8,
     summary:
       "High ticket sales means selling premium offers, such as coaching programs, consulting or done-for-you services, where each sale is worth thousands of dollars. Because the price is high, buyers need trust and a conversation first, so the process usually runs from content or ads to a qualifying step, a sales call and follow-up.",
@@ -2112,7 +2181,22 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "Most high ticket offers use a VSL or webinar to educate, then an [application funnel](/services/application-funnels) that qualifies people before they reach the calendar. For one high ticket offer, a VSL funnel with qualification and automated follow-up reached $1,520,000 in 19 months ([case study](/cases/1-52m-case-study)). Our [sales funnel agency](/sales-funnel-agency) builds the whole path.",
       },
-      { type: "h2", text: "How to qualify high ticket buyers" },
+      { type: "h2", text: "The high ticket sales funnel, step by step" },
+      {
+        type: "ol",
+        items: [
+          "Ads or content that speak to one buyer with one expensive problem.",
+          "A [VSL](/blog/what-is-a-vsl) or webinar that explains the method and the offer before any call.",
+          "An [application](/services/application-funnels) with qualifying questions on budget, timeline and fit.",
+          "A booked call, with text and email reminders so people show up.",
+          "The sales call, then follow-up for people who need time to decide.",
+        ],
+      },
+      {
+        type: "p",
+        text: "This is the structure behind our [$1.52M case study](/cases/1-52m-case-study), where one offer reached $1,520,000 in 19 months with a VSL-led funnel and automated follow-up. See our [VSL funnel service](/services/vsl-funnels) if you want it built for you.",
+      },
+            { type: "h2", text: "How to qualify high ticket buyers" },
       {
         type: "ul",
         items: [
@@ -2145,6 +2229,13 @@ const BASE_POSTS: BlogPost[] = [
       { q: "How do you qualify high ticket leads?", a: "Ask budget, timeline, situation and what they have already tried in a short application before the call. Send qualified applicants straight to the calendar, and give everyone else a helpful resource or a lower-priced offer, so closers only spend time with good fits." },
       { q: "Is high ticket sales better than low ticket?", a: "Neither is better on its own. High ticket brings more revenue per sale but needs calls and trust; low ticket brings more buyers and can help pay for ads. Many businesses use a low ticket offer first and then sell a high ticket program to the buyers who want more." },
     ],
+    service: {
+      heading: "Want a high ticket funnel built for you?",
+      text: "We build the VSL or webinar, the application, the booking step and the follow-up that gets people to show up to the call.",
+      proof: ["$1,520,000 from one VSL-led offer in 19 months", "Application and booking step included", "Text and email reminders before every call"],
+      href: "/services/vsl-funnels",
+      label: "See our VSL funnels",
+    },
     cta: { label: "See application funnels", href: "/services/application-funnels" },
   },
   {
@@ -2305,12 +2396,13 @@ const BASE_POSTS: BlogPost[] = [
   },
   {
     slug: "direct-response-marketing",
-    title: "Direct Response Marketing: What It Is and How It Works",
-    metaTitle: "Direct Response Marketing: What It Is With Examples",
+    title: "Direct Response Marketing: Definition, Examples and Ads",
+    metaTitle: "Direct Response Marketing: Definition, Examples, Ads",
     metaDescription:
       "Direct response marketing asks for an action now and measures every result. How it works, examples, metrics and real numbers from client accounts.",
     primaryKeyword: "direct response marketing",
     published: "2026-12-02",
+    updated: "2026-12-20",
     readMinutes: 7,
     summary:
       "Direct response marketing is marketing that asks people to take one action now, such as filling in a form, booking a call or buying, and measures exactly how many do. Every ad, page and email is judged by the response it gets, so you can see what each dollar returns and improve the weakest step.",
@@ -2352,7 +2444,24 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "All of these are on our [work proof page](/work-proof). See more in [lead generation funnel examples](/blog/lead-generation-funnel-examples) and [cost per lead by industry](/blog/cost-per-lead-by-industry).",
       },
-      { type: "h2", text: "Which metrics matter in direct response?" },
+      { type: "h2", text: "Direct response advertising: ad examples by channel" },
+      {
+        type: "table",
+        columns: ["Channel", "Direct response ad example", "The response asked for"],
+        rows: [
+          ["Facebook and Instagram ads", "A short video naming one problem, with a lead form that opens in the app", "Fill in the form or book a call"],
+          ["Google search ads", "An ad matching the search, such as \"AC repair today\", with a call button", "Call now or request a quote"],
+          ["Direct mail", "A postcard with one offer, a deadline and a phone number or QR code", "Call or scan before the deadline"],
+          ["Email and SMS", "A message to people who opted in, with one link", "Click, reply or book"],
+          ["TV and radio", "An infomercial or spot with a phone number on screen or read out", "Call the number now"],
+        ],
+      },
+      { type: "h2", text: "What is a direct response call center?" },
+      {
+        type: "p",
+        text: "A direct response call center answers the inbound calls that direct response ads create, such as a TV or radio spot with a phone number. Its job is to take the order or book the appointment while the caller is still interested, so speed of answer and a clear script matter more than anything else. For most small businesses the same job is done by instant follow-up: a text within seconds, [missed call text back](/services/missed-call-text-back) and a booking link, so no response from an ad goes unanswered.",
+      },
+            { type: "h2", text: "Which metrics matter in direct response?" },
       {
         type: "ul",
         items: [
