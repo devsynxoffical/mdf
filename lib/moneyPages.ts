@@ -68,6 +68,21 @@ export const SMS_MARKETING: Landing = {
   ],
   sections: [
     {
+      eyebrow: "Direct sales and network marketing",
+      title: "Network marketing texts and direct sales SMS that stay compliant",
+      body: [
+        "Direct sales and network marketing teams text a lot: follow-ups after a party or a call, reminders for a launch, check-ins with customers who ordered before. Texting works for this when every person you text has agreed to hear from you and every message names who it is from.",
+        "We set it up so a new contact opts in through a short form or a reply keyword, gets a welcome text, and then a short follow-up sequence. Team members reply from one shared inbox instead of their personal phones, so conversations are not lost when someone leaves.",
+      ],
+      items: [
+        "Opt-in by form or keyword, with consent wording that names your business.",
+        "A welcome text, then a follow-up sequence for people who have not ordered or booked yet.",
+        "Reminders for launches, events and calls.",
+        "STOP handling on every message, so people who opt out are never texted again.",
+        "No texting of purchased lists or contacts who never opted in.",
+      ],
+    },
+    {
       eyebrow: "Done-for-you SMS marketing",
       title: "What our SMS marketing service sets up for you",
       body: ["Most SMS marketing services sell you software and a monthly bundle of messages. Ours is done for you: we set up the texting, write the messages and connect them to your leads, so every enquiry gets a fast reply without your team typing it."],
@@ -155,6 +170,7 @@ export const SMS_MARKETING: Landing = {
     ],
   },
   faq: [
+    { q: "Can I send network marketing texts to my contacts?", a: "Only to people who agreed to receive texts from you. Texting contacts who never opted in breaks carrier rules and US law, and gets numbers blocked. Use an opt-in form or keyword, name your business in the message and include a way to stop." },
     { q: "How much does SMS marketing cost for a small business?", a: "Expect a one-time registration cost of under $50 for a standard brand, a monthly campaign fee of a few dollars, a few dollars a month for the number and roughly one cent per message segment. Provider prices change, so check the current list. Setup and automation are the larger cost." },
     { q: "What is A2P 10DLC and do I need it?", a: "A2P 10DLC is the US carriers' registration system for business texts sent from ordinary 10-digit numbers. You register your business and your texting use case. If you text customers in the US from a local number, you need it, because carriers filter texts from unregistered numbers." },
     { q: "How many texts can I send a day?", a: "It depends on your registration. Carriers set limits by brand, not by number. On T-Mobile, the lowest standard tier allows about 2,000 message segments a day and higher trust scores allow far more, while sole proprietor registrations are limited to about 1,000. Other carriers limit messages per minute instead." },
