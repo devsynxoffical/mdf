@@ -441,7 +441,19 @@
    "cta": {
     "label": "See our GoHighLevel agency service",
     "href": "/services/gohighlevel-agency"
-   }
+   },
+   "service": {
+    "heading": "Want GoHighLevel set up for you?",
+    "text": "Our GoHighLevel setup service builds your funnels, pipelines, calendars and follow-up workflows, registers your number for texting and connects it all to your ads, so the plan you pay for starts bringing in booked calls.",
+    "proof": [
+     "Funnels, pipelines and workflows built for you",
+     "A2P 10DLC texting registration handled",
+     "Missed call text back and follow-up included"
+    ],
+    "href": "/services/gohighlevel-agency",
+    "label": "See our GoHighLevel setup service"
+   },
+   "updated": "2026-12-20"
   },
   {
    "slug": "what-is-gohighlevel",

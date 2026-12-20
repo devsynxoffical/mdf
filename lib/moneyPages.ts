@@ -36,11 +36,11 @@ export const SMS_MARKETING: Landing = {
   slug: "sms-marketing",
   name: "SMS Marketing",
   keyword: "sms marketing for small business",
-  metaTitle: "SMS Marketing for Small Business: Setup, Costs and Rules",
+  metaTitle: "SMS Marketing Services for Small Business, Done For You",
   metaDescription:
-    "SMS marketing for small business: what text follow-up does in a funnel, A2P 10DLC registration step by step, message templates, costs and consent rules.",
+    "Done-for-you SMS marketing services for small business: A2P 10DLC registration, text follow-up, templates, costs and consent rules, set up by our team.",
   eyebrow: "SMS marketing for small business",
-  h1: "SMS Marketing for Small Business: Follow-Up That Gets Read",
+  h1: "SMS Marketing Services for Small Business: Done-For-You Text Follow-Up That Gets Read",
   intro:
     "SMS marketing for a small business works best as follow-up, not as blasts. A new lead gets a text within seconds, a booking link, reminders before the appointment and a nudge if they go quiet. We register your number, write the messages and connect them to your funnel and CRM.",
   introMore: {
@@ -67,6 +67,20 @@ export const SMS_MARKETING: Landing = {
     { title: "Inbox and reporting", body: "Replies arrive in one inbox your team can answer from, and every lead is tracked in the pipeline.", points: ["Two-way SMS inbox", "Team alerts", "Booked calls tracked by source"] },
   ],
   sections: [
+    {
+      eyebrow: "Done-for-you SMS marketing",
+      title: "What our SMS marketing service sets up for you",
+      body: ["Most SMS marketing services sell you software and a monthly bundle of messages. Ours is done for you: we set up the texting, write the messages and connect them to your leads, so every enquiry gets a fast reply without your team typing it."],
+      items: [
+        "Number setup and [A2P 10DLC registration](/blog/a2p-10dlc-registration), so carriers deliver your texts.",
+        "An instant text to every new lead, with a link to book a call or an estimate.",
+        "Appointment reminders, and a follow-up sequence for leads who go quiet.",
+        "[Missed call text back](/services/missed-call-text-back), so a missed call becomes a text conversation.",
+        "Consent wording on your forms and opt-out handling in every message.",
+        "Two-way texting in one inbox, with every reply tracked in your CRM.",
+      ],
+      after: ["We set this up for small businesses across the US, including Florida home-service companies. Want it for your business? [Book a strategy call](/book)."],
+    },
     {
       eyebrow: "Registration",
       title: "A2P 10DLC registration, step by step",
