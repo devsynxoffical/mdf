@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ContentFaq, FeatureGrid, LinkCards } from "@/components/content/ContentShell";
@@ -164,6 +165,9 @@ export default function ServicePage({ params }: Props) {
               <p className="mt-5 font-sans text-[14.5px] text-slate-500">
                 Prefer a call? <Link href="/book" className="rt-link">Book a 15 to 20 minute strategy session</Link>.
               </p>
+              <div className="mt-5">
+                <WhatsAppButton context={s.name} placement="final" label="Message us on WhatsApp" />
+              </div>
             </div>
             <LeadForm id="lead-bottom" source={`${path}#bottom`} industry={s.name} heading="Get your free plan" compact />
           </div>

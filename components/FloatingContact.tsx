@@ -2,6 +2,7 @@
 
 import { track } from "@/lib/track";
 import { SITE } from "@/lib/site";
+import { WhatsAppIcon } from "@/components/WhatsAppButton";
 
 const ITEMS = [
   {
@@ -9,7 +10,7 @@ const ITEMS = [
     label: "Chat on WhatsApp",
     href: SITE.whatsapp,
     external: true,
-    icon: (<><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21Z" /><path d="M9 8.2c-.3 1 .2 2.6 1.7 4.1 1.5 1.5 3.1 2 4.1 1.700l.9-1.3-1.9-1-0.8.7c-.7-.3-1.6-1.2-1.9-1.900l.7-.8-1-1.900L9 8.200Z" fill="currentColor" stroke="none" /></>),
+    icon: null,
   },
   {
     key: "call",
@@ -39,12 +40,13 @@ export default function FloatingContact() {
           aria-label={it.label}
           title={it.label}
           data-contact={it.key}
+          {...(it.key === "whatsapp" ? { "data-wa": "floating" } : {})}
           onClick={() => track("contact_click", { method: it.key, placement: "floating" })}
           {...(it.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
         >
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          {it.key === "whatsapp" ? <WhatsAppIcon size={22} /> : <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             {it.icon}
-          </svg>
+          </svg>}
         </a>
       ))}
     </div>

@@ -6,6 +6,7 @@ import LandingFx from "@/components/leads/LandingFx";
 import Grain from "@/components/uf/Grain";
 import SoundToggle from "@/components/audio/SoundToggle";
 import FloatingContact from "@/components/FloatingContact";
+import WaClickTracker from "@/components/WaClickTracker";
 import JsonLd from "@/components/seo/JsonLd";
 import Analytics from "@/components/seo/Analytics";
 import { SEO, SITE_URL, siteJsonLd } from "@/lib/seo";
@@ -156,6 +157,7 @@ export default function RootLayout({
           <main className="relative">{children}</main>
           <SoundToggle />
           <FloatingContact />
+          <WaClickTracker />
         </ScrollProvider>
         <Analytics />
       </body>
