@@ -1,5 +1,6 @@
 import Link from "next/link";
 import LeadForm from "@/components/leads/LeadForm";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 /** End-of-page lead capture for service pages and guides. */
 export default function LeadSection({ heading, body, source }: { heading: string; body: string; source: string }) {
@@ -19,6 +20,9 @@ export default function LeadSection({ heading, body, source }: { heading: string
         <p className="mt-5 text-[14px] text-slate-500">
           Prefer to talk? <Link href="/book" className="rt-link">Book a strategy call</Link>.
         </p>
+        <div className="mt-4">
+          <WhatsAppButton placement="lead-section" label="Message us on WhatsApp" />
+        </div>
       </div>
       <LeadForm source={source} id="lead" compact />
     </section>

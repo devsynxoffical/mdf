@@ -1,4 +1,5 @@
 import Link from "next/link";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import type { ReactNode } from "react";
 import ContourBG from "@/components/uf/ContourBG";
 
@@ -111,6 +112,7 @@ export default function ContentShell({
                   <Link href="/book" className="mdf-cta-btn mt-4 w-full justify-center">
                     Book a strategy call <span aria-hidden>↗</span>
                   </Link>
+                  <WhatsAppButton placement="sidebar" label="Chat on WhatsApp" className="mt-3 w-full justify-center" />
                   <Link href="/work-proof" className="mt-3 block text-center font-sans text-[12.5px] font-semibold text-[#1254EC] hover:text-[#0B3BB3]">
                     See 40 verified receipts →
                   </Link>
