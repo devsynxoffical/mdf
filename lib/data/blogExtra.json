@@ -656,13 +656,15 @@
   {
    "slug": "clickfunnels-pricing",
    "title": "ClickFunnels Pricing: Plans, Cost and What Is Not Included",
-   "metaTitle": "ClickFunnels Pricing: Plans, Cost and Limits",
+   "metaTitle": "ClickFunnels Pricing: How Much It Costs per Month",
    "metaDescription": "ClickFunnels pricing explained: Launch at $97, Scale at $197 and Optimize at $297 per month, the limits on each plan and the costs that sit outside the fee.",
    "primaryKeyword": "clickfunnels pricing",
    "published": "2026-12-11",
    "readMinutes": 6,
    "summary": "ClickFunnels pricing has three main plans: Launch at $97 per month, Scale at $197 per month and Optimize at $297 per month. Paying yearly lowers the monthly rate. The plans differ mainly in workspaces, team members, contacts and monthly emails. Ad spend, setup time and copy are not part of the price.",
    "blocks": [
+    { "type": "h2", "text": "How much does ClickFunnels cost per month?" },
+    { "type": "p", "text": "ClickFunnels costs $97 per month on the Launch plan, $197 on Scale and $297 on Optimize when you pay monthly. Paying yearly brings Launch down to $81 per month. Each plan caps contacts, emails and team members, and ad spend, payment fees and setup work are paid on top of the plan." },
     {
      "type": "h2",
      "text": "ClickFunnels pricing at a glance"

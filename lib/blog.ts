@@ -522,7 +522,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "What a funnel builder is" },
       {
         type: "p",
-        text: "A funnel builder is a platform for building the pages and steps of a sales funnel without coding: landing pages, opt-in forms, order forms and checkouts, upsells, thank-you pages and, in most platforms, the email and SMS follow-up that runs after someone signs up. Popular options include GoHighLevel, ClickFunnels and Systeme.io; website builders such as Kajabi or Leadpages cover parts of the same job.",
+        text: "A funnel builder is a platform for building the pages and steps of a sales funnel without coding: landing pages, opt-in forms, order forms and checkouts, upsells, thank-you pages and, in most platforms, the email and SMS follow-up that runs after someone signs up. Popular options include GoHighLevel, ClickFunnels ([ClickFunnels pricing](/blog/clickfunnels-pricing)) and Systeme.io; website builders such as Kajabi or Leadpages cover parts of the same job.",
       },
       {
         type: "p",
@@ -892,7 +892,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "4. Webinar funnel: 27.01% opt-in rate" },
       {
         type: "p",
-        text: "A webinar registration page in ClickFunnels had 5,610 unique visitors and 1,515 registrations, a 27.01% opt-in rate. A separate agency webinar funnel brought 1,018 sign-ups at $4.50 each on Meta Ads. Both receipts are on the [work proof page](/work-proof). See our [webinar funnels](/services/webinar-funnels).",
+        text: "A webinar registration page in ClickFunnels ([see ClickFunnels pricing](/blog/clickfunnels-pricing)) had 5,610 unique visitors and 1,515 registrations, a 27.01% opt-in rate. A separate agency webinar funnel brought 1,018 sign-ups at $4.50 each on Meta Ads. Both receipts are on the [work proof page](/work-proof). See our [webinar funnels](/services/webinar-funnels).",
       },
       { type: "h2", text: "5. Prepaid consult funnel: 44 consults in six days" },
       {
@@ -1106,7 +1106,7 @@ const BASE_POSTS: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "Funnel builder or CRM software, such as GoHighLevel or ClickFunnels, paid monthly to the provider.",
+          "Funnel builder or CRM software, such as GoHighLevel or ClickFunnels, paid monthly to the provider. See [ClickFunnels pricing](/blog/clickfunnels-pricing) for current plan costs.",
           "Ad spend, paid to Meta or Google.",
           "Text messaging fees and [A2P 10DLC registration](/blog/a2p-10dlc-registration) if you text leads in the US.",
           "Your team's time to answer leads and run sales calls.",
