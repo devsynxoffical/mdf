@@ -2450,7 +2450,7 @@ Why most lead generation funnels underperform:
 - Shared leads: buying leads that are also sold to competitors turns every call into a price war.
 - No tracking: without a pipeline tied to each campaign, you cannot tell which spend to raise and which to cut.
 How to build one:
-Start with the offer and the qualification questions, then build the page, then the follow-up, then the tracking, and only then turn on ads. You can build it yourself in a funnel builder, or have it built for you: our done-for-you sales funnels and landing page design services cover each part.
+Start with the offer and the qualification questions, then build the page, then the follow-up, then the tracking, and only then turn on ads. You can build it yourself in a funnel builder, or hire a sales funnel agency to build it for you: our done-for-you sales funnels and landing page design services cover each part.
 Done-for-you lead generation funnels:
 If you would rather have the lead generation funnel built for you, our team plans the offer and qualifying questions, builds the page and form, connects instant text and email follow-up and a CRM pipeline, and sets up tracking from ad to booked appointment. The receipts in the table above all came from funnels built this way. See the lead generation funnels by industry or book a strategy call.
 
@@ -2490,7 +2490,7 @@ Most businesses that struggle with paid traffic are not short of top-of-funnel a
 What the middle of the funnel does:
 The middle of the funnel turns attention into trust. For high-ticket service businesses this is usually where a VSL, a webinar, a case study or a qualifying application sits. It filters out people who are not a fit and gives the right people enough proof to want a conversation.
 Sales funnel stages for a high-ticket service business:
-A typical path we build for coaches, consultants and agencies looks like this:
+A typical path our sales funnel agency builds for coaches, consultants and agencies looks like this:
 1. Top: Meta or Google ads, or organic content, aimed at one clearly defined buyer.
 2. Middle: a VSL or webinar that explains the method and shows proof, or a low-ticket offer that turns strangers into buyers.
 3. Bottom: an application or booking page, followed by instant SMS and email follow-up and reminders so booked calls show up, see speed to lead.
