@@ -10,9 +10,8 @@ import { playTick } from "@/components/audio/SoundToggle";
 import { dims } from "@/lib/imgDims";
 
 const LEAD_CHIPS: [string, string][] = [
-  ["Roofing", "/lead-generation/roofing"],
-  ["Legal / MVA", "/lead-generation/personal-injury"],
   ["Mortgage", "/lead-generation/mortgage"],
+  ["Dental", "/lead-generation/dental"],
   ["Chiropractic", "/lead-generation/chiropractic"],
   ["Home Services", "/lead-generation/home-improvement"],
   ["Coaching", "/cases/coaching-lto"],

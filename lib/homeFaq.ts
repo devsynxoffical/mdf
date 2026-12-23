@@ -9,6 +9,18 @@ export interface FAQItem {
 
 export const FAQS_DATA: FAQItem[] = [
   {
+    q: "What is a done-for-you sales funnel?",
+    a: "A done-for-you sales funnel is one an agency plans, writes, builds and launches for you: the ad-to-page path, the landing or VSL page, the booking or checkout step, tracking and the text and email follow-up. You approve it and own it. Our funnel builds start at $1,497.",
+    cat: "build",
+    tags: ["Done for you", "Pricing"],
+  },
+  {
+    q: "What is a high-ticket funnel?",
+    a: "A high-ticket funnel sells an offer worth thousands, such as coaching, consulting or a service package, by booking a sales call instead of asking for payment on the page. It usually runs ads to a VSL or application page, qualifies each lead, books the call and follows up until the call happens.",
+    cat: "build",
+    tags: ["High-ticket", "VSL", "Application"],
+  },
+  {
     q: "Who is this actually for?",
     a: "High-ticket service providers already generating revenue who need a predictable system instead of referrals.",
     cat: "work",

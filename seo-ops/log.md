@@ -1,0 +1,14 @@
+# SEO log: milliondollarfunnels.us
+
+Newest first. Page edits are listed so the 7-day rule can be checked.
+
+| Date | Page | Change | Type |
+|---|---|---|---|
+| 2026-12-23 | / | Meta description aimed at high-ticket funnels; 2 new FAQs with schema ("What is a done-for-you sales funnel?", "What is a high-ticket funnel?") | content |
+| 2026-12-23 | /cases/coaching-lto | Results at a glance box (48-word answer, numbers table, CTA), 4 case FAQs with FAQPage schema, 3 internal links out | content |
+| 2026-12-23 | /blog/sales-funnel-stages | Link to /sales-funnel-agency | internal link |
+| 2026-12-23 | /blog/what-is-a-lead-generation-funnel | Link to /sales-funnel-agency | internal link |
+| 2026-12-23 | /cases hub, home case section, location pages | Removed links to noindexed personal injury and roofing pages | internal link |
+| 2026-12-23 | site-wide | US number +1 (331) 284-3670 added as main phone and WhatsApp | site |
+| 2026-12-21 | site-wide | WhatsApp buttons and click counter | site |
+| 2026-12-20 | /sales-funnel-agency, /blog/what-is-a-vsl, 5 guides, 5 industry pages | Titles and sections (see git log) | content |
