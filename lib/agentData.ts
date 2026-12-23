@@ -44,7 +44,7 @@ export function sitePages() {
   for (const s of SERVICE_LANDINGS) pages.push({ title: s.name, url: absoluteUrl(`/services/${s.slug}`), description: s.metaDescription, type: "service" });
   for (const i of ACTIVE_INDUSTRIES) pages.push({ title: `${i.name} lead generation`, url: absoluteUrl(`/lead-generation/${i.slug}`), description: i.metaDescription, type: "industry" });
   for (const b of BLOG_POSTS) pages.push({ title: b.title, url: absoluteUrl(`/blog/${b.slug}`), description: b.metaDescription, type: "guide" });
-  pages.push({ title: "Contact", url: BUSINESS.contactPage, description: `Email ${SITE.email}, WhatsApp ${SITE.phoneDisplay}, or book a strategy call.`, type: "page" });
+  pages.push({ title: "Contact", url: BUSINESS.contactPage, description: `Email ${SITE.email}, WhatsApp ${SITE.phoneDisplay} (US) or ${SITE.phoneIndiaDisplay} (India), or book a strategy call.`, type: "page" });
   return pages;
 }
 
@@ -64,7 +64,8 @@ export function homeMarkdown(): string {
     "",
     `- Book a 15 to 20 minute strategy call: ${BUSINESS.bookCall}`,
     `- Email: ${SITE.email}`,
-    `- Phone and WhatsApp: ${SITE.phoneDisplay} (${SITE.whatsapp})`,
+    `- Phone and WhatsApp (US): ${SITE.phoneDisplay} (${SITE.whatsapp})`,
+    `- Phone and WhatsApp (India): ${SITE.phoneIndiaDisplay} (${SITE.whatsappIndia})`,
     `- Contact page: ${BUSINESS.contactPage}`,
     "",
     "## Official profiles (Million Dollar Media)",

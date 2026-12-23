@@ -2,10 +2,15 @@
 
 export const SITE = {
   email: "hello@milliondollarfunnels.us",
-  /** Business phone, also on WhatsApp (given by the owner, 4 Dec 2026). */
-  phone: "+918287782334",
-  phoneDisplay: "+91 82877 82334",
-  whatsapp: "https://wa.me/918287782334",
+  /** Main business phone, US number, also on WhatsApp (given by the owner, 23 Dec 2026). Used by every button. */
+  phone: "+13312843670",
+  phoneDisplay: "+1 (331) 284-3670",
+  whatsapp: "https://wa.me/13312843670",
+  /** India phone, also on WhatsApp (given by the owner, 4 Dec 2026). Shown on the contact page, and used by the
+   *  buttons for visitors whose device is set to India time. */
+  phoneIndia: "+918287782334",
+  phoneIndiaDisplay: "+91 82877 82334",
+  whatsappIndia: "https://wa.me/918287782334",
   brand: "Million Dollar Funnel™",
 };
 

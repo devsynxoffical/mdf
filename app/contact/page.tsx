@@ -10,7 +10,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/contact",
   title: "Contact Million Dollar Funnel™: Email, WhatsApp or a Call",
   description:
-    "Contact Million Dollar Funnel™ by email at hello@milliondollarfunnels.us, on WhatsApp at +91 82877 82334, or book a 15 to 20 minute strategy call.",
+    "Contact Million Dollar Funnel™ by email at hello@milliondollarfunnels.us, on WhatsApp at +1 (331) 284-3670 (US) or +91 82877 82334 (India), or book a 15 to 20 minute strategy call.",
 });
 
 const WAYS = [
@@ -29,10 +29,17 @@ const WAYS = [
     cta: "Send an email",
   },
   {
-    label: "Phone and WhatsApp",
+    label: "US phone and WhatsApp",
     value: SITE.phoneDisplay,
     note: "Message us on WhatsApp or call the same number.",
     href: SITE.whatsapp,
+    cta: "Open WhatsApp",
+  },
+  {
+    label: "India phone and WhatsApp",
+    value: SITE.phoneIndiaDisplay,
+    note: "Message us on WhatsApp or call the same number.",
+    href: SITE.whatsappIndia,
     cta: "Open WhatsApp",
   },
 ];
@@ -64,7 +71,7 @@ export default function ContactPage() {
             whichever way suits you.
           </p>
 
-          <ul className="mt-12 grid gap-4 md:grid-cols-3">
+          <ul className="mt-12 grid gap-4 md:grid-cols-2" data-keep-number="">
             {WAYS.map((w) => (
               <li key={w.label} className="flex flex-col rounded-[24px] border border-slate-200 bg-white p-7 shadow-[0_1px_2px_rgba(15,23,42,0.04),0_8px_24px_rgba(15,23,42,0.06)]">
                 <p className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-slate-500">{w.label}</p>
