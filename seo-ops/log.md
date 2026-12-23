@@ -4,6 +4,8 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-23 (evening) | /blog/clickfunnels-pricing | Title now "ClickFunnels Pricing: How Much It Costs per Month"; new 52-word answer section "How much does ClickFunnels cost per month?" at the top | content |
+| 2026-12-23 (evening) | /blog/how-much-does-a-sales-funnel-cost, /blog/funnel-builder-vs-agency, /blog/sales-funnel-examples | Links to /blog/clickfunnels-pricing | internal link |
 | 2026-12-23 | / | Meta description aimed at high-ticket funnels; 2 new FAQs with schema ("What is a done-for-you sales funnel?", "What is a high-ticket funnel?") | content |
 | 2026-12-23 | /cases/coaching-lto | Results at a glance box (48-word answer, numbers table, CTA), 4 case FAQs with FAQPage schema, 3 internal links out | content |
 | 2026-12-23 | /blog/sales-funnel-stages | Link to /sales-funnel-agency | internal link |
