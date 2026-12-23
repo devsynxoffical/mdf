@@ -457,7 +457,7 @@ const BASE_POSTS: BlogPost[] = [
         text: "The middle of the funnel turns attention into trust. For high-ticket service businesses this is usually where a VSL, a webinar, a case study or a qualifying application sits. It filters out people who are not a fit and gives the right people enough proof to want a conversation.",
       },
       { type: "h2", text: "Sales funnel stages for a high-ticket service business" },
-      { type: "p", text: "A typical path we build for coaches, consultants and agencies looks like this:" },
+      { type: "p", text: "A typical path our [sales funnel agency](/sales-funnel-agency) builds for coaches, consultants and agencies looks like this:" },
       {
         type: "ol",
         items: [
@@ -707,7 +707,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "How to build one" },
       {
         type: "p",
-        text: "Start with the offer and the qualification questions, then build the page, then the follow-up, then the tracking, and only then turn on ads. You can build it yourself in a funnel builder, or have it built for you: our [done-for-you sales funnels](/services/done-for-you-sales-funnels) and [landing page design](/services/landing-page-design) services cover each part.",
+        text: "Start with the offer and the qualification questions, then build the page, then the follow-up, then the tracking, and only then turn on ads. You can build it yourself in a funnel builder, or hire a [sales funnel agency](/sales-funnel-agency) to build it for you: our [done-for-you sales funnels](/services/done-for-you-sales-funnels) and [landing page design](/services/landing-page-design) services cover each part.",
       },
       { type: "h2", text: "Done-for-you lead generation funnels" },
       {

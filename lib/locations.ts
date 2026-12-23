@@ -511,7 +511,9 @@ export const indexablePlace = (p: Place) => Boolean(p.receipts?.length);
 export function locationLanding(c: Country, p?: Place): Landing {
   const where = p ? p.name : c.name;
   const inWhere = p ? p.name : c.short.replace(/^the /, "the ");
-  const industries = p ? p.industries : Array.from(new Set(c.places.flatMap((x) => x.industries))).slice(0, 6);
+  // Only link industries with an indexable page (sister-site teasers carry noindex).
+  const active = (s: string) => !INDUSTRIES.find((i) => i.slug === s)?.partner;
+  const industries = (p ? p.industries : Array.from(new Set(c.places.flatMap((x) => x.industries)))).filter(active).slice(0, 6);
   const shortName = p ? p.name : c.short;
   const receipts = p ? p.receipts : c.receipts;
   return {

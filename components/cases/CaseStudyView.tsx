@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useState, type ReactNode } from "react";
 import Reveal from "@/components/uf/Reveal";
 import Magnetic from "@/components/uf/Magnetic";
 import VslPlayer from "@/components/cases/VslPlayer";
@@ -10,7 +10,7 @@ import { playTick } from "@/components/audio/SoundToggle";
 import type { CaseStudy } from "@/lib/cases";
 import { CASE_STUDIES } from "@/lib/cases";
 
-export default function CaseStudyView({ study }: { study: CaseStudy }) {
+export default function CaseStudyView({ study, intro }: { study: CaseStudy; intro?: ReactNode }) {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [watched, setWatched] = useState(0);
   const showSticky = watched >= 12;
@@ -123,6 +123,8 @@ export default function CaseStudyView({ study }: { study: CaseStudy }) {
           </div>
         </div>
       </section>
+
+      {intro}
 
       {/* ─── 2. THE SITUATION (Dark Atmospheric Diagnostic Bento) ─── */}
       <section className="relative overflow-hidden border-t border-slate-200 bg-[#F4F7FC] py-20 md:py-28 text-[#070B1E]">

@@ -20,7 +20,7 @@ const baseMeta = pageMetadata({
   path: "/",
   title: "Done-For-You Sales Funnel Agency | Million Dollar Funnels",
   description:
-    "Done-for-you sales funnels, lead generation funnels, CRM automation and SMS and email follow-up for US service businesses. Funnel packages from $1,497.",
+    "Done-for-you sales funnels for high-ticket offers: VSL, application and lead generation funnels, CRM automation and SMS follow-up. Packages from $1,497.",
 });
 
 /** Also advertise the Markdown version of the homepage for AI agents. */
