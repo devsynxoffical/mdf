@@ -1,7 +1,7 @@
 # Daily SEO run: milliondollarfunnels.us
 
 Schedule: two runs a day, 10:00 and 22:00 Asia/Karachi, from 24 Dec 2026 (owner, 23 Dec: "after every 12 hours").
-Status: waiting for the owner to approve the schedule (auto mode blocked creating it on 23 Dec).
+Status: scheduled on 23 Dec 2026 (owner approved), one scheduled task firing at 10:00 and 22:00 Asia/Karachi into the SEO chat.
 
 ## Two runs a day
 - Morning (10:00): the full prompt below.
