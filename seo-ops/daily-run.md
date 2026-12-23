@@ -1,7 +1,16 @@
 # Daily SEO run: milliondollarfunnels.us
 
-Schedule: every day at 10:00 Asia/Karachi, from 24 Dec 2026. One daily run only.
+Schedule: two runs a day, 10:00 and 22:00 Asia/Karachi, from 24 Dec 2026 (owner, 23 Dec: "after every 12 hours").
 Status: waiting for the owner to approve the schedule (auto mode blocked creating it on 23 Dec).
+
+## Two runs a day
+- Morning (10:00): the full prompt below.
+- Evening (22:00): first write a short plan (seo-ops/daily/YYYY-MM-DD-evening-prompt.md) from what the morning run
+  left open, seo-ops/plan.md and fresh data, then carry it out with the same build, live checks and report.
+- How much: as much good work as fits in each run, quality before volume. Every daily or 7-day limit (URL clean-ups,
+  pages improved, Indexing API URLs, the 7-day page rule) counts for both runs together. If nothing useful is left,
+  say so and stop.
+- Log each run separately in seo-ops/log.md and seo-ops/daily.
 
 ## Prompt
 
