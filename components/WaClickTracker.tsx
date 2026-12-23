@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { track } from "@/lib/track";
+import { SITE } from "@/lib/site";
 
 /**
  * Counts every click on a WhatsApp link (any wa.me URL) on every page.
@@ -10,6 +11,32 @@ import { track } from "@/lib/track";
  */
 export default function WaClickTracker() {
   useEffect(() => {
+    // Visitors whose device is set to India time get the India number on every button.
+    let india = false;
+    try {
+      india = /^Asia\/(Kolkata|Calcutta)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone || "");
+    } catch {
+      /* keep the US number */
+    }
+    const us = SITE.phone.replace("+", "");
+    const inNum = SITE.phoneIndia.replace("+", "");
+    const swap = () => {
+      document.querySelectorAll<HTMLAnchorElement>(`a[href*="wa.me/${us}"], a[href^="tel:${SITE.phone}"]`).forEach((a) => {
+        if (a.closest("[data-keep-number]")) return;
+        a.href = a.href.replace(`wa.me/${us}`, `wa.me/${inNum}`).replace(`tel:${SITE.phone}`, `tel:${SITE.phoneIndia}`);
+        const l = a.getAttribute("aria-label");
+        if (l) {
+          a.setAttribute("aria-label", l.replace(SITE.phoneDisplay, SITE.phoneIndiaDisplay));
+          a.title = a.getAttribute("aria-label") || a.title;
+        }
+      });
+    };
+    let mo: MutationObserver | null = null;
+    if (india) {
+      swap();
+      mo = new MutationObserver(swap);
+      mo.observe(document.body, { childList: true, subtree: true });
+    }
     const onClick = (e: MouseEvent) => {
       const t = e.target as Element | null;
       const a = t?.closest?.('a[href*="wa.me/"]') as HTMLAnchorElement | null;
@@ -32,6 +59,7 @@ export default function WaClickTracker() {
     // Middle-click / "open in new tab" with the mouse wheel
     document.addEventListener("auxclick", onClick, true);
     return () => {
+      mo?.disconnect();
       document.removeEventListener("click", onClick, true);
       document.removeEventListener("auxclick", onClick, true);
     };
