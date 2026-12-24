@@ -1,3 +1,4 @@
+import { whatsappHref } from "@/components/WhatsAppButton";
 import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/components/seo/JsonLd";
@@ -32,14 +33,14 @@ const WAYS = [
     label: "US phone and WhatsApp",
     value: SITE.phoneDisplay,
     note: "Message us on WhatsApp or call the same number.",
-    href: SITE.whatsapp,
+    href: whatsappHref("contact"),
     cta: "Open WhatsApp",
   },
   {
     label: "India phone and WhatsApp",
     value: SITE.phoneIndiaDisplay,
     note: "Message us on WhatsApp or call the same number.",
-    href: SITE.whatsappIndia,
+    href: whatsappHref("contact", SITE.whatsappIndia),
     cta: "Open WhatsApp",
   },
 ];

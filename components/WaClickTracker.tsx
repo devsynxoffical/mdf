@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { track } from "@/lib/track";
 import { SITE } from "@/lib/site";
+import { whatsappText } from "@/components/WhatsAppButton";
 
 /**
  * Counts every click on a WhatsApp link (any wa.me URL) on every page.
@@ -41,6 +42,17 @@ export default function WaClickTracker() {
       const t = e.target as Element | null;
       const a = t?.closest?.('a[href*="wa.me/"]') as HTMLAnchorElement | null;
       if (!a) return;
+      // Floating button and any bare wa.me link: greet with the page the visitor is on.
+      try {
+        const u = new URL(a.href);
+        if (a.getAttribute("data-wa") === "floating" || !u.searchParams.get("text")) {
+          const name = (document.title.split("|")[0] || "").trim();
+          const ctx = window.location.pathname === "/" || !name ? undefined : name;
+          a.href = `${u.origin}${u.pathname}?text=${encodeURIComponent(whatsappText(ctx))}`;
+        }
+      } catch {
+        /* keep the link as it is */
+      }
       const placement = a.getAttribute("data-wa") || a.getAttribute("data-contact") || "link";
       const page = window.location.pathname;
       const body = JSON.stringify({ page, placement, ref: document.referrer || "" });

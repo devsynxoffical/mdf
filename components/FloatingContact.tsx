@@ -2,13 +2,13 @@
 
 import { track } from "@/lib/track";
 import { SITE } from "@/lib/site";
-import { WhatsAppIcon } from "@/components/WhatsAppButton";
+import { WhatsAppIcon, whatsappHref } from "@/components/WhatsAppButton";
 
 const ITEMS = [
   {
     key: "whatsapp",
     label: "Chat on WhatsApp",
-    href: SITE.whatsapp,
+    href: whatsappHref(),
     external: true,
     icon: null,
   },

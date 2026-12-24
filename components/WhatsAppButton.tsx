@@ -10,12 +10,15 @@ export function WhatsAppIcon({ size = 20 }: { size?: number }) {
   );
 }
 
-/** wa.me link with a prefilled message naming the page the visitor came from. */
-export function whatsappHref(context?: string) {
-  const text = context
-    ? `Hi Million Dollar Funnel team, I found you on your ${context} page and want to talk about getting more leads.`
-    : "Hi Million Dollar Funnel team, I want to talk about getting more leads.";
-  return `${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
+/** Prefilled WhatsApp greeting: names the company, the website and, when known, the page. */
+export function whatsappText(context?: string) {
+  const page = context ? ` (page: ${context})` : "";
+  return `Hello Million Dollar Funnel team! I found you on your website milliondollarfunnels.us${page}. I'd like to talk about getting more leads for my business.`;
+}
+
+/** wa.me link with the prefilled greeting. Uses the US number unless another wa.me base is given. */
+export function whatsappHref(context?: string, base: string = SITE.whatsapp) {
+  return `${base}?text=${encodeURIComponent(whatsappText(context))}`;
 }
 
 /**
