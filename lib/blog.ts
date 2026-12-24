@@ -263,7 +263,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "A2P registration in GoHighLevel and other CRMs" },
       {
         type: "p",
-        text: "If you text through a CRM such as GoHighLevel, registration is done inside that platform's phone settings, which pass your details to the carrier registry. The same requirements apply: matching business details, a compliant website and opt-in form, a privacy policy with SMS language, and sample messages with your name and opt-out instructions. Build the opt-in form and privacy policy before you submit, so the reviewer can see them. Our [GoHighLevel team](/services/gohighlevel-agency) handles this as part of every install that uses SMS.",
+        text: "If you text through a CRM such as [GoHighLevel](/blog/what-is-gohighlevel), registration is done inside that platform's phone settings, which pass your details to the carrier registry. The same requirements apply: matching business details, a compliant website and opt-in form, a privacy policy with SMS language, and sample messages with your name and opt-out instructions. Build the opt-in form and privacy policy before you submit, so the reviewer can see them. Our [GoHighLevel team](/services/gohighlevel-agency) handles this as part of every install that uses SMS.",
       },
     ],
     faq: [
@@ -344,7 +344,7 @@ const BASE_POSTS: BlogPost[] = [
         type: "ol",
         items: [
           "Measure it: record the time of each enquiry and the time of first contact in your CRM.",
-          "Send every lead source into one CRM so nothing waits in an inbox.",
+          "Send every lead source into one CRM so nothing waits in an inbox. See [what GoHighLevel is](/blog/what-is-gohighlevel) for one CRM that does this.",
           "Trigger an instant SMS that starts a real conversation, not just an acknowledgement. Our [SMS marketing for small business](/sms-marketing) page covers registration, templates and costs.",
           "Use missed-call text back so a call you could not answer becomes a text conversation within seconds.",
           "Alert the right person immediately and set a target response time.",
@@ -562,7 +562,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "What is the best funnel builder?" },
       {
         type: "p",
-        text: "There is no single best funnel builder. GoHighLevel suits businesses that want funnels, CRM, SMS and booking in one account; ClickFunnels is built around sales funnels and checkouts; Systeme.io is a lower-cost all-in-one. Pick the one your team can maintain, then decide whether you build in it yourself or hire someone. Our [sales funnel agency](/sales-funnel-agency) page shows published prices if you want it built for you.",
+        text: "There is no single best funnel builder. [GoHighLevel](/blog/what-is-gohighlevel) suits businesses that want funnels, CRM, SMS and booking in one account; ClickFunnels is built around sales funnels and checkouts; Systeme.io is a lower-cost all-in-one. For checkout-only tools, see [SamCart vs ThriveCart](/blog/samcart-vs-thrivecart). Pick the one your team can maintain, then decide whether you build in it yourself or hire someone. Our [sales funnel agency](/sales-funnel-agency) page shows published prices if you want it built for you.",
       },
       { type: "h2", text: "When DIY funnel builder software is the right choice" },
       {
@@ -1108,6 +1108,7 @@ const BASE_POSTS: BlogPost[] = [
         items: [
           "Funnel builder or CRM software, such as GoHighLevel or ClickFunnels, paid monthly to the provider. See [ClickFunnels pricing](/blog/clickfunnels-pricing) for current plan costs.",
           "Ad spend, paid to Meta or Google.",
+          "Checkout software if you sell online. See [SamCart vs ThriveCart](/blog/samcart-vs-thrivecart) for two options and their prices.",
           "Text messaging fees and [A2P 10DLC registration](/blog/a2p-10dlc-registration) if you text leads in the US.",
           "Your team's time to answer leads and run sales calls.",
         ],
@@ -1970,7 +1971,7 @@ const BASE_POSTS: BlogPost[] = [
         items: [
           "An ad promotes one small, specific result at a low price.",
           "A short sales page explains the offer.",
-          "Checkout adds an order bump, a small extra at a low price.",
+          "Checkout adds an order bump, a small extra at a low price. See [SamCart vs ThriveCart](/blog/samcart-vs-thrivecart) for two checkout tools.",
           "An upsell offers the next step right after purchase.",
           "Follow-up moves buyers toward your main offer or a call.",
         ],

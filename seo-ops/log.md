@@ -4,6 +4,9 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-24 | /blog/what-is-gohighlevel | Title "What Is GoHighLevel (GHL)? What It Does and Costs"; new 52-word section "What does GHL mean?"; FAQ "What does GHL stand for?" | content |
+| 2026-12-24 | /blog/samcart-vs-thrivecart | Title "SamCart vs ThriveCart: Which Is Cheaper and Which Fits?"; new 58-word section "Which is cheaper, SamCart or ThriveCart?"; FAQ "Which is better?" | content |
+| 2026-12-24 | /blog/funnel-builder-vs-agency, /blog/a2p-10dlc-registration, /blog/speed-to-lead, /blog/what-is-a-tripwire-offer, /blog/how-much-does-a-sales-funnel-cost | Links to the two guides above | internal link |
 | 2026-12-23 (evening) | /blog/clickfunnels-pricing | Title now "ClickFunnels Pricing: How Much It Costs per Month"; new 52-word answer section "How much does ClickFunnels cost per month?" at the top | content |
 | 2026-12-23 (evening) | /blog/how-much-does-a-sales-funnel-cost, /blog/funnel-builder-vs-agency, /blog/sales-funnel-examples | Links to /blog/clickfunnels-pricing | internal link |
 | 2026-12-23 | / | Meta description aimed at high-ticket funnels; 2 new FAQs with schema ("What is a done-for-you sales funnel?", "What is a high-ticket funnel?") | content |
