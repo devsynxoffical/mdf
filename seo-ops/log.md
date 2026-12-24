@@ -4,6 +4,11 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-24 (extra, owner request) | /blog/sales-funnel-examples | Title adds "Ideas"; new section "Sales funnel ideas you can copy" (answer + 5 ideas from the guide's own results); FAQ | content |
+| 2026-12-24 (extra) | /blog/thank-you-page | Title "Thank You Page Examples and What to Include"; 56-word examples answer; FAQ | content |
+| 2026-12-24 (extra) | /blog/cost-per-lead-by-industry | 53-word answer "How much does a lead cost in each industry?"; FAQ | content |
+| 2026-12-24 (extra) | /blog/how-to-get-home-improvement-leads | Section "Should you buy home improvement leads?"; FAQ | content |
+| 2026-12-24 (extra) | /blog/funnel-builder-vs-agency, /blog/how-much-does-a-sales-funnel-cost, /blog/sales-funnel-examples, /blog/hvac-marketing-ideas | Links to thank-you-page and home improvement leads guides | internal link |
 | 2026-12-24 | /blog/what-is-gohighlevel | Title "What Is GoHighLevel (GHL)? What It Does and Costs"; new 52-word section "What does GHL mean?"; FAQ "What does GHL stand for?" | content |
 | 2026-12-24 | /blog/samcart-vs-thrivecart | Title "SamCart vs ThriveCart: Which Is Cheaper and Which Fits?"; new 58-word section "Which is cheaper, SamCart or ThriveCart?"; FAQ "Which is better?" | content |
 | 2026-12-24 | /blog/funnel-builder-vs-agency, /blog/a2p-10dlc-registration, /blog/speed-to-lead, /blog/what-is-a-tripwire-offer, /blog/how-much-does-a-sales-funnel-cost | Links to the two guides above | internal link |

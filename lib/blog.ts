@@ -522,7 +522,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "What a funnel builder is" },
       {
         type: "p",
-        text: "A funnel builder is a platform for building the pages and steps of a sales funnel without coding: landing pages, opt-in forms, order forms and checkouts, upsells, thank-you pages and, in most platforms, the email and SMS follow-up that runs after someone signs up. Popular options include GoHighLevel, ClickFunnels ([ClickFunnels pricing](/blog/clickfunnels-pricing)) and Systeme.io; website builders such as Kajabi or Leadpages cover parts of the same job.",
+        text: "A funnel builder is a platform for building the pages and steps of a sales funnel without coding: landing pages, opt-in forms, order forms and checkouts, upsells, [thank-you pages](/blog/thank-you-page) and, in most platforms, the email and SMS follow-up that runs after someone signs up. Popular options include GoHighLevel, ClickFunnels ([ClickFunnels pricing](/blog/clickfunnels-pricing)) and Systeme.io; website builders such as Kajabi or Leadpages cover parts of the same job.",
       },
       {
         type: "p",
@@ -850,7 +850,7 @@ const BASE_POSTS: BlogPost[] = [
   {
     slug: "sales-funnel-examples",
     title: "Sales Funnel Examples: 8 Funnels and What They Achieved",
-    metaTitle: "Sales Funnel Examples: 8 Real Funnels and Results",
+    metaTitle: "Sales Funnel Examples: 8 Real Funnels, Ideas and Results",
     metaDescription:
       "Eight sales funnel examples from real client accounts: low ticket, VSL, lead generation, webinar, prepaid consult and quote funnels, with results.",
     primaryKeyword: "sales funnel examples",
@@ -902,7 +902,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "6. Quote funnel: 211 leads in 7 days" },
       {
         type: "p",
-        text: "Home-service buyers want a price, so the funnel asks for the job details and photos, then texts back to book the estimate. A Florida home-services company got 211 website leads in one week at $11.27 each, and a pressure washing company got 167 leads in a month at $13.37. See [home improvement lead generation](/lead-generation/home-improvement) and [pressure washing leads](/lead-generation/pressure-washing).",
+        text: "Home-service buyers want a price, so the funnel asks for the job details and photos, then texts back to book the estimate. A Florida home-services company got 211 website leads in one week at $11.27 each ([how to get home improvement leads](/blog/how-to-get-home-improvement-leads)), and a pressure washing company got 167 leads in a month at $13.37. See [home improvement lead generation](/lead-generation/home-improvement) and [pressure washing leads](/lead-generation/pressure-washing).",
       },
       { type: "h2", text: "7. Long-form education funnel" },
       {
@@ -913,6 +913,21 @@ const BASE_POSTS: BlogPost[] = [
       {
         type: "p",
         text: "For ROWAN Executive Protection, the funnel leads with credibility and proof, then a short application and a private consult booking. Pricing is discussed in the consult, after the proof, because high-value buyers want a conversation first. It is also on our [funnels page](/funnels).",
+      },
+      { type: "h2", text: "Sales funnel ideas you can copy" },
+      {
+        type: "p",
+        text: "The best sales funnel ideas start from how you sell. Sell a low-priced product online with a low ticket funnel. Sell a high-ticket offer with a VSL and a booked call. Sell a local service with a quote form and a text within minutes. Each idea below is taken from a funnel in this guide.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Low ticket offer: sales page, checkout with an order bump, one upsell. Our example made 13,630 sales.",
+          "High-ticket offer: video sales letter, short application, booked call. Our example brought in $1.52M for one offer.",
+          "Local service: ad, quote form with job details and photos, instant text. Our example got 211 leads in 7 days at $11.27.",
+          "Education or coaching: webinar registration page with reminders. Our example reached a 27.01% opt-in rate.",
+          "Clinic: pay-and-book consult page with reminders. Our example booked 44 prepaid consults in six days.",
+        ],
       },
       { type: "h2", text: "What the best sales funnel examples have in common" },
       {
@@ -931,6 +946,10 @@ const BASE_POSTS: BlogPost[] = [
       },
     ],
     faq: [
+      {
+        q: "What are good sales funnel ideas?",
+        a: "Match the funnel to how you sell: a low ticket funnel for a cheap product, a VSL and booked call for a high-ticket offer, a quote form with fast text follow-up for a local service, and a webinar for education. Each idea in this guide comes with a real client result.",
+      },
       {
         q: "What is an example of a sales funnel?",
         a: "A low ticket funnel is a common example: an ad leads to a short sales page, then a checkout with an order bump, an upsell and automated email follow-up. One we built sold 13,630 times.",
@@ -1087,7 +1106,7 @@ const BASE_POSTS: BlogPost[] = [
         type: "ul",
         items: [
           "Design Only: market research and offer positioning, funnel strategy and structure, conversion design, custom graphics and mobile layouts.",
-          "Design + Copy Build: everything above, plus the sales page and long-form copy, checkout and order bump copy, upsell and VSL copy, booking page and a thank-you page with a show-up script.",
+          "Design + Copy Build: everything above, plus the sales page and long-form copy, checkout and order bump copy, upsell and VSL copy, booking page and a [thank-you page](/blog/thank-you-page) with a show-up script.",
           "Full AC Funnel Suite: everything above, plus full tech setup and integrations, membership area setup, follow-up email sequences and 30 days of post-launch support.",
         ],
       },
@@ -1180,7 +1199,7 @@ const BASE_POSTS: BlogPost[] = [
           "Share before and after videos from real installs.",
           "Turn on missed call text back so no emergency call is lost.",
           "Answer every web lead within minutes with an automatic text.",
-          "Track cost per booked estimate and per installed system, not just cost per lead.",
+          "Track cost per booked estimate and per installed system, not just cost per lead. Our guide on [home improvement leads](/blog/how-to-get-home-improvement-leads) shows the same approach for remodelers.",
         ],
       },
       { type: "h2", text: "1 and 2. Seasonal and replacement offers" },
@@ -1293,6 +1312,11 @@ const BASE_POSTS: BlogPost[] = [
     summary:
       "Across 15 Meta Ads campaigns in our client accounts, cost per lead ranged from $4.34 for paid webinar registrations to $26.93 for personal injury leads, with a median around $13.50. Webinars and mortgage were cheapest; legal leads were the most expensive. These are real receipts, not industry averages.",
     blocks: [
+      { type: "h2", text: "How much does a lead cost in each industry?" },
+      {
+        type: "p",
+        text: "In the 15 Meta Ads campaigns in our client accounts, cost per lead ran from $4.34 to $26.93. Webinars cost $4.34 to $5.27, mortgage $8.06 to $15.26, home services $11.27 to $13.37, solar $14.71 and finance $14.67 to $18.92. Personal injury leads cost the most. These are our own campaigns, not industry-wide averages.",
+      },
       { type: "h2", text: "Cost per lead by industry: the table" },
       {
         type: "p",
@@ -1355,6 +1379,10 @@ const BASE_POSTS: BlogPost[] = [
       {
         q: "What is a good cost per lead on Facebook ads?",
         a: "It depends on the industry. In our client accounts, cost per lead ranged from $4.34 for webinar registrations to $26.93 for personal injury leads, with a median around $13.50.",
+      },
+      {
+        q: "What is the average cost per lead by industry?",
+        a: "In our 15 published Meta Ads campaigns: webinars $4.34 to $5.27, mortgage $8.06 to $15.26, home services $11.27 to $13.37, solar $14.71, finance $14.67 to $18.92 and personal injury $18.69 to $26.93. They are our campaigns, not averages for every business in each industry.",
       },
       {
         q: "Which industry has the cheapest leads?",
@@ -1488,6 +1516,11 @@ const BASE_POSTS: BlogPost[] = [
           "Track cost per booked estimate and per signed job, not only cost per lead.",
         ],
       },
+      { type: "h2", text: "Should you buy home improvement leads?" },
+      {
+        type: "p",
+        text: "Buying home improvement leads works for filling gaps quickly, but shared leads are often sold to several contractors, so you race them to the homeowner. Your own lead system costs what your ads cost, keeps the data in your accounts and gives every lead only to you. Our Florida receipt came to $11.27 per lead.",
+      },
       { type: "h2", text: "Shared leads vs your own lead system" },
       {
         type: "table",
@@ -1525,6 +1558,10 @@ const BASE_POSTS: BlogPost[] = [
       {
         q: "How do I get home improvement leads?",
         a: "Run project-specific ads in your own ad account, send them to a short quote form that asks for the job type and photos, and text every lead within minutes with a link to book the estimate.",
+      },
+      {
+        q: "Should I buy home improvement leads?",
+        a: "Buy shared leads only to fill short gaps. They are often sold to several contractors at once. For steady estimates, run your own ads to a quote form so each lead goes only to you; in our Florida receipt that cost $11.27 per lead.",
       },
       {
         q: "How much do home improvement leads cost?",
@@ -2242,7 +2279,7 @@ const BASE_POSTS: BlogPost[] = [
   {
     slug: "thank-you-page",
     title: "Thank You Page: What to Put on It So Leads Take the Next Step",
-    metaTitle: "Thank You Page: What to Include and Examples",
+    metaTitle: "Thank You Page Examples and What to Include",
     metaDescription:
       "What a thank you page is, what to include after a form or purchase, and how to use it to book calls, cut no-shows and start follow-up.",
     primaryKeyword: "thank you page",
@@ -2268,6 +2305,10 @@ const BASE_POSTS: BlogPost[] = [
         ],
       },
       { type: "h2", text: "Thank you page examples by funnel type" },
+      {
+        type: "p",
+        text: "A good thank you page example does three things: it confirms what just happened, says what comes next and when, and gives one next step. After a lead form, that step is a booking link. After a booked call, it is a calendar button. After a purchase, it is access details or an upsell.",
+      },
       {
         type: "table",
         columns: ["Funnel", "What the thank you page should do"],
@@ -2310,6 +2351,7 @@ const BASE_POSTS: BlogPost[] = [
       },
     ],
     faq: [
+      { q: "What is a good thank you page example?", a: "A lead form thank you page that confirms the request, says when you will call and shows a booking link. Another is a booked call page that confirms the time, has an add to calendar button and a short video that prepares the visitor for the call." },
       { q: "What is a thank you page?", a: "A thank you page is the page people see right after they submit a form, book a call or make a purchase. It confirms what happened, tells them what comes next and gives them one clear next step, so their attention turns into action instead of a closed tab." },
       { q: "What should a thank you page say?", a: "Confirm what they signed up for, explain what happens next and when, and give one next step, such as booking a call or watching a short video. Add contact details in case they have a question, and keep the page short and focused." },
       { q: "Why is the thank you page important?", a: "It is the moment a new lead is most engaged. A good thank you page sets expectations, can book the call right away, and prepares people so more of them show up. It is also the page your ad platform uses to count conversions." },
