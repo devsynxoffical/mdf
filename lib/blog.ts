@@ -401,11 +401,11 @@ const BASE_POSTS: BlogPost[] = [
   },
   {
     slug: "sales-funnel-stages",
-    title: "Marketing Funnel Stages: Top of Funnel, Middle and Bottom Explained",
-    metaTitle: "Marketing Funnel Stages: Top, Middle and Bottom of Funnel",
+    title: "Sales Funnel Stages: Top of Funnel, Middle and Bottom Explained",
+    metaTitle: "Sales Funnel Stages: Top, Middle and Bottom of the Funnel",
     metaDescription:
-      "The stages of a marketing funnel (awareness, consideration, decision, retention) and how top of funnel and bottom of funnel content and metrics differ.",
-    primaryKeyword: "marketing funnel",
+      "The 4 sales funnel stages (awareness, consideration, decision, retention), what each stage does and how top of funnel and bottom of funnel metrics differ.",
+    primaryKeyword: "sales funnel stages",
     published: "2026-11-18",
     updated: "2026-12-11",
     readMinutes: 8,
@@ -634,7 +634,7 @@ const BASE_POSTS: BlogPost[] = [
   {
     slug: "what-is-a-lead-generation-funnel",
     title: "What Is a Lead Generation Funnel? Stages, Examples and Costs",
-    metaTitle: "Lead Generation Funnel: What It Is, Stages and Examples",
+    metaTitle: "Lead Generation Funnel (Lead Funnel): Stages and Examples",
     metaDescription:
       "A lead generation funnel turns ad clicks into booked appointments: offer, ads, a qualifying page, instant follow-up and CRM. Stages and real costs.",
     primaryKeyword: "what is a lead generation funnel",
@@ -648,6 +648,10 @@ const BASE_POSTS: BlogPost[] = [
       {
         type: "p",
         text: "A lead is someone who has shown interest and shared contact details. A lead generation funnel is the system that produces those leads in a predictable way and moves them to a conversation with your team. Service businesses use it when the sale happens on a call, at an estimate or in a consultation rather than at an online checkout.",
+      },
+      {
+        type: "p",
+        text: "A lead funnel, lead gen funnel and lead generation sales funnel all mean the same thing: the front half of a sales funnel that ends with a lead or booked call instead of a purchase. The sale itself then happens on the phone, at an estimate or in a consultation, and the CRM shows which ad brought each lead.",
       },
       { type: "h2", text: "The five stages of a lead generation funnel" },
       {
@@ -716,6 +720,10 @@ const BASE_POSTS: BlogPost[] = [
       },
     ],
     faq: [
+      {
+        q: "What is a lead funnel?",
+        a: "A lead funnel is another name for a lead generation funnel: an ad, a page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM. It ends with a lead or booked call, not a purchase.",
+      },
       {
         q: "What is the difference between a lead generation funnel and a landing page?",
         a: "A landing page is one step. A lead generation funnel is the whole path: the offer and ads before the page, and the follow-up, booking and tracking after it.",
@@ -1077,7 +1085,7 @@ const BASE_POSTS: BlogPost[] = [
   {
     slug: "how-much-does-a-sales-funnel-cost",
     title: "How Much Does a Sales Funnel Cost? Prices and What You Get",
-    metaTitle: "How Much Does a Sales Funnel Cost? Real Price Ranges",
+    metaTitle: "How Much Does a Funnel Cost? $1,497 to $4,997 With Prices",
     metaDescription:
       "What a sales funnel costs to build: published package prices from $1,497 to $4,997, what each includes, what changes the price and the costs to plan.",
     primaryKeyword: "how much does a sales funnel cost",
@@ -1146,6 +1154,10 @@ const BASE_POSTS: BlogPost[] = [
       {
         q: "How much does a sales funnel cost?",
         a: "Our published packages are $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite. Ad spend and software are paid separately.",
+      },
+      {
+        q: "How much does a funnel cost per month?",
+        a: "The build is a one-time price. Every month you pay for funnel or CRM software such as GoHighLevel or ClickFunnels, your ad spend to Meta or Google, and text messaging fees if you text leads. Those are paid to the platforms directly, not to us.",
       },
       {
         q: "How much does it cost to build a sales funnel yourself?",

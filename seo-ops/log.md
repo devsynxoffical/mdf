@@ -4,6 +4,9 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-25 | /blog/what-is-a-lead-generation-funnel | Title adds "Lead Funnel" (104 views at 49.6), paragraph on lead funnel meaning, FAQ "What is a lead funnel?" | content |
+| 2026-12-25 | /blog/how-much-does-a-sales-funnel-cost | Title "How Much Does a Funnel Cost? $1,497 to $4,997 With Prices" (49 views at 27.2), FAQ on monthly costs | content |
+| 2026-12-25 | /blog/sales-funnel-stages | Main keyword "sales funnel stages" (30 views at 76.9): title, H1, description | content |
 | 2026-12-25 | /services/done-for-you-sales-funnels | Dropped 40.6 to 59.3: title with published price, H1 on done-for-you, direct answer and FAQ "What is a done-for-you sales funnel?" | content |
 | 2026-12-25 | /services/missed-call-text-back | Dropped 7.1 to 61.2: section "Missed call text back software or a done-for-you service?", FAQ on software vs service | content |
 | 2026-12-25 | /services/sales-funnels-for-coaches | H1 for online coaches, direct answer "What is the best sales funnel for online coaches?" | content |
