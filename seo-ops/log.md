@@ -4,6 +4,11 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-25 | /services/done-for-you-sales-funnels | Dropped 40.6 to 59.3: title with published price, H1 on done-for-you, direct answer and FAQ "What is a done-for-you sales funnel?" | content |
+| 2026-12-25 | /services/missed-call-text-back | Dropped 7.1 to 61.2: section "Missed call text back software or a done-for-you service?", FAQ on software vs service | content |
+| 2026-12-25 | /services/sales-funnels-for-coaches | H1 for online coaches, direct answer "What is the best sales funnel for online coaches?" | content |
+| 2026-12-25 | /services/webinar-funnels | Section "The steps of a webinar sales funnel", FAQ "What is an automated webinar funnel?" | content |
+| 2026-12-25 | /services/low-ticket-funnels | FAQ "Is a low ticket funnel the same as a tripwire funnel?" | content |
 | 2026-12-25 | /lead-generation/construction | Search intent: H1 now "Sales Funnel for Construction Companies and Home Builders...", new section "Sales and marketing for home builders", FAQ "What is a home builder sales funnel?" | content |
 | 2026-12-24 (extra, owner request) | /blog/sales-funnel-examples | Title adds "Ideas"; new section "Sales funnel ideas you can copy" (answer + 5 ideas from the guide's own results); FAQ | content |
 | 2026-12-24 (extra) | /blog/thank-you-page | Title "Thank You Page Examples and What to Include"; 56-word examples answer; FAQ | content |

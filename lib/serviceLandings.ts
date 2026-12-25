@@ -179,16 +179,16 @@ export const SERVICE_LANDINGS: Landing[] = [
     slug: "done-for-you-sales-funnels",
     name: "Done-For-You Sales Funnels",
     keyword: "done for you sales funnel",
-    metaTitle: "Done-For-You Sales Funnels Built and Launched For You",
+    metaTitle: "Done-For-You Sales Funnels From $1,497, Built and Launched",
     metaDescription:
       "Done-for-you sales funnels built, launched and optimized for you: VSL, webinar, application and lead funnels from $1,497. One funnel sold 13,630 times.",
     eyebrow: "Done-for-you sales funnels",
-    h1: "Done-For-You Sales Funnels From a Funnel Builder Team That Sells",
+    h1: "Done-For-You Sales Funnels, Written, Built and Launched For You",
     intro:
       "Done-for-you sales funnels, built by a funnel builder team: we write, design and build the funnel, connect checkout or booking, wire it to your CRM and follow-up, and launch it with tracking, so you are not stuck stitching tools together.",
     introMore: {
-      q: "What is a funnel builder?",
-      a: "A funnel builder is either software for building sales funnels, or a person or team that designs and builds them for you. We are the second kind: we plan, write, build and optimize your funnel from first click to sale.",
+      q: "What is a done-for-you sales funnel?",
+      a: "A done-for-you sales funnel is one an agency plans, writes, designs, connects and launches for you, instead of you building it in software yourself. Ours include the pages, checkout or booking, CRM, email and SMS follow-up and tracking. Packages are published at $1,497, $2,497 and $4,997.",
     },
     stats: [
       { value: "1,515", label: "Webinar opt-ins · 1 page" },
@@ -278,6 +278,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       },
     ],
     faq: [
+      { q: "What is a done-for-you sales funnel?", a: "A sales funnel that an agency plans, writes, builds, connects and launches for you. Ours cover pages, checkout or booking, CRM, email and SMS follow-up and tracking, from $1,497." },
       { q: "What is a funnel builder?", a: "A funnel builder is software, or a specialist, that creates the steps a visitor takes from first click to purchase or booked call: landing page, offer, follow-up and checkout or calendar." },
       { q: "What does a done-for-you sales funnel include?", a: "Strategy, copy, page design, VSL or application pages, booking or checkout, email and SMS follow-up, tracking and ongoing testing." },
       { q: "How long does it take to build a sales funnel?", a: "A focused funnel can launch in about two to four weeks, depending on the offer, the number of pages and the automation needed." },
@@ -364,12 +365,21 @@ export const SERVICE_LANDINGS: Landing[] = [
         ],
         after: ["We set this up as a done-for-you service, usually in [GoHighLevel](/services/gohighlevel-agency), with your number, your wording and your calendar. [Book a call](/book) to get it running."],
       },
+      {
+        eyebrow: "Software or service",
+        title: "Missed call text back software or a done-for-you service?",
+        body: [
+          "Missed call text back software sends the text; a missed call text back service also sets it up and makes it book jobs. With software alone you register the number, write the messages, connect the calendar and route replies yourself. With a service, that work is done for you and every recovered caller is tracked in your CRM.",
+          "Software suits a business with someone who likes setting up tools. A service suits owners who are on jobs all day and want it working this week.",
+        ],
+      },
     ],
     faq: [
       { q: "What is missed call text back?", a: "It is an automation that sends a text message to anyone whose call you miss, so you can continue the conversation by text instead of losing the lead." },
       { q: "How does missed call text back work?", a: "Your phone system detects an unanswered call and sends a preset text within seconds. Replies go to your team inbox or an AI assistant." },
       { q: "Is missed call text back legal?", a: "Replying to someone who just called you is generally treated as a response to their inquiry. Keep messages relevant, identify your business and offer a way to opt out." },
       { q: "Can I set up missed call text back in GoHighLevel?", a: "Yes. GoHighLevel has a built-in missed call text back workflow, and we can set it up and connect it to your follow-up and booking." },
+      { q: "Should I buy missed call text back software or a service?", a: "Software is enough if someone on your team can register the number, write the texts and connect the calendar. A done-for-you service sets all of that up and tracks every recovered caller, so it suits owners who are busy on jobs." },
       { q: "What is the best missed call text back software?", a: "GoHighLevel, CRM phone systems and many VoIP tools offer it. The best option is the one that connects to your CRM and booking calendar." },
       { q: "How much does missed call text back cost?", a: "It is often included in CRM or phone system plans, with small per-message fees. Setup and automation are the main investment." },
     ],
@@ -462,9 +472,13 @@ export const SERVICE_LANDINGS: Landing[] = [
     metaDescription:
       "Sales funnels for coaches and consultants: webinar, VSL, low-ticket and application funnels. Case study: 13,630 low-ticket sales and $847,307 in revenue.",
     eyebrow: "Sales funnels for coaches",
-    h1: "Sales Funnels for Coaches That Fill Your Calendar With Qualified Calls",
+    h1: "Sales Funnels for Coaches and Online Coaches That Fill Your Calendar",
     intro:
       "Webinar, VSL, low-ticket and application funnels for coaches and consultants, with ads, follow-up and booking built in, so you spend your time coaching instead of chasing leads.",
+    introMore: {
+      q: "What is the best sales funnel for online coaches?",
+      a: "It depends on the price of your program. Online coaches selling under a few hundred dollars do best with a low-ticket funnel. Programs sold on a call suit a webinar or VSL followed by an application and a booked call. Our coaching case used a low-ticket front end: 13,630 sales and $847,307 in revenue.",
+    },
     stats: [
       { value: "13,630", label: "Low-ticket sales · coaching case" },
       { value: "$847,307", label: "Revenue · coaching case" },
