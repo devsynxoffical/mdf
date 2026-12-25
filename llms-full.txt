@@ -93,7 +93,7 @@ A: It depends on how much already exists. Offer, funnel, follow-up and tracking 
 Q: Do I need to be technical?
 A: No. We build and connect everything, usually in GoHighLevel, and show your team how to work the pipeline.
 
-### Done-For-You Sales Funnels From a Funnel Builder Team That Sells
+### Done-For-You Sales Funnels, Written, Built and Launched For You
 https://milliondollarfunnels.us/services/done-for-you-sales-funnels
 
 Done-for-you sales funnels, built by a funnel builder team: we write, design and build the funnel, connect checkout or booking, wire it to your CRM and follow-up, and launch it with tracking, so you are not stuck stitching tools together.
@@ -114,6 +114,8 @@ How it works:
 Result: This funnel combined a clear offer, a short video, a simple order page and automated follow-up. It shows what happens when every step is built to move the buyer forward, not just to look good.
 
 FAQ:
+Q: What is a done-for-you sales funnel?
+A: A sales funnel that an agency plans, writes, builds, connects and launches for you. Ours cover pages, checkout or booking, CRM, email and SMS follow-up and tracking, from $1,497.
 Q: What is a funnel builder?
 A: A funnel builder is software, or a specialist, that creates the steps a visitor takes from first click to purchase or booked call: landing page, offer, follow-up and checkout or calendar.
 Q: What does a done-for-you sales funnel include?
@@ -158,6 +160,8 @@ Q: Is missed call text back legal?
 A: Replying to someone who just called you is generally treated as a response to their inquiry. Keep messages relevant, identify your business and offer a way to opt out.
 Q: Can I set up missed call text back in GoHighLevel?
 A: Yes. GoHighLevel has a built-in missed call text back workflow, and we can set it up and connect it to your follow-up and booking.
+Q: Should I buy missed call text back software or a service?
+A: Software is enough if someone on your team can register the number, write the texts and connect the calendar. A done-for-you service sets all of that up and tracks every recovered caller, so it suits owners who are busy on jobs.
 Q: What is the best missed call text back software?
 A: GoHighLevel, CRM phone systems and many VoIP tools offer it. The best option is the one that connects to your CRM and booking calendar.
 Q: How much does missed call text back cost?
@@ -195,7 +199,7 @@ A: Yes. Copy, design, build, integrations and tracking are all included.
 Q: How is this different from a sales funnel?
 A: A landing page is one step. A funnel connects several steps, such as landing page, application, booking and follow-up. We build both.
 
-### Sales Funnels for Coaches That Fill Your Calendar With Qualified Calls
+### Sales Funnels for Coaches and Online Coaches That Fill Your Calendar
 https://milliondollarfunnels.us/services/sales-funnels-for-coaches
 
 Webinar, VSL, low-ticket and application funnels for coaches and consultants, with ads, follow-up and booking built in, so you spend your time coaching instead of chasing leads.
@@ -466,6 +470,15 @@ What a webinar funnel is:
 A webinar funnel is a sequence built around a live, scheduled or on-demand presentation. Ads or emails send people to a registration page; a confirmation and reminder sequence gets them to show up; the webinar teaches and makes an offer; and a follow-up sequence with the replay converts the people who did not act live.
 Because the registration is a small ask, webinar funnels usually generate leads more cheaply than a direct call booking, but the real result depends on show-up rate and on what happens after the webinar.
 
+The steps of a webinar sales funnel:
+A webinar sales funnel has six steps, and each one has its own number to watch:
+- Ad or email: cost per registration
+- Registration page: opt-in rate
+- Confirmation and reminders by email and SMS: show-up rate
+- The webinar itself, live or automated: share of attendees who apply, book or buy
+- Replay page: sales or bookings from people who missed it
+- Follow-up and the sales call: closed deals and revenue per registrant
+
 What our webinar receipts show:
 These figures come from client ad accounts shown on our Work Proof page, where you can open every screenshot. See how they compare with other niches in our cost-per-lead benchmarks.
 - 800 paid registrants ($5 ticket) at $4.34 per registration
@@ -490,6 +503,8 @@ Coaches, consultants, course creators, agencies and B2B companies with an offer 
 FAQ:
 Q: How much does a webinar registration cost on Meta Ads?
 A: It depends on the offer, audience and market. On the webinar receipts we publish, cost per registration ranged from $4.34 to $5.27, with one campaign averaging about $4.50 across 21 ad sets.
+Q: What is an automated webinar funnel?
+A: A webinar funnel where a recorded presentation plays on a schedule or on demand, so people can register and watch any day. Ads, registration page, reminders, replay and follow-up run the same way as a live webinar, without you presenting each time.
 Q: Should my webinar be live or automated?
 A: Live webinars usually convert better and suit launches; automated or on-demand webinars scale more easily. Many clients run live first, then automate the version that converts.
 Q: How do you improve webinar show-up rates?
@@ -535,6 +550,8 @@ When cold traffic is too expensive to send straight to a sales call, when high-t
 FAQ:
 Q: What is a low-ticket offer?
 A: An inexpensive product, often a mini-course, template, challenge or workshop, sold to cold traffic to turn strangers into buyers before introducing a bigger offer.
+Q: Is a low ticket funnel the same as a tripwire funnel?
+A: Mostly, yes. Both sell an inexpensive first offer to cold traffic and then raise the order value with an order bump and upsells. People say tripwire when the goal is turning a lead into a buyer, and low ticket or self-liquidating when the goal is also paying back the ad spend.
 Q: What is a self-liquidating offer?
 A: A front-end offer, with its order bumps and upsells, priced so that its revenue covers the advertising cost of acquiring the buyer, letting you acquire customers for roughly free.
 Q: Do I need a low-ticket offer before high-ticket?
