@@ -1267,7 +1267,7 @@ export const INDUSTRIES: Industry[] = [
     metaDescription:
       "A sales funnel for construction companies, builders and contractors: project-specific ads, a quote funnel with photos and fast follow-up that books site visits.",
     eyebrow: "Construction marketing",
-    h1: "Construction Marketing and a Sales Funnel That Bring Qualified Project Leads",
+    h1: "Sales Funnel for Construction Companies and Home Builders That Brings Project Leads",
     intro:
       "Construction marketing for builders and contractors who want more of the right projects. We build a sales funnel for your construction company: ads for the work you do best, a quote funnel that asks the scope, budget and timeline, and follow-up that books a site visit while the owner is still choosing.",
     stats: [
@@ -1330,9 +1330,18 @@ export const INDUSTRIES: Industry[] = [
           ],
         },
       },
+      {
+        eyebrow: "Home builders",
+        title: "Sales and marketing for home builders",
+        body: [
+          "A home builder sales funnel works like the construction funnel above, with a longer decision. Ads show finished homes or floor plans to people in your build area. A form asks the lot status, budget range and move-in timeline. Buyers who fit get a call or a model home visit booked, and the rest get regular follow-up until they are ready.",
+          "Marketing materials for builders do the most work inside that funnel: photos of finished homes, plans with price ranges and reviews from past buyers. Put them on the page the ad sends people to, not only in a brochure.",
+        ],
+      },
     ],
     faq: [
       { q: "What is construction marketing?", a: "Construction marketing is how a builder or contractor attracts property owners with a real project and turns them into site visits and signed contracts. It usually combines project photos, local ads, a quote form that asks scope and budget, fast follow-up and reviews from past clients." },
+      { q: "What is a home builder sales funnel?", a: "It is the path from an ad to a signed build contract: an ad with finished homes or plans, a form that asks lot status, budget and timeline, a booked call or model home visit, and follow-up until the buyer is ready to sign." },
       { q: "How do construction companies get leads?", a: "Referrals, a strong Google Business Profile, local ads that show real finished projects and a quote form that asks scope, budget and timeline. Fast follow-up and online site-visit booking turn more of those leads into estimates and contracts." },
       { q: "How do you qualify construction leads?", a: "Ask the project type, budget range, timeline and location in the form before anyone visits the site. Leads that fit get a booking link right away; the rest get a helpful reply. This saves estimators from long trips to projects that will not go ahead." },
       { q: "Do Facebook ads work for contractors?", a: "They can, when the ads show real projects and send people to a short form with qualifying questions. We have not published a construction result yet; our closest contractor receipt shows 211 home-service leads at $11.27 each in 7 days." },

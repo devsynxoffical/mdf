@@ -4,6 +4,7 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-25 | /lead-generation/construction | Search intent: H1 now "Sales Funnel for Construction Companies and Home Builders...", new section "Sales and marketing for home builders", FAQ "What is a home builder sales funnel?" | content |
 | 2026-12-24 (extra, owner request) | /blog/sales-funnel-examples | Title adds "Ideas"; new section "Sales funnel ideas you can copy" (answer + 5 ideas from the guide's own results); FAQ | content |
 | 2026-12-24 (extra) | /blog/thank-you-page | Title "Thank You Page Examples and What to Include"; 56-word examples answer; FAQ | content |
 | 2026-12-24 (extra) | /blog/cost-per-lead-by-industry | 53-word answer "How much does a lead cost in each industry?"; FAQ | content |
