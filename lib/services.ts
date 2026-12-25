@@ -310,6 +310,18 @@ export const SERVICE_PAGES: ServicePage[] = [
         ],
       },
       {
+        heading: "The steps of a webinar sales funnel",
+        body: ["A webinar sales funnel has six steps, and each one has its own number to watch:"],
+        bullets: [
+          "Ad or email: cost per registration",
+          "Registration page: opt-in rate",
+          "Confirmation and reminders by email and SMS: show-up rate",
+          "The webinar itself, live or automated: share of attendees who apply, book or buy",
+          "Replay page: sales or bookings from people who missed it",
+          "Follow-up and the sales call: closed deals and revenue per registrant",
+        ],
+      },
+      {
         heading: "What our webinar receipts show",
         kind: "proof",
         body: ["These figures come from client ad accounts shown on our [Work Proof page](/work-proof), where you can open every screenshot. See how they compare with other niches in our [cost-per-lead benchmarks](/work-proof#benchmarks)."],
@@ -357,6 +369,10 @@ export const SERVICE_PAGES: ServicePage[] = [
       {
         q: "How much does a webinar registration cost on Meta Ads?",
         a: "It depends on the offer, audience and market. On the webinar receipts we publish, cost per registration ranged from $4.34 to $5.27, with one campaign averaging about $4.50 across 21 ad sets.",
+      },
+      {
+        q: "What is an automated webinar funnel?",
+        a: "A webinar funnel where a recorded presentation plays on a schedule or on demand, so people can register and watch any day. Ads, registration page, reminders, replay and follow-up run the same way as a live webinar, without you presenting each time.",
       },
       {
         q: "Should my webinar be live or automated?",
@@ -451,6 +467,10 @@ export const SERVICE_PAGES: ServicePage[] = [
       {
         q: "What is a low-ticket offer?",
         a: "An inexpensive product, often a mini-course, template, challenge or workshop, sold to cold traffic to turn strangers into buyers before introducing a bigger offer.",
+      },
+      {
+        q: "Is a low ticket funnel the same as a tripwire funnel?",
+        a: "Mostly, yes. Both sell an inexpensive first offer to cold traffic and then raise the order value with an order bump and upsells. People say tripwire when the goal is turning a lead into a buyer, and low ticket or self-liquidating when the goal is also paying back the ad spend.",
       },
       {
         q: "What is a self-liquidating offer?",
