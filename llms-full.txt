@@ -2178,6 +2178,8 @@ Not sure whether to build it yourself? Compare the options in funnel builder vs 
 FAQ:
 Q: How much does a sales funnel cost?
 A: Our published packages are $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite. Ad spend and software are paid separately.
+Q: How much does a funnel cost per month?
+A: The build is a one-time price. Every month you pay for funnel or CRM software such as GoHighLevel or ClickFunnels, your ad spend to Meta or Google, and text messaging fees if you text leads. Those are paid to the platforms directly, not to us.
 Q: How much does it cost to build a sales funnel yourself?
 A: Building it yourself costs the software subscription plus your time to plan, write, design, connect and test every step. The time is usually the larger cost.
 Q: Why do sales funnel prices vary so much?
@@ -2473,6 +2475,7 @@ Short answer: A lead generation funnel is the connected path that turns stranger
 
 Lead generation funnel meaning:
 A lead is someone who has shown interest and shared contact details. A lead generation funnel is the system that produces those leads in a predictable way and moves them to a conversation with your team. Service businesses use it when the sale happens on a call, at an estimate or in a consultation rather than at an online checkout.
+A lead funnel, lead gen funnel and lead generation sales funnel all mean the same thing: the front half of a sales funnel that ends with a lead or booked call instead of a purchase. The sale itself then happens on the phone, at an estimate or in a consultation, and the CRM shows which ad brought each lead.
 The five stages of a lead generation funnel:
 1. Offer: a reason to raise a hand now, such as a free inspection, a quote, a consultation or a low-cost first visit.
 2. Traffic: ads on Meta, Google or other channels, aimed at the people who can buy, in the area you serve.
@@ -2505,6 +2508,8 @@ Done-for-you lead generation funnels:
 If you would rather have the lead generation funnel built for you, our team plans the offer and qualifying questions, builds the page and form, connects instant text and email follow-up and a CRM pipeline, and sets up tracking from ad to booked appointment. The receipts in the table above all came from funnels built this way. See the lead generation funnels by industry or book a strategy call.
 
 FAQ:
+Q: What is a lead funnel?
+A: A lead funnel is another name for a lead generation funnel: an ad, a page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM. It ends with a lead or booked call, not a purchase.
 Q: What is the difference between a lead generation funnel and a landing page?
 A: A landing page is one step. A lead generation funnel is the whole path: the offer and ads before the page, and the follow-up, booking and tracking after it.
 Q: How much does a lead from a lead generation funnel cost?
@@ -2514,7 +2519,7 @@ A: Yes. Without a CRM you cannot follow up automatically or see which campaign p
 Q: Which businesses benefit most from a lead generation funnel?
 A: Businesses that sell through a call, estimate or appointment: home services, clinics, mortgage brokers, solar installers, coaches and consultants.
 
-### Marketing Funnel Stages: Top of Funnel, Middle and Bottom Explained
+### Sales Funnel Stages: Top of Funnel, Middle and Bottom Explained
 https://milliondollarfunnels.us/blog/sales-funnel-stages
 Published 2026-11-18, updated 2026-12-11
 
