@@ -253,7 +253,7 @@ export const SERVICE_LANDINGS: Landing[] = [
       {
         eyebrow: "Done-for-you funnels we build",
         title: "Pick the funnel type, we build the whole thing",
-        body: ["Every done-for-you funnel starts with the offer and the buyer, then we choose the funnel type that fits the price and the sales process. Each one is written, designed, connected and launched by our team."],
+        body: ["Every done-for-you funnel starts with the offer and the buyer, then we choose the funnel type that fits the price and the sales process. Each one is written, designed, connected and launched by our team. See [all our services](/services) for ads, follow-up and CRM work around the funnel."],
         items: [
           "[Done-for-you VSL funnel](/services/vsl-funnels): a video sales letter page, then an application, booked call or checkout.",
           "[Done-for-you webinar funnel](/services/webinar-funnels): registration page, reminders, replay and the offer after the event.",
@@ -539,7 +539,7 @@ export const SERVICE_LANDINGS: Landing[] = [
             ["High-ticket coaching or consulting", "[VSL funnel](/services/vsl-funnels) with an [application](/services/application-funnels)", "$1.52M from one offer in 19 months"],
           ],
         },
-        after: ["Every coaching funnel includes the pages, checkout or booking, email and SMS follow-up and tracking. [Book a strategy call](/book) and we will recommend the funnel for your offer."],
+        after: ["Every coaching funnel includes the pages, checkout or booking, email and SMS follow-up and tracking. [Book a strategy call](/book) and we will recommend the funnel for your offer.", "Still deciding between a live event and a video? Read [VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel), or start with [how to get coaching clients with a simple funnel](/blog/coaching-business)."],
       },
     ],
     faq: [

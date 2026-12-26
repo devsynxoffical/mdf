@@ -319,7 +319,7 @@ export const INDUSTRIES: Industry[] = [
             ["Mortgage leads for a PPL agency, May 2026", "117 website leads on $1,785.98", "$15.26"],
           ],
         },
-        after: ["Because the ads run in your own account, these leads are exclusive: no other broker receives them. Compare with [exclusive vs shared leads](/blog/exclusive-vs-shared-leads)."],
+        after: ["Because the ads run in your own account, these leads are exclusive: no other broker receives them. Compare with [exclusive vs shared leads](/blog/exclusive-vs-shared-leads). The same system works for [financial advisor lead generation](/lead-generation/financial-advisors)."],
       },
     ],
     faq: [
@@ -918,7 +918,7 @@ export const INDUSTRIES: Industry[] = [
         title: "Exclusive home improvement leads or leads for sale?",
         body: [
           "Home improvement leads for sale from lead sellers are often sold to several contractors at once, so you race them to the first call. Leads from your own ads and quote funnel are exclusive: they go only to your company, with the project type, budget range and photos already in the CRM.",
-          "Bought leads start faster. Your own funnel takes setup, but you choose the projects, the questions and the follow-up, and every lead stays yours. Compare both in [exclusive vs shared leads](/blog/exclusive-vs-shared-leads).",
+          "Bought leads start faster. Your own funnel takes setup, but you choose the projects, the questions and the follow-up, and every lead stays yours. Compare both in [exclusive vs shared leads](/blog/exclusive-vs-shared-leads). Pest control companies use the same quote funnel: see [pest control lead generation](/lead-generation/pest-control).",
         ],
       },
     ],
