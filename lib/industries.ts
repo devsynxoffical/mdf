@@ -913,9 +913,18 @@ export const INDUSTRIES: Industry[] = [
         },
         after: ["Every lead gets an instant text and email, then a follow-up sequence while the homeowner compares estimates. Read [how to get home improvement leads](/blog/how-to-get-home-improvement-leads) for the full playbook, or [book a strategy call](/book)."],
       },
+      {
+        eyebrow: "Exclusive home improvement leads",
+        title: "Exclusive home improvement leads or leads for sale?",
+        body: [
+          "Home improvement leads for sale from lead sellers are often sold to several contractors at once, so you race them to the first call. Leads from your own ads and quote funnel are exclusive: they go only to your company, with the project type, budget range and photos already in the CRM.",
+          "Bought leads start faster. Your own funnel takes setup, but you choose the projects, the questions and the follow-up, and every lead stays yours. Compare both in [exclusive vs shared leads](/blog/exclusive-vs-shared-leads).",
+        ],
+      },
     ],
     faq: [
       { q: "What does a home improvement lead cost?", a: "In the receipt above, a Florida home-services company paid $11.27 per website lead over one week. Remodeling leads usually cost more than small exterior jobs because the projects are larger; we report your real number from your own ad account." },
+      { q: "Are these home improvement leads exclusive?", a: "Yes. The ads run in your own ad account and the quote funnel sends every lead straight to your CRM, so no other contractor receives them." },
       { q: "Do you work with remodelers and kitchen and bath companies?", a: "Yes. Campaigns are built per project type, so a kitchen and bath company and a siding contractor get different offers, creative and qualifying questions. Roofing is handled by our sister brand RoofingSystems.co." },
       { q: "Can you filter out small jobs and low budgets?", a: "Yes. The quote funnel asks project type, size and budget range, and routes leads below your minimum to a different follow-up instead of your estimator's calendar." },
       { q: "Can homeowners ask about financing?", a: "The funnel can ask whether they want financing, so your team knows before the visit and can bring the right options." },
