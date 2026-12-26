@@ -9,6 +9,7 @@ import { COUNTRIES, countryPath, indexablePlace, placePath } from "@/lib/locatio
 import { WORK_PROOF } from "@/lib/workproof";
 import { workProofHref } from "@/lib/caseSlugs";
 import { execSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 
 /** Last real change of the page's source files (git), so lastmod is honest instead of the build time. */
 function lastChange(files: string[]): Date {
@@ -19,6 +20,25 @@ function lastChange(files: string[]): Date {
   return new Date();
 }
 
+
+/** Last change of one entry's own block in a data file, found from its `slug: "..."` line to the next entry. */
+function lastBlockChange(file: string, slug: string, fallback: Date): Date {
+  try {
+    const lines = readFileSync(file, "utf8").split("\n");
+    const start = lines.findIndex((l) => l.trim() === `slug: "${slug}",`);
+    if (start < 0) return fallback;
+    const indent = lines[start].length - lines[start].trimStart().length;
+    let end = lines.length;
+    for (let i = start + 1; i < lines.length; i++) {
+      const l = lines[i];
+      if (l.trim().startsWith('slug: "') && l.length - l.trimStart().length === indent) { end = i - 1; break; }
+    }
+    const out = execSync(`git log -1 -s --format=%cI -L ${start + 1},${end}:${file}`, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+    if (out) return new Date(out.split("\n")[0]);
+  } catch {}
+  return fallback;
+}
+
 const staticFile = (path: string) => (path === "/" ? "app/page.tsx" : `app${path}/page.tsx`);
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -27,7 +47,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const industries = lastChange(["lib/industries.ts"]);
   const locations = lastChange(["lib/locations.ts"]);
   const cases = lastChange(["lib/cases.ts", "lib/caseSlugs.ts", "components/cases"]);
-  return [
+  const seen = new Set<string>();
+  const entries: MetadataRoute.Sitemap = [
     ...STATIC_ROUTES.map((r) => ({
       url: absoluteUrl(r.path),
       lastModified: lastChange([staticFile(r.path)]),
@@ -36,19 +57,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...SERVICE_PAGES.map((s) => ({
       url: absoluteUrl(`/services/${s.slug}`),
-      lastModified: services,
+      lastModified: lastBlockChange("lib/services.ts", s.slug, services),
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
     ...SERVICE_LANDINGS.map((s) => ({
       url: absoluteUrl(`/services/${s.slug}`),
-      lastModified: landings,
+      lastModified: lastBlockChange("lib/serviceLandings.ts", s.slug, landings),
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
     ...INDUSTRIES.map((i) => ({
       url: absoluteUrl(`/lead-generation/${i.slug}`),
-      lastModified: industries,
+      lastModified: lastBlockChange("lib/industries.ts", i.slug, industries),
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
@@ -75,4 +96,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
   ];
+  return entries.filter((e) => (seen.has(e.url) ? false : (seen.add(e.url), true)));
 }

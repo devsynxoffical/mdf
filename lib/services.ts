@@ -349,7 +349,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       {
         heading: "Who a webinar funnel suits",
         body: [
-          "Coaches, consultants, course creators, agencies and B2B companies with an offer that is easier to sell after teaching something. It is especially effective when buyers need a new way of thinking before they will consider a premium offer. Where a scheduled event is a barrier, an on-demand [VSL funnel](/services/vsl-funnels) often works better, compare the two below.",
+          "Coaches, consultants, course creators, agencies and B2B companies with an offer that is easier to sell after teaching something. It is especially effective when buyers need a new way of thinking before they will consider a premium offer. Where a scheduled event is a barrier, an on-demand [VSL funnel](/services/vsl-funnels) often works better, compare the two below or read [VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel).",
         ],
       },
     ],

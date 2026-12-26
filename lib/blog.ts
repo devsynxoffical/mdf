@@ -407,7 +407,7 @@ const BASE_POSTS: BlogPost[] = [
       "The 4 sales funnel stages (awareness, consideration, decision, retention), what each stage does and how top of funnel and bottom of funnel metrics differ.",
     primaryKeyword: "sales funnel stages",
     published: "2026-11-18",
-    updated: "2026-12-11",
+    updated: "2026-12-25",
     readMinutes: 8,
     summary:
       "A sales funnel has four main stages: awareness (top of funnel), consideration (middle of funnel), decision (bottom of funnel) and retention. Top-of-funnel work attracts people who have never heard of you; bottom-of-funnel work converts people who are ready to buy.",
@@ -639,7 +639,7 @@ const BASE_POSTS: BlogPost[] = [
       "A lead generation funnel turns ad clicks into booked appointments: offer, ads, a qualifying page, instant follow-up and CRM. Stages and real costs.",
     primaryKeyword: "what is a lead generation funnel",
     published: "2026-11-23",
-    updated: "2026-12-18",
+    updated: "2026-12-25",
     readMinutes: 7,
     summary:
       "A lead generation funnel is the connected path that turns strangers into booked appointments: an offer promoted with ads, a short page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM that tracks each lead back to the ad that produced it. It is built to produce enquiries for a service, not to sell a product online.",
@@ -863,6 +863,7 @@ const BASE_POSTS: BlogPost[] = [
       "Eight sales funnel examples from real client accounts: low ticket, VSL, lead generation, webinar, prepaid consult and quote funnels, with results.",
     primaryKeyword: "sales funnel examples",
     published: "2026-11-25",
+    updated: "2026-12-24",
     readMinutes: 8,
     summary:
       "A sales funnel is the set of steps that moves a buyer from first click to purchase or booked call. The best examples are simple: one offer, one page with one action, and fast follow-up. Below are eight funnel types we have built for clients, how each one works and the results published on this site.",
@@ -915,7 +916,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "7. Long-form education funnel" },
       {
         type: "p",
-        text: "For Love My Invention, a long-form page explains the path from idea to drawings to patents, then a quiz qualifies inventors before checkout and an upsell. Long-form works when buyers need education before they trust the offer. You can scroll through it on our [funnels page](/funnels).",
+        text: "For Love My Invention, a long-form page explains the path from idea to drawings to patents, then a quiz qualifies inventors before checkout and an upsell. Long-form works when buyers need education before they trust the offer. You can scroll through it on our [funnels page](/funnels). For online product brands, see our [eCommerce and DTC case studies](/cases/ecommerce).",
       },
       { type: "h2", text: "8. Consult-first funnel" },
       {
@@ -1090,7 +1091,7 @@ const BASE_POSTS: BlogPost[] = [
       "What a sales funnel costs to build: published package prices from $1,497 to $4,997, what each includes, what changes the price and the costs to plan.",
     primaryKeyword: "how much does a sales funnel cost",
     published: "2026-11-26",
-    updated: "2026-12-18",
+    updated: "2026-12-25",
     readMinutes: 6,
     summary:
       "A done-for-you sales funnel from our team costs $1,497 for design only, $2,497 for design plus copy and $4,997 for the full build with integrations, follow-up emails and 30 days of support. Ad spend and software are paid separately. The price depends mostly on the number of pages, who writes the copy and how much automation is connected.",
@@ -1143,7 +1144,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "Is a sales funnel worth the cost?" },
       {
         type: "p",
-        text: "It is worth it when the offer is proven and the funnel is measured. One [done-for-you sales funnel](/services/done-for-you-sales-funnels) we built sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend ([case study](/cases/coaching-lto)). Results depend on the offer, the market and the traffic, so judge any funnel on cost per lead, per booked call and per sale.",
+        text: "It is worth it when the offer is proven and the funnel is measured. One [done-for-you sales funnel](/services/done-for-you-sales-funnels) we built sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend ([case study](/cases/coaching-lto)). Results depend on the offer, the market and the traffic, so judge any funnel on cost per lead, per booked call and per sale. More answers on prices and process are in our [FAQ](/faq) and the other [funnel guides](/blog).",
       },
       {
         type: "p",
@@ -1320,6 +1321,7 @@ const BASE_POSTS: BlogPost[] = [
       "Real cost per lead from 15 Meta Ads campaigns in our client accounts: webinars from $4.34, mortgage from $8.06, home services $11.27, solar $14.71.",
     primaryKeyword: "cost per lead by industry",
     published: "2026-11-29",
+    updated: "2026-12-24",
     readMinutes: 7,
     summary:
       "Across 15 Meta Ads campaigns in our client accounts, cost per lead ranged from $4.34 for paid webinar registrations to $26.93 for personal injury leads, with a median around $13.50. Webinars and mortgage were cheapest; legal leads were the most expensive. These are real receipts, not industry averages.",
@@ -1510,6 +1512,7 @@ const BASE_POSTS: BlogPost[] = [
       "How to get home improvement leads that book estimates: project ads, quote funnels, fast follow-up and exclusive leads. Real cost: $11.27 each.",
     primaryKeyword: "home improvement leads",
     published: "2026-11-30",
+    updated: "2026-12-24",
     readMinutes: 7,
     summary:
       "The most reliable way to get home improvement leads is to run project-specific ads in your own ad account, send them to a short quote form that asks for the job type and photos, and text every lead within minutes. A Florida home-services company using this system got 211 leads in 7 days at $11.27 each.",
@@ -2296,6 +2299,7 @@ const BASE_POSTS: BlogPost[] = [
       "What a thank you page is, what to include after a form or purchase, and how to use it to book calls, cut no-shows and start follow-up.",
     primaryKeyword: "thank you page",
     published: "2026-12-02",
+    updated: "2026-12-24",
     readMinutes: 6,
     summary:
       "A thank you page is the page people see right after they fill in a form, book a call or buy. A good one confirms what happened, tells them exactly what comes next, and gives one clear next step, such as booking a call, watching a short video or adding the appointment to their calendar.",
