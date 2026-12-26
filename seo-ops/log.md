@@ -4,6 +4,7 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-26 | /lead-generation/home-improvement | Search intent: section "Exclusive home improvement leads or leads for sale?", FAQ on exclusive leads | content |
 | 2026-12-25 | /blog/what-is-a-lead-generation-funnel | Title adds "Lead Funnel" (104 views at 49.6), paragraph on lead funnel meaning, FAQ "What is a lead funnel?" | content |
 | 2026-12-25 | /blog/how-much-does-a-sales-funnel-cost | Title "How Much Does a Funnel Cost? $1,497 to $4,997 With Prices" (49 views at 27.2), FAQ on monthly costs | content |
 | 2026-12-25 | /blog/sales-funnel-stages | Main keyword "sales funnel stages" (30 views at 76.9): title, H1, description | content |
