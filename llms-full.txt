@@ -498,7 +498,7 @@ A webinar funnel install includes:
 - CRM pipeline so every registrant, attendee and buyer is tracked
 
 Who a webinar funnel suits:
-Coaches, consultants, course creators, agencies and B2B companies with an offer that is easier to sell after teaching something. It is especially effective when buyers need a new way of thinking before they will consider a premium offer. Where a scheduled event is a barrier, an on-demand VSL funnel often works better, compare the two below.
+Coaches, consultants, course creators, agencies and B2B companies with an offer that is easier to sell after teaching something. It is especially effective when buyers need a new way of thinking before they will consider a premium offer. Where a scheduled event is a barrier, an on-demand VSL funnel often works better, compare the two below or read VSL funnel vs webinar funnel.
 
 FAQ:
 Q: How much does a webinar registration cost on Meta Ads?
@@ -1177,7 +1177,7 @@ A: No. HighLevel bills phone numbers, SMS, email sending and premium AI separate
 
 ### What Is GoHighLevel? A Plain Guide to What It Does and Costs
 https://milliondollarfunnels.us/blog/what-is-gohighlevel
-Published 2026-12-11
+Published 2026-12-11, updated 2026-12-24
 
 Short answer: GoHighLevel, also called HighLevel, is a sales and marketing platform that puts a CRM, a funnel and website builder, calendars, two way text and email, and workflow automation in one account. It was built mainly for marketing agencies, who give each client a separate sub-account. Plans are listed from $97 per month.
 
@@ -1246,7 +1246,7 @@ A: It takes time. The platform has many parts, and a new account arrives empty. 
 
 ### ClickFunnels Pricing: Plans, Cost and What Is Not Included
 https://milliondollarfunnels.us/blog/clickfunnels-pricing
-Published 2026-12-11
+Published 2026-12-11, updated 2026-12-23
 
 Short answer: ClickFunnels pricing has three main plans: Launch at $97 per month, Scale at $197 per month and Optimize at $297 per month. Paying yearly lowers the monthly rate. The plans differ mainly in workspaces, team members, contacts and monthly emails. Ad spend, setup time and copy are not part of the price.
 
@@ -1368,7 +1368,7 @@ A: Ad spend, your domain name, the email tool or CRM your leads go to, and the t
 
 ### SamCart vs ThriveCart: Pricing, Plans and Which One Fits
 https://milliondollarfunnels.us/blog/samcart-vs-thrivecart
-Published 2026-12-11
+Published 2026-12-11, updated 2026-12-24
 
 Short answer: SamCart and ThriveCart are both checkout tools for selling digital products, courses and subscriptions. SamCart lists Core at $79 and Pro at $199 per month. ThriveCart lists Standard at $47 and Pro+ at $87 per month, and still sells a Standard lifetime licence for a one-time $495. The better choice depends on which features you need.
 
@@ -1493,7 +1493,7 @@ A: Neither is better on its own. High ticket brings more revenue per sale but ne
 
 ### Thank You Page: What to Put on It So Leads Take the Next Step
 https://milliondollarfunnels.us/blog/thank-you-page
-Published 2026-12-02
+Published 2026-12-02, updated 2026-12-24
 
 Short answer: A thank you page is the page people see right after they fill in a form, book a call or buy. A good one confirms what happened, tells them exactly what comes next, and gives one clear next step, such as booking a call, watching a short video or adding the appointment to their calendar.
 
@@ -1698,7 +1698,7 @@ A: Confirm the booking immediately, prepare people with a short video or agenda 
 
 ### How to Get Home Improvement Leads: 8 Ways That Book Estimates
 https://milliondollarfunnels.us/blog/how-to-get-home-improvement-leads
-Published 2026-11-30
+Published 2026-11-30, updated 2026-12-24
 
 Short answer: The most reliable way to get home improvement leads is to run project-specific ads in your own ad account, send them to a short quote form that asks for the job type and photos, and text every lead within minutes. A Florida home-services company using this system got 211 leads in 7 days at $11.27 each.
 
@@ -2048,7 +2048,7 @@ A: Within minutes. With shared leads, the first company to reach the person ofte
 
 ### Cost Per Lead by Industry: Real Meta Ads Numbers From 15 Campaigns
 https://milliondollarfunnels.us/blog/cost-per-lead-by-industry
-Published 2026-11-29
+Published 2026-11-29, updated 2026-12-24
 
 Short answer: Across 15 Meta Ads campaigns in our client accounts, cost per lead ranged from $4.34 for paid webinar registrations to $26.93 for personal injury leads, with a median around $13.50. Webinars and mortgage were cheapest; legal leads were the most expensive. These are real receipts, not industry averages.
 
@@ -2147,7 +2147,7 @@ A: Yes. GoHighLevel includes funnels, forms, a CRM, SMS and email workflows, cal
 
 ### How Much Does a Sales Funnel Cost? Prices and What You Get
 https://milliondollarfunnels.us/blog/how-much-does-a-sales-funnel-cost
-Published 2026-11-26, updated 2026-12-18
+Published 2026-11-26, updated 2026-12-25
 
 Short answer: A done-for-you sales funnel from our team costs $1,497 for design only, $2,497 for design plus copy and $4,997 for the full build with integrations, follow-up emails and 30 days of support. Ad spend and software are paid separately. The price depends mostly on the number of pages, who writes the copy and how much automation is connected.
 
@@ -2174,7 +2174,7 @@ Costs to plan besides the build:
 - Text messaging fees and A2P 10DLC registration if you text leads in the US.
 - Your team's time to answer leads and run sales calls.
 Is a sales funnel worth the cost?:
-It is worth it when the offer is proven and the funnel is measured. One done-for-you sales funnel we built sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend (case study). Results depend on the offer, the market and the traffic, so judge any funnel on cost per lead, per booked call and per sale.
+It is worth it when the offer is proven and the funnel is measured. One done-for-you sales funnel we built sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend (case study). Results depend on the offer, the market and the traffic, so judge any funnel on cost per lead, per booked call and per sale. More answers on prices and process are in our FAQ and the other funnel guides.
 Not sure whether to build it yourself? Compare the options in funnel builder vs funnel agency, or see sales funnel examples.
 
 FAQ:
@@ -2252,7 +2252,7 @@ A: Before demand peaks. Campaigns, pages and follow-up should be live before the
 
 ### Sales Funnel Examples: 8 Funnels and What They Achieved
 https://milliondollarfunnels.us/blog/sales-funnel-examples
-Published 2026-11-25
+Published 2026-11-25, updated 2026-12-24
 
 Short answer: A sales funnel is the set of steps that moves a buyer from first click to purchase or booked call. The best examples are simple: one offer, one page with one action, and fast follow-up. Below are eight funnel types we have built for clients, how each one works and the results published on this site.
 
@@ -2279,7 +2279,7 @@ Instead of a free exam, a US chiropractic clinic offered a low-cost prepaid firs
 6. Quote funnel: 211 leads in 7 days:
 Home-service buyers want a price, so the funnel asks for the job details and photos, then texts back to book the estimate. A Florida home-services company got 211 website leads in one week at $11.27 each (how to get home improvement leads), and a pressure washing company got 167 leads in a month at $13.37. See home improvement lead generation and pressure washing leads.
 7. Long-form education funnel:
-For Love My Invention, a long-form page explains the path from idea to drawings to patents, then a quiz qualifies inventors before checkout and an upsell. Long-form works when buyers need education before they trust the offer. You can scroll through it on our funnels page.
+For Love My Invention, a long-form page explains the path from idea to drawings to patents, then a quiz qualifies inventors before checkout and an upsell. Long-form works when buyers need education before they trust the offer. You can scroll through it on our funnels page. For online product brands, see our eCommerce and DTC case studies.
 8. Consult-first funnel:
 For ROWAN Executive Protection, the funnel leads with credibility and proof, then a short application and a private consult booking. Pricing is discussed in the consult, after the proof, because high-value buyers want a conversation first. It is also on our funnels page.
 Sales funnel ideas you can copy:
@@ -2471,7 +2471,7 @@ A: A single landing page can be quick; a full funnel with copy, checkout or book
 
 ### What Is a Lead Generation Funnel? Stages, Examples and Costs
 https://milliondollarfunnels.us/blog/what-is-a-lead-generation-funnel
-Published 2026-11-23, updated 2026-12-18
+Published 2026-11-23, updated 2026-12-25
 
 Short answer: A lead generation funnel is the connected path that turns strangers into booked appointments: an offer promoted with ads, a short page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM that tracks each lead back to the ad that produced it. It is built to produce enquiries for a service, not to sell a product online.
 
@@ -2523,7 +2523,7 @@ A: Businesses that sell through a call, estimate or appointment: home services, 
 
 ### Sales Funnel Stages: Top of Funnel, Middle and Bottom Explained
 https://milliondollarfunnels.us/blog/sales-funnel-stages
-Published 2026-11-18, updated 2026-12-11
+Published 2026-11-18, updated 2026-12-25
 
 Short answer: A sales funnel has four main stages: awareness (top of funnel), consideration (middle of funnel), decision (bottom of funnel) and retention. Top-of-funnel work attracts people who have never heard of you; bottom-of-funnel work converts people who are ready to buy.
 
