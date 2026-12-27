@@ -274,7 +274,7 @@
   {
    "slug": "gohighlevel-pricing",
    "title": "GoHighLevel Pricing: Plans, Costs and What Is Not Included",
-   "metaTitle": "GoHighLevel Pricing: Plans, Costs and Extras",
+   "metaTitle": "GoHighLevel Pricing: $97, $297 and $497 Plans Explained",
    "metaDescription": "GoHighLevel pricing explained: Starter at $97, Unlimited at $297 and the $497 plan, plus the usage costs the monthly fee does not cover. Checked Dec 2026.",
    "primaryKeyword": "gohighlevel pricing",
    "published": "2026-12-11",
@@ -430,6 +430,10 @@
      "a": "No. There is no free plan. The pricing page offers a free 14-day trial on any plan, after which you are charged for the plan you picked unless you cancel. Check the pricing page for the current trial terms."
     },
     {
+      "q": "What is the GoHighLevel Unlimited plan?",
+      "a": "The Unlimited plan costs $297 per month. It allows unlimited sub-accounts and lets an agency rebill phone and email costs to clients with no markup. The $97 Starter plan has 3 sub-accounts, and the $497 plan adds SaaS mode."
+    },
+    {
      "q": "What is the difference between the $97 and $297 GoHighLevel plans?",
      "a": "The main difference is the number of sub-accounts. Starter is listed with three sub-accounts and Unlimited has no limit. Unlimited also lets an agency rebill phone and email usage to clients with no markup. Both plans list unlimited contacts and users."
     },
@@ -453,7 +457,7 @@
     "href": "/services/gohighlevel-agency",
     "label": "See our GoHighLevel setup service"
    },
-   "updated": "2026-12-20"
+   "updated": "2026-12-27"
   },
   {
    "slug": "what-is-gohighlevel",

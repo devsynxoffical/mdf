@@ -83,6 +83,21 @@ export const SMS_MARKETING: Landing = {
       ],
     },
     {
+      eyebrow: "SMS marketing funnel",
+      title: "Where texts fit in an SMS marketing funnel",
+      body: ["An SMS marketing funnel uses texts at the moments a lead is most likely to act. Each text is sent by something the lead did, not by a blast to a list:"],
+      table: {
+        columns: ["Funnel step", "Text sent", "What it does"],
+        rows: [
+          ["Form or quiz filled in", "Instant reply with a booking link", "Starts the conversation before a competitor does"],
+          ["Missed call", "Missed call text back", "Turns a voicemail into a text conversation"],
+          ["Call or estimate booked", "Confirmation and reminders", "Gets people to the appointment"],
+          ["No-show or quiet lead", "Rebooking or follow-up text", "Brings back leads who stopped replying"],
+          ["Past customers", "Opt-in offers and review requests", "Repeat work and reviews"],
+        ],
+      },
+    },
+    {
       eyebrow: "Done-for-you SMS marketing",
       title: "What our SMS marketing service sets up for you",
       body: ["Most SMS marketing services sell you software and a monthly bundle of messages. Ours is done for you: we set up the texting, write the messages and connect them to your leads, so every enquiry gets a fast reply without your team typing it."],
@@ -175,6 +190,7 @@ export const SMS_MARKETING: Landing = {
     { q: "What is A2P 10DLC and do I need it?", a: "A2P 10DLC is the US carriers' registration system for business texts sent from ordinary 10-digit numbers. You register your business and your texting use case. If you text customers in the US from a local number, you need it, because carriers filter texts from unregistered numbers." },
     { q: "How many texts can I send a day?", a: "It depends on your registration. Carriers set limits by brand, not by number. On T-Mobile, the lowest standard tier allows about 2,000 message segments a day and higher trust scores allow far more, while sole proprietor registrations are limited to about 1,000. Other carriers limit messages per minute instead." },
     { q: "Is SMS marketing legal without consent?", a: "No. In the US, the Telephone Consumer Protection Act requires prior express written consent before marketing texts are sent, and every message needs a way to opt out. Texts should also stay within daytime hours in the recipient's time zone. This is general information, not legal advice." },
+    { q: "What is an SMS marketing funnel?", a: "A funnel where texts are triggered by what a lead does: an instant reply when a form comes in, a text back after a missed call, reminders before a booked call and a follow-up when a lead goes quiet. Every text links to the next step, usually a booking." },
     { q: "Can SMS and email follow-up run together?", a: "Yes, and they should. Text is for the first reply, reminders and short questions. Email carries longer information such as proof, pricing and next steps. See [follow-up automation](/follow-up-automation) for how the two are sequenced." },
   ],
   related: ["/follow-up-automation", "/services/missed-call-text-back", "/blog/a2p-10dlc-registration", "/blog/speed-to-lead", "/services/marketing-automation-agency", "/lead-generation"],
