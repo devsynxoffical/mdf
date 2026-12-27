@@ -33,6 +33,10 @@ const FAQ = [
     a: "No. A sales funnel builder is usually software, such as GoHighLevel or ClickFunnels, that you use to build pages yourself. A sales funnel agency uses that software to build the funnel for you, including strategy, copy, design, automation and testing.",
   },
   {
+    q: "What is a full-funnel marketing agency?",
+    a: "An agency that runs the whole path to a sale: the ads that bring traffic, the funnel pages that capture leads or sales, and the email and SMS follow-up that books calls. We work this way, with every step tracked in your own accounts.",
+  },
+  {
     q: "How long does it take to build a sales funnel?",
     a: "A focused funnel usually launches in about two to four weeks. The timeline depends on how clear the offer is, how many pages are needed and how much automation is connected.",
   },
@@ -51,6 +55,7 @@ const TOC = [
   { id: "pricing", label: "Sales funnel prices" },
   { id: "builder-vs-agency", label: "Builder vs agency vs DIY" },
   { id: "consultant-vs-agency", label: "Consultant vs agency" },
+  { id: "full-funnel", label: "Full-funnel agency" },
   { id: "process", label: "How we build a funnel" },
   { id: "results", label: "Case studies" },
   { id: "who", label: "Who we work with" },
@@ -243,6 +248,20 @@ export default function SalesFunnelAgencyPage() {
           Not sure which you need? Our <Link href="/services/done-for-you-sales-funnels" className="rt-link">done-for-you sales funnels</Link>{" "}
           page lists the packages, or <Link href="/book" className="rt-link">book a strategy call</Link> and we will tell you honestly if a
           consultant or a builder is enough.
+        </p>
+
+        <h2 id="full-funnel" className="content-h2">A full-funnel marketing agency: traffic, funnel and follow-up</h2>
+        <p>
+          A full-funnel marketing agency runs every step, not only the pages: the ads that bring visitors, the funnel that turns them into
+          leads or buyers, and the follow-up that books the call or makes the next sale. That is how we work. We run{" "}
+          <Link href="/services/meta-ads-management" className="rt-link">Meta Ads</Link> into the funnel, build the pages, connect{" "}
+          <Link href="/sms-marketing" className="rt-link">SMS</Link> and email follow-up, and track cost per lead and booked call in your own
+          accounts.
+        </p>
+        <p>
+          For service businesses that sell on a call or at an estimate, we build{" "}
+          <Link href="/lead-generation" className="rt-link">lead generation funnels</Link>: one published example brought 10,172 mortgage
+          leads in one month at $8.06 each.
         </p>
 
         <h2 id="process" className="content-h2">How we build a sales funnel</h2>

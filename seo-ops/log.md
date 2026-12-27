@@ -4,6 +4,10 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-27 | /sales-funnel-agency | Search intent: section "A full-funnel marketing agency", FAQ "What is a full-funnel marketing agency?" | content |
+| 2026-12-27 | /blog/what-is-a-vsl | Title with "Video Sales Letter", $1.52M VSL funnel example, FAQs on VSL funnel and VSL in marketing | content |
+| 2026-12-27 | /blog/gohighlevel-pricing | Title "GoHighLevel Pricing: $97, $297 and $497 Plans Explained", FAQ on the Unlimited plan | content |
+| 2026-12-27 | /sms-marketing | Section "Where texts fit in an SMS marketing funnel", FAQ "What is an SMS marketing funnel?" | content |
 | 2026-12-26 | sitemap, 7 pages | Indexing fixes: per-page sitemap dates, duplicate cost-per-lead URL removed, updated dates on 10 edited guides, text links to 8 unread pages (/services, /blog, /faq, /cases/ecommerce, financial advisors, pest control, coaching-business, VSL vs webinar) | links |
 | 2026-12-26 | /lead-generation/home-improvement | Search intent: section "Exclusive home improvement leads or leads for sale?", FAQ on exclusive leads | content |
 | 2026-12-25 | /blog/what-is-a-lead-generation-funnel | Title adds "Lead Funnel" (104 views at 49.6), paragraph on lead funnel meaning, FAQ "What is a lead funnel?" | content |

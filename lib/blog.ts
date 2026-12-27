@@ -37,12 +37,12 @@ const BASE_POSTS: BlogPost[] = [
   {
     slug: "what-is-a-vsl",
     title: "What Is a VSL? VSL Meaning and How a VSL Funnel Works",
-    metaTitle: "What Is a VSL? Meaning, Structure and VSL Funnel Steps",
+    metaTitle: "What Is a VSL (Video Sales Letter)? Meaning and VSL Funnel",
     metaDescription:
       "VSL meaning: a video sales letter is a sales video that replaces a written sales page. See how a VSL is structured, how long it should be and how a VSL funnel works.",
     primaryKeyword: "what is a vsl",
     published: "2026-11-16",
-    updated: "2026-12-20",
+    updated: "2026-12-27",
     readMinutes: 8,
     summary:
       "A VSL, or video sales letter, is a sales video that does the job of a written sales page: it grabs attention, explains the problem, presents a solution and makes an offer with a clear call to action. It is usually placed on its own page at the centre of a sales funnel.",
@@ -97,6 +97,11 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "The video only does part of the work. Viewers who watch but do not act need follow-up by email and SMS, booked calls need reminders so they show up, and every step needs tracking so you can see where people drop off. That is what our [done-for-you VSL funnels](/services/vsl-funnels) include, and how one offer reached [$1.52M in 19 months](/cases/1-52m-case-study).",
       },
+      { type: "h2", text: "VSL funnel example: $1.52M from one offer" },
+      {
+        type: "p",
+        text: "In our [$1.52M case study](/cases/1-52m-case-study), a VSL funnel with qualifying questions and automated follow-up took one offer to $1,520,000 in 19 months. Qualification steps filtered and prepared high-ticket prospects, automated follow-up brought back people who watched but did not act, and tracking showed which step to fix first.",
+      },
       { type: "h2", text: "Metrics that show whether a VSL is working" },
       {
         type: "ul",
@@ -122,6 +127,14 @@ const BASE_POSTS: BlogPost[] = [
       {
         q: "What does VSL stand for?",
         a: "VSL stands for video sales letter: a sales video that presents an offer and asks the viewer to take one action, such as booking a call or buying.",
+      },
+      {
+        q: "What is a VSL funnel?",
+        a: "A VSL funnel is the set of steps around a video sales letter: an ad or email, the video page, then an application, booked call or checkout, followed by email and SMS follow-up. For high-ticket offers it ends in a sales call; for lower-priced offers it ends in a checkout.",
+      },
+      {
+        q: "What is VSL in marketing?",
+        a: "In marketing, a VSL is a sales video used in place of a written sales page. It explains a problem, shows the solution and makes one offer, and it usually sits at the centre of a funnel.",
       },
       {
         q: "Is a VSL the same as a webinar?",
