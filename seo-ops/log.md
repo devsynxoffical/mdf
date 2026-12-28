@@ -4,6 +4,7 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-28 | /lead-generation/plumbing | Search intent: section "Email marketing and direct mail for plumbers", FAQ on email marketing | content |
 | 2026-12-27 | /sales-funnel-agency | Search intent: section "A full-funnel marketing agency", FAQ "What is a full-funnel marketing agency?" | content |
 | 2026-12-27 | /blog/what-is-a-vsl | Title with "Video Sales Letter", $1.52M VSL funnel example, FAQs on VSL funnel and VSL in marketing | content |
 | 2026-12-27 | /blog/gohighlevel-pricing | Title "GoHighLevel Pricing: $97, $297 and $497 Plans Explained", FAQ on the Unlimited plan | content |

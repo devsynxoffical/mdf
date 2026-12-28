@@ -1063,11 +1063,27 @@ export const INDUSTRIES: Industry[] = [
       note: "All values are example inputs, because we have no published plumbing receipt yet. Replace them with your own numbers.",
       valueLabel: "Average job value",
     },
+    sections: [
+      {
+        eyebrow: "Plumber email marketing and direct mail",
+        title: "Email marketing and direct mail for plumbers",
+        body: ["Ads bring new homeowners. Email and direct mail bring back the ones you have already served, at a much lower cost per job. What works best for a plumbing company:"],
+        items: [
+          "A seasonal email before winter with a water heater check and pipe freeze tips, linking to online booking.",
+          "A reminder email or text when a water heater reaches the age where replacement is due, based on the install date in your CRM.",
+          "A review request by text the day after each job, with a direct link to your Google profile.",
+          "A postcard to past customers with a fixed-price offer, such as a drain cleaning or a water heater flush.",
+          "A postcard to the neighbors around each finished repipe or install, showing that you work in their street.",
+        ],
+        after: ["Every reply and booking goes into the same CRM pipeline as your ad leads, so you can see the cost per booked job for each channel. Want the ad side too? [Book a strategy call](/book)."],
+      },
+    ],
     faq: [
       { q: "What is plumber marketing?", a: "Plumber marketing is how a plumbing company attracts homeowners who need a repair or an install and turns them into booked jobs. It combines local ads, a strong Google Business Profile, a short job form and fast follow-up, so urgent callers and planned-job buyers both reach you first." },
       { q: "How do plumbers get more customers?", a: "Answer every call and form within minutes, run separate ads for emergencies and planned installs, keep your Google Business Profile complete with recent reviews, and follow up with every quote. Missed call text back catches the calls that come in while your team is on a job." },
       { q: "Do Facebook ads work for plumbers?", a: "They work best for planned jobs such as water heater replacements and remodels, where homeowners have time to compare. Emergency jobs usually come from search and Google Maps. We have not published a plumbing result yet; our closest home-service receipt shows 211 leads at $11.27 each." },
       { q: "How do plumbers stop losing emergency calls?", a: "Use missed call text back so every unanswered call gets a text within seconds, route after-hours calls to whoever is on call, and keep a short form on your site for people who prefer not to call. Speed decides most emergency jobs." },
+      { q: "Does email marketing work for plumbers?", a: "Yes, for past customers. Seasonal emails, water heater reminders and review requests bring repeat jobs at a low cost. New customers still come mostly from ads, Google and referrals." },
       { q: "Are the plumbing leads exclusive?", a: "Yes. Ads run in your own ad account and leads go straight to your CRM, so no other plumber receives the same homeowner. The pages, automations and data stay with your business." },
     ],
     related: ["/lead-generation/electricians", "/lead-generation/hvac", "/lead-generation/pest-control", "/services/missed-call-text-back", "/lead-generation/construction"],
