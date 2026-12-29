@@ -1226,8 +1226,8 @@ export const INDUSTRIES: Industry[] = [
     metaTitle: "Dental Lead Generation Services That Book New Patients | MDF™",
     metaDescription:
       "Dental marketing with local ads, a new-patient offer, online booking and reminders, built to fill your schedule with new patients who show up.",
-    eyebrow: "Dental marketing",
-    h1: "Dental Lead Generation and Marketing That Fills Your Schedule With New Patients",
+    eyebrow: "Dental lead generation services",
+    h1: "Dental Lead Generation Services That Fill Your Schedule With New Patients",
     intro:
       "Dental marketing built around new-patient appointments: a clear offer for the treatment you want more of, local ads in your own account, a booking page and reminders before every visit, so more booked patients actually arrive.",
     stats: [
@@ -1274,8 +1274,27 @@ export const INDUSTRIES: Industry[] = [
       note: "All values are example inputs, because we have no published dental receipt yet. Replace them with your own numbers.",
       valueLabel: "Average new patient value",
     },
+    sections: [
+      {
+        eyebrow: "Sales funnel for dentists",
+        title: "The sales funnel for a dental practice",
+        body: ["A sales funnel for dentists turns an ad into an attended first visit. Each step has one job and one number to watch:"],
+        table: {
+          columns: ["Step", "What happens", "What to measure"],
+          rows: [
+            ["Ad", "One new-patient offer for one treatment, shown to people near the practice", "Cost per inquiry"],
+            ["Booking page", "The offer, what the visit includes and online booking", "Share of visitors who book"],
+            ["Follow-up", "Instant text and email, answers to questions, a call for anyone who did not book", "Booked appointments"],
+            ["Reminders", "Confirmation and reminders before the visit, rebooking for no-shows", "Show rate"],
+            ["First visit", "Treatment plan and the next appointment booked in the chair", "Cost per new patient"],
+          ],
+        },
+        after: ["Our dental lead generation services set up every step in your own accounts, so the ads, the booking page and the patient data stay with your practice."],
+      },
+    ],
     faq: [
       { q: "What is dental marketing?", a: "Dental marketing is how a dental practice attracts people who need dental care and turns them into booked, attended appointments. It usually combines a strong Google Business Profile, reviews, local ads with a clear new-patient offer, online booking and reminders before each visit." },
+      { q: "What do dental lead generation services include?", a: "Ours include the new-patient offer, local ads in your own ad account, a booking page, instant text and email follow-up, reminders before every visit and reporting on cost per new patient. Leads go to your practice only." },
       { q: "What is the best marketing for dentists?", a: "For most practices, the steadiest new-patient flow comes from a complete Google Business Profile with recent reviews, plus local ads with one clear offer that send people to online booking. Reminders before each visit protect the appointments you already paid to get." },
       { q: "Do Facebook ads work for dentists?", a: "They can work for treatments people plan ahead, when the ad has one clear offer and links to easy online booking. We have not published a dental result yet; our closest clinic receipt shows 44 prepaid consults in six days for a chiropractic practice." },
       { q: "How do dental practices reduce no-shows?", a: "Confirm every booking right away, send reminders by text and email before the visit, and follow up the same day with anyone who misses an appointment. Online booking also helps, because patients choose a time that works for them." },
