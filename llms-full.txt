@@ -1252,7 +1252,7 @@ A: It takes time. The platform has many parts, and a new account arrives empty. 
 
 ### ClickFunnels Pricing: Plans, Cost and What Is Not Included
 https://milliondollarfunnels.us/blog/clickfunnels-pricing
-Published 2026-12-11, updated 2026-12-23
+Published 2026-12-11, updated 2026-12-30
 
 Short answer: ClickFunnels pricing has three main plans: Launch at $97 per month, Scale at $197 per month and Optimize at $297 per month. Paying yearly lowers the monthly rate. The plans differ mainly in workspaces, team members, contacts and monthly emails. Ad spend, setup time and copy are not part of the price.
 
@@ -1273,6 +1273,14 @@ The ClickFunnels cost you pay depends on three things: the plan, whether you pay
 A workspace is a separate area for one business or brand. Most single businesses need only one.
 Monthly or annual billing?:
 Annual billing lowers the rate. On the day we checked, Launch was $81 per month on annual billing compared with $97 on monthly billing. Paying yearly only makes sense once you know you will keep using the tool. If you are still testing your offer, monthly billing costs a little more and keeps you free to leave.
+How much is ClickFunnels per year?:
+Using the prices listed on 11 December 2026, one year of ClickFunnels costs $972 on Launch, $1,968 on Scale and $2,976 on Optimize with annual billing. Paying month by month for twelve months costs $1,164, $2,364 and $3,564. Annual billing saves $192 to $588 a year.
+Plan | 12 months on monthly billing | 12 months on annual billing | Saving
+Launch | $1,164 | $972 | $192
+Scale | $2,364 | $1,968 | $396
+Optimize | $3,564 | $2,976 | $588
+ClickFunnels 2.0 pricing:
+ClickFunnels 2.0 is the current version of ClickFunnels, so ClickFunnels 2.0 pricing is the Launch, Scale and Optimize plans in the table above. Older price lists for ClickFunnels 1.0 used other plan names and other prices. The lowest plan listed on the pricing page when we checked was Launch at $97 per month.
 Is there a ClickFunnels free trial?:
 ClickFunnels has offered free trials for a long time, but its own pages showed different trial lengths on the day we checked. We have left the number out. Check the pricing page for the current trial and refund terms before you enter a card.
 What the ClickFunnels price does not include:
@@ -1306,6 +1314,10 @@ Q: How much does ClickFunnels cost per month?
 A: On 11 December 2026 the ClickFunnels pricing page listed Launch at $97, Scale at $197 and Optimize at $297 per month on monthly billing. On annual billing the rates were $81, $164 and $248 per month.
 Q: What is the cheapest ClickFunnels plan?
 A: Launch is the lowest listed plan, at $97 per month or $81 per month on annual billing. It is listed with one workspace, two team members, 10,000 contacts and 50,000 emails per month.
+Q: How much is ClickFunnels per year?
+A: With annual billing at the prices listed on 11 December 2026, ClickFunnels costs $972 a year on Launch, $1,968 on Scale and $2,976 on Optimize. Twelve months of monthly billing costs $1,164, $2,364 and $3,564.
+Q: Is ClickFunnels 2.0 pricing different from ClickFunnels pricing?
+A: No. ClickFunnels 2.0 is the current ClickFunnels platform, and its plans are Launch at $97, Scale at $197 and Optimize at $297 per month on monthly billing, as listed on 11 December 2026.
 Q: Does ClickFunnels have a free trial?
 A: ClickFunnels has offered free trials, but its pages showed different trial lengths when we checked on 11 December 2026. Look at the ClickFunnels pricing page for the current trial and refund terms before you sign up.
 Q: What costs are not included in ClickFunnels pricing?
