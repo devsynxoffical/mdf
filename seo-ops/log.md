@@ -4,6 +4,7 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-30 | /blog/clickfunnels-pricing | Title on per month and year; sections on yearly cost and ClickFunnels 2.0 pricing; 2 FAQs | content |
 | 2026-12-29 | /lead-generation/dental | Search intent: H1 on dental lead generation services, sales funnel for dentists section, FAQ on what the service includes | content |
 | 2026-12-28 | /lead-generation/plumbing | Search intent: section "Email marketing and direct mail for plumbers", FAQ on email marketing | content |
 | 2026-12-27 | /sales-funnel-agency | Search intent: section "A full-funnel marketing agency", FAQ "What is a full-funnel marketing agency?" | content |
