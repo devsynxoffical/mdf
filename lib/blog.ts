@@ -1207,7 +1207,7 @@ const BASE_POSTS: BlogPost[] = [
       "Ten HVAC marketing ideas that bring calls and install jobs: seasonal offers, Facebook ads, financing, reviews, missed call text back and more.",
     primaryKeyword: "hvac marketing ideas",
     published: "2026-11-26",
-    updated: "2026-12-20",
+    updated: "2026-12-31",
     readMinutes: 7,
     summary:
       "The HVAC marketing ideas that work best combine a clear seasonal or replacement offer, local Facebook and Google visibility, financing for big installs, strong reviews and instant follow-up so no call is lost. Plan campaigns before the first heat wave or cold snap, not during it.",
@@ -1276,6 +1276,29 @@ const BASE_POSTS: BlogPost[] = [
       {
         type: "p",
         text: "The question behind most of these searches is how to get more customers for an HVAC business. Pair one clear promotion with fast follow-up and a booking step, as in our [HVAC lead generation](/lead-generation/hvac) system.",
+      },
+      { type: "h2", text: "HVAC advertising ideas by channel" },
+      {
+        type: "table",
+        columns: ["Channel", "Ad idea", "What to send people to"],
+        rows: [
+          ["Google search", "Emergency repair and replacement ads for your service area", "A call button and a short booking form"],
+          ["Facebook and Instagram", "A seasonal tune-up price or a replacement offer with monthly financing", "A form that asks system age, problem and postcode"],
+          ["Google Business Profile", "Weekly posts with recent jobs, photos and the current offer", "Call and booking links on the profile"],
+          ["Email and text to past customers", "A reminder before each season and a maintenance plan offer", "Online booking"],
+          ["Retargeting", "Reviews and before and after videos for people who visited but did not book", "The same offer page"],
+        ],
+      },
+      { type: "h2", text: "A year-round HVAC marketing campaign plan" },
+      {
+        type: "ul",
+        items: [
+          "Late winter: heating repair ads, then air conditioning tune-up offers four to six weeks before the heat arrives.",
+          "Summer: emergency cooling repair ads and replacement offers with financing.",
+          "Autumn: furnace tune-ups and heating system checks before the first cold week.",
+          "Winter: no-heat emergency ads, plus maintenance plan sign-ups for next year.",
+          "All year: review requests after every job, and missed call text back on every line.",
+        ],
       },
             { type: "h2", text: "10. Measure booked estimates and installs" },
       {
@@ -2208,7 +2231,7 @@ const BASE_POSTS: BlogPost[] = [
       "What high ticket sales are, how the process works from first click to closed deal, the funnel behind it and how to qualify buyers before the call.",
     primaryKeyword: "high ticket sales",
     published: "2026-12-02",
-    updated: "2026-12-20",
+    updated: "2026-12-31",
     readMinutes: 8,
     summary:
       "High ticket sales means selling premium offers, such as coaching programs, consulting or done-for-you services, where each sale is worth thousands of dollars. Because the price is high, buyers need trust and a conversation first, so the process usually runs from content or ads to a qualifying step, a sales call and follow-up.",
@@ -2273,6 +2296,32 @@ const BASE_POSTS: BlogPost[] = [
           "Use a [discovery call](/blog/discovery-call) structure so every call follows the same steps.",
         ],
       },
+      { type: "h2", text: "High ticket lead generation and digital marketing" },
+      {
+        type: "p",
+        text: "High ticket lead generation is not about the most leads. It is about enough of the right applicants to fill the sales calendar. In high ticket digital marketing, the ad does not try to sell the offer. It sends people to the VSL or webinar, and the application decides who gets a call.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Paid social ads that speak to one buyer and one problem, sending people to the education step.",
+          "Content and email that build trust over weeks, because high ticket buyers take longer to decide.",
+          "Retargeting for people who watched the VSL but did not apply.",
+          "Referrals from past clients, often the best source of qualified calls.",
+          "A cost per qualified call target, not a cost per lead target, so budget follows booked calls.",
+        ],
+      },
+      { type: "h2", text: "How to start in high ticket sales" },
+      {
+        type: "ol",
+        items: [
+          "Pick one offer with a clear result that a buyer will pay a premium for.",
+          "Write down who it is for, and who it is not for, before you build anything.",
+          "Record a short VSL that explains the problem, the method and the offer.",
+          "Add an application with questions on budget, timeline and fit.",
+          "Book calls with reminders, follow up after every call, and track close rate on qualified calls.",
+        ],
+      },
       { type: "h2", text: "Why follow-up decides high ticket sales" },
       {
         type: "p",
@@ -2293,6 +2342,7 @@ const BASE_POSTS: BlogPost[] = [
       { q: "What counts as a high ticket offer?", a: "There is no fixed number, but it usually means an offer priced high enough that most buyers want to talk to someone first. Coaching programs, consulting retainers, done-for-you services and premium courses are common examples. What they share is a buyer who needs trust and a conversation before paying." },
       { q: "What is the best funnel for high ticket sales?", a: "Most high ticket offers use a VSL or webinar to educate, then an application that qualifies buyers before they book a call. Reminders and follow-up around the call matter as much as the pages, because most buyers need time and more than one touch to decide." },
       { q: "How do you qualify high ticket leads?", a: "Ask budget, timeline, situation and what they have already tried in a short application before the call. Send qualified applicants straight to the calendar, and give everyone else a helpful resource or a lower-priced offer, so closers only spend time with good fits." },
+      { q: "How do you generate high ticket leads?", a: "Send ads and content to an education step such as a VSL or webinar, then use an application to qualify people before they book. Retarget people who watched but did not apply, and judge each campaign by cost per qualified call rather than cost per lead." },
       { q: "Is high ticket sales better than low ticket?", a: "Neither is better on its own. High ticket brings more revenue per sale but needs calls and trust; low ticket brings more buyers and can help pay for ads. Many businesses use a low ticket offer first and then sell a high ticket program to the buyers who want more." },
     ],
     service: {
