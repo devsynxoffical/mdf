@@ -462,11 +462,11 @@
   {
    "slug": "what-is-gohighlevel",
    "title": "What Is GoHighLevel? A Plain Guide to What It Does and Costs",
-   "metaTitle": "What Is GoHighLevel (GHL)? What It Does and Costs",
+   "metaTitle": "What Is GoHighLevel (HighLevel or GHL)? What It Does and Costs",
    "metaDescription": "What is GoHighLevel? A plain guide to the CRM, funnel builder and automation platform, who it suits, what the plans cost and what the price leaves out.",
    "primaryKeyword": "what is gohighlevel",
    "published": "2026-12-11",
-   "updated": "2026-12-24",
+   "updated": "2026-12-31",
    "readMinutes": 6,
    "summary": "GoHighLevel, also called HighLevel, is a sales and marketing platform that puts a CRM, a funnel and website builder, calendars, two way text and email, and workflow automation in one account. It was built mainly for marketing agencies, who give each client a separate sub-account. Plans are listed from $97 per month.",
    "blocks": [
@@ -644,6 +644,10 @@
      "a": "GoHighLevel, or HighLevel, is a sales and marketing platform that combines a CRM, a funnel and website builder, calendars, two way SMS and email, and workflow automation. It was built mainly for agencies, who manage each client in a separate sub-account."
     },
     {
+          "q": "Is HighLevel the same as GoHighLevel?",
+          "a": "Yes. HighLevel is the name of the company and the platform, and gohighlevel.com is its website, so people call it GoHighLevel, Go High Level, HighLevel or GHL. They all mean the same software."
+        },
+        {
      "q": "Is GoHighLevel a CRM?",
      "a": "Yes, a CRM is one part of it. Contacts and pipelines sit at the centre. The funnel builder, calendars, conversations and workflows all connect to those contact records, so it is broader than a CRM on its own."
     },
