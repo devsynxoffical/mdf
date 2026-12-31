@@ -1449,8 +1449,27 @@ export const INDUSTRIES: Industry[] = [
       note: "All values are example inputs, because we have no published real estate receipt yet. Replace them with your own numbers.",
       valueLabel: "Average commission per deal",
     },
+    sections: [
+      {
+        eyebrow: "Real estate sales funnel",
+        title: "The real estate sales funnel, step by step",
+        body: ["A sales funnel for real estate works best as two funnels, one for buyers and one for sellers, because they want different things from an agent:"],
+        table: {
+          columns: ["Step", "Buyer funnel", "Seller funnel"],
+          rows: [
+            ["Ad", "New listings or a first-time buyer guide for your area", "A free home value estimate for your farm area"],
+            ["Form", "Price range, timeline and whether they are pre-approved", "Address, timeline and reason for selling"],
+            ["Instant follow-up", "Text with matching listings and a link to book a showing", "Text confirming the estimate and a link to book a valuation visit"],
+            ["Nurture", "New listing alerts by email and text", "Market updates for their street"],
+            ["Goal", "Booked showing or buyer consultation", "Listing appointment"],
+          ],
+        },
+        after: ["You can build this on ClickFunnels, GoHighLevel or another platform. The platform matters less than separate offers, fast follow-up and tracking from lead to closed deal. For a mortgage example of the same structure, see [mortgage lead generation](/lead-generation/mortgage)."],
+      },
+    ],
     faq: [
       { q: "What is real estate lead generation?", a: "Real estate lead generation is how agents and teams attract people who plan to buy or sell a home and turn them into conversations, appointments and closed deals. It usually combines targeted ads, a funnel with qualifying questions, fast follow-up and long-term nurture for people who are not ready yet." },
+      { q: "What is a real estate sales funnel?", a: "It is the path from an ad to a booked showing or listing appointment: a buyer or seller offer, a short form, an instant text and email, nurture messages and a booking step. Buyers and sellers each get their own funnel." },
       { q: "How do real estate agents get leads?", a: "Through referrals, their sphere, listing portals, open houses and their own ad funnels. Their own funnels keep every lead exclusive, and fast follow-up by text and phone turns more of those leads into appointments before another agent reaches them." },
       { q: "Are portal leads better than your own leads?", a: "Portal leads are quick to start but are often shared with other agents. Your own ads and funnel take more setup but keep every lead exclusive, and you control the questions, the follow-up and the data." },
       { q: "How fast should agents call a new lead?", a: "Within minutes. Online real estate leads go cold quickly and often contact several agents. An automatic text the moment the lead arrives, followed by a call, gives you the best chance of booking the conversation first." },

@@ -4,6 +4,9 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2026-12-31 | /blog/high-ticket-sales | Sections on high ticket lead generation and how to start; FAQ | content |
+| 2026-12-31 | /blog/hvac-marketing-ideas | Sections on HVAC advertising by channel and a year-round campaign plan | content |
+| 2026-12-31 | /lead-generation/real-estate | Section on the real estate sales funnel (buyer and seller); FAQ | content |
 | 2026-12-31 | /blog/thank-you-page | Sections on thank you page message examples and optimization; FAQ | content |
 | 2026-12-31 | /blog/what-is-gohighlevel | Title names HighLevel; FAQ "Is HighLevel the same as GoHighLevel?" | content |
 | 2026-12-30 | /blog/clickfunnels-pricing | Title on per month and year; sections on yearly cost and ClickFunnels 2.0 pricing; 2 FAQs | content |
