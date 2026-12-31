@@ -1183,7 +1183,7 @@ A: No. HighLevel bills phone numbers, SMS, email sending and premium AI separate
 
 ### What Is GoHighLevel? A Plain Guide to What It Does and Costs
 https://milliondollarfunnels.us/blog/what-is-gohighlevel
-Published 2026-12-11, updated 2026-12-24
+Published 2026-12-11, updated 2026-12-31
 
 Short answer: GoHighLevel, also called HighLevel, is a sales and marketing platform that puts a CRM, a funnel and website builder, calendars, two way text and email, and workflow automation in one account. It was built mainly for marketing agencies, who give each client a separate sub-account. Plans are listed from $97 per month.
 
@@ -1243,6 +1243,8 @@ Q: What does GHL stand for?
 A: GHL stands for GoHighLevel, the all in one sales and marketing platform from HighLevel. It combines a CRM, funnels, calendars, text and email follow-up and automation in one account.
 Q: What is GoHighLevel?
 A: GoHighLevel, or HighLevel, is a sales and marketing platform that combines a CRM, a funnel and website builder, calendars, two way SMS and email, and workflow automation. It was built mainly for agencies, who manage each client in a separate sub-account.
+Q: Is HighLevel the same as GoHighLevel?
+A: Yes. HighLevel is the name of the company and the platform, and gohighlevel.com is its website, so people call it GoHighLevel, Go High Level, HighLevel or GHL. They all mean the same software.
 Q: Is GoHighLevel a CRM?
 A: Yes, a CRM is one part of it. Contacts and pipelines sit at the centre. The funnel builder, calendars, conversations and workflows all connect to those contact records, so it is broader than a CRM on its own.
 Q: How much does GoHighLevel cost?
@@ -1511,7 +1513,7 @@ A: Neither is better on its own. High ticket brings more revenue per sale but ne
 
 ### Thank You Page: What to Put on It So Leads Take the Next Step
 https://milliondollarfunnels.us/blog/thank-you-page
-Published 2026-12-02, updated 2026-12-24
+Published 2026-12-02, updated 2026-12-31
 
 Short answer: A thank you page is the page people see right after they fill in a form, book a call or buy. A good one confirms what happened, tells them exactly what comes next, and gives one clear next step, such as booking a call, watching a short video or adding the appointment to their calendar.
 
@@ -1533,6 +1535,18 @@ Purchase | Confirm the order, explain access, offer the next step or upsell
 Application | Say how applications are reviewed and what happens if approved
 How a thank you page reduces no-shows:
 People who understand why the call matters are more likely to attend. A short video from the person they will speak with, a clear agenda and an add-to-calendar button all help. Reminder texts and emails then repeat the same message before the call. This is part of every marketing automation setup we build, and our published Design + Copy Build package includes the thank you page with a show-up script.
+Thank you page message examples:
+The words on a thank you page should answer three questions: did it work, what happens next, and what should I do now. Three short examples you can adapt:
+- After a quote request: "Thanks, Sarah. Your request is in. We will call you within one business day from a US number. Want to skip the wait? Pick a time for your call below."
+- After a booked call: "You are booked for Tuesday at 3 pm. A text reminder will come the day before. Watch this two minute video so we can use the call for your questions."
+- After a download: "Your guide is on its way to your inbox. While you wait, here is the one page most readers look at next."
+Thank you page optimization: what to test:
+Thank you page optimization means measuring what people do after the form and changing one thing at a time. Track how many visitors take the next step, then test:
+1. The next step itself: a booking calendar, a short video or a second question.
+2. The headline: a plain confirmation against one that names the result they asked for.
+3. Timing promises: saying exactly when you will call, and then keeping that promise.
+4. Page speed on mobile, because most form fills come from phones.
+5. The follow-up that starts at the same moment, such as an instant text and email.
 Common thank you page mistakes:
 - A plain thank you message with no next step.
 - Sending people back to the homepage.
@@ -1554,6 +1568,8 @@ Q: What should a thank you page say?
 A: Confirm what they signed up for, explain what happens next and when, and give one next step, such as booking a call or watching a short video. Add contact details in case they have a question, and keep the page short and focused.
 Q: Why is the thank you page important?
 A: It is the moment a new lead is most engaged. A good thank you page sets expectations, can book the call right away, and prepares people so more of them show up. It is also the page your ad platform uses to count conversions.
+Q: How do you optimize a thank you page?
+A: Measure how many visitors take the next step, such as booking a call, then test one change at a time: the next step offered, the headline, the timing you promise and the page speed on mobile.
 Q: Should a thank you page have an upsell?
 A: After a purchase, a relevant upsell or next offer can work well, because the buyer has just said yes. After a lead form or booking, it is usually better to focus on one step that helps them show up or book, rather than selling something else.
 Q: How do you track a thank you page as a conversion?
