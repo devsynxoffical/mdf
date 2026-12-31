@@ -956,6 +956,8 @@ How it works:
 FAQ:
 Q: What is real estate lead generation?
 A: Real estate lead generation is how agents and teams attract people who plan to buy or sell a home and turn them into conversations, appointments and closed deals. It usually combines targeted ads, a funnel with qualifying questions, fast follow-up and long-term nurture for people who are not ready yet.
+Q: What is a real estate sales funnel?
+A: It is the path from an ad to a booked showing or listing appointment: a buyer or seller offer, a short form, an instant text and email, nurture messages and a booking step. Buyers and sellers each get their own funnel.
 Q: How do real estate agents get leads?
 A: Through referrals, their sphere, listing portals, open houses and their own ad funnels. Their own funnels keep every lead exclusive, and fast follow-up by text and phone turns more of those leads into appointments before another agent reaches them.
 Q: Are portal leads better than your own leads?
@@ -1457,7 +1459,7 @@ A: Payment processing is charged on each sale. SamCart lists SamPay and Stripe a
 
 ### High Ticket Sales: Meaning, Process and the Funnel That Sells
 https://milliondollarfunnels.us/blog/high-ticket-sales
-Published 2026-12-02, updated 2026-12-20
+Published 2026-12-02, updated 2026-12-31
 
 Short answer: High ticket sales means selling premium offers, such as coaching programs, consulting or done-for-you services, where each sale is worth thousands of dollars. Because the price is high, buyers need trust and a conversation first, so the process usually runs from content or ads to a qualifying step, a sales call and follow-up.
 
@@ -1492,6 +1494,19 @@ How to qualify high ticket buyers:
 - Route qualified applicants straight to the calendar.
 - Send others a helpful resource or a lower-priced offer instead of a call.
 - Use a discovery call structure so every call follows the same steps.
+High ticket lead generation and digital marketing:
+High ticket lead generation is not about the most leads. It is about enough of the right applicants to fill the sales calendar. In high ticket digital marketing, the ad does not try to sell the offer. It sends people to the VSL or webinar, and the application decides who gets a call.
+- Paid social ads that speak to one buyer and one problem, sending people to the education step.
+- Content and email that build trust over weeks, because high ticket buyers take longer to decide.
+- Retargeting for people who watched the VSL but did not apply.
+- Referrals from past clients, often the best source of qualified calls.
+- A cost per qualified call target, not a cost per lead target, so budget follows booked calls.
+How to start in high ticket sales:
+1. Pick one offer with a clear result that a buyer will pay a premium for.
+2. Write down who it is for, and who it is not for, before you build anything.
+3. Record a short VSL that explains the problem, the method and the offer.
+4. Add an application with questions on budget, timeline and fit.
+5. Book calls with reminders, follow up after every call, and track close rate on qualified calls.
 Why follow-up decides high ticket sales:
 High ticket buyers rarely decide on the first contact. Reminders before the call raise show-up rates, and follow-up after the call brings back people who needed time. A marketing automation setup sends these messages every time, so no qualified lead is forgotten. Our client acquisition system combines the traffic, funnel and follow-up.
 Related guides:
@@ -1508,6 +1523,8 @@ Q: What is the best funnel for high ticket sales?
 A: Most high ticket offers use a VSL or webinar to educate, then an application that qualifies buyers before they book a call. Reminders and follow-up around the call matter as much as the pages, because most buyers need time and more than one touch to decide.
 Q: How do you qualify high ticket leads?
 A: Ask budget, timeline, situation and what they have already tried in a short application before the call. Send qualified applicants straight to the calendar, and give everyone else a helpful resource or a lower-priced offer, so closers only spend time with good fits.
+Q: How do you generate high ticket leads?
+A: Send ads and content to an education step such as a VSL or webinar, then use an application to qualify people before they book. Retarget people who watched but did not apply, and judge each campaign by cost per qualified call rather than cost per lead.
 Q: Is high ticket sales better than low ticket?
 A: Neither is better on its own. High ticket brings more revenue per sale but needs calls and trust; low ticket brings more buyers and can help pay for ads. Many businesses use a low ticket offer first and then sell a high ticket program to the buyers who want more.
 
@@ -2227,7 +2244,7 @@ A: No. Ad spend and software subscriptions are paid directly to the platforms, s
 
 ### HVAC Marketing Ideas: 10 Ways to Get More Customers and Calls
 https://milliondollarfunnels.us/blog/hvac-marketing-ideas
-Published 2026-11-26, updated 2026-12-20
+Published 2026-11-26, updated 2026-12-31
 
 Short answer: The HVAC marketing ideas that work best combine a clear seasonal or replacement offer, local Facebook and Google visibility, financing for big installs, strong reviews and instant follow-up so no call is lost. Plan campaigns before the first heat wave or cold snap, not during it.
 
@@ -2262,6 +2279,19 @@ Monthly financing shown next to the install price | Prices that only appear afte
 A maintenance plan with priority booking | Fake countdown timers on the website
 A referral reward for past customers | Discounts so deep every job loses money
 The question behind most of these searches is how to get more customers for an HVAC business. Pair one clear promotion with fast follow-up and a booking step, as in our HVAC lead generation system.
+HVAC advertising ideas by channel:
+Channel | Ad idea | What to send people to
+Google search | Emergency repair and replacement ads for your service area | A call button and a short booking form
+Facebook and Instagram | A seasonal tune-up price or a replacement offer with monthly financing | A form that asks system age, problem and postcode
+Google Business Profile | Weekly posts with recent jobs, photos and the current offer | Call and booking links on the profile
+Email and text to past customers | A reminder before each season and a maintenance plan offer | Online booking
+Retargeting | Reviews and before and after videos for people who visited but did not book | The same offer page
+A year-round HVAC marketing campaign plan:
+- Late winter: heating repair ads, then air conditioning tune-up offers four to six weeks before the heat arrives.
+- Summer: emergency cooling repair ads and replacement offers with financing.
+- Autumn: furnace tune-ups and heating system checks before the first cold week.
+- Winter: no-heat emergency ads, plus maintenance plan sign-ups for next year.
+- All year: review requests after every job, and missed call text back on every line.
 10. Measure booked estimates and installs:
 Cheap leads that never book cost more than expensive leads that do. Track cost per booked estimate and per installed system for each campaign, and move budget to what produces installs.
 Idea | Main benefit | When to start
