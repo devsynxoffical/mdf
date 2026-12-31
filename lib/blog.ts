@@ -2312,7 +2312,7 @@ const BASE_POSTS: BlogPost[] = [
       "What a thank you page is, what to include after a form or purchase, and how to use it to book calls, cut no-shows and start follow-up.",
     primaryKeyword: "thank you page",
     published: "2026-12-02",
-    updated: "2026-12-24",
+    updated: "2026-12-31",
     readMinutes: 6,
     summary:
       "A thank you page is the page people see right after they fill in a form, book a call or buy. A good one confirms what happened, tells them exactly what comes next, and gives one clear next step, such as booking a call, watching a short video or adding the appointment to their calendar.",
@@ -2354,6 +2354,34 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "People who understand why the call matters are more likely to attend. A short video from the person they will speak with, a clear agenda and an add-to-calendar button all help. Reminder texts and emails then repeat the same message before the call. This is part of every [marketing automation](/services/marketing-automation-agency) setup we build, and our published Design + Copy Build package includes the thank you page with a show-up script.",
       },
+      { type: "h2", text: "Thank you page message examples" },
+      {
+        type: "p",
+        text: "The words on a thank you page should answer three questions: did it work, what happens next, and what should I do now. Three short examples you can adapt:",
+      },
+      {
+        type: "ul",
+        items: [
+          "After a quote request: \"Thanks, Sarah. Your request is in. We will call you within one business day from a US number. Want to skip the wait? Pick a time for your call below.\"",
+          "After a booked call: \"You are booked for Tuesday at 3 pm. A text reminder will come the day before. Watch this two minute video so we can use the call for your questions.\"",
+          "After a download: \"Your guide is on its way to your inbox. While you wait, here is the one page most readers look at next.\"",
+        ],
+      },
+      { type: "h2", text: "Thank you page optimization: what to test" },
+      {
+        type: "p",
+        text: "Thank you page optimization means measuring what people do after the form and changing one thing at a time. Track how many visitors take the next step, then test:",
+      },
+      {
+        type: "ol",
+        items: [
+          "The next step itself: a booking calendar, a short video or a second question.",
+          "The headline: a plain confirmation against one that names the result they asked for.",
+          "Timing promises: saying exactly when you will call, and then keeping that promise.",
+          "Page speed on mobile, because most form fills come from phones.",
+          "The follow-up that starts at the same moment, such as an instant text and email.",
+        ],
+      },
       { type: "h2", text: "Common thank you page mistakes" },
       {
         type: "ul",
@@ -2384,6 +2412,7 @@ const BASE_POSTS: BlogPost[] = [
       { q: "What is a thank you page?", a: "A thank you page is the page people see right after they submit a form, book a call or make a purchase. It confirms what happened, tells them what comes next and gives them one clear next step, so their attention turns into action instead of a closed tab." },
       { q: "What should a thank you page say?", a: "Confirm what they signed up for, explain what happens next and when, and give one next step, such as booking a call or watching a short video. Add contact details in case they have a question, and keep the page short and focused." },
       { q: "Why is the thank you page important?", a: "It is the moment a new lead is most engaged. A good thank you page sets expectations, can book the call right away, and prepares people so more of them show up. It is also the page your ad platform uses to count conversions." },
+      { q: "How do you optimize a thank you page?", a: "Measure how many visitors take the next step, such as booking a call, then test one change at a time: the next step offered, the headline, the timing you promise and the page speed on mobile." },
       { q: "Should a thank you page have an upsell?", a: "After a purchase, a relevant upsell or next offer can work well, because the buyer has just said yes. After a lead form or booking, it is usually better to focus on one step that helps them show up or book, rather than selling something else." },
       { q: "How do you track a thank you page as a conversion?", a: "Add your ad pixel and analytics to the thank you page and set it as the conversion event, so a visit to that page counts as a lead or purchase. Make sure the page only loads after a real submission, so the numbers stay accurate." },
     ],
