@@ -652,7 +652,7 @@ const BASE_POSTS: BlogPost[] = [
       "A lead generation funnel turns ad clicks into booked appointments: offer, ads, a qualifying page, instant follow-up and CRM. Stages and real costs.",
     primaryKeyword: "what is a lead generation funnel",
     published: "2026-11-23",
-    updated: "2026-12-25",
+    updated: "2027-01-01",
     readMinutes: 7,
     summary:
       "A lead generation funnel is the connected path that turns strangers into booked appointments: an offer promoted with ads, a short page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM that tracks each lead back to the ad that produced it. It is built to produce enquiries for a service, not to sell a product online.",
@@ -711,6 +711,26 @@ const BASE_POSTS: BlogPost[] = [
         type: "p",
         text: "See how the funnel is built for each industry on our [lead generation funnels](/lead-generation) page, including [HVAC](/lead-generation/hvac), [chiropractic](/lead-generation/chiropractic) and [pressure washing](/lead-generation/pressure-washing).",
       },
+      { type: "h2", text: "Top of funnel lead generation: where the leads come from" },
+      {
+        type: "p",
+        text: "Top of funnel lead generation is the traffic step: getting the right people to see your offer for the first time. Each channel suits a different kind of buyer:",
+      },
+      {
+        type: "table",
+        columns: ["Channel", "Best for", "What it sends to the funnel"],
+        rows: [
+          ["Google search ads", "People already looking for the service, such as an emergency repair", "Calls and quote forms with high intent"],
+          ["Meta ads (Facebook and Instagram)", "Offers people did not know they needed yet, and planned purchases", "Leads from a short form or landing page, at a lower cost but with more qualifying needed"],
+          ["Google Business Profile", "Local services", "Calls and direction requests from people nearby"],
+          ["Content and email", "Higher-priced offers with a longer decision", "Warm leads who already trust you"],
+          ["Referrals and past customers", "Every business", "The best leads, when someone asks for them"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Most digital funnels for lead gen start with one paid channel and one offer. Add the next channel only once cost per appointment is known for the first.",
+      },
       { type: "h2", text: "Why most lead generation funnels underperform" },
       {
         type: "ul",
@@ -744,6 +764,10 @@ const BASE_POSTS: BlogPost[] = [
       {
         q: "How much does a lead from a lead generation funnel cost?",
         a: "In the client receipts above it ranged from $8.06 to $14.71 per lead, depending on industry and market. Your cost depends on your offer, area and competition.",
+      },
+      {
+        q: "What is top of funnel lead generation?",
+        a: "It is the first step of the funnel: bringing new people to your offer through ads, search, your Google profile, content or referrals. The later steps capture, qualify and follow up with the people it brings in.",
       },
       {
         q: "Do I need a CRM for a lead generation funnel?",
@@ -1104,7 +1128,7 @@ const BASE_POSTS: BlogPost[] = [
       "What a sales funnel costs to build: published package prices from $1,497 to $4,997, what each includes, what changes the price and the costs to plan.",
     primaryKeyword: "how much does a sales funnel cost",
     published: "2026-11-26",
-    updated: "2026-12-25",
+    updated: "2027-01-01",
     readMinutes: 6,
     summary:
       "A done-for-you sales funnel from our team costs $1,497 for design only, $2,497 for design plus copy and $4,997 for the full build with integrations, follow-up emails and 30 days of support. Ad spend and software are paid separately. The price depends mostly on the number of pages, who writes the copy and how much automation is connected.",
@@ -1154,6 +1178,24 @@ const BASE_POSTS: BlogPost[] = [
           "Your team's time to answer leads and run sales calls.",
         ],
       },
+      { type: "h2", text: "Example: what a funnel costs in the first year" },
+      {
+        type: "p",
+        text: "The build is paid once, the software every month. Using our published packages and software prices checked on 11 December 2026, the first year looks like this before ad spend:",
+      },
+      {
+        type: "table",
+        columns: ["Setup", "Build", "Software for 12 months", "First-year total"],
+        rows: [
+          ["Build it yourself on ClickFunnels Launch, monthly billing", "$0 plus your time", "$1,164", "$1,164"],
+          ["Design + Copy Build on ClickFunnels Launch, annual billing", "$2,497", "$972", "$3,469"],
+          ["Full AC Funnel Suite on GoHighLevel Starter", "$4,997", "$1,164", "$6,161"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Ad spend, payment fees and text messaging fees come on top in every case. From the second year, only the software and ads remain.",
+      },
       { type: "h2", text: "Is a sales funnel worth the cost?" },
       {
         type: "p",
@@ -1176,6 +1218,10 @@ const BASE_POSTS: BlogPost[] = [
       {
         q: "How much does it cost to build a sales funnel yourself?",
         a: "Building it yourself costs the software subscription plus your time to plan, write, design, connect and test every step. The time is usually the larger cost.",
+      },
+      {
+        q: "How much does a funnel cost in the first year?",
+        a: "Before ad spend, from $1,164 for software alone if you build it yourself on ClickFunnels Launch, to $3,469 for our Design + Copy Build with a year of ClickFunnels Launch, or $6,161 for the Full AC Funnel Suite with a year of GoHighLevel Starter.",
       },
       {
         q: "Why do sales funnel prices vary so much?",
