@@ -4,6 +4,9 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2027-01-01 | /blog/what-is-a-lead-generation-funnel | Section on top of funnel lead generation by channel; FAQ | content |
+| 2027-01-01 | /blog/how-much-does-a-sales-funnel-cost | Section on first-year cost with table; FAQ | content |
+| 2027-01-01 | /lead-generation/construction | Search intent: section on paid ads for construction companies | content |
 | 2026-12-31 | /blog/high-ticket-sales | Sections on high ticket lead generation and how to start; FAQ | content |
 | 2026-12-31 | /blog/hvac-marketing-ideas | Sections on HVAC advertising by channel and a year-round campaign plan | content |
 | 2026-12-31 | /lead-generation/real-estate | Section on the real estate sales funnel (buyer and seller); FAQ | content |

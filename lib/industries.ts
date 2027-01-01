@@ -1375,6 +1375,21 @@ export const INDUSTRIES: Industry[] = [
         },
       },
       {
+        eyebrow: "Construction paid ads",
+        title: "Paid ads for construction companies: what to run",
+        body: ["Paid ads bring construction leads between referrals, when each ad matches one project type and sends people to a form that qualifies them."],
+        table: {
+          columns: ["Ad type", "Works for", "Send people to"],
+          rows: [
+            ["Google search ads", "People already searching for a builder, remodeler or contractor in your area", "A quote form with scope, budget and timeline"],
+            ["Facebook and Instagram ads", "Planned projects such as additions, custom homes and remodels, shown with finished photos", "A short form with photo upload"],
+            ["Retargeting ads", "People who visited your project gallery but did not ask for a quote", "The same quote form"],
+            ["Google Local Services or map visibility", "Nearby owners ready to call", "Your phone line with missed call text back"],
+          ],
+        },
+        after: ["Judge each campaign by cost per site visit and cost per signed project, not cost per lead. See [cost per lead by industry](/blog/cost-per-lead-by-industry) for why."],
+      },
+      {
         eyebrow: "Home builders",
         title: "Sales and marketing for home builders",
         body: [
