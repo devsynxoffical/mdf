@@ -2198,7 +2198,7 @@ A: Yes. GoHighLevel includes funnels, forms, a CRM, SMS and email workflows, cal
 
 ### How Much Does a Sales Funnel Cost? Prices and What You Get
 https://milliondollarfunnels.us/blog/how-much-does-a-sales-funnel-cost
-Published 2026-11-26, updated 2026-12-25
+Published 2026-11-26, updated 2027-01-01
 
 Short answer: A done-for-you sales funnel from our team costs $1,497 for design only, $2,497 for design plus copy and $4,997 for the full build with integrations, follow-up emails and 30 days of support. Ad spend and software are paid separately. The price depends mostly on the number of pages, who writes the copy and how much automation is connected.
 
@@ -2224,6 +2224,13 @@ Costs to plan besides the build:
 - Checkout software if you sell online. See SamCart vs ThriveCart for two options and their prices.
 - Text messaging fees and A2P 10DLC registration if you text leads in the US.
 - Your team's time to answer leads and run sales calls.
+Example: what a funnel costs in the first year:
+The build is paid once, the software every month. Using our published packages and software prices checked on 11 December 2026, the first year looks like this before ad spend:
+Setup | Build | Software for 12 months | First-year total
+Build it yourself on ClickFunnels Launch, monthly billing | $0 plus your time | $1,164 | $1,164
+Design + Copy Build on ClickFunnels Launch, annual billing | $2,497 | $972 | $3,469
+Full AC Funnel Suite on GoHighLevel Starter | $4,997 | $1,164 | $6,161
+Ad spend, payment fees and text messaging fees come on top in every case. From the second year, only the software and ads remain.
 Is a sales funnel worth the cost?:
 It is worth it when the offer is proven and the funnel is measured. One done-for-you sales funnel we built sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend (case study). Results depend on the offer, the market and the traffic, so judge any funnel on cost per lead, per booked call and per sale. More answers on prices and process are in our FAQ and the other funnel guides.
 Not sure whether to build it yourself? Compare the options in funnel builder vs funnel agency, or see sales funnel examples.
@@ -2235,6 +2242,8 @@ Q: How much does a funnel cost per month?
 A: The build is a one-time price. Every month you pay for funnel or CRM software such as GoHighLevel or ClickFunnels, your ad spend to Meta or Google, and text messaging fees if you text leads. Those are paid to the platforms directly, not to us.
 Q: How much does it cost to build a sales funnel yourself?
 A: Building it yourself costs the software subscription plus your time to plan, write, design, connect and test every step. The time is usually the larger cost.
+Q: How much does a funnel cost in the first year?
+A: Before ad spend, from $1,164 for software alone if you build it yourself on ClickFunnels Launch, to $3,469 for our Design + Copy Build with a year of ClickFunnels Launch, or $6,161 for the Full AC Funnel Suite with a year of GoHighLevel Starter.
 Q: Why do sales funnel prices vary so much?
 A: Prices depend on the number of pages, whether copy is included, how many tools are connected, how much follow-up is built and whether ads are managed.
 Q: How long does it take to build a sales funnel?
@@ -2535,7 +2544,7 @@ A: A single landing page can be quick; a full funnel with copy, checkout or book
 
 ### What Is a Lead Generation Funnel? Stages, Examples and Costs
 https://milliondollarfunnels.us/blog/what-is-a-lead-generation-funnel
-Published 2026-11-23, updated 2026-12-25
+Published 2026-11-23, updated 2027-01-01
 
 Short answer: A lead generation funnel is the connected path that turns strangers into booked appointments: an offer promoted with ads, a short page or form that captures and qualifies the lead, instant follow-up by text and email, and a CRM that tracks each lead back to the ad that produced it. It is built to produce enquiries for a service, not to sell a product online.
 
@@ -2563,6 +2572,15 @@ Solar | 300 homeowner leads | $14.71 | Apr 10 to 20, 2026
 Pressure washing | 167 leads | $13.37 | Jul 2026
 Home services (Florida) | 211 website leads in 7 days | $11.27 | May 9 to 15, 2026
 See how the funnel is built for each industry on our lead generation funnels page, including HVAC, chiropractic and pressure washing.
+Top of funnel lead generation: where the leads come from:
+Top of funnel lead generation is the traffic step: getting the right people to see your offer for the first time. Each channel suits a different kind of buyer:
+Channel | Best for | What it sends to the funnel
+Google search ads | People already looking for the service, such as an emergency repair | Calls and quote forms with high intent
+Meta ads (Facebook and Instagram) | Offers people did not know they needed yet, and planned purchases | Leads from a short form or landing page, at a lower cost but with more qualifying needed
+Google Business Profile | Local services | Calls and direction requests from people nearby
+Content and email | Higher-priced offers with a longer decision | Warm leads who already trust you
+Referrals and past customers | Every business | The best leads, when someone asks for them
+Most digital funnels for lead gen start with one paid channel and one offer. Add the next channel only once cost per appointment is known for the first.
 Why most lead generation funnels underperform:
 - Slow follow-up: leads that wait hours often book with someone else. See speed to lead.
 - No qualification: the calendar fills with people who were never a fit.
@@ -2580,6 +2598,8 @@ Q: What is the difference between a lead generation funnel and a landing page?
 A: A landing page is one step. A lead generation funnel is the whole path: the offer and ads before the page, and the follow-up, booking and tracking after it.
 Q: How much does a lead from a lead generation funnel cost?
 A: In the client receipts above it ranged from $8.06 to $14.71 per lead, depending on industry and market. Your cost depends on your offer, area and competition.
+Q: What is top of funnel lead generation?
+A: It is the first step of the funnel: bringing new people to your offer through ads, search, your Google profile, content or referrals. The later steps capture, qualify and follow up with the people it brings in.
 Q: Do I need a CRM for a lead generation funnel?
 A: Yes. Without a CRM you cannot follow up automatically or see which campaign produced which appointment and sale.
 Q: Which businesses benefit most from a lead generation funnel?
