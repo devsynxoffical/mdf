@@ -7,6 +7,8 @@ import { whatsappText } from "@/components/WhatsAppButton";
 
 /**
  * Counts every click on a WhatsApp link (any wa.me URL) on every page.
+ * Also sends GA4 "email_click" (mailto:), "phone_click" (tel:) and
+ * "book_call_click" (links to /book) for every such link on the site.
  * Each click is sent to /api/wa-click.php (stored on the server, works without
  * GA4) and also sent to GA4 as "whatsapp_click" when GA4 is loaded.
  */
@@ -40,6 +42,28 @@ export default function WaClickTracker() {
     }
     const onClick = (e: MouseEvent) => {
       const t = e.target as Element | null;
+      // Email, phone and "book a call" links anywhere on the site: one GA4 event per click.
+      const other = t?.closest?.('a[href^="mailto:"], a[href^="tel:"], a[href]') as HTMLAnchorElement | null;
+      if (other && !/wa\.me\//.test(other.href)) {
+        const href = other.getAttribute("href") || "";
+        const page_path = window.location.pathname;
+        const placement = other.getAttribute("data-contact") || other.getAttribute("data-wa") || "link";
+        if (href.startsWith("mailto:")) {
+          track("email_click", { page_path, placement });
+        } else if (href.startsWith("tel:")) {
+          track("phone_click", { page_path, placement });
+        } else {
+          try {
+            const u = new URL(other.href, window.location.href);
+            if (u.origin === window.location.origin && /^\/book\/?$/.test(u.pathname)) {
+              track("book_call_click", { page_path, placement });
+            }
+          } catch {
+            /* not a link we count */
+          }
+        }
+        return;
+      }
       const a = t?.closest?.('a[href*="wa.me/"]') as HTMLAnchorElement | null;
       if (!a) return;
       // Floating button and any bare wa.me link: greet with the page the visitor is on.
