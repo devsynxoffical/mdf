@@ -293,7 +293,7 @@ export const SERVICE_LANDINGS: Landing[] = [
     slug: "missed-call-text-back",
     name: "Missed Call Text Back",
     keyword: "missed call text back",
-    metaTitle: "Missed Call Text Back Software and Service for Small Business",
+    metaTitle: "Missed Call Text Back Software & Service for Small Business",
     metaDescription:
       "Missed call text back sends an instant text when you miss a call, so leads do not call your competitor. See how it works and how we set it up.",
     eyebrow: "Missed call text back",
