@@ -2,6 +2,17 @@
 
 Newest first. Page edits are listed so the 7-day rule can be checked.
 
+## From 2 Jan 2027 (prompt version 2 format)
+
+| Date | URL | Type of change | Main keyword | Position before | Commit |
+|---|---|---|---|---|---|
+| 2027-01-02 | /blog/coaching-business | internal link to /services/skool-community-funnels | coaching business | 80.0 (page, 3 months) | 65680b06 |
+| 2027-01-02 | /blog/funnel-builder-vs-agency | retarget: title, meta, H1 to "funnel builder vs agency"; link to /sales-funnel-agency | funnel builder vs agency | 38.0 ("sales funnel agency") | b8dcc865 |
+| 2027-01-02 | /services/missed-call-text-back | title 61 to 59 characters | missed call text back | 63.8 (page, 3 months) | af5848a1 |
+| 2027-01-02 | /contact | meta description 180 to 137 characters | contact million dollar funnel | 48.6 (page, 3 months) | 0fb0a7b7 |
+
+## Before 2 Jan 2027
+
 | Date | Page | Change | Type |
 |---|---|---|---|
 | 2027-01-02 | /services/sales-funnels-for-coaches | Search intent: paid ads funnel section and table; FAQ | content |

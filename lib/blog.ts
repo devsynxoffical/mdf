@@ -521,13 +521,13 @@ const BASE_POSTS: BlogPost[] = [
   },
   {
     slug: "funnel-builder-vs-agency",
-    title: "Sales Funnel Software vs. a Funnel Agency: Which Do You Need?",
-    metaTitle: "Sales Funnel Software vs. Funnel Agency: Which to Use",
+    title: "Funnel Builder vs. Funnel Agency: Which Do You Need?",
+    metaTitle: "Funnel Builder vs Agency: Build It Yourself or Hire Out?",
     metaDescription:
-      "Sales funnel software lets you build funnels yourself; a funnel agency builds them for you. Compare cost, time, skills and results before you choose.",
-    primaryKeyword: "sales funnel software",
+      "Funnel builder vs agency: software lets you build funnels yourself, an agency builds them for you. Compare cost, time, skills and results, then choose.",
+    primaryKeyword: "funnel builder vs agency",
     published: "2026-11-23",
-    updated: "2026-12-18",
+    updated: "2027-01-02",
     readMinutes: 7,
     summary:
       "A funnel builder is software, such as GoHighLevel, ClickFunnels or Systeme.io, that lets you create landing pages, checkouts and follow-up yourself. A funnel agency (or freelance funnel builder) uses that software to plan, write, build and launch the funnel for you. Choose software if you have the time and skills to write, design and connect everything; choose an agency if your time is better spent selling and you need it working fast.",
@@ -544,7 +544,7 @@ const BASE_POSTS: BlogPost[] = [
       { type: "h2", text: "What is a funnel agency?" },
       {
         type: "p",
-        text: "A funnel agency (also called a funnel building agency) is a team that plans, writes, builds and launches sales funnels for clients inside funnel software. The phrase \"funnel builder\" is also used for these people, freelancers and agencies alike. A done-for-you funnel agency usually covers the full job:",
+        text: "A funnel agency (also called a funnel building agency) is a team that plans, writes, builds and launches sales funnels for clients inside funnel software. The phrase \"funnel builder\" is also used for these people, freelancers and agencies alike. A done-for-you funnel agency usually covers the full job (see what our [sales funnel agency](/sales-funnel-agency) includes, with prices):",
       },
       {
         type: "ul",
@@ -2550,7 +2550,7 @@ const BASE_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "See our [sales funnels for coaches](/services/sales-funnels-for-coaches) for how each type is built, or compare a [VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel).",
+        text: "See our [sales funnels for coaches](/services/sales-funnels-for-coaches) for how each type is built, or compare a [VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel). If you run a paid membership, see [Skool community funnels](/services/skool-community-funnels).",
       },
       { type: "h2", text: "A real coaching business result" },
       {

@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/contact",
   title: "Contact Million Dollar Funnel™: Email, WhatsApp or a Call",
   description:
-    "Contact Million Dollar Funnel™ by email at hello@milliondollarfunnels.us, on WhatsApp at +1 (331) 284-3670 (US) or +91 82877 82334 (India), or book a 15 to 20 minute strategy call.",
+    "Email hello@milliondollarfunnels.us, WhatsApp +1 (331) 284-3670 (US) or +91 82877 82334 (India), or book a 15 to 20 minute strategy call.",
 });
 
 const WAYS = [
