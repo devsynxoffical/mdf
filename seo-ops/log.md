@@ -4,6 +4,8 @@ Newest first. Page edits are listed so the 7-day rule can be checked.
 
 | Date | Page | Change | Type |
 |---|---|---|---|
+| 2027-01-02 | /services/sales-funnels-for-coaches | Search intent: paid ads funnel section and table; FAQ | content |
+| 2027-01-02 | /services/low-ticket-funnels | Tripwire funnel steps section; FAQ with tripwire offer examples | content |
 | 2027-01-01 | /blog/what-is-a-lead-generation-funnel | Section on top of funnel lead generation by channel; FAQ | content |
 | 2027-01-01 | /blog/how-much-does-a-sales-funnel-cost | Section on first-year cost with table; FAQ | content |
 | 2027-01-01 | /lead-generation/construction | Search intent: section on paid ads for construction companies | content |
