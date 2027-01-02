@@ -2550,7 +2550,7 @@ const BASE_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "See our [sales funnels for coaches](/services/sales-funnels-for-coaches) for how each type is built, or compare a [VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel).",
+        text: "See our [sales funnels for coaches](/services/sales-funnels-for-coaches) for how each type is built, or compare a [VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel). If you run a paid membership, see [Skool community funnels](/services/skool-community-funnels).",
       },
       { type: "h2", text: "A real coaching business result" },
       {
