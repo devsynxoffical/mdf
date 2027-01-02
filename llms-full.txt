@@ -220,6 +220,8 @@ How it works:
 FAQ:
 Q: What is the best sales funnel for coaches?
 A: It depends on your price point and audience. Webinars and VSLs suit higher-ticket programs; low-ticket funnels work well for building a buyer list first. We recommend one after a short call.
+Q: Do paid ads work for coaches?
+A: Yes, when the ad sends people to a free training, a VSL or a low-priced first offer instead of straight to a sales call, and follow-up brings them to a booked call. Judge the ads by cost per booked call, not by clicks.
 Q: Do you build funnels for consultants too?
 A: Yes. The same funnels work for consultants, course creators and other expert-led businesses.
 Q: Can you work with my course platform?
@@ -528,6 +530,14 @@ What a low-ticket funnel is:
 A low-ticket funnel (also called a tripwire funnel) starts with a low-priced product, a mini-course, template, challenge or workshop, sold on a simple sales page. At checkout the buyer is offered an order bump; after purchase, one or more upsells or downsells. Then a follow-up sequence introduces the core or high-ticket offer.
 The goal is not profit on the first sale. It is to turn strangers into buyers as cheaply as possible, because a buyer is much easier to sell to again than a lead. In sales funnel stages terms, the low-ticket offer sits between the top and the bottom of the funnel.
 
+How a tripwire funnel works, step by step:
+A tripwire funnel turns a cold click into a first purchase, then offers more to the people who just bought:
+- An ad for one low-priced offer that solves one small problem fast
+- A short sales page with a single button to buy
+- Checkout with an order bump, a small add-on ticked on the same page
+- A one-click upsell after purchase, with a downsell for people who say no
+- Delivery by email, then a sequence that introduces the core offer
+
 Results from our low-ticket installs:
 For one coaching client stuck chasing high-ticket sales, we rebuilt the backend and tracking around a low-ticket front end: 13,630 low-ticket sales, $847,307 in revenue and 3.32 ROAS, read the coaching low-ticket case study. Another install closed 1,650 low-ticket buyers in 20 days for $77,460 in revenue, shown on our Work Proof page.
 
@@ -548,6 +558,8 @@ When a low-ticket funnel makes sense:
 When cold traffic is too expensive to send straight to a sales call, when high-ticket sales are inconsistent, or when you want ad spend to pay for itself before scaling. It is less useful for offers that can only be sold through a conversation, where an application or VSL funnel is usually the better front end.
 
 FAQ:
+Q: What is an example of a tripwire offer?
+A: A mini-course, a template pack, a short paid challenge or a recorded workshop priced low enough that buying is an easy yes. It solves one small problem and leads to the core offer.
 Q: What is a low-ticket offer?
 A: An inexpensive product, often a mini-course, template, challenge or workshop, sold to cold traffic to turn strangers into buyers before introducing a bigger offer.
 Q: Is a low ticket funnel the same as a tripwire funnel?
