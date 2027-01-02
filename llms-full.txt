@@ -1622,7 +1622,7 @@ Low-priced course or workshop | Low ticket funnel: sales page, checkout, upsell
 Group program | Webinar funnel: registration, reminders, offer
 High ticket one-to-one coaching | VSL or webinar, application, booked call
 Brand new offer | Simple lead magnet and conversations to test demand
-See our sales funnels for coaches for how each type is built, or compare a VSL funnel vs webinar funnel.
+See our sales funnels for coaches for how each type is built, or compare a VSL funnel vs webinar funnel. If you run a paid membership, see Skool community funnels.
 A real coaching business result:
 One coaching client was pitching a high ticket program to cold audiences, and it was not working. We built a low ticket front end with automated follow-up. The funnel sold 13,630 times, with $847,307 in revenue at a 3.32 return on ad spend (case study).
 Why coaching businesses stall:
@@ -2499,9 +2499,9 @@ A: Yes. Many online funnels capture the lead and sell in one path, for example a
 Q: How much does a sales funnel cost?
 A: Our published funnel packages are $1,497 for Design Only, $2,497 for Design + Copy Build and $4,997 for the Full AC Funnel Suite. Ad spend and software are paid separately.
 
-### Sales Funnel Software vs. a Funnel Agency: Which Do You Need?
+### Funnel Builder vs. Funnel Agency: Which Do You Need?
 https://milliondollarfunnels.us/blog/funnel-builder-vs-agency
-Published 2026-11-23, updated 2026-12-18
+Published 2026-11-23, updated 2027-01-02
 
 Short answer: A funnel builder is software, such as GoHighLevel, ClickFunnels or Systeme.io, that lets you create landing pages, checkouts and follow-up yourself. A funnel agency (or freelance funnel builder) uses that software to plan, write, build and launch the funnel for you. Choose software if you have the time and skills to write, design and connect everything; choose an agency if your time is better spent selling and you need it working fast.
 
@@ -2509,7 +2509,7 @@ What a funnel builder is:
 A funnel builder is a platform for building the pages and steps of a sales funnel without coding: landing pages, opt-in forms, order forms and checkouts, upsells, thank-you pages and, in most platforms, the email and SMS follow-up that runs after someone signs up. Popular options include GoHighLevel, ClickFunnels (ClickFunnels pricing) and Systeme.io; website builders such as Kajabi or Leadpages cover parts of the same job.
 The software gives you the tools. It does not give you the offer, the copy, the design decisions, the tracking setup or the follow-up strategy. Those still have to come from someone.
 What is a funnel agency?:
-A funnel agency (also called a funnel building agency) is a team that plans, writes, builds and launches sales funnels for clients inside funnel software. The phrase "funnel builder" is also used for these people, freelancers and agencies alike. A done-for-you funnel agency usually covers the full job:
+A funnel agency (also called a funnel building agency) is a team that plans, writes, builds and launches sales funnels for clients inside funnel software. The phrase "funnel builder" is also used for these people, freelancers and agencies alike. A done-for-you funnel agency usually covers the full job (see what our sales funnel agency includes, with prices):
 - Strategy: choosing the funnel type for the offer and price, such as a VSL, webinar, application or low-ticket funnel.
 - Copy and design: headlines, page copy, proof and a fast, mobile-first layout.
 - Build and integrations: checkout or calendar, CRM pipeline, tags, and email and SMS follow-up.
