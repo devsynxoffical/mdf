@@ -420,6 +420,17 @@ export const SERVICE_PAGES: ServicePage[] = [
         ],
       },
       {
+        heading: "How a tripwire funnel works, step by step",
+        body: ["A tripwire funnel turns a cold click into a first purchase, then offers more to the people who just bought:"],
+        bullets: [
+          "An ad for one low-priced offer that solves one small problem fast",
+          "A short sales page with a single button to buy",
+          "Checkout with an order bump, a small add-on ticked on the same page",
+          "A one-click upsell after purchase, with a downsell for people who say no",
+          "Delivery by email, then a sequence that introduces the core offer",
+        ],
+      },
+      {
         heading: "Results from our low-ticket installs",
         kind: "proof",
         body: [
@@ -464,6 +475,10 @@ export const SERVICE_PAGES: ServicePage[] = [
       ],
     },
     faq: [
+      {
+        q: "What is an example of a tripwire offer?",
+        a: "A mini-course, a template pack, a short paid challenge or a recorded workshop priced low enough that buying is an easy yes. It solves one small problem and leads to the core offer.",
+      },
       {
         q: "What is a low-ticket offer?",
         a: "An inexpensive product, often a mini-course, template, challenge or workshop, sold to cold traffic to turn strangers into buyers before introducing a bigger offer.",

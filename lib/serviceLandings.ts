@@ -541,9 +541,26 @@ export const SERVICE_LANDINGS: Landing[] = [
         },
         after: ["Every coaching funnel includes the pages, checkout or booking, email and SMS follow-up and tracking. [Book a strategy call](/book) and we will recommend the funnel for your offer.", "Still deciding between a live event and a video? Read [VSL funnel vs webinar funnel](/blog/vsl-funnel-vs-webinar-funnel), or start with [how to get coaching clients with a simple funnel](/blog/coaching-business)."],
       },
+      {
+        eyebrow: "Paid ads funnel for coaches",
+        title: "How a paid ads funnel for coaches works",
+        body: ["A paid ads funnel lets a coach fill the calendar without posting every day. Each step has one job:"],
+        table: {
+          columns: ["Step", "What it does", "What to watch"],
+          rows: [
+            ["Meta ads", "Show one promise to one kind of client, sending people to a free training, a VSL or a low-priced first offer", "Cost per click and cost per opt-in"],
+            ["Opt-in or first offer", "Turns a click into a lead or a first-time buyer", "Opt-in rate or purchase rate"],
+            ["Training or VSL", "Explains your method so the right people want a call", "How many watch most of it"],
+            ["Application and booking", "Qualifies people before they reach your calendar", "Cost per booked call"],
+            ["Reminders and follow-up", "Texts and emails so people show up, and replays for those who missed it", "Show rate and close rate"],
+          ],
+        },
+        after: ["We run the ads in your own Meta account and build the rest of the funnel around them. See the proof for each funnel type in the table above."],
+      },
     ],
     faq: [
       { q: "What is the best sales funnel for coaches?", a: "It depends on your price point and audience. Webinars and VSLs suit higher-ticket programs; low-ticket funnels work well for building a buyer list first. We recommend one after a short call." },
+      { q: "Do paid ads work for coaches?", a: "Yes, when the ad sends people to a free training, a VSL or a low-priced first offer instead of straight to a sales call, and follow-up brings them to a booked call. Judge the ads by cost per booked call, not by clicks." },
       { q: "Do you build funnels for consultants too?", a: "Yes. The same funnels work for consultants, course creators and other expert-led businesses." },
       { q: "Can you work with my course platform?", a: "Usually yes. We build in GoHighLevel by default and connect Kajabi, Teachable, Thinkific or Stripe where needed." },
       { q: "Do you have coaching results?", a: "Yes. Our coaching case study shows 13,630 low-ticket sales and $847,307 in revenue at a 3.32 ROAS." },
